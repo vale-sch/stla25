@@ -1,0 +1,200 @@
+{
+  "file_name": "13111-0002.xlsx",
+  "sheet_name": "13111-0002",
+  "title": [
+    "Sozialversicherungspflichtig Beschäftigte am Arbeitsort: Deutschland, Stichtag, Geschlecht, Berufsabschluss",
+    "Statistik d. sozialversicherungspfl. Beschäftigten",
+    "Deutschland",
+    "Sozialvers.pflichtig Beschäftigte am Arbeitsort (Anzahl)",
+    "Berufsabschluss Geschlecht Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Auswertungen aus der Beschäftigtenstatistik der",
+    "        Bundesagentur für Arbeit (BA).",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:30:22"
+  ],
+  "data": {
+    "Ohne Berufsabschluss | männlich": {
+      "Stichtag": {
+        "31.03.2023": 2581662.0,
+        "30.06.2023": 2575631.0,
+        "30.09.2023": 2732904.0,
+        "31.12.2023": 2691691.0,
+        "31.03.2024": 2618518.0,
+        "30.06.2024": 2612876.0,
+        "30.09.2024": 2778210.0,
+        "31.12.2024": 2732685.0
+      }
+    },
+    "Ohne Berufsabschluss | weiblich": {
+      "Stichtag": {
+        "31.03.2023": 1850595.0,
+        "30.06.2023": 1825293.0,
+        "30.09.2023": 1931891.0,
+        "31.12.2023": 1932455.0,
+        "31.03.2024": 1873412.0,
+        "30.06.2024": 1850154.0,
+        "30.09.2024": 1958116.0,
+        "31.12.2024": 1956801.0
+      }
+    },
+    "Ohne Berufsabschluss | Insgesamt": {
+      "Stichtag": {
+        "31.03.2023": 4432257.0,
+        "30.06.2023": 4400924.0,
+        "30.09.2023": 4664795.0,
+        "31.12.2023": 4624146.0,
+        "31.03.2024": 4491930.0,
+        "30.06.2024": 4463030.0,
+        "30.09.2024": 4736326.0,
+        "31.12.2024": 4689486.0
+      }
+    },
+    "Anerkannter Berufsabschluss | männlich": {
+      "Stichtag": {
+        "31.03.2023": 10726627.0,
+        "30.06.2023": 10726154.0,
+        "30.09.2023": 10729007.0,
+        "31.12.2023": 10639522.0,
+        "31.03.2024": 10639409.0,
+        "30.06.2024": 10636298.0,
+        "30.09.2024": 10631814.0,
+        "31.12.2024": 10532007.0
+      }
+    },
+    "Anerkannter Berufsabschluss | weiblich": {
+      "Stichtag": {
+        "31.03.2023": 9921956.0,
+        "30.06.2023": 9900182.0,
+        "30.09.2023": 9915312.0,
+        "31.12.2023": 9875357.0,
+        "31.03.2024": 9867575.0,
+        "30.06.2024": 9848201.0,
+        "30.09.2024": 9853233.0,
+        "31.12.2024": 9808008.0
+      }
+    },
+    "Anerkannter Berufsabschluss | Insgesamt": {
+      "Stichtag": {
+        "31.03.2023": 20648583.0,
+        "30.06.2023": 20626336.0,
+        "30.09.2023": 20644319.0,
+        "31.12.2023": 20514879.0,
+        "31.03.2024": 20506984.0,
+        "30.06.2024": 20484499.0,
+        "30.09.2024": 20485047.0,
+        "31.12.2024": 20340015.0
+      }
+    },
+    "Akademischer Berufsabschluss | männlich": {
+      "Stichtag": {
+        "31.03.2023": 3497274.0,
+        "30.06.2023": 3536703.0,
+        "30.09.2023": 3561870.0,
+        "31.12.2023": 3591118.0,
+        "31.03.2024": 3604913.0,
+        "30.06.2024": 3641165.0,
+        "30.09.2024": 3663305.0,
+        "31.12.2024": 3685844.0
+      }
+    },
+    "Akademischer Berufsabschluss | weiblich": {
+      "Stichtag": {
+        "31.03.2023": 3131693.0,
+        "30.06.2023": 3172734.0,
+        "30.09.2023": 3206197.0,
+        "31.12.2023": 3247572.0,
+        "31.03.2024": 3271035.0,
+        "30.06.2024": 3313269.0,
+        "30.09.2024": 3348203.0,
+        "31.12.2024": 3384411.0
+      }
+    },
+    "Akademischer Berufsabschluss | Insgesamt": {
+      "Stichtag": {
+        "31.03.2023": 6628967.0,
+        "30.06.2023": 6709437.0,
+        "30.09.2023": 6768067.0,
+        "31.12.2023": 6838690.0,
+        "31.03.2024": 6875948.0,
+        "30.06.2024": 6954434.0,
+        "30.09.2024": 7011508.0,
+        "31.12.2024": 7070255.0
+      }
+    },
+    "Ohne Angabe | männlich": {
+      "Stichtag": {
+        "31.03.2023": 1778743.0,
+        "30.06.2023": 1786112.0,
+        "30.09.2023": 1812958.0,
+        "31.12.2023": 1761384.0,
+        "31.03.2024": 1766106.0,
+        "30.06.2024": 1770308.0,
+        "30.09.2024": 1805541.0,
+        "31.12.2024": 1756976.0
+      }
+    },
+    "Ohne Angabe | weiblich": {
+      "Stichtag": {
+        "31.03.2023": 1190366.0,
+        "30.06.2023": 1186247.0,
+        "30.09.2023": 1198778.0,
+        "31.12.2023": 1176339.0,
+        "31.03.2024": 1168615.0,
+        "30.06.2024": 1164831.0,
+        "30.09.2024": 1181872.0,
+        "31.12.2024": 1161643.0
+      }
+    },
+    "Ohne Angabe | Insgesamt": {
+      "Stichtag": {
+        "31.03.2023": 2969109.0,
+        "30.06.2023": 2972359.0,
+        "30.09.2023": 3011736.0,
+        "31.12.2023": 2937723.0,
+        "31.03.2024": 2934721.0,
+        "30.06.2024": 2935139.0,
+        "30.09.2024": 2987413.0,
+        "31.12.2024": 2918619.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag": {
+        "31.03.2023": "<value>",
+        "30.06.2023": "<value>",
+        "30.09.2023": "<value>",
+        "31.12.2023": "<value>",
+        "31.03.2024": "<value>",
+        "30.06.2024": "<value>",
+        "30.09.2024": "<value>",
+        "31.12.2024": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Ohne Berufsabschluss | männlich",
+        "Ohne Berufsabschluss | weiblich",
+        "Ohne Berufsabschluss | Insgesamt",
+        "Anerkannter Berufsabschluss | männlich",
+        "Anerkannter Berufsabschluss | weiblich",
+        "Anerkannter Berufsabschluss | Insgesamt",
+        "Akademischer Berufsabschluss | männlich",
+        "Akademischer Berufsabschluss | weiblich",
+        "Akademischer Berufsabschluss | Insgesamt",
+        "Ohne Angabe | männlich",
+        "Ohne Angabe | weiblich",
+        "Ohne Angabe | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Ohne Berufsabschluss | männlich']['Stichtag']['31.03.2023']",
+      "data['Akademischer Berufsabschluss | männlich']['Stichtag']['31.03.2024']",
+      "data['Ohne Angabe | Insgesamt']['Stichtag']['31.12.2024']"
+    ]
+  }
+}

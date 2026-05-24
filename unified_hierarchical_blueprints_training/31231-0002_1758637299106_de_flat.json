@@ -1,0 +1,262 @@
+{
+  "file_name": "31231-0002_1758637299106_de_flat.csv",
+  "sheet_name": "31231-0002_1758637299106_de_flat",
+  "title": [
+    "Fortschreibung Wohngebäude- und Wohnungsbestand",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2023": {
+      "Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": 471471
+        },
+        "Wohnfläche": {
+          "1000 qm": 10595
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 118809
+        }
+      },
+      "Insgesamt": {
+        "Räume": {
+          "Anzahl": 184152173
+        },
+        "Wohnfläche": {
+          "1000 qm": 4088881
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 43517219
+        }
+      },
+      "Sonstiger Abgang": {
+        "Räume": {
+          "Anzahl": 251
+        },
+        "Wohnfläche": {
+          "1000 qm": 9
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 123
+        }
+      },
+      "Sonstiger Zugang": {
+        "Räume": {
+          "Anzahl": 183
+        },
+        "Wohnfläche": {
+          "1000 qm": 7
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 116
+        }
+      },
+      "Totalabgang": {
+        "Räume": {
+          "Anzahl": 47503
+        },
+        "Wohnfläche": {
+          "1000 qm": 1026
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 12861
+        }
+      },
+      "Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": 603285
+        },
+        "Wohnfläche": {
+          "1000 qm": 14400
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 152682
+        }
+      },
+      "Zugang durch Neubau": {
+        "Räume": {
+          "Anzahl": 948523
+        },
+        "Wohnfläche": {
+          "1000 qm": 25077
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 255257
+        }
+      }
+    },
+    "31.12.2024": {
+      "Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": 469277
+        },
+        "Wohnfläche": {
+          "1000 qm": 10524
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 118994
+        }
+      },
+      "Insgesamt": {
+        "Räume": {
+          "Anzahl": 185021030
+        },
+        "Wohnfläche": {
+          "1000 qm": 4112401
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 43755726
+        }
+      },
+      "Sonstiger Abgang": {
+        "Räume": {
+          "Anzahl": 103
+        },
+        "Wohnfläche": {
+          "1000 qm": 4
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 75
+        }
+      },
+      "Sonstiger Zugang": {
+        "Räume": {
+          "Anzahl": 307
+        },
+        "Wohnfläche": {
+          "1000 qm": 9
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 257
+        }
+      },
+      "Totalabgang": {
+        "Räume": {
+          "Anzahl": 45270
+        },
+        "Wohnfläche": {
+          "1000 qm": 1000
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 12362
+        }
+      },
+      "Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": 599913
+        },
+        "Wohnfläche": {
+          "1000 qm": 14326
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 153548
+        }
+      },
+      "Zugang durch Neubau": {
+        "Räume": {
+          "Anzahl": 783287
+        },
+        "Wohnfläche": {
+          "1000 qm": 20713
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": 216133
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstiger Abgang": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstiger Zugang": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Totalabgang": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Zugang durch Neubau": {
+        "Räume": {
+          "Anzahl": "<value>"
+        },
+        "Wohnfläche": {
+          "1000 qm": "<value>"
+        },
+        "Wohnungen in Wohn- und Nichtwohngebäuden": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2023']['Abgang durch Baumaßnahmen an bestehenden Gebäuden']['Räume']['Anzahl']",
+      "data['31.12.2024']['Sonstiger Zugang']['Wohnfläche']['1000 qm']"
+    ]
+  }
+}

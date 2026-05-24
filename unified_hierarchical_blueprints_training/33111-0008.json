@@ -1,0 +1,1279 @@
+{
+  "file_name": "33111-0008.xlsx",
+  "sheet_name": "33111-0008",
+  "title": [
+    "Bodenfläche: Bundesländer, Stichtag, Nutzungsarten (tatsächliche Nutzung) (AdV-TN 2023)",
+    "Flächenerhebung nach Art der tatsächlichen Nutzung",
+    "Bodenfläche (qkm)",
+    "Bundesländer Stichtag Nutzungsarten (tatsächliche Nutzung) (AdV-TN 2023)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:38:00"
+  ],
+  "data": {
+    "31.12.2023 | 31.12.2023 | Siedlung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3386.64,
+        "Bayern": 5513.21,
+        "Berlin": 497.97,
+        "Brandenburg": 1995.16,
+        "Bremen": 186.62,
+        "Hamburg": 349.31,
+        "Hessen": 2004.83,
+        "Mecklenburg-Vorpommern": 1295.4,
+        "Niedersachsen": 4525.26,
+        "Nordrhein-Westfalen": 5747.08,
+        "Rheinland-Pfalz": 1748.83,
+        "Saarland": 400.9,
+        "Sachsen": 1974.17,
+        "Sachsen-Anhalt": 1576.66,
+        "Schleswig-Holstein": 1478.14,
+        "Thüringen": 1253.83
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Wohnbaufläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1603.89,
+        "Bayern": 2254.77,
+        "Berlin": 224.37,
+        "Brandenburg": 696.8,
+        "Bremen": 69.93,
+        "Hamburg": 168.83,
+        "Hessen": 932.12,
+        "Mecklenburg-Vorpommern": 411.03,
+        "Niedersachsen": 2103.43,
+        "Nordrhein-Westfalen": 2470.07,
+        "Rheinland-Pfalz": 775.51,
+        "Saarland": 210.56,
+        "Sachsen": 884.46,
+        "Sachsen-Anhalt": 413.62,
+        "Schleswig-Holstein": 698.01,
+        "Thüringen": 331.48
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Industrie- und Gewerbefläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 755.81,
+        "Bayern": 991.49,
+        "Berlin": 66.53,
+        "Brandenburg": 429.23,
+        "Bremen": 51.81,
+        "Hamburg": 70.02,
+        "Hessen": 351.82,
+        "Mecklenburg-Vorpommern": 233.07,
+        "Niedersachsen": 814.97,
+        "Nordrhein-Westfalen": 1038.15,
+        "Rheinland-Pfalz": 311.54,
+        "Saarland": 77.71,
+        "Sachsen": 369.76,
+        "Sachsen-Anhalt": 316.91,
+        "Schleswig-Holstein": 209.07,
+        "Thüringen": 250.25
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Industrie und Gewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 535.47,
+        "Bayern": 498.56,
+        "Berlin": 35.53,
+        "Brandenburg": 255.33,
+        "Bremen": 33.21,
+        "Hamburg": 15.94,
+        "Hessen": 220.5,
+        "Mecklenburg-Vorpommern": 130.2,
+        "Niedersachsen": 471.65,
+        "Nordrhein-Westfalen": 596.03,
+        "Rheinland-Pfalz": 148.03,
+        "Saarland": 56.54,
+        "Sachsen": 237.65,
+        "Sachsen-Anhalt": 161.2,
+        "Schleswig-Holstein": 111.67,
+        "Thüringen": 151.4
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Lagerfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 19.18,
+        "Bayern": 24.55,
+        "Berlin": 1.56,
+        "Brandenburg": 3.39,
+        "Bremen": 11.52,
+        "Hamburg": 0.54,
+        "Hessen": 21.87,
+        "Mecklenburg-Vorpommern": 22.69,
+        "Niedersachsen": 29.49,
+        "Nordrhein-Westfalen": 73.46,
+        "Rheinland-Pfalz": 27.68,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.05,
+        "Schleswig-Holstein": 0.02,
+        "Thüringen": 5.09
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Handel und Dienstleistung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 151.57,
+        "Bayern": 263.57,
+        "Berlin": 22.29,
+        "Brandenburg": 49.61,
+        "Bremen": 13.31,
+        "Hamburg": 42.72,
+        "Hessen": 74.61,
+        "Mecklenburg-Vorpommern": 56.15,
+        "Niedersachsen": 212.01,
+        "Nordrhein-Westfalen": 291.88,
+        "Rheinland-Pfalz": 107.6,
+        "Saarland": 8.92,
+        "Sachsen": 81.1,
+        "Sachsen-Anhalt": 83.6,
+        "Schleswig-Holstein": 46.36,
+        "Thüringen": 55.04
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Versorgungsanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": 36.62,
+        "Bayern": 165.76,
+        "Berlin": 6.08,
+        "Brandenburg": 85.71,
+        "Bremen": 1.89,
+        "Hamburg": 7.74,
+        "Hessen": 27.18,
+        "Mecklenburg-Vorpommern": 28.04,
+        "Niedersachsen": 84.15,
+        "Nordrhein-Westfalen": 77.29,
+        "Rheinland-Pfalz": 35.76,
+        "Saarland": 8.13,
+        "Sachsen": 30.19,
+        "Sachsen-Anhalt": 55.55,
+        "Schleswig-Holstein": 27.73,
+        "Thüringen": 21.55
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Förderanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 0.2,
+        "Berlin": "-",
+        "Brandenburg": 0.07,
+        "Bremen": "-",
+        "Hamburg": 0.05,
+        "Hessen": 0.15,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 2.74,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.13,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.26,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.05
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Entsorgung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 32.15,
+        "Bayern": 63.6,
+        "Berlin": 2.37,
+        "Brandenburg": 29.55,
+        "Bremen": 3.19,
+        "Hamburg": 3.62,
+        "Hessen": 23.97,
+        "Mecklenburg-Vorpommern": 18.6,
+        "Niedersachsen": 47.15,
+        "Nordrhein-Westfalen": 72.95,
+        "Rheinland-Pfalz": 20.14,
+        "Saarland": 3.41,
+        "Sachsen": 20.83,
+        "Sachsen-Anhalt": 16.56,
+        "Schleswig-Holstein": 21.76,
+        "Thüringen": 18.21
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Deponie (oberirdisch)": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 18.68,
+        "Berlin": "-",
+        "Brandenburg": 4.02,
+        "Bremen": "-",
+        "Hamburg": 1.02,
+        "Hessen": 1.4,
+        "Mecklenburg-Vorpommern": 0.71,
+        "Niedersachsen": 10.11,
+        "Nordrhein-Westfalen": 8.57,
+        "Rheinland-Pfalz": 4.41,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 7.79,
+        "Schleswig-Holstein": 1.37,
+        "Thüringen": 8.07
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Deponie (untertägig)": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 0.04,
+        "Berlin": "-",
+        "Brandenburg": 0.35,
+        "Bremen": "-",
+        "Hamburg": 0.21,
+        "Hessen": 0.08,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.07,
+        "Nordrhein-Westfalen": 0.35,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.41,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.16
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Halde": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13.72,
+        "Bayern": 3.72,
+        "Berlin": 0.07,
+        "Brandenburg": 5.03,
+        "Bremen": 0.51,
+        "Hamburg": 0.02,
+        "Hessen": 10.25,
+        "Mecklenburg-Vorpommern": 0.46,
+        "Niedersachsen": 11.29,
+        "Nordrhein-Westfalen": 32.06,
+        "Rheinland-Pfalz": 4.08,
+        "Saarland": 5.38,
+        "Sachsen": 20.57,
+        "Sachsen-Anhalt": 20.37,
+        "Schleswig-Holstein": 1.87,
+        "Thüringen": 6.71
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Bergbaubetrieb": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 0.07,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.04,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.39,
+        "Nordrhein-Westfalen": 4.67,
+        "Rheinland-Pfalz": 0.01,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.26,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 2.05
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Tagebau, Grube, Steinbruch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 72.02,
+        "Bayern": 153.12,
+        "Berlin": 0.04,
+        "Brandenburg": 117.92,
+        "Bremen": 0.0,
+        "Hamburg": 0.3,
+        "Hessen": 45.66,
+        "Mecklenburg-Vorpommern": 53.84,
+        "Niedersachsen": 199.51,
+        "Nordrhein-Westfalen": 189.89,
+        "Rheinland-Pfalz": 44.83,
+        "Saarland": 6.17,
+        "Sachsen": 223.79,
+        "Sachsen-Anhalt": 86.18,
+        "Schleswig-Holstein": 44.98,
+        "Thüringen": 38.83
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Fläche gemischter Nutzung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 345.93,
+        "Bayern": 1208.41,
+        "Berlin": 31.58,
+        "Brandenburg": 216.08,
+        "Bremen": 7.68,
+        "Hamburg": 15.42,
+        "Hessen": 250.35,
+        "Mecklenburg-Vorpommern": 153.95,
+        "Niedersachsen": 612.48,
+        "Nordrhein-Westfalen": 713.12,
+        "Rheinland-Pfalz": 193.13,
+        "Saarland": 36.15,
+        "Sachsen": 72.95,
+        "Sachsen-Anhalt": 150.26,
+        "Schleswig-Holstein": 233.75,
+        "Thüringen": 180.58
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Landwirtschaftliche Betriebsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 308.73,
+        "Bayern": 195.18,
+        "Berlin": 0.17,
+        "Brandenburg": 45.04,
+        "Bremen": 0.06,
+        "Hamburg": 0.23,
+        "Hessen": 22.7,
+        "Mecklenburg-Vorpommern": 7.76,
+        "Niedersachsen": 16.53,
+        "Nordrhein-Westfalen": 19.5,
+        "Rheinland-Pfalz": 17.64,
+        "Saarland": 0.24,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 75.58,
+        "Schleswig-Holstein": 1.94,
+        "Thüringen": 34.45
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Forstwirtschaftliche Betriebsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.19,
+        "Bayern": 9.17,
+        "Berlin": 0.05,
+        "Brandenburg": 0.44,
+        "Bremen": 0.0,
+        "Hamburg": 0.01,
+        "Hessen": 0.19,
+        "Mecklenburg-Vorpommern": 5.58,
+        "Niedersachsen": 0.38,
+        "Nordrhein-Westfalen": 1.7,
+        "Rheinland-Pfalz": 1.5,
+        "Saarland": 0.01,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.4,
+        "Schleswig-Holstein": 1.04,
+        "Thüringen": 0.31
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Fischereiwirtschaftsfläche (Betriebs-oh.Wasserfl.)": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 2.11,
+        "Berlin": "-",
+        "Brandenburg": 1.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.46,
+        "Mecklenburg-Vorpommern": 0.02,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 0.78,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.14,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.35
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Fläche besonderer funktionaler Prägung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 169.22,
+        "Bayern": 292.82,
+        "Berlin": 45.19,
+        "Brandenburg": 74.99,
+        "Bremen": 12.73,
+        "Hamburg": 22.4,
+        "Hessen": 118.15,
+        "Mecklenburg-Vorpommern": 54.43,
+        "Niedersachsen": 191.62,
+        "Nordrhein-Westfalen": 329.42,
+        "Rheinland-Pfalz": 100.63,
+        "Saarland": 23.23,
+        "Sachsen": 87.08,
+        "Sachsen-Anhalt": 61.91,
+        "Schleswig-Holstein": 73.19,
+        "Thüringen": 44.94
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Öffentliche Zwecke": {
+      "Bundesländer": {
+        "Baden-Württemberg": 167.64,
+        "Bayern": 292.82,
+        "Berlin": 44.68,
+        "Brandenburg": 68.45,
+        "Bremen": 10.88,
+        "Hamburg": 21.86,
+        "Hessen": 76.41,
+        "Mecklenburg-Vorpommern": 54.38,
+        "Niedersachsen": 187.26,
+        "Nordrhein-Westfalen": 278.43,
+        "Rheinland-Pfalz": 98.48,
+        "Saarland": 17.56,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 61.88,
+        "Schleswig-Holstein": 67.97,
+        "Thüringen": 43.32
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Kultur": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 12.95,
+        "Berlin": "-",
+        "Brandenburg": 3.1,
+        "Bremen": 0.31,
+        "Hamburg": 0.68,
+        "Hessen": 0.53,
+        "Mecklenburg-Vorpommern": 3.49,
+        "Niedersachsen": 3.78,
+        "Nordrhein-Westfalen": 8.11,
+        "Rheinland-Pfalz": 2.76,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 2.93,
+        "Schleswig-Holstein": 0.09,
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Medien und Kommunikation": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 0.25,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 0.02,
+        "Niedersachsen": 0.48,
+        "Nordrhein-Westfalen": 1.38,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.11,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Sport-, Freizeit- und Erholungsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 388.98,
+        "Bayern": 566.69,
+        "Berlin": 119.22,
+        "Brandenburg": 432.22,
+        "Bremen": 40.92,
+        "Hamburg": 64.0,
+        "Hessen": 266.93,
+        "Mecklenburg-Vorpommern": 374.89,
+        "Niedersachsen": 549.69,
+        "Nordrhein-Westfalen": 880.34,
+        "Rheinland-Pfalz": 297.94,
+        "Saarland": 35.1,
+        "Sachsen": 298.08,
+        "Sachsen-Anhalt": 507.93,
+        "Schleswig-Holstein": 203.73,
+        "Thüringen": 387.92
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Sportanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": 144.9,
+        "Bayern": 254.56,
+        "Berlin": 8.59,
+        "Brandenburg": 64.42,
+        "Bremen": 6.42,
+        "Hamburg": 9.6,
+        "Hessen": 89.17,
+        "Mecklenburg-Vorpommern": 30.42,
+        "Niedersachsen": 140.63,
+        "Nordrhein-Westfalen": 230.23,
+        "Rheinland-Pfalz": 68.24,
+        "Saarland": 13.31,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 37.39,
+        "Schleswig-Holstein": 71.2,
+        "Thüringen": 34.57
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Freizeitanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.07,
+        "Bayern": 36.67,
+        "Berlin": 2.07,
+        "Brandenburg": 9.99,
+        "Bremen": 0.2,
+        "Hamburg": 2.04,
+        "Hessen": 10.07,
+        "Mecklenburg-Vorpommern": 8.33,
+        "Niedersachsen": 18.06,
+        "Nordrhein-Westfalen": 21.44,
+        "Rheinland-Pfalz": 14.89,
+        "Saarland": 0.28,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 8.46,
+        "Schleswig-Holstein": 4.29,
+        "Thüringen": 6.46
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Erholungsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.8,
+        "Bayern": 73.21,
+        "Berlin": 7.97,
+        "Brandenburg": 69.26,
+        "Bremen": 1.28,
+        "Hamburg": 2.73,
+        "Hessen": 27.11,
+        "Mecklenburg-Vorpommern": 34.4,
+        "Niedersachsen": 51.07,
+        "Nordrhein-Westfalen": 47.99,
+        "Rheinland-Pfalz": 28.98,
+        "Saarland": 10.09,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 21.36,
+        "Schleswig-Holstein": 19.81,
+        "Thüringen": 44.05
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Wochenend- und Ferienhausfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 14.77,
+        "Berlin": "-",
+        "Brandenburg": 44.98,
+        "Bremen": 0.62,
+        "Hamburg": 0.03,
+        "Hessen": 17.44,
+        "Mecklenburg-Vorpommern": 13.54,
+        "Niedersachsen": 18.35,
+        "Nordrhein-Westfalen": 10.72,
+        "Rheinland-Pfalz": 13.45,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 15.23,
+        "Schleswig-Holstein": 2.77,
+        "Thüringen": 38.79
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Schwimmen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 17.24,
+        "Berlin": "-",
+        "Brandenburg": 2.17,
+        "Bremen": 0.21,
+        "Hamburg": 0.61,
+        "Hessen": 4.23,
+        "Mecklenburg-Vorpommern": 1.63,
+        "Niedersachsen": 6.71,
+        "Nordrhein-Westfalen": 11.4,
+        "Rheinland-Pfalz": 4.27,
+        "Saarland": 1.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 3.15,
+        "Schleswig-Holstein": 1.27,
+        "Thüringen": 3.15
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Campingplatz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.8,
+        "Bayern": 13.64,
+        "Berlin": "-",
+        "Brandenburg": 7.69,
+        "Bremen": 0.2,
+        "Hamburg": 0.48,
+        "Hessen": 5.44,
+        "Mecklenburg-Vorpommern": 9.18,
+        "Niedersachsen": 25.16,
+        "Nordrhein-Westfalen": 17.19,
+        "Rheinland-Pfalz": 10.81,
+        "Saarland": 1.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 2.98,
+        "Schleswig-Holstein": 6.81,
+        "Thüringen": 2.1
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Grünanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": 173.06,
+        "Bayern": 202.24,
+        "Berlin": 93.03,
+        "Brandenburg": 270.12,
+        "Bremen": 32.65,
+        "Hamburg": 49.63,
+        "Hessen": 127.15,
+        "Mecklenburg-Vorpommern": 301.72,
+        "Niedersachsen": 294.05,
+        "Nordrhein-Westfalen": 577.19,
+        "Rheinland-Pfalz": 177.71,
+        "Saarland": 11.19,
+        "Sachsen": 118.92,
+        "Sachsen-Anhalt": 440.72,
+        "Schleswig-Holstein": 98.99,
+        "Thüringen": 302.84
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Friedhof": {
+      "Bundesländer": {
+        "Baden-Württemberg": 37.08,
+        "Bayern": 42.11,
+        "Berlin": 10.98,
+        "Brandenburg": 22.9,
+        "Bremen": 3.04,
+        "Hamburg": 8.32,
+        "Hessen": 29.5,
+        "Mecklenburg-Vorpommern": 13.73,
+        "Niedersachsen": 41.89,
+        "Nordrhein-Westfalen": 89.37,
+        "Rheinland-Pfalz": 21.16,
+        "Saarland": 6.59,
+        "Sachsen": 17.47,
+        "Sachsen-Anhalt": 18.22,
+        "Schleswig-Holstein": 13.52,
+        "Thüringen": 11.07
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Verkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2000.31,
+        "Bayern": 3342.94,
+        "Berlin": 131.25,
+        "Brandenburg": 1047.31,
+        "Bremen": 51.36,
+        "Hamburg": 93.47,
+        "Hessen": 1414.79,
+        "Mecklenburg-Vorpommern": 710.91,
+        "Niedersachsen": 2493.55,
+        "Nordrhein-Westfalen": 2416.03,
+        "Rheinland-Pfalz": 1266.7,
+        "Saarland": 160.42,
+        "Sachsen": 817.13,
+        "Sachsen-Anhalt": 793.8,
+        "Schleswig-Holstein": 695.02,
+        "Thüringen": 704.76
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Straßen- und Wegeverkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1860.62,
+        "Bayern": 3129.28,
+        "Berlin": 110.07,
+        "Brandenburg": 916.87,
+        "Bremen": 39.48,
+        "Hamburg": 73.3,
+        "Hessen": 1306.72,
+        "Mecklenburg-Vorpommern": 617.51,
+        "Niedersachsen": 2327.88,
+        "Nordrhein-Westfalen": 2218.24,
+        "Rheinland-Pfalz": 1191.42,
+        "Saarland": 144.3,
+        "Sachsen": 694.59,
+        "Sachsen-Anhalt": 710.2,
+        "Schleswig-Holstein": 634.8,
+        "Thüringen": 644.42
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Straßenverkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 992.64,
+        "Bayern": 1767.93,
+        "Berlin": 101.08,
+        "Brandenburg": 592.15,
+        "Bremen": 26.64,
+        "Hamburg": 65.13,
+        "Hessen": 586.32,
+        "Mecklenburg-Vorpommern": 362.0,
+        "Niedersachsen": 1336.4,
+        "Nordrhein-Westfalen": 1327.07,
+        "Rheinland-Pfalz": 515.68,
+        "Saarland": 114.14,
+        "Sachsen": 480.2,
+        "Sachsen-Anhalt": 371.31,
+        "Schleswig-Holstein": 442.11,
+        "Thüringen": 303.26
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Weg": {
+      "Bundesländer": {
+        "Baden-Württemberg": 827.97,
+        "Bayern": 1302.49,
+        "Berlin": 5.26,
+        "Brandenburg": 308.51,
+        "Bremen": 11.49,
+        "Hamburg": 5.91,
+        "Hessen": 696.03,
+        "Mecklenburg-Vorpommern": 237.65,
+        "Niedersachsen": 948.98,
+        "Nordrhein-Westfalen": 828.43,
+        "Rheinland-Pfalz": 649.38,
+        "Saarland": 26.23,
+        "Sachsen": 197.55,
+        "Sachsen-Anhalt": 324.71,
+        "Schleswig-Holstein": 178.88,
+        "Thüringen": 330.75
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Platz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 40.01,
+        "Bayern": 58.87,
+        "Berlin": 3.73,
+        "Brandenburg": 16.21,
+        "Bremen": 1.34,
+        "Hamburg": 2.26,
+        "Hessen": 24.37,
+        "Mecklenburg-Vorpommern": 17.86,
+        "Niedersachsen": 42.5,
+        "Nordrhein-Westfalen": 62.75,
+        "Rheinland-Pfalz": 26.36,
+        "Saarland": 3.94,
+        "Sachsen": 16.83,
+        "Sachsen-Anhalt": 14.17,
+        "Schleswig-Holstein": 13.81,
+        "Thüringen": 10.41
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Bahnverkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 111.5,
+        "Bayern": 160.04,
+        "Berlin": 20.09,
+        "Brandenburg": 95.74,
+        "Bremen": 7.16,
+        "Hamburg": 10.6,
+        "Hessen": 75.9,
+        "Mecklenburg-Vorpommern": 56.5,
+        "Niedersachsen": 126.01,
+        "Nordrhein-Westfalen": 148.3,
+        "Rheinland-Pfalz": 52.18,
+        "Saarland": 14.52,
+        "Sachsen": 97.75,
+        "Sachsen-Anhalt": 71.19,
+        "Schleswig-Holstein": 32.94,
+        "Thüringen": 51.92
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Flugverkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27.74,
+        "Bayern": 51.15,
+        "Berlin": 0.97,
+        "Brandenburg": 33.37,
+        "Bremen": 2.9,
+        "Hamburg": 9.49,
+        "Hessen": 31.46,
+        "Mecklenburg-Vorpommern": 34.28,
+        "Niedersachsen": 35.49,
+        "Nordrhein-Westfalen": 46.94,
+        "Rheinland-Pfalz": 21.85,
+        "Saarland": 1.58,
+        "Sachsen": 24.79,
+        "Sachsen-Anhalt": 10.68,
+        "Schleswig-Holstein": 24.32,
+        "Thüringen": 8.42
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Schiffsverkehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.45,
+        "Bayern": 2.47,
+        "Berlin": 0.12,
+        "Brandenburg": 1.34,
+        "Bremen": 1.82,
+        "Hamburg": 0.08,
+        "Hessen": 0.71,
+        "Mecklenburg-Vorpommern": 2.63,
+        "Niedersachsen": 4.17,
+        "Nordrhein-Westfalen": 2.55,
+        "Rheinland-Pfalz": 1.25,
+        "Saarland": 0.01,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 1.73,
+        "Schleswig-Holstein": 2.96,
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Vegetation": {
+      "Bundesländer": {
+        "Baden-Württemberg": 29965.84,
+        "Bayern": 60460.08,
+        "Berlin": 203.44,
+        "Brandenburg": 25581.74,
+        "Bremen": 133.63,
+        "Hamburg": 250.33,
+        "Hessen": 17407.38,
+        "Mecklenburg-Vorpommern": 19950.01,
+        "Niedersachsen": 39686.58,
+        "Nordrhein-Westfalen": 25330.69,
+        "Rheinland-Pfalz": 16554.86,
+        "Saarland": 1983.73,
+        "Sachsen": 15212.1,
+        "Sachsen-Anhalt": 17726.71,
+        "Schleswig-Holstein": 12863.45,
+        "Thüringen": 14050.49
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Landwirtschaft": {
+      "Bundesländer": {
+        "Baden-Württemberg": 16011.15,
+        "Bayern": 32464.33,
+        "Berlin": 35.43,
+        "Brandenburg": 14117.93,
+        "Bremen": 113.04,
+        "Hamburg": 172.08,
+        "Hessen": 8686.86,
+        "Mecklenburg-Vorpommern": 14348.08,
+        "Niedersachsen": 27561.4,
+        "Nordrhein-Westfalen": 15913.73,
+        "Rheinland-Pfalz": 8018.91,
+        "Saarland": 1023.82,
+        "Sachsen": 9907.87,
+        "Sachsen-Anhalt": 12331.42,
+        "Schleswig-Holstein": 10776.81,
+        "Thüringen": 8408.59
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Weihnachtsbaumkultur": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 20.4,
+        "Berlin": "-",
+        "Brandenburg": 4.38,
+        "Bremen": "-",
+        "Hamburg": 0.29,
+        "Hessen": 0.67,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 23.38,
+        "Nordrhein-Westfalen": 62.54,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.35,
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Wald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13534.22,
+        "Bayern": 24956.62,
+        "Berlin": 157.78,
+        "Brandenburg": 10386.04,
+        "Bremen": 4.29,
+        "Hamburg": 42.65,
+        "Hessen": 8460.05,
+        "Mecklenburg-Vorpommern": 4958.51,
+        "Niedersachsen": 10339.9,
+        "Nordrhein-Westfalen": 8470.43,
+        "Rheinland-Pfalz": 8064.89,
+        "Saarland": 902.9,
+        "Sachsen": 4936.18,
+        "Sachsen-Anhalt": 4647.69,
+        "Schleswig-Holstein": 1623.86,
+        "Thüringen": 5399.93
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Forstwirtschaftsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12122.8,
+        "Bayern": 24331.26,
+        "Berlin": "-",
+        "Brandenburg": 72.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 8458.12,
+        "Mecklenburg-Vorpommern": 4958.51,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 6250.8,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 4499.71,
+        "Schleswig-Holstein": 0.02,
+        "Thüringen": 5399.92
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Waldbestattungsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 0.54,
+        "Bremen": "-",
+        "Hamburg": 0.08,
+        "Hessen": 1.42,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 8.1,
+        "Nordrhein-Westfalen": 8.02,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.85,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.01
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Gehölz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 195.2,
+        "Bayern": 930.57,
+        "Berlin": 7.78,
+        "Brandenburg": 461.52,
+        "Bremen": 9.12,
+        "Hamburg": 19.87,
+        "Hessen": 174.6,
+        "Mecklenburg-Vorpommern": 239.3,
+        "Niedersachsen": 658.78,
+        "Nordrhein-Westfalen": 656.77,
+        "Rheinland-Pfalz": 421.22,
+        "Saarland": 51.81,
+        "Sachsen": 109.16,
+        "Sachsen-Anhalt": 533.19,
+        "Schleswig-Holstein": 65.13,
+        "Thüringen": 144.47
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Heide": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13.59,
+        "Bayern": 16.03,
+        "Berlin": 0.06,
+        "Brandenburg": 174.29,
+        "Bremen": 0.67,
+        "Hamburg": 1.92,
+        "Hessen": 1.54,
+        "Mecklenburg-Vorpommern": 17.33,
+        "Niedersachsen": 248.04,
+        "Nordrhein-Westfalen": 51.55,
+        "Rheinland-Pfalz": 4.24,
+        "Saarland": 0.55,
+        "Sachsen": 27.38,
+        "Sachsen-Anhalt": 166.02,
+        "Schleswig-Holstein": 21.15,
+        "Thüringen": 12.79
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Moor": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20.05,
+        "Bayern": 122.71,
+        "Berlin": 0.49,
+        "Brandenburg": 12.02,
+        "Bremen": 0.35,
+        "Hamburg": 1.88,
+        "Hessen": 0.8,
+        "Mecklenburg-Vorpommern": 31.47,
+        "Niedersachsen": 517.14,
+        "Nordrhein-Westfalen": 12.62,
+        "Rheinland-Pfalz": 1.65,
+        "Saarland": 0.02,
+        "Sachsen": 0.67,
+        "Sachsen-Anhalt": 0.8,
+        "Schleswig-Holstein": 89.64,
+        "Thüringen": 0.39
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Sumpf": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.48,
+        "Bayern": 23.42,
+        "Berlin": 0.54,
+        "Brandenburg": 56.74,
+        "Bremen": 2.42,
+        "Hamburg": 2.61,
+        "Hessen": 4.71,
+        "Mecklenburg-Vorpommern": 135.34,
+        "Niedersachsen": 67.21,
+        "Nordrhein-Westfalen": 12.71,
+        "Rheinland-Pfalz": 5.66,
+        "Saarland": 0.27,
+        "Sachsen": 5.18,
+        "Sachsen-Anhalt": 44.43,
+        "Schleswig-Holstein": 45.26,
+        "Thüringen": 5.5
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Unland, Vegetationslose Fläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 188.14,
+        "Bayern": 1946.39,
+        "Berlin": 1.35,
+        "Brandenburg": 373.2,
+        "Bremen": 3.73,
+        "Hamburg": 9.31,
+        "Hessen": 78.83,
+        "Mecklenburg-Vorpommern": 219.98,
+        "Niedersachsen": 294.11,
+        "Nordrhein-Westfalen": 212.88,
+        "Rheinland-Pfalz": 38.29,
+        "Saarland": 4.37,
+        "Sachsen": 225.66,
+        "Sachsen-Anhalt": 3.17,
+        "Schleswig-Holstein": 241.6,
+        "Thüringen": 78.83
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Gewässer": {
+      "Bundesländer": {
+        "Baden-Württemberg": 395.06,
+        "Bayern": 1225.53,
+        "Berlin": 58.45,
+        "Brandenburg": 1030.15,
+        "Bremen": 48.33,
+        "Hamburg": 61.98,
+        "Hessen": 288.64,
+        "Mecklenburg-Vorpommern": 1336.92,
+        "Niedersachsen": 1004.51,
+        "Nordrhein-Westfalen": 618.85,
+        "Rheinland-Pfalz": 287.58,
+        "Saarland": 26.96,
+        "Sachsen": 446.47,
+        "Sachsen-Anhalt": 457.67,
+        "Schleswig-Holstein": 767.7,
+        "Thüringen": 193.3
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Fließgewässer": {
+      "Bundesländer": {
+        "Baden-Württemberg": 284.94,
+        "Bayern": 503.04,
+        "Berlin": 29.99,
+        "Brandenburg": 339.76,
+        "Bremen": 38.06,
+        "Hamburg": 46.57,
+        "Hessen": 212.65,
+        "Mecklenburg-Vorpommern": 202.65,
+        "Niedersachsen": 621.92,
+        "Nordrhein-Westfalen": 315.66,
+        "Rheinland-Pfalz": 218.35,
+        "Saarland": 19.4,
+        "Sachsen": 144.28,
+        "Sachsen-Anhalt": 248.74,
+        "Schleswig-Holstein": 281.89,
+        "Thüringen": 95.41
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Kanal": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12.63,
+        "Bayern": 17.5,
+        "Berlin": 3.81,
+        "Brandenburg": "-",
+        "Bremen": 0.11,
+        "Hamburg": 8.17,
+        "Hessen": 0.32,
+        "Mecklenburg-Vorpommern": 10.19,
+        "Niedersachsen": 45.71,
+        "Nordrhein-Westfalen": 22.33,
+        "Rheinland-Pfalz": 0.3,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.05,
+        "Schleswig-Holstein": 29.0,
+        "Thüringen": 0.02
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Hafenbecken": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5.17,
+        "Bayern": 1.7,
+        "Berlin": 0.6,
+        "Brandenburg": 0.73,
+        "Bremen": 5.58,
+        "Hamburg": 3.71,
+        "Hessen": 1.35,
+        "Mecklenburg-Vorpommern": 6.22,
+        "Niedersachsen": 11.96,
+        "Nordrhein-Westfalen": 8.1,
+        "Rheinland-Pfalz": 4.39,
+        "Saarland": 0.14,
+        "Sachsen": 0.53,
+        "Sachsen-Anhalt": 1.86,
+        "Schleswig-Holstein": 17.87,
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Stehendes Gewässer": {
+      "Bundesländer": {
+        "Baden-Württemberg": 104.95,
+        "Bayern": 720.79,
+        "Berlin": 27.87,
+        "Brandenburg": 689.66,
+        "Bremen": 4.68,
+        "Hamburg": 7.66,
+        "Hessen": 74.65,
+        "Mecklenburg-Vorpommern": 932.37,
+        "Niedersachsen": 345.97,
+        "Nordrhein-Westfalen": 295.09,
+        "Rheinland-Pfalz": 64.83,
+        "Saarland": 7.42,
+        "Sachsen": 301.67,
+        "Sachsen-Anhalt": 207.08,
+        "Schleswig-Holstein": 352.4,
+        "Thüringen": 97.89
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Stausee": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 44.8,
+        "Berlin": 0.48,
+        "Brandenburg": "-",
+        "Bremen": 0.05,
+        "Hamburg": 0.34,
+        "Hessen": 22.03,
+        "Mecklenburg-Vorpommern": 5.2,
+        "Niedersachsen": 26.91,
+        "Nordrhein-Westfalen": 79.43,
+        "Rheinland-Pfalz": 10.41,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 17.92,
+        "Schleswig-Holstein": 27.54,
+        "Thüringen": 4.56
+      }
+    },
+    "31.12.2023 | 31.12.2023 | Speicherbecken": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 1.27,
+        "Berlin": 0.48,
+        "Brandenburg": "-",
+        "Bremen": 0.05,
+        "Hamburg": 0.34,
+        "Hessen": 5.59,
+        "Mecklenburg-Vorpommern": 3.68,
+        "Niedersachsen": 15.56,
+        "Nordrhein-Westfalen": 9.47,
+        "Rheinland-Pfalz": 10.41,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.02,
+        "Schleswig-Holstein": 27.45,
+        "Thüringen": 0.17
+      }
+    },
+    "31.12.2023 | TN23-44000000 | Meer": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 4.04,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 195.68,
+        "Niedersachsen": 24.66,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 115.54,
+        "Thüringen": "-"
+      }
+    },
+    "31.12.2023 | TN23-44000000 | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 35747.85,
+        "Bayern": 70541.77,
+        "Berlin": 891.12,
+        "Brandenburg": 29654.36,
+        "Bremen": 419.93,
+        "Hamburg": 755.09,
+        "Hessen": 21115.64,
+        "Mecklenburg-Vorpommern": 23293.24,
+        "Niedersachsen": 47709.9,
+        "Nordrhein-Westfalen": 34112.65,
+        "Rheinland-Pfalz": 19857.96,
+        "Saarland": 2572.0,
+        "Sachsen": 18449.88,
+        "Sachsen-Anhalt": 20554.84,
+        "Schleswig-Holstein": 15804.31,
+        "Thüringen": 16202.39
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 59,
+      "sampled_headers": [
+        "31.12.2023 | 31.12.2023 | Siedlung",
+        "31.12.2023 | 31.12.2023 | Wohnbaufläche",
+        "31.12.2023 | 31.12.2023 | Industrie- und Gewerbefläche",
+        "31.12.2023 | 31.12.2023 | Industrie und Gewerbe",
+        "31.12.2023 | 31.12.2023 | Lagerfläche",
+        "31.12.2023 | 31.12.2023 | Handel und Dienstleistung",
+        "31.12.2023 | 31.12.2023 | Versorgungsanlage",
+        "31.12.2023 | 31.12.2023 | Förderanlage",
+        "31.12.2023 | 31.12.2023 | Entsorgung",
+        "31.12.2023 | 31.12.2023 | Deponie (oberirdisch)",
+        "31.12.2023 | 31.12.2023 | Deponie (untertägig)",
+        "31.12.2023 | 31.12.2023 | Halde",
+        "31.12.2023 | 31.12.2023 | Bergbaubetrieb",
+        "31.12.2023 | 31.12.2023 | Tagebau, Grube, Steinbruch",
+        "31.12.2023 | 31.12.2023 | Fläche gemischter Nutzung",
+        "31.12.2023 | 31.12.2023 | Landwirtschaftliche Betriebsfläche",
+        "31.12.2023 | 31.12.2023 | Forstwirtschaftliche Betriebsfläche",
+        "31.12.2023 | 31.12.2023 | Fischereiwirtschaftsfläche (Betriebs-oh.Wasserfl.)",
+        "31.12.2023 | 31.12.2023 | Fläche besonderer funktionaler Prägung",
+        "31.12.2023 | 31.12.2023 | Öffentliche Zwecke",
+        "31.12.2023 | 31.12.2023 | Kultur",
+        "31.12.2023 | 31.12.2023 | Medien und Kommunikation",
+        "31.12.2023 | 31.12.2023 | Sport-, Freizeit- und Erholungsfläche",
+        "31.12.2023 | 31.12.2023 | Sportanlage",
+        "31.12.2023 | 31.12.2023 | Freizeitanlage",
+        "31.12.2023 | 31.12.2023 | Erholungsfläche",
+        "31.12.2023 | 31.12.2023 | Wochenend- und Ferienhausfläche",
+        "31.12.2023 | 31.12.2023 | Schwimmen",
+        "31.12.2023 | 31.12.2023 | Campingplatz",
+        "31.12.2023 | 31.12.2023 | Grünanlage",
+        "31.12.2023 | 31.12.2023 | Friedhof",
+        "31.12.2023 | 31.12.2023 | Verkehr",
+        "31.12.2023 | 31.12.2023 | Straßen- und Wegeverkehr",
+        "31.12.2023 | 31.12.2023 | Straßenverkehr",
+        "31.12.2023 | 31.12.2023 | Weg",
+        "31.12.2023 | 31.12.2023 | Platz",
+        "31.12.2023 | 31.12.2023 | Bahnverkehr",
+        "31.12.2023 | 31.12.2023 | Flugverkehr",
+        "31.12.2023 | 31.12.2023 | Schiffsverkehr",
+        "31.12.2023 | 31.12.2023 | Vegetation",
+        "31.12.2023 | 31.12.2023 | Landwirtschaft",
+        "31.12.2023 | 31.12.2023 | Weihnachtsbaumkultur",
+        "31.12.2023 | 31.12.2023 | Wald",
+        "31.12.2023 | 31.12.2023 | Forstwirtschaftsfläche",
+        "31.12.2023 | 31.12.2023 | Waldbestattungsfläche",
+        "31.12.2023 | 31.12.2023 | Gehölz",
+        "31.12.2023 | 31.12.2023 | Heide",
+        "31.12.2023 | 31.12.2023 | Moor",
+        "31.12.2023 | 31.12.2023 | Sumpf",
+        "31.12.2023 | 31.12.2023 | Unland, Vegetationslose Fläche"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2023 | 31.12.2023 | Siedlung']['Bundesländer']['Baden-Württemberg']",
+      "data['31.12.2023 | 31.12.2023 | Grünanlage']['Bundesländer']['Niedersachsen']",
+      "data['31.12.2023 | TN23-44000000 | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

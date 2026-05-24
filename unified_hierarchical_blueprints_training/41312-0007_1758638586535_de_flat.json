@@ -1,0 +1,86 @@
+{
+  "file_name": "41312-0007_1758638586535_de_flat.csv",
+  "sheet_name": "41312-0007_1758638586535_de_flat",
+  "title": [
+    "Viehbestandserhebung Rinder",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "1 bis 9 Tiere": {
+      "Bullen und Ochsen": {
+        "Anzahl": 140332
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 54296
+      }
+    },
+    "10 bis 19 Tiere": {
+      "Bullen und Ochsen": {
+        "Anzahl": 88361
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 6470
+      }
+    },
+    "100 und mehr Tiere": {
+      "Bullen und Ochsen": {
+        "Anzahl": 291739
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 1538
+      }
+    },
+    "20 bis 49 Tiere": {
+      "Bullen und Ochsen": {
+        "Anzahl": 186906
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 6005
+      }
+    },
+    "50 bis 99 Tiere": {
+      "Bullen und Ochsen": {
+        "Anzahl": 173055
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 2513
+      }
+    },
+    "Insgesamt": {
+      "Bullen und Ochsen": {
+        "Anzahl": 880393
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": 70822
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bullen und Ochsen": {
+        "Anzahl": "<value>"
+      },
+      "Haltungen mit Bullen und Ochsen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "1 bis 9 Tiere",
+        "10 bis 19 Tiere",
+        "100 und mehr Tiere",
+        "20 bis 49 Tiere",
+        "50 bis 99 Tiere",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['1 bis 9 Tiere']['Bullen und Ochsen']['Anzahl']",
+      "data['20 bis 49 Tiere']['Haltungen mit Bullen und Ochsen']['Anzahl']"
+    ]
+  }
+}

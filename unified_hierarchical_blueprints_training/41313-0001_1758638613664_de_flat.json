@@ -1,0 +1,158 @@
+{
+  "file_name": "41313-0001_1758638613664_de_flat.csv",
+  "sheet_name": "41313-0001_1758638613664_de_flat",
+  "title": [
+    "Viehbestandserhebung Schweine",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "Andere nicht trächtige Sauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4000
+      },
+      "Schweine": {
+        "Anzahl": 211300
+      }
+    },
+    "Andere trächtige Sauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4730
+      },
+      "Schweine": {
+        "Anzahl": 843000
+      }
+    },
+    "Eber zur Zucht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 3230
+      },
+      "Schweine": {
+        "Anzahl": "/"
+      }
+    },
+    "Ferkel": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 5690
+      },
+      "Schweine": {
+        "Anzahl": 6496200
+      }
+    },
+    "Insgesamt": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 15250
+      },
+      "Schweine": {
+        "Anzahl": 20912800
+      }
+    },
+    "Jungsauen, noch nicht trächtig": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 3710
+      },
+      "Schweine": {
+        "Anzahl": 171800
+      }
+    },
+    "Jungsauen, zum 1. Mal trächtig": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4170
+      },
+      "Schweine": {
+        "Anzahl": 167600
+      }
+    },
+    "Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 8340
+      },
+      "Schweine": {
+        "Anzahl": 3606500
+      }
+    },
+    "Mastschweine": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 12770
+      },
+      "Schweine": {
+        "Anzahl": 9403200
+      }
+    },
+    "Mastschweine 110 kg und mehr Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 6330
+      },
+      "Schweine": {
+        "Anzahl": 1111000
+      }
+    },
+    "Mastschweine 50 bis unter 80 kg Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 10530
+      },
+      "Schweine": {
+        "Anzahl": 4379100
+      }
+    },
+    "Mastschweine 80 bis unter 110 kg Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 10710
+      },
+      "Schweine": {
+        "Anzahl": 3913100
+      }
+    },
+    "Zuchtsauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4890
+      },
+      "Schweine": {
+        "Anzahl": 1393700
+      }
+    },
+    "Zuchtschweine": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4900
+      },
+      "Schweine": {
+        "Anzahl": 1406900
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": "<value>"
+      },
+      "Schweine": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Andere nicht trächtige Sauen",
+        "Andere trächtige Sauen",
+        "Eber zur Zucht",
+        "Ferkel",
+        "Insgesamt",
+        "Jungsauen, noch nicht trächtig",
+        "Jungsauen, zum 1. Mal trächtig",
+        "Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel",
+        "Mastschweine",
+        "Mastschweine 110 kg und mehr Lebendgewicht",
+        "Mastschweine 50 bis unter 80 kg Lebendgewicht",
+        "Mastschweine 80 bis unter 110 kg Lebendgewicht",
+        "Zuchtsauen",
+        "Zuchtschweine"
+      ]
+    },
+    "example_access_paths": [
+      "data['Andere nicht trächtige Sauen']['Betriebe mit Schweinehaltung']['Anzahl']",
+      "data['Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel']['Schweine']['Anzahl']"
+    ]
+  }
+}

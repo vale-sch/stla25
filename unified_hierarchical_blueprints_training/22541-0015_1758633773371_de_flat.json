@@ -1,0 +1,178 @@
+{
+  "file_name": "22541-0015_1758633773371_de_flat.csv",
+  "sheet_name": "22541-0015_1758633773371_de_flat",
+  "title": [
+    "Kinder und tätige Personen in Tageseinrichtungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "01.03.2014": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 241634
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2275828
+        }
+      }
+    },
+    "01.03.2015": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 216986
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2373489
+        }
+      }
+    },
+    "01.03.2016": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 187779
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2470177
+        }
+      }
+    },
+    "01.03.2017": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 168246
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2562820
+        }
+      }
+    },
+    "01.03.2018": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 156053
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2654851
+        }
+      }
+    },
+    "01.03.2019": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 143969
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2746550
+        }
+      }
+    },
+    "01.03.2020": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 132791
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2840201
+        }
+      }
+    },
+    "01.03.2021": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 117561
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2861018
+        }
+      }
+    },
+    "01.03.2022": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 94876
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 2963745
+        }
+      }
+    },
+    "01.03.2023": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 84055
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 3039140
+        }
+      }
+    },
+    "01.03.2024": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 73965
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": 3041657
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betreuung wird über Mittag unterbrochen": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Mit Mittagsverpflegung": {
+        "Kinder in Tageseinrichtungen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "01.03.2014",
+        "01.03.2015",
+        "01.03.2016",
+        "01.03.2017",
+        "01.03.2018",
+        "01.03.2019",
+        "01.03.2020",
+        "01.03.2021",
+        "01.03.2022",
+        "01.03.2023",
+        "01.03.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.03.2014']['Betreuung wird über Mittag unterbrochen']['Kinder in Tageseinrichtungen']['Anzahl']",
+      "data['01.03.2019']['Mit Mittagsverpflegung']['Kinder in Tageseinrichtungen']['Anzahl']"
+    ]
+  }
+}

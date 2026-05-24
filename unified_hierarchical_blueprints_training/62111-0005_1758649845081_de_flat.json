@@ -1,0 +1,256 @@
+{
+  "file_name": "62111-0005_1758649845081_de_flat.csv",
+  "sheet_name": "62111-0005_1758649845081_de_flat",
+  "title": [
+    "Verdienststrukturerhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2018"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "25 bis unter 30 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 16.29
+        }
+      },
+      "30 bis unter 35 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 19.32
+        }
+      },
+      "35 bis unter 40 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 20.7
+        }
+      },
+      "40 bis unter 45 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 21.23
+        }
+      },
+      "45 bis unter 50 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 21.77
+        }
+      },
+      "50 bis unter 55 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 22.03
+        }
+      },
+      "55 bis unter 60 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 21.76
+        }
+      },
+      "60 bis unter 65 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 21.71
+        }
+      },
+      "65 Jahre und mehr": {
+        "Bruttostundenverdienste": {
+          "EUR": 15.53
+        }
+      },
+      "Insgesamt": {
+        "Bruttostundenverdienste": {
+          "EUR": 19.66
+        }
+      },
+      "unter 25 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 10.56
+        }
+      }
+    },
+    "männlich": {
+      "25 bis unter 30 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 16.94
+        }
+      },
+      "30 bis unter 35 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 20.22
+        }
+      },
+      "35 bis unter 40 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 22.31
+        }
+      },
+      "40 bis unter 45 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 23.53
+        }
+      },
+      "45 bis unter 50 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 24.71
+        }
+      },
+      "50 bis unter 55 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 25.3
+        }
+      },
+      "55 bis unter 60 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 25.26
+        }
+      },
+      "60 bis unter 65 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 24.84
+        }
+      },
+      "65 Jahre und mehr": {
+        "Bruttostundenverdienste": {
+          "EUR": 16.61
+        }
+      },
+      "Insgesamt": {
+        "Bruttostundenverdienste": {
+          "EUR": 21.7
+        }
+      },
+      "unter 25 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 10.87
+        }
+      }
+    },
+    "weiblich": {
+      "25 bis unter 30 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 15.54
+        }
+      },
+      "30 bis unter 35 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.13
+        }
+      },
+      "35 bis unter 40 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.65
+        }
+      },
+      "40 bis unter 45 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.6
+        }
+      },
+      "45 bis unter 50 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.68
+        }
+      },
+      "50 bis unter 55 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.54
+        }
+      },
+      "55 bis unter 60 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.12
+        }
+      },
+      "60 bis unter 65 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 18.46
+        }
+      },
+      "65 Jahre und mehr": {
+        "Bruttostundenverdienste": {
+          "EUR": 14.08
+        }
+      },
+      "Insgesamt": {
+        "Bruttostundenverdienste": {
+          "EUR": 17.33
+        }
+      },
+      "unter 25 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": 10.22
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "25 bis unter 30 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "30 bis unter 35 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "35 bis unter 40 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "40 bis unter 45 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "45 bis unter 50 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "50 bis unter 55 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "55 bis unter 60 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "60 bis unter 65 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "65 Jahre und mehr": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      },
+      "unter 25 Jahre": {
+        "Bruttostundenverdienste": {
+          "EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['25 bis unter 30 Jahre']['Bruttostundenverdienste']['EUR']",
+      "data['männlich']['50 bis unter 55 Jahre']['Bruttostundenverdienste']['EUR']",
+      "data['weiblich']['unter 25 Jahre']['Bruttostundenverdienste']['EUR']"
+    ]
+  }
+}

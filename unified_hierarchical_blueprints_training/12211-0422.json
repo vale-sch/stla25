@@ -1,0 +1,119 @@
+{
+  "file_name": "12211-0422.xlsx",
+  "sheet_name": "12211-0422",
+  "title": [
+    "Familien in Hauptwohnsitzhaushalten: Deutschland, Jahre, Familienformen, Alter des jüngsten Kindes",
+    "Mikrozensus",
+    "Deutschland",
+    "Familien in Hauptwohnsitzhaushalten (1000)",
+    "Familienformen Jahr Alter des jüngsten Kindes"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:19:32"
+  ],
+  "data": {
+    "2024": {
+      "Familienformen": {
+        "Ehepaare": 2024,
+        "Lebensgemeinschaften": 2024,
+        "Alleinerziehende": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | unter 3 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 1449.0,
+        "Lebensgemeinschaften": 364.0,
+        "Alleinerziehende": 163.0,
+        "Insgesamt": 1977.0
+      }
+    },
+    "2024 | 3 bis unter 6 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 1154.0,
+        "Lebensgemeinschaften": 209.0,
+        "Alleinerziehende": 231.0,
+        "Insgesamt": 1595.0
+      }
+    },
+    "2024 | 6 bis unter 10 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 1205.0,
+        "Lebensgemeinschaften": 181.0,
+        "Alleinerziehende": 366.0,
+        "Insgesamt": 1753.0
+      }
+    },
+    "2024 | 10 bis unter 15 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 1255.0,
+        "Lebensgemeinschaften": 165.0,
+        "Alleinerziehende": 497.0,
+        "Insgesamt": 1917.0
+      }
+    },
+    "2024 | 15 bis unter 18 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 744.0,
+        "Lebensgemeinschaften": 83.0,
+        "Alleinerziehende": 320.0,
+        "Insgesamt": 1147.0
+      }
+    },
+    "2024 | 18 bis unter 27 Jahre": {
+      "Familienformen": {
+        "Ehepaare": 1440.0,
+        "Lebensgemeinschaften": 115.0,
+        "Alleinerziehende": 660.0,
+        "Insgesamt": 2215.0
+      }
+    },
+    "2024 | 27 Jahre und mehr": {
+      "Familienformen": {
+        "Ehepaare": 625.0,
+        "Lebensgemeinschaften": 25.0,
+        "Alleinerziehende": 578.0,
+        "Insgesamt": 1228.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Familienformen": {
+        "Ehepaare": 7873.0,
+        "Lebensgemeinschaften": 1143.0,
+        "Alleinerziehende": 2814.0,
+        "Insgesamt": 11831.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Familienformen": {
+        "Ehepaare": "<value>",
+        "Lebensgemeinschaften": "<value>",
+        "Alleinerziehende": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2024",
+        "2024 | unter 3 Jahre",
+        "2024 | 3 bis unter 6 Jahre",
+        "2024 | 6 bis unter 10 Jahre",
+        "2024 | 10 bis unter 15 Jahre",
+        "2024 | 15 bis unter 18 Jahre",
+        "2024 | 18 bis unter 27 Jahre",
+        "2024 | 27 Jahre und mehr",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Familienformen']['Ehepaare']",
+      "data['2024 | 10 bis unter 15 Jahre']['Familienformen']['Alleinerziehende']",
+      "data['2024 | Insgesamt']['Familienformen']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "file_name": "41311-0002.xlsx",
+  "sheet_name": "41311-0002",
+  "title": [
+    "Betriebe: Deutschland, Jahre (bis 2010), Tierarten",
+    "Allg. und Repräs. Erhebung über die Viehbestände",
+    "Deutschland",
+    "Betriebe (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "1970: Milchkuhhalter:",
+    "Einschließlich Ammen- und Mutterkuhhalter.",
+    "1970: Milchkühe: Einschließlich Ammen- und Mutterkühe.",
+    "1965-1972: Kälber: Kälber unter 3 Monaten.",
+    "Ab 1973: Kälber:",
+    "Kälber unter 6 Monaten (oder unter 220 kg Lebendgewicht).",
+    "1965-1972: Jungvieh unter 1 Jahr:",
+    "Jungvieh 3 Monate bis unter 1 Jahr.",
+    "1973: Jungvieh unter 1 Jahr:",
+    "Jungvieh 6 Monate bis unter 1 Jahr.",
+    "Mastschweine vor 1972:",
+    "Schweine werden nach Alter unterteilt, ab 1973 werden die",
+    "Schweine nach Gewichtsklassen unterteilt.",
+    "Ziegen:",
+    "Die Bestände der Ziegen werden ab 1973 nur noch alle 4 Jahre",
+    "gezählt, ab 1977 überhaupt nicht mehr und 1975 sowie alle",
+    "Jahre nach 1977 werden die Bestände vom BMVEL",
+    "(Bundesministerium für Verbraucherschutz, Ernährung und",
+    "Landwirtschaft) geschätzt.",
+    "Erhebungszeitpunkte:",
+    "- Rinder und Schweine:",
+    "  1950 - 1997 im Dezember, 1998 im November, ab 1999 im Mai.",
+    "- Schafe:",
+    "  1950 - 1997 im Dezember, 1998 im Juni, ab 1999 im Mai.",
+    "- Pferde und Geflügel:",
+    "  1950 - 1996 im Dezember, ab 1999 zweijährlich im Mai.",
+    "- Ziegen:",
+    "  1950 - 1973 im Dezember.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:40:44"
+  ],
+  "data": {
+    "Pferde": {
+      "2006": "-",
+      "2007": 70177.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": "-"
+    },
+    "Ponys und Kleinpferde": {
+      "2006": "-",
+      "2007": 31341.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": "-"
+    },
+    "Rinder (einschließlich Kälber)": {
+      "2006": 175900.0,
+      "2007": 170513.0,
+      "2008": 188827.0,
+      "2009": 183001.0,
+      "2010": 174960.0
+    },
+    "Rinder 2 Jahre und älter, Milchkühe": {
+      "2006": 105800.0,
+      "2007": 101202.0,
+      "2008": 100993.0,
+      "2009": 97431.0,
+      "2010": 91550.0
+    },
+    "Rinder 2 Jahre und älter, Ammen- und Mutterkühe": {
+      "2006": 46400.0,
+      "2007": 45440.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": "-"
+    },
+    "Rinder 2 Jahre und älter, andere Kühe": {
+      "2006": "-",
+      "2007": "-",
+      "2008": 60557.0,
+      "2009": 58674.0,
+      "2010": 56286.0
+    },
+    "Schweine": {
+      "2006": 82400.0,
+      "2007": 80453.0,
+      "2008": 72800.0,
+      "2009": 67300.0,
+      "2010": 32900.0
+    },
+    "Mastschweine": {
+      "2006": "-",
+      "2007": 62195.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 28000.0
+    },
+    "Zuchtschweine": {
+      "2006": 30900.0,
+      "2007": 28822.0,
+      "2008": 25700.0,
+      "2009": 22800.0,
+      "2010": 15600.0
+    },
+    "Schafe": {
+      "2006": 29200.0,
+      "2007": 29325.0,
+      "2008": 28500.0,
+      "2009": 27500.0,
+      "2010": 22273.0
+    },
+    "Hühner": {
+      "2006": "-",
+      "2007": 75829.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 58158.0
+    },
+    "Legehennen 1/2 Jahr und älter": {
+      "2006": "-",
+      "2007": 72883.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 56286.0
+    },
+    "Schlacht- u. Masthühner sowie sämtliche Hähne": {
+      "2006": "-",
+      "2007": 8680.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 4532.0
+    },
+    "Gänse": {
+      "2006": "-",
+      "2007": 5852.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 4650.0
+    },
+    "Enten": {
+      "2006": "-",
+      "2007": 8184.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 6176.0
+    },
+    "Truthühner": {
+      "2006": "-",
+      "2007": 2289.0,
+      "2008": "-",
+      "2009": "-",
+      "2010": 1925.0
+    },
+    "Ziegen": {
+      "2006": "-",
+      "2007": "-",
+      "2008": "-",
+      "2009": "-",
+      "2010": 11219.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2006": "<value>",
+      "2007": "<value>",
+      "2008": "<value>",
+      "2009": "<value>",
+      "2010": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Pferde",
+        "Ponys und Kleinpferde",
+        "Rinder (einschließlich Kälber)",
+        "Rinder 2 Jahre und älter, Milchkühe",
+        "Rinder 2 Jahre und älter, Ammen- und Mutterkühe",
+        "Rinder 2 Jahre und älter, andere Kühe",
+        "Schweine",
+        "Mastschweine",
+        "Zuchtschweine",
+        "Schafe",
+        "Hühner",
+        "Legehennen 1/2 Jahr und älter",
+        "Schlacht- u. Masthühner sowie sämtliche Hähne",
+        "Gänse",
+        "Enten",
+        "Truthühner",
+        "Ziegen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Pferde']['2006']",
+      "data['Zuchtschweine']['2008']",
+      "data['Ziegen']['2010']"
+    ]
+  }
+}

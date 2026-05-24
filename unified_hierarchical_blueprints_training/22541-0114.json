@@ -1,0 +1,164 @@
+{
+  "file_name": "22541-0114.xlsx",
+  "sheet_name": "22541-0114",
+  "title": [
+    "Kinder in Tageseinrichtungen: Bundesländer, Stichtag, In der Familie vorrangig gesprochene Sprache",
+    "Kinder und tätige Personen in Tageseinrichtungen",
+    "Kinder in Tageseinrichtungen (Anzahl)",
+    "In der Familie vorrangig gesprochene Sprache Stichtag Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:13"
+  ],
+  "data": {
+    "01.03.2024 | Baden-Württemberg": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 361239.0,
+        "Nicht Deutsch": 127606.0,
+        "Insgesamt": 488845.0
+      }
+    },
+    "01.03.2024 | Bayern": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 527444.0,
+        "Nicht Deutsch": 127239.0,
+        "Insgesamt": 654683.0
+      }
+    },
+    "01.03.2024 | Berlin": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 106297.0,
+        "Nicht Deutsch": 63152.0,
+        "Insgesamt": 169449.0
+      }
+    },
+    "01.03.2024 | Brandenburg": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 180721.0,
+        "Nicht Deutsch": 19361.0,
+        "Insgesamt": 200082.0
+      }
+    },
+    "01.03.2024 | Bremen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 17247.0,
+        "Nicht Deutsch": 13079.0,
+        "Insgesamt": 30326.0
+      }
+    },
+    "01.03.2024 | Hamburg": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 58133.0,
+        "Nicht Deutsch": 27556.0,
+        "Insgesamt": 85689.0
+      }
+    },
+    "01.03.2024 | Hessen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 180696.0,
+        "Nicht Deutsch": 99286.0,
+        "Insgesamt": 279982.0
+      }
+    },
+    "01.03.2024 | Mecklenburg-Vorpommern": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 104958.0,
+        "Nicht Deutsch": 9571.0,
+        "Insgesamt": 114529.0
+      }
+    },
+    "01.03.2024 | Niedersachsen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 286406.0,
+        "Nicht Deutsch": 71390.0,
+        "Insgesamt": 357796.0
+      }
+    },
+    "01.03.2024 | Nordrhein-Westfalen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 476176.0,
+        "Nicht Deutsch": 187645.0,
+        "Insgesamt": 663821.0
+      }
+    },
+    "01.03.2024 | Rheinland-Pfalz": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 132012.0,
+        "Nicht Deutsch": 39909.0,
+        "Insgesamt": 171921.0
+      }
+    },
+    "01.03.2024 | Saarland": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 29506.0,
+        "Nicht Deutsch": 8903.0,
+        "Insgesamt": 38409.0
+      }
+    },
+    "01.03.2024 | Sachsen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 283698.0,
+        "Nicht Deutsch": 35720.0,
+        "Insgesamt": 319418.0
+      }
+    },
+    "01.03.2024 | Sachsen-Anhalt": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 139004.0,
+        "Nicht Deutsch": 15216.0,
+        "Insgesamt": 154220.0
+      }
+    },
+    "01.03.2024 | Schleswig-Holstein": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 100842.0,
+        "Nicht Deutsch": 20587.0,
+        "Insgesamt": 121429.0
+      }
+    },
+    "01.03.2024 | Thüringen": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": 76068.0,
+        "Nicht Deutsch": 10470.0,
+        "Insgesamt": 86538.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "In der Familie vorrangig gesprochene Sprache": {
+        "Deutsch": "<value>",
+        "Nicht Deutsch": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "01.03.2024 | Baden-Württemberg",
+        "01.03.2024 | Bayern",
+        "01.03.2024 | Berlin",
+        "01.03.2024 | Brandenburg",
+        "01.03.2024 | Bremen",
+        "01.03.2024 | Hamburg",
+        "01.03.2024 | Hessen",
+        "01.03.2024 | Mecklenburg-Vorpommern",
+        "01.03.2024 | Niedersachsen",
+        "01.03.2024 | Nordrhein-Westfalen",
+        "01.03.2024 | Rheinland-Pfalz",
+        "01.03.2024 | Saarland",
+        "01.03.2024 | Sachsen",
+        "01.03.2024 | Sachsen-Anhalt",
+        "01.03.2024 | Schleswig-Holstein",
+        "01.03.2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.03.2024 | Baden-Württemberg']['In der Familie vorrangig gesprochene Sprache']['Deutsch']",
+      "data['01.03.2024 | Niedersachsen']['In der Familie vorrangig gesprochene Sprache']['Nicht Deutsch']",
+      "data['01.03.2024 | Thüringen']['In der Familie vorrangig gesprochene Sprache']['Insgesamt']"
+    ]
+  }
+}

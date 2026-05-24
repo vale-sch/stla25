@@ -1,0 +1,162 @@
+{
+  "file_name": "46251-0002.xlsx",
+  "sheet_name": "46251-0002",
+  "title": [
+    "Fahrzeugbestand: Deutschland, Stichtag, Fahrzeugarten",
+    "Statistik des Kraftfahrzeug- und Anhängerbestandes",
+    "Deutschland",
+    "Fahrzeugbestand (Anzahl)",
+    "Fahrzeugarten Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Kraftfahrt-Bundesamt, Flensburg",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:46:36"
+  ],
+  "data": {
+    "01.01.2008": {
+      "Fahrzeugarten": {
+        "Krafträder": 3566122.0,
+        "Personenkraftwagen": 41183594.0,
+        "Lastkraftwagen": 2323064.0,
+        "Kraftomnibusse, Obusse": 75068.0,
+        "Zulassungspflichtige Zugmaschinen": 1923235.0,
+        "Sonderkraftfahrzeuge": 258954.0,
+        "Kraftfahrzeuganhänger": 5642301.0
+      }
+    },
+    "01.01.2009": {
+      "Fahrzeugarten": {
+        "Krafträder": 3658590.0,
+        "Personenkraftwagen": 41321171.0,
+        "Lastkraftwagen": 2346678.0,
+        "Kraftomnibusse, Obusse": 75270.0,
+        "Zulassungspflichtige Zugmaschinen": 1940397.0,
+        "Sonderkraftfahrzeuge": 260517.0,
+        "Kraftfahrzeuganhänger": 5774838.0
+      }
+    },
+    "01.01.2010": {
+      "Fahrzeugarten": {
+        "Krafträder": 3762561.0,
+        "Personenkraftwagen": 41737627.0,
+        "Lastkraftwagen": 2385099.0,
+        "Kraftomnibusse, Obusse": 76433.0,
+        "Zulassungspflichtige Zugmaschinen": 1959861.0,
+        "Sonderkraftfahrzeuge": 262838.0,
+        "Kraftfahrzeuganhänger": 5910737.0
+      }
+    },
+    "01.01.2011": {
+      "Fahrzeugarten": {
+        "Krafträder": 3827894.0,
+        "Personenkraftwagen": 42301563.0,
+        "Lastkraftwagen": 2441377.0,
+        "Kraftomnibusse, Obusse": 76463.0,
+        "Zulassungspflichtige Zugmaschinen": 1991099.0,
+        "Sonderkraftfahrzeuge": 263735.0,
+        "Kraftfahrzeuganhänger": 6057273.0
+      }
+    },
+    "01.01.2012": {
+      "Fahrzeugarten": {
+        "Krafträder": 3908072.0,
+        "Personenkraftwagen": 42927647.0,
+        "Lastkraftwagen": 2528656.0,
+        "Kraftomnibusse, Obusse": 75988.0,
+        "Zulassungspflichtige Zugmaschinen": 2028071.0,
+        "Sonderkraftfahrzeuge": 266743.0,
+        "Kraftfahrzeuganhänger": 6213903.0
+      }
+    },
+    "01.01.2013": {
+      "Fahrzeugarten": {
+        "Krafträder": 3982978.0,
+        "Personenkraftwagen": 43431124.0,
+        "Lastkraftwagen": 2578567.0,
+        "Kraftomnibusse, Obusse": 76023.0,
+        "Zulassungspflichtige Zugmaschinen": 2052739.0,
+        "Sonderkraftfahrzeuge": 269581.0,
+        "Kraftfahrzeuganhänger": 6358577.0
+      }
+    },
+    "01.01.2014": {
+      "Fahrzeugarten": {
+        "Krafträder": 4054946.0,
+        "Personenkraftwagen": 43851230.0,
+        "Lastkraftwagen": 2629209.0,
+        "Kraftomnibusse, Obusse": 76794.0,
+        "Zulassungspflichtige Zugmaschinen": 2081763.0,
+        "Sonderkraftfahrzeuge": 272877.0,
+        "Kraftfahrzeuganhänger": 6500419.0
+      }
+    },
+    "01.01.2015": {
+      "Fahrzeugarten": {
+        "Krafträder": 4145392.0,
+        "Personenkraftwagen": 44403124.0,
+        "Lastkraftwagen": 2701343.0,
+        "Kraftomnibusse, Obusse": 77501.0,
+        "Zulassungspflichtige Zugmaschinen": 2111149.0,
+        "Sonderkraftfahrzeuge": 277132.0,
+        "Kraftfahrzeuganhänger": 6674250.0
+      }
+    },
+    "01.01.2016": {
+      "Fahrzeugarten": {
+        "Krafträder": 4228238.0,
+        "Personenkraftwagen": 45071209.0,
+        "Lastkraftwagen": 2800780.0,
+        "Kraftomnibusse, Obusse": 78345.0,
+        "Zulassungspflichtige Zugmaschinen": 2141495.0,
+        "Sonderkraftfahrzeuge": 282374.0,
+        "Kraftfahrzeuganhänger": 6854193.0
+      }
+    },
+    "01.01.2017": {
+      "Fahrzeugarten": {
+        "Krafträder": 4314493.0,
+        "Personenkraftwagen": 45803560.0,
+        "Lastkraftwagen": 2911907.0,
+        "Kraftomnibusse, Obusse": 78949.0,
+        "Zulassungspflichtige Zugmaschinen": 2170335.0,
+        "Sonderkraftfahrzeuge": 289024.0,
+        "Kraftfahrzeuganhänger": 7050590.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Fahrzeugarten": {
+        "Krafträder": "<value>",
+        "Personenkraftwagen": "<value>",
+        "Lastkraftwagen": "<value>",
+        "Kraftomnibusse, Obusse": "<value>",
+        "Zulassungspflichtige Zugmaschinen": "<value>",
+        "Sonderkraftfahrzeuge": "<value>",
+        "Kraftfahrzeuganhänger": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "01.01.2008",
+        "01.01.2009",
+        "01.01.2010",
+        "01.01.2011",
+        "01.01.2012",
+        "01.01.2013",
+        "01.01.2014",
+        "01.01.2015",
+        "01.01.2016",
+        "01.01.2017"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2008']['Fahrzeugarten']['Krafträder']",
+      "data['01.01.2013']['Fahrzeugarten']['Kraftomnibusse, Obusse']",
+      "data['01.01.2017']['Fahrzeugarten']['Kraftfahrzeuganhänger']"
+    ]
+  }
+}

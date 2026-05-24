@@ -1,0 +1,215 @@
+{
+  "file_name": "14121-0001.xlsx",
+  "sheet_name": "14121-0001",
+  "title": [
+    "Gültige Zweitstimmen (Repräsentative Bundestagswahlstatistik): Deutschland, Stichtag, Parteien, Geschlecht",
+    "Repräsentative Bundestagswahlstatistik",
+    "Deutschland",
+    "23.02.2025 Parteien Geschlecht",
+    "Anteil gültiger Zweitstimmen Gültige Zweitstimmen Parteien Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:47:29"
+  ],
+  "data": {
+    "Christlich Demokratische Union Deutschlands | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 5536.8
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 22.8
+        }
+      }
+    },
+    "Christlich Demokratische Union Deutschlands | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 5659.6
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 22.3
+        }
+      }
+    },
+    "Sozialdemokratische Partei Deutschlands | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 3611.8
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 14.9
+        }
+      }
+    },
+    "Sozialdemokratische Partei Deutschlands | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 4537.4
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 17.9
+        }
+      }
+    },
+    "Alternative für Deutschland | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 6095.9
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 25.1
+        }
+      }
+    },
+    "Alternative für Deutschland | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 4232.9
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 16.7
+        }
+      }
+    },
+    "Freie Demokratische Partei | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 1171.7
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 4.8
+        }
+      }
+    },
+    "Freie Demokratische Partei | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 977.0
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 3.8
+        }
+      }
+    },
+    "Die Linke | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 1767.8
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 7.3
+        }
+      }
+    },
+    "Die Linke | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 2588.7
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 10.2
+        }
+      }
+    },
+    "BÜNDNIS 90/DIE GRÜNEN | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 2583.3
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 10.7
+        }
+      }
+    },
+    "BÜNDNIS 90/DIE GRÜNEN | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 3179.1
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 12.5
+        }
+      }
+    },
+    "Christlich-Soziale Union in Bayern e.V. | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 1462.0
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 6.0
+        }
+      }
+    },
+    "Christlich-Soziale Union in Bayern e.V. | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 1502.1
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 5.9
+        }
+      }
+    },
+    "Sonstige Parteien | männlich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 2023.9
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 8.3
+        }
+      }
+    },
+    "Sonstige Parteien | weiblich": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": 2719.7
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": 10.7
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "23.02.2025": {
+        "Gültige Zweitstimmen": {
+          "1000": "<value>"
+        },
+        "Anteil gültiger Zweitstimmen": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Christlich Demokratische Union Deutschlands | männlich",
+        "Christlich Demokratische Union Deutschlands | weiblich",
+        "Sozialdemokratische Partei Deutschlands | männlich",
+        "Sozialdemokratische Partei Deutschlands | weiblich",
+        "Alternative für Deutschland | männlich",
+        "Alternative für Deutschland | weiblich",
+        "Freie Demokratische Partei | männlich",
+        "Freie Demokratische Partei | weiblich",
+        "Die Linke | männlich",
+        "Die Linke | weiblich",
+        "BÜNDNIS 90/DIE GRÜNEN | männlich",
+        "BÜNDNIS 90/DIE GRÜNEN | weiblich",
+        "Christlich-Soziale Union in Bayern e.V. | männlich",
+        "Christlich-Soziale Union in Bayern e.V. | weiblich",
+        "Sonstige Parteien | männlich",
+        "Sonstige Parteien | weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Christlich Demokratische Union Deutschlands | männlich']['23.02.2025']['Gültige Zweitstimmen']['1000']",
+      "data['Die Linke | männlich']['23.02.2025']['Anteil gültiger Zweitstimmen']['Prozent']"
+    ]
+  }
+}

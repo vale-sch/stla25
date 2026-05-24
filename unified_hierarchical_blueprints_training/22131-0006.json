@@ -1,0 +1,209 @@
+{
+  "file_name": "22131-0006.xlsx",
+  "sheet_name": "22131-0006",
+  "title": [
+    "Empfänger von Leistungen für Bestattungskosten, Bruttoausgaben für Bestattungskosten: Deutschland, Jahre",
+    "Statistik d. Empfänger v. Leist.(5.-9.Kap.SGB XII)",
+    "Deutschland",
+    "Bruttoausgaben für Bestattungskosten Empfänger von Leistungen für Bestattungskosten Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "2005-2007:",
+    "Deutschland: ohne Bremen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:45:38"
+  ],
+  "data": {
+    "2005": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 7695.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 31827612.0
+      }
+    },
+    "2006": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 13808.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 41324216.0
+      }
+    },
+    "2007": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 17158.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 46637018.0
+      }
+    },
+    "2008": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 18852.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 50502957.0
+      }
+    },
+    "2009": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 19106.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 52759466.0
+      }
+    },
+    "2010": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 22651.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 57137319.0
+      }
+    },
+    "2011": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 23032.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 57633527.0
+      }
+    },
+    "2012": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 22636.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 57445708.0
+      }
+    },
+    "2013": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 23488.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 60607376.0
+      }
+    },
+    "2014": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 23010.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 59094430.0
+      }
+    },
+    "2015": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 23389.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 61679217.0
+      }
+    },
+    "2016": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 21434.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 59581673.0
+      }
+    },
+    "2017": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 20227.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 57258858.0
+      }
+    },
+    "2018": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 19211.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 53738403.0
+      }
+    },
+    "2019": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 17631.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 52713322.0
+      }
+    },
+    "2020": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 16995.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 51392843.0
+      }
+    },
+    "2021": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 16925.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 51131740.0
+      }
+    },
+    "2022": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 16005.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 48845391.0
+      }
+    },
+    "2023": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": 15825.0
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": 51072927.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfänger von Leistungen für Bestattungskosten": {
+        "Anzahl": "<value>"
+      },
+      "Bruttoausgaben für Bestattungskosten": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 19,
+      "total_count": 19,
+      "sampled_headers": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2005']['Empfänger von Leistungen für Bestattungskosten']['Anzahl']",
+      "data['2014']['Bruttoausgaben für Bestattungskosten']['EUR']"
+    ]
+  }
+}

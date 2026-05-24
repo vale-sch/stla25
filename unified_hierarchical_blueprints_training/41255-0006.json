@@ -1,0 +1,69 @@
+{
+  "file_name": "41255-0006.xlsx",
+  "sheet_name": "41255-0006",
+  "title": [
+    "Bestand an Traubenmost: Deutschland, Jahre, Bestandsort, Rebsorte",
+    "Erhebung der Weinbestände",
+    "Deutschland",
+    "Bestand an Traubenmost (hl)",
+    "Jahr Bestandsort Rebsorte"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:45:25"
+  ],
+  "data": {
+    "2024": {
+      "Rebsorte": {
+        "Weißwein": 2024,
+        "Rotwein": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Bestand beim Erzeuger": {
+      "Rebsorte": {
+        "Weißwein": 4073.0,
+        "Rotwein": 1225.0,
+        "Insgesamt": 5299.0
+      }
+    },
+    "2024 | Bestand beim Handel": {
+      "Rebsorte": {
+        "Weißwein": 12064.0,
+        "Rotwein": 2615.0,
+        "Insgesamt": 14679.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Rebsorte": {
+        "Weißwein": 16137.0,
+        "Rotwein": 3841.0,
+        "Insgesamt": 19979.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rebsorte": {
+        "Weißwein": "<value>",
+        "Rotwein": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2024",
+        "2024 | Bestand beim Erzeuger",
+        "2024 | Bestand beim Handel",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Rebsorte']['Weißwein']",
+      "data['2024 | Bestand beim Handel']['Rebsorte']['Rotwein']",
+      "data['2024 | Insgesamt']['Rebsorte']['Insgesamt']"
+    ]
+  }
+}

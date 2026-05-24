@@ -1,0 +1,2109 @@
+{
+  "file_name": "46271-0004_1758647180521_de_flat.csv",
+  "sheet_name": "46271-0004_1758647180521_de_flat",
+  "title": [
+    "Statistik der Straßen des überörtlichen Verkehrs"
+  ],
+  "footnotes": [],
+  "data": {
+    "01.01.2022": {
+      "Baden-Württemberg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1056
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3478
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 717
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 9227
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2886
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 7700
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2366
+            }
+          }
+        }
+      },
+      "Bayern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2548
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5217
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 805
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 15116
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 3687
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 11681
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2827
+            }
+          }
+        }
+      },
+      "Berlin": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 73
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 18
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 145
+            }
+          }
+        }
+      },
+      "Brandenburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 806
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2175
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 565
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2190
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 775
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 4098
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1537
+            }
+          }
+        }
+      },
+      "Bremen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 66
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 26
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 8
+            }
+          }
+        }
+      },
+      "Hamburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 76
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 33
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 87
+            }
+          }
+        }
+      },
+      "Hessen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 991
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2491
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 498
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3608
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1285
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5620
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1576
+            }
+          }
+        }
+      },
+      "Insgesamt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 13155
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 30682
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 7141
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 69597
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 22217
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 65716
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 21093
+            }
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 578
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1606
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 321
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3135
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 985
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2691
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 687
+            }
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1441
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 4037
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 621
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 10815
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2859
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 6422
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1822
+            }
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2251
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3477
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 945
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 7318
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2434
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 9639
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 3437
+            }
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 881
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2435
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 436
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5592
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1747
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5658
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1566
+            }
+          }
+        }
+      },
+      "Saarland": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 240
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 210
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 100
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 364
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 262
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 503
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 369
+            }
+          }
+        }
+      },
+      "Sachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 575
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1498
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 799
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3498
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2247
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2996
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1779
+            }
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 507
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1576
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 464
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3279
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1064
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2889
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1161
+            }
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 545
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1285
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 247
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3089
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1035
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2853
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 820
+            }
+          }
+        }
+      },
+      "Thüringen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 521
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1120
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 383
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2366
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 951
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2966
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1146
+            }
+          }
+        }
+      }
+    },
+    "01.01.2023": {
+      "Baden-Württemberg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1056
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3484
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 718
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 9224
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2891
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 7693
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2360
+            }
+          }
+        }
+      },
+      "Bayern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2548
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5223
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 803
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 15100
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 3696
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 11690
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2810
+            }
+          }
+        }
+      },
+      "Berlin": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 73
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 18
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 145
+            }
+          }
+        }
+      },
+      "Brandenburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 806
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2174
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 566
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2204
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 779
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 4082
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1534
+            }
+          }
+        }
+      },
+      "Bremen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 66
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 26
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 8
+            }
+          }
+        }
+      },
+      "Hamburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 74
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 33
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 87
+            }
+          }
+        }
+      },
+      "Hessen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1007
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2491
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 498
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3602
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1284
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5618
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1578
+            }
+          }
+        }
+      },
+      "Insgesamt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 13172
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 30682
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 7129
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 69576
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 22245
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 65683
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 21067
+            }
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 578
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1607
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 320
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3135
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 986
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2692
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 686
+            }
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1441
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 4030
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 622
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 10792
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2870
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 6422
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1823
+            }
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2251
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3472
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 939
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 7331
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2442
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 9627
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 3434
+            }
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 881
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2436
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 435
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5605
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1750
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 5637
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1562
+            }
+          }
+        }
+      },
+      "Saarland": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 240
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 212
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 97
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 363
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 262
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 502
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 369
+            }
+          }
+        }
+      },
+      "Sachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 577
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1494
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 799
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3496
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 2245
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3004
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1780
+            }
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 507
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1574
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 465
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3280
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1061
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2896
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1167
+            }
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 546
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1286
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 247
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 3089
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1035
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2854
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 818
+            }
+          }
+        }
+      },
+      "Thüringen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 521
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 1122
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 380
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2355
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 944
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": 2966
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": 1146
+            }
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baden-Württemberg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Bayern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Berlin": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Brandenburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Bremen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Hamburg": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Hessen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Insgesamt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Saarland": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Sachsen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      },
+      "Thüringen": {
+        "Autobahnen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Bundesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Kreisstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        },
+        "Landesstraßen": {
+          "außerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          },
+          "innerorts": {
+            "Straßenlänge": {
+              "km": "<value>"
+            }
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "01.01.2022",
+        "01.01.2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2022']['Baden-Württemberg']['Autobahnen']['außerorts']['Straßenlänge']['km']",
+      "data['01.01.2023']['Niedersachsen']['Bundesstraßen']['innerorts']['Straßenlänge']['km']"
+    ]
+  }
+}

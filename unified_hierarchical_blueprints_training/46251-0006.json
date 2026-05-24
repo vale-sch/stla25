@@ -1,0 +1,173 @@
+{
+  "file_name": "46251-0006.xlsx",
+  "sheet_name": "46251-0006",
+  "title": [
+    "Personenkraftwagen: Deutschland, Stichtag, Kraftstoffarten, Emissionsgruppen",
+    "Statistik des Kraftfahrzeug- und Anhängerbestandes",
+    "Deutschland",
+    "Personenkraftwagen (Anzahl)",
+    "Kraftstoffarten Stichtag Emissionsgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Kraftfahrt-Bundesamt, Flensburg",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:24:30"
+  ],
+  "data": {
+    "01.01.2025 | Euro 1": {
+      "Kraftstoffarten": {
+        "Benzin": 291970.0,
+        "Diesel": 45131.0,
+        "Gas": 2141.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 4.0,
+        "Plug-in-Hybrid": "-",
+        "Sonstige Kraftstoffarten": 16.0,
+        "Insgesamt": 339262.0
+      }
+    },
+    "01.01.2025 | Euro 2": {
+      "Kraftstoffarten": {
+        "Benzin": 1138255.0,
+        "Diesel": 313793.0,
+        "Gas": 23124.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 27.0,
+        "Plug-in-Hybrid": 4.0,
+        "Sonstige Kraftstoffarten": 32.0,
+        "Insgesamt": 1475235.0
+      }
+    },
+    "01.01.2025 | Euro 3": {
+      "Kraftstoffarten": {
+        "Benzin": 1034696.0,
+        "Diesel": 817526.0,
+        "Gas": 26191.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 48.0,
+        "Plug-in-Hybrid": 2.0,
+        "Sonstige Kraftstoffarten": 51.0,
+        "Insgesamt": 1878514.0
+      }
+    },
+    "01.01.2025 | Euro 4": {
+      "Kraftstoffarten": {
+        "Benzin": 6900294.0,
+        "Diesel": 1468590.0,
+        "Gas": 125074.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 11262.0,
+        "Plug-in-Hybrid": 13.0,
+        "Sonstige Kraftstoffarten": 1721.0,
+        "Insgesamt": 8506954.0
+      }
+    },
+    "01.01.2025 | Euro 5": {
+      "Kraftstoffarten": {
+        "Benzin": 5981572.0,
+        "Diesel": 4017497.0,
+        "Gas": 59473.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 60142.0,
+        "Plug-in-Hybrid": 2832.0,
+        "Sonstige Kraftstoffarten": 5348.0,
+        "Insgesamt": 10126864.0
+      }
+    },
+    "01.01.2025 | Euro 6 (ohne 6d und 6d-temp)": {
+      "Kraftstoffarten": {
+        "Benzin": 7132580.0,
+        "Diesel": 4000353.0,
+        "Gas": 51605.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 582165.0,
+        "Plug-in-Hybrid": 149731.0,
+        "Sonstige Kraftstoffarten": 217.0,
+        "Insgesamt": 11916651.0
+      }
+    },
+    "01.01.2025 | Euro 6d-temp": {
+      "Kraftstoffarten": {
+        "Benzin": 3295671.0,
+        "Diesel": 1413606.0,
+        "Gas": 26006.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 258737.0,
+        "Plug-in-Hybrid": 77610.0,
+        "Sonstige Kraftstoffarten": 39.0,
+        "Insgesamt": 5071669.0
+      }
+    },
+    "01.01.2025 | Euro 6d": {
+      "Kraftstoffarten": {
+        "Benzin": 3249698.0,
+        "Diesel": 1595992.0,
+        "Gas": 52645.0,
+        "Elektro": "-",
+        "Hybrid (ohne Plug-in)": 1674958.0,
+        "Plug-in-Hybrid": 735251.0,
+        "Sonstige Kraftstoffarten": 76.0,
+        "Insgesamt": 7308620.0
+      }
+    },
+    "01.01.2025 | Sonstige": {
+      "Kraftstoffarten": {
+        "Benzin": 893784.0,
+        "Diesel": 156773.0,
+        "Gas": 6786.0,
+        "Elektro": 1651643.0,
+        "Hybrid (ohne Plug-in)": 2190.0,
+        "Plug-in-Hybrid": 1980.0,
+        "Sonstige Kraftstoffarten": 2241.0,
+        "Insgesamt": 2715397.0
+      }
+    },
+    "01.01.2025 | Insgesamt": {
+      "Kraftstoffarten": {
+        "Benzin": 29918520.0,
+        "Diesel": 13829261.0,
+        "Gas": 373045.0,
+        "Elektro": 1651643.0,
+        "Hybrid (ohne Plug-in)": 2589533.0,
+        "Plug-in-Hybrid": 967423.0,
+        "Sonstige Kraftstoffarten": 9741.0,
+        "Insgesamt": 49339166.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Kraftstoffarten": {
+        "Benzin": "<value>",
+        "Diesel": "<value>",
+        "Gas": "<value>",
+        "Elektro": "<value>",
+        "Hybrid (ohne Plug-in)": "<value>",
+        "Plug-in-Hybrid": "<value>",
+        "Sonstige Kraftstoffarten": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "01.01.2025 | Euro 1",
+        "01.01.2025 | Euro 2",
+        "01.01.2025 | Euro 3",
+        "01.01.2025 | Euro 4",
+        "01.01.2025 | Euro 5",
+        "01.01.2025 | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Euro 6d-temp",
+        "01.01.2025 | Euro 6d",
+        "01.01.2025 | Sonstige",
+        "01.01.2025 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2025 | Euro 1']['Kraftstoffarten']['Benzin']",
+      "data['01.01.2025 | Euro 6 (ohne 6d und 6d-temp)']['Kraftstoffarten']['Hybrid (ohne Plug-in)']",
+      "data['01.01.2025 | Insgesamt']['Kraftstoffarten']['Insgesamt']"
+    ]
+  }
+}

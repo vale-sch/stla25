@@ -1,0 +1,2347 @@
+{
+  "file_name": "21321-0004.xlsx",
+  "sheet_name": "21321-0004",
+  "title": [
+    "Prüfungen an Hochschulen: Deutschland, Jahre, Nationalität, Geschlecht, Prüfungsergebnis, Abgelegte Abschlussprüfung",
+    "Statistik der Prüfungen",
+    "Deutschland",
+    "Prüfungen (Anzahl)",
+    "Abgelegte Abschlussprüfung Ausländer Deutsche",
+    "Abgelegte Abschlussprüfung männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:21:50"
+  ],
+  "data": {
+    "2023": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 2023,
+          "Nichtbestandene Prüfung": 2023
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2023,
+          "Nichtbestandene Prüfung": 2023
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 2023,
+          "Nichtbestandene Prüfung": 2023
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2023,
+          "Nichtbestandene Prüfung": 2023
+        }
+      }
+    },
+    "2023 | Magister": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 94.0,
+          "Nichtbestandene Prüfung": 4.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 108.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 36.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 37.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | Lizentiat": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Kirchliche Prüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 89.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 105.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Staatsexamen/1. Staatsprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 8051.0,
+          "Nichtbestandene Prüfung": 292.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 14117.0,
+          "Nichtbestandene Prüfung": 519.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 617.0,
+          "Nichtbestandene Prüfung": 24.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1069.0,
+          "Nichtbestandene Prüfung": 66.0
+        }
+      }
+    },
+    "2023 | Staatsexamen (einphasige Ausbildung)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Fakultätsprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 16.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 27.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (U)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 929.0,
+          "Nichtbestandene Prüfung": 104.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 396.0,
+          "Nichtbestandene Prüfung": 18.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 234.0,
+          "Nichtbestandene Prüfung": 18.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 88.0,
+          "Nichtbestandene Prüfung": 9.0
+        }
+      }
+    },
+    "2023 | Diplom I (U-GesamtH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (U) - Dolmetscher": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (U) - Übersetzer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Akademisch geprüfter Übersetzer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Abschlussprüfung ohne akademischen Grad": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 12.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Promotion (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 9685.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 8413.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 2545.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2095.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Promotion nach FH-Abschluss/wiss. Kurzstudium": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 43.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 22.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Strukturiertes Promotionsstudium": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1405.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1196.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 589.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 563.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | Promotion ohne vorausgesetzte Abschlussprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Grundschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 302.0,
+          "Nichtbestandene Prüfung": 36.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2777.0,
+          "Nichtbestandene Prüfung": 99.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 37.0,
+          "Nichtbestandene Prüfung": 3.0
+        }
+      }
+    },
+    "2023 | LA Bachelor Grundschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 412.0,
+          "Nichtbestandene Prüfung": 27.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 3409.0,
+          "Nichtbestandene Prüfung": 66.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 10.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 68.0,
+          "Nichtbestandene Prüfung": 4.0
+        }
+      }
+    },
+    "2023 | LA Master Grundschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 486.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4305.0,
+          "Nichtbestandene Prüfung": 7.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 54.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 158.0,
+          "Nichtbestandene Prüfung": 34.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 280.0,
+          "Nichtbestandene Prüfung": 40.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": 3.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 15.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      }
+    },
+    "2023 | LA Bachelor Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Hauptschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 22.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 31.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 299.0,
+          "Nichtbestandene Prüfung": 3.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 27.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 212.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Sekundarstufe I/Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 19.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Sekundarstufe I/Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 384.0,
+          "Nichtbestandene Prüfung": 43.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 721.0,
+          "Nichtbestandene Prüfung": 19.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 15.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 52.0,
+          "Nichtbestandene Prüfung": 4.0
+        }
+      }
+    },
+    "2023 | LA Master Sekundarstufe I /Primarstufe": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 309.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 665.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 9.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 20.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | LA Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 61.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 292.0,
+          "Nichtbestandene Prüfung": 4.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 3.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 32.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Realschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 128.0,
+          "Nichtbestandene Prüfung": 18.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 287.0,
+          "Nichtbestandene Prüfung": 41.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      }
+    },
+    "2023 | LA Bachelor Realschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Realschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 44.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 65.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Haupt-, Realschulen/Unter-, Mittelstufe Gymnas.": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 199.0,
+          "Nichtbestandene Prüfung": 7.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 433.0,
+          "Nichtbestandene Prüfung": 10.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 8.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 18.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Haupt-,Realsch./Unterst.,Mittelst.Gym.": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 344.0,
+          "Nichtbestandene Prüfung": 2.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 750.0,
+          "Nichtbestandene Prüfung": 6.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 19.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 60.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | LA Master Haupt-,Realsch./Unterst.,Mittelst.Gymn.": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 400.0,
+          "Nichtbestandene Prüfung": 3.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 883.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 15.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 57.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 110.0,
+          "Nichtbestandene Prüfung": 17.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 222.0,
+          "Nichtbestandene Prüfung": 17.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 58.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 99.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 38.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 46.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 418.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 675.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 18.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 41.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 216.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 394.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 14.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 38.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Gymnasien": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1450.0,
+          "Nichtbestandene Prüfung": 141.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2083.0,
+          "Nichtbestandene Prüfung": 131.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 23.0,
+          "Nichtbestandene Prüfung": 3.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 61.0,
+          "Nichtbestandene Prüfung": 7.0
+        }
+      }
+    },
+    "2023 | LA Bachelor Gymnasien": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1845.0,
+          "Nichtbestandene Prüfung": 47.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 3331.0,
+          "Nichtbestandene Prüfung": 26.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 48.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 132.0,
+          "Nichtbestandene Prüfung": 3.0
+        }
+      }
+    },
+    "2023 | LA Master Gymnasien": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 2314.0,
+          "Nichtbestandene Prüfung": 4.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4313.0,
+          "Nichtbestandene Prüfung": 7.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 52.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 186.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Oberstufe/Sekundarst.II, allg. Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 44.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 104.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Oberstufe/Sekundarst. II,allgem. Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 113.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 195.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 7.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 152.0,
+          "Nichtbestandene Prüfung": 6.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 865.0,
+          "Nichtbestandene Prüfung": 14.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | LA Bachelor Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 212.0,
+          "Nichtbestandene Prüfung": 7.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1398.0,
+          "Nichtbestandene Prüfung": 7.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 3.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 19.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 281.0,
+          "Nichtbestandene Prüfung": 3.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1693.0,
+          "Nichtbestandene Prüfung": 5.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 16.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 31.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 79.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 407.0,
+          "Nichtbestandene Prüfung": 34.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 793.0,
+          "Nichtbestandene Prüfung": 16.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 8.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 28.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      }
+    },
+    "2023 | LA Master Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 625.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 892.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 8.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 15.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Oberstufe/Sekundarstufe II, berufliche Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor Oberstufe/Sekundarst. II, ber. Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Master Oberstufe/Sekundarst. II,berufl. Schulen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | LA Bachelor": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 543.0,
+          "Nichtbestandene Prüfung": 91.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1438.0,
+          "Nichtbestandene Prüfung": 100.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 9.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 41.0,
+          "Nichtbestandene Prüfung": 10.0
+        }
+      }
+    },
+    "2023 | LA Master": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 6.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 13.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Sonst. Staatsprüfungen nach Schularten/Schulstufen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (KunstH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 168.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 253.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 63.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 111.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Akademiebrief (KunstH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 23.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 38.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 18.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 25.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Bühnenreife-/Konzert-/Opernreifeprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 7.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 42.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 40.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Privatmusiklehrerprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Kirchenmusikprüfung A": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Kirchenmusikprüfung B": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Solistenprüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 8.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 5.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 36.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 46.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Staatliche Prüfung für künstlerische Abschlüsse": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Meisterschüler": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 29.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 45.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 28.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 62.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Kunstpädagogische Prüfung": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Sonstiger künstlerischer Abschluss": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 50.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 71.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 26.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 58.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (FH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 2426.0,
+          "Nichtbestandene Prüfung": 156.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2460.0,
+          "Nichtbestandene Prüfung": 120.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 274.0,
+          "Nichtbestandene Prüfung": 14.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 61.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      }
+    },
+    "2023 | Diplom (FH) - Dolmetscher": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Diplom (FH) - Übersetzer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Staatliche Laufbahnprüfung (Verwaltung - FH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1227.0,
+          "Nichtbestandene Prüfung": 24.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1379.0,
+          "Nichtbestandene Prüfung": 41.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 3.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Sonstiger FH-Abschluss": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 16.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 17.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 1.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Mehr-Fächer-Bachelor mit Lehramtsoption": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 1070.0,
+          "Nichtbestandene Prüfung": 16.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 2598.0,
+          "Nichtbestandene Prüfung": 32.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 23.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 47.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | Mehr-Fächer-Bachelor ohne Lehramtsoption": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 3606.0,
+          "Nichtbestandene Prüfung": 182.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 7795.0,
+          "Nichtbestandene Prüfung": 164.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 233.0,
+          "Nichtbestandene Prüfung": 14.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 722.0,
+          "Nichtbestandene Prüfung": 34.0
+        }
+      }
+    },
+    "2023 | Bachelor (U)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 34939.0,
+          "Nichtbestandene Prüfung": 4882.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 34315.0,
+          "Nichtbestandene Prüfung": 2037.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 5006.0,
+          "Nichtbestandene Prüfung": 1186.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4321.0,
+          "Nichtbestandene Prüfung": 649.0
+        }
+      }
+    },
+    "2023 | Bachelor (KunstH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 633.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 853.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 313.0,
+          "Nichtbestandene Prüfung": 7.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 460.0,
+          "Nichtbestandene Prüfung": 5.0
+        }
+      }
+    },
+    "2023 | Bachelor (FH)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 65450.0,
+          "Nichtbestandene Prüfung": 3641.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 68798.0,
+          "Nichtbestandene Prüfung": 1466.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 6503.0,
+          "Nichtbestandene Prüfung": 825.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 5915.0,
+          "Nichtbestandene Prüfung": 413.0
+        }
+      }
+    },
+    "2023 | Bachelor (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 15.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 18.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Mehr-Fächer-Master": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 138.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 335.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 20.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 37.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Master an U (o. vorausges. Abschluss) (bis 2009)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Master (U) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 33487.0,
+          "Nichtbestandene Prüfung": 472.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 32231.0,
+          "Nichtbestandene Prüfung": 225.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 13176.0,
+          "Nichtbestandene Prüfung": 555.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 10889.0,
+          "Nichtbestandene Prüfung": 290.0
+        }
+      }
+    },
+    "2023 | Master a. KunstH (o.vorausges.Abschluss) (b. 2009)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Master (KunstH) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 460.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 662.0,
+          "Nichtbestandene Prüfung": 2.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 574.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 816.0,
+          "Nichtbestandene Prüfung": 3.0
+        }
+      }
+    },
+    "2023 | Master an FH (o. vorausges. Abschluss) (bis 2009)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Master (FH) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 22681.0,
+          "Nichtbestandene Prüfung": 119.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 20422.0,
+          "Nichtbestandene Prüfung": 76.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 6171.0,
+          "Nichtbestandene Prüfung": 148.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 4356.0,
+          "Nichtbestandene Prüfung": 41.0
+        }
+      }
+    },
+    "2023 | Master (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 10.0,
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 19.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Abschlusszeugnis/Zertifikat": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 675.0,
+          "Nichtbestandene Prüfung": 3.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 1365.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 182.0,
+          "Nichtbestandene Prüfung": 4.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 218.0,
+          "Nichtbestandene Prüfung": 1.0
+        }
+      }
+    },
+    "2023 | Sonstiger Abschluss in Deutschland": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": 20.0,
+          "Nichtbestandene Prüfung": 9.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 3.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": 25.0,
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": 20.0,
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Abschlüsse von Berufsakademien": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Abschlussprüfung im Ausland": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": 1.0
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Bachelor o. Ä. noch nicht abgeschlossen": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    },
+    "2023 | Keine Abschlussprüfung möglich bzw. angestrebt": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "-",
+          "Nichtbestandene Prüfung": "-"
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Deutsche": {
+        "männlich": {
+          "Bestandene Prüfung": "<value>",
+          "Nichtbestandene Prüfung": "<value>"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "<value>",
+          "Nichtbestandene Prüfung": "<value>"
+        }
+      },
+      "Ausländer": {
+        "männlich": {
+          "Bestandene Prüfung": "<value>",
+          "Nichtbestandene Prüfung": "<value>"
+        },
+        "weiblich": {
+          "Bestandene Prüfung": "<value>",
+          "Nichtbestandene Prüfung": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 102,
+      "sampled_headers": [
+        "2023",
+        "2023 | Magister",
+        "2023 | Staatsexamen/1. Staatsprüfung",
+        "2023 | Staatsexamen (einphasige Ausbildung)",
+        "2023 | Diplom (U)",
+        "2023 | Diplom I (U-GesamtH)",
+        "2023 | Diplom (U) - Dolmetscher",
+        "2023 | Diplom (U) - Übersetzer",
+        "2023 | Diplom (U) - Lehrer",
+        "2023 | Abschlussprüfung ohne akademischen Grad",
+        "2023 | Promotion (Abschlussprüfung vorausgesetzt)",
+        "2023 | Promotion ohne vorausgesetzte Abschlussprüfung",
+        "2023 | LA Master Grund- und Hauptschulen",
+        "2023 | LA Master Grundschulen",
+        "2023 | LA Master Hauptschulen",
+        "2023 | LA Master Grundstufe/Primarstufe",
+        "2023 | LA Master Sekundarstufe I /Primarstufe",
+        "2023 | LA Master Grundschulen/Sekundarstufe I",
+        "2023 | LA Master Realschulen",
+        "2023 | LA Haupt-, Realschulen/Unter-, Mittelstufe Gymnas.",
+        "2023 | LA Bachelor Haupt-,Realsch./Unterst.,Mittelst.Gym.",
+        "2023 | LA Master Haupt-,Realsch./Unterst.,Mittelst.Gymn.",
+        "2023 | LA Master Mittelstufe/Sekundarstufe I",
+        "2023 | LA Master Sekundarstufe II und I",
+        "2023 | LA Master Gymnasien",
+        "2023 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen",
+        "2023 | LA Bachelor Oberstufe/Sekundarst.II, allg. Schulen",
+        "2023 | LA Master Oberstufe/Sekundarst. II,allgem. Schulen",
+        "2023 | LA Master Sonderschulen/Förderschulen",
+        "2023 | LA Master Berufliche Schulen",
+        "2023 | LA Oberstufe/Sekundarstufe II, berufliche Schulen",
+        "2023 | LA Bachelor Oberstufe/Sekundarst. II, ber. Schulen",
+        "2023 | LA Master Oberstufe/Sekundarst. II,berufl. Schulen",
+        "2023 | Sonst. Staatsprüfungen nach Schularten/Schulstufen",
+        "2023 | Diplom (KunstH)",
+        "2023 | Privatmusiklehrerprüfung",
+        "2023 | Solistenprüfung",
+        "2023 | Kunstpädagogische Prüfung",
+        "2023 | Diplom (FH)",
+        "2023 | Diplom (FH) - Dolmetscher",
+        "2023 | Diplom (FH) - Übersetzer",
+        "2023 | Staatliche Laufbahnprüfung (Verwaltung - FH)",
+        "2023 | Mehr-Fächer-Bachelor mit Lehramtsoption",
+        "2023 | Bachelor (KunstH)",
+        "2023 | Mehr-Fächer-Master",
+        "2023 | Master an U (o. vorausges. Abschluss) (bis 2009)",
+        "2023 | Master (U) (Abschlussprüfung vorausgesetzt)",
+        "2023 | Master a. KunstH (o.vorausges.Abschluss) (b. 2009)",
+        "2023 | Master (KunstH) (Abschlussprüfung vorausgesetzt)",
+        "2023 | Master (FH) (Abschlussprüfung vorausgesetzt)"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Deutsche']['männlich']['Bestandene Prüfung']",
+      "data['2023 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen']['Ausländer']['männlich']['Bestandene Prüfung']",
+      "data['2023 | Keine Abschlussprüfung möglich bzw. angestrebt']['Ausländer']['weiblich']['Nichtbestandene Prüfung']"
+    ]
+  }
+}

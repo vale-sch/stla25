@@ -1,0 +1,169 @@
+{
+  "file_name": "45413-0005.xlsx",
+  "sheet_name": "45413-0005",
+  "title": [
+    "Reiseausgaben: Deutschland, Jahre, Ausgabenkategorie",
+    "Statistik über die touristische Nachfrage",
+    "Deutschland",
+    "Reiseausgaben (EUR)",
+    "Ausgabenkategorie Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:21:19"
+  ],
+  "data": {
+    "2012": {
+      "Ausgabenkategorie": {
+        "Transport": 45027724990.0,
+        "Unterkunft": 48336734631.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2013": {
+      "Ausgabenkategorie": {
+        "Transport": 44880280069.0,
+        "Unterkunft": 50979283772.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2014": {
+      "Ausgabenkategorie": {
+        "Transport": 40352867502.0,
+        "Unterkunft": 47502968139.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2015": {
+      "Ausgabenkategorie": {
+        "Transport": 43335972087.0,
+        "Unterkunft": 45631094099.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2016": {
+      "Ausgabenkategorie": {
+        "Transport": 43412437989.0,
+        "Unterkunft": 50465235034.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2017": {
+      "Ausgabenkategorie": {
+        "Transport": 48469810580.0,
+        "Unterkunft": 54087515959.0,
+        "Speisen und Getränke in Cafes und Restaurants": ".",
+        "Haltbare und wertvolle Güter": ".",
+        "Sonstige Ausgaben": "."
+      }
+    },
+    "2018": {
+      "Ausgabenkategorie": {
+        "Transport": 56163060313.0,
+        "Unterkunft": 64703066730.0,
+        "Speisen und Getränke in Cafes und Restaurants": 30044091260.0,
+        "Haltbare und wertvolle Güter": 2068731217.0,
+        "Sonstige Ausgaben": 15932662754.0
+      }
+    },
+    "2019": {
+      "Ausgabenkategorie": {
+        "Transport": 48995234217.0,
+        "Unterkunft": 59606179213.0,
+        "Speisen und Getränke in Cafes und Restaurants": 29636647961.0,
+        "Haltbare und wertvolle Güter": 1606703639.0,
+        "Sonstige Ausgaben": 15281651558.0
+      }
+    },
+    "2020": {
+      "Ausgabenkategorie": {
+        "Transport": 17467962371.0,
+        "Unterkunft": 24772496159.0,
+        "Speisen und Getränke in Cafes und Restaurants": 12660079554.0,
+        "Haltbare und wertvolle Güter": 1194143261.0,
+        "Sonstige Ausgaben": 5983524577.0
+      }
+    },
+    "2021": {
+      "Ausgabenkategorie": {
+        "Transport": 23832083374.0,
+        "Unterkunft": 37168359782.0,
+        "Speisen und Getränke in Cafes und Restaurants": 17029344471.0,
+        "Haltbare und wertvolle Güter": 586372143.0,
+        "Sonstige Ausgaben": 7785420000.0
+      }
+    },
+    "2022": {
+      "Ausgabenkategorie": {
+        "Transport": 44840871530.0,
+        "Unterkunft": 66760899159.0,
+        "Speisen und Getränke in Cafes und Restaurants": 27991989666.0,
+        "Haltbare und wertvolle Güter": 1185510696.0,
+        "Sonstige Ausgaben": 13504093777.0
+      }
+    },
+    "2023": {
+      "Ausgabenkategorie": {
+        "Transport": 52599188983.0,
+        "Unterkunft": 75554238877.0,
+        "Speisen und Getränke in Cafes und Restaurants": 33178129630.0,
+        "Haltbare und wertvolle Güter": 1769655043.0,
+        "Sonstige Ausgaben": 15443890844.0
+      }
+    },
+    "2024": {
+      "Ausgabenkategorie": {
+        "Transport": 59370501040.0,
+        "Unterkunft": 86535280754.0,
+        "Speisen und Getränke in Cafes und Restaurants": 38326932427.0,
+        "Haltbare und wertvolle Güter": 1112706291.0,
+        "Sonstige Ausgaben": 17831923775.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausgabenkategorie": {
+        "Transport": "<value>",
+        "Unterkunft": "<value>",
+        "Speisen und Getränke in Cafes und Restaurants": "<value>",
+        "Haltbare und wertvolle Güter": "<value>",
+        "Sonstige Ausgaben": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Ausgabenkategorie']['Transport']",
+      "data['2018']['Ausgabenkategorie']['Speisen und Getränke in Cafes und Restaurants']",
+      "data['2024']['Ausgabenkategorie']['Sonstige Ausgaben']"
+    ]
+  }
+}

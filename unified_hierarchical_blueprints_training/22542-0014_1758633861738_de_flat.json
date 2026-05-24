@@ -1,0 +1,196 @@
+{
+  "file_name": "22542-0014_1758633861738_de_flat.csv",
+  "sheet_name": "22542-0014_1758633861738_de_flat",
+  "title": [
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 15.12.2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 30916
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 229466
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 274765
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2125
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2637
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 4951
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2444
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2226
+        }
+      }
+    },
+    "männlich": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 6665
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 56787
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 67901
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 758
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 681
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1561
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 826
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 623
+        }
+      }
+    },
+    "weiblich": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 24251
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 172679
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 206864
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1367
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1956
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 3390
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1618
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1603
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']",
+      "data['männlich']['Personen im Anerkennungsjahr/Berufspraktikum']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']",
+      "data['weiblich']['Sonstige']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']"
+    ]
+  }
+}

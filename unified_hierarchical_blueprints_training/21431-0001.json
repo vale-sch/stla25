@@ -1,0 +1,102 @@
+{
+  "file_name": "21431-0001.xlsx",
+  "sheet_name": "21431-0001",
+  "title": [
+    "Stipendiaten, Mittelgeber: Deutschland, Jahre, Hochschulart",
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland",
+    "Jahr Hochschulart Mittelgeber Stipendiaten"
+  ],
+  "footnotes": [
+    "______________",
+    "Mittelgeber:",
+    "Doppelzählungen von Mittelgebern, die an mehreren",
+    "Hochschulen aktiv sind.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:27:08"
+  ],
+  "data": {
+    "2024": {
+      "Stipendiaten": {
+        "Anzahl": 2024
+      },
+      "Mittelgeber": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Universitäten": {
+      "Stipendiaten": {
+        "Anzahl": 20469.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 4707.0
+      }
+    },
+    "2024 | Pädagogische Hochschulen": {
+      "Stipendiaten": {
+        "Anzahl": 76.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 15.0
+      }
+    },
+    "2024 | Theologische Hochschulen": {
+      "Stipendiaten": {
+        "Anzahl": 111.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 47.0
+      }
+    },
+    "2024 | Kunsthochschulen": {
+      "Stipendiaten": {
+        "Anzahl": 1764.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 589.0
+      }
+    },
+    "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Stipendiaten": {
+        "Anzahl": 10613.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 3578.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Stipendiaten": {
+        "Anzahl": 33033.0
+      },
+      "Mittelgeber": {
+        "Anzahl": 8936.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stipendiaten": {
+        "Anzahl": "<value>"
+      },
+      "Mittelgeber": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2024",
+        "2024 | Universitäten",
+        "2024 | Pädagogische Hochschulen",
+        "2024 | Theologische Hochschulen",
+        "2024 | Kunsthochschulen",
+        "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen)",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Stipendiaten']['Anzahl']",
+      "data['2024 | Theologische Hochschulen']['Mittelgeber']['Anzahl']"
+    ]
+  }
+}

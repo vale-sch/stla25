@@ -1,0 +1,353 @@
+{
+  "file_name": "32141-0004_1758637442427_de_flat.csv",
+  "sheet_name": "32141-0004_1758637442427_de_flat",
+  "title": [
+    "Aufbereitung,Verwertung v. Bau- u. Abbruchabfällen",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 62.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 317.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 2673.8
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 11726.2
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 11699.8
+      }
+    },
+    "Bayern": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 116.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 636.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 4026.0
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 9157.0
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 9084.6
+      }
+    },
+    "Berlin": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 2.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 37.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 98.7
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3706.6
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3591.4
+      }
+    },
+    "Brandenburg": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 18.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 126.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 472.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3802.3
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3627.0
+      }
+    },
+    "Bremen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 3.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 8.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 105.9
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 246.0
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 231.1
+      }
+    },
+    "Hamburg": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 3.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 18.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 170.5
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 766.9
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 846.3
+      }
+    },
+    "Hessen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 33.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 126.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 1141.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3615.5
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3577.2
+      }
+    },
+    "Insgesamt": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 453.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 2680.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 14513.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 72898.7
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 105340.9
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 71628.4
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 8.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 53.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 250.3
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 898.6
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 901.2
+      }
+    },
+    "Niedersachsen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 45.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 311.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 1384.6
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 7680.2
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 7702.5
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 46.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 315.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 1573.2
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 16526.0
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 15385.4
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 27.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 128.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 584.8
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3098.2
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 3199.0
+      }
+    },
+    "Saarland": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 5.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 50.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 294.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 794.6
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 778.0
+      }
+    },
+    "Sachsen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 37.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 228.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 587.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 5201.8
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 5189.5
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 22.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 98.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 441.7
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 2278.0
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 2243.7
+      }
+    },
+    "Schleswig-Holstein": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 14.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 165.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 442.5
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 2424.2
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 2449.8
+      }
+    },
+    "Thüringen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 12.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 64.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 265.6
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 976.5
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 1121.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Asphaltmischanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": "<value>"
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Insgesamt",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Asphaltmischanlagen']['Anzahl']",
+      "data['Mecklenburg-Vorpommern']['Input von Bauschuttaufbereitungsanlagen']['1000 t']",
+      "data['Thüringen']['Output von Bauschuttaufbereitungsanlagen']['1000 t']"
+    ]
+  }
+}

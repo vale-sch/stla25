@@ -1,0 +1,68 @@
+{
+  "file_name": "41362-0004_1758638806316_de_flat.csv",
+  "sheet_name": "41362-0004_1758638806316_de_flat",
+  "title": [
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Becken/Fließkanäle/Forellenteiche (m3)": {
+      "Anlagengröße": {
+        "jew. ME": 2746458
+      },
+      "Aquakulturbetriebe": {
+        "Anzahl": 934
+      }
+    },
+    "Kreislaufanlagen (m2)": {
+      "Anlagengröße": {
+        "jew. ME": 65653
+      },
+      "Aquakulturbetriebe": {
+        "Anzahl": 72
+      }
+    },
+    "Netzgehege (m3)": {
+      "Anlagengröße": {
+        "jew. ME": 25343
+      },
+      "Aquakulturbetriebe": {
+        "Anzahl": 16
+      }
+    },
+    "Teiche (ha)": {
+      "Anlagengröße": {
+        "jew. ME": 20735
+      },
+      "Aquakulturbetriebe": {
+        "Anzahl": 1726
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anlagengröße": {
+        "jew. ME": "<value>"
+      },
+      "Aquakulturbetriebe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Becken/Fließkanäle/Forellenteiche (m3)",
+        "Kreislaufanlagen (m2)",
+        "Netzgehege (m3)",
+        "Teiche (ha)"
+      ]
+    },
+    "example_access_paths": [
+      "data['Becken/Fließkanäle/Forellenteiche (m3)']['Anlagengröße']['jew. ME']",
+      "data['Netzgehege (m3)']['Aquakulturbetriebe']['Anzahl']"
+    ]
+  }
+}

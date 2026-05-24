@@ -1,0 +1,431 @@
+{
+  "file_name": "41145-0008.xlsx",
+  "sheet_name": "41145-0008",
+  "title": [
+    "Betriebe mit Anbau von Gartenbauerzeugnissen, Anbauflächen: Deutschland, Jahre, Größenklassen der gärtnerischen Nutzfläche",
+    "Landwirtschaftszählung: Gartenbau",
+    "Deutschland",
+    "Baumschulfläche Betriebe mit Baumschulen Betriebe mit Blumen und Zierpflanzen Betriebe mit Blumen und Zierpflanzen unter Glas Betriebe mit Gemüseanbau Betriebe mit Gemüseanbau unter Glas Betriebe mit Obstanbau Blumen- und Zierpflanzenfläche Blumen- und Zierpflanzenfläche unter Glas Gemüseanbaufläche Gemüseanbaufläche unter Glas Größenklassen der gärtnerischen Nutzfläche Obstanbaufläche"
+  ],
+  "footnotes": [
+    "______________",
+    "Betriebe mit Obstanbau, Obstanbaufläche:",
+    "Obstanbau im Freiland; einschließlich Erdbeeren.",
+    "Betriebe mit Gemüseanbau, Gemüseanbaufläche,",
+    "Betriebe mit Blumen und Zierpflanzen, Blumen- und",
+    "Zierpflanzenfläche:",
+    "Anbau im Freiland und im Gewächshaus; einschließlich",
+    "Gewächshausanbau von Gemüse und Zierpflanzen im Wechsel.",
+    "Betriebe mit Gemüseanbau unter Glas, Gemüseanbaufläche unter",
+    "Glas, Betriebe mit Blumen und Zierpflanzen unter Glas,",
+    "Blumen- und Zierpflanzenfläche unter Glas:",
+    "Einschließlich Anbau von Gemüse und Zierpflanzen im Wechsel.",
+    "Betriebe mit Baumschulen, Baumschulflächen:",
+    "Anbau im Freiland.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:41:49"
+  ],
+  "data": {
+    "2005": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 2005
+      },
+      "Obstanbaufläche": {
+        "ha": 2005
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 2005
+      },
+      "Gemüseanbaufläche": {
+        "ha": 2005
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 2005
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 2005
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 2005
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 2005
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 2005
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 2005
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 2005
+      },
+      "Baumschulfläche": {
+        "ha": 2005
+      }
+    },
+    "2005 | unter 0,5 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 2337.0
+      },
+      "Obstanbaufläche": {
+        "ha": 840.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1653.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 335.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 965.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 77.82
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 4531.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 917.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 4341.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 583.5
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 405.0
+      },
+      "Baumschulfläche": {
+        "ha": 92.0
+      }
+    },
+    "2005 | 0,5 bis unter 1 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 3765.0
+      },
+      "Obstanbaufläche": {
+        "ha": 2419.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1775.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 940.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 576.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 102.36
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 2019.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 1099.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 1671.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 528.66
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 608.0
+      },
+      "Baumschulfläche": {
+        "ha": 336.0
+      }
+    },
+    "2005 | 1 bis unter 2 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 3250.0
+      },
+      "Obstanbaufläche": {
+        "ha": 4055.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1888.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 2067.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 675.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 170.23
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 1481.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 1365.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 1169.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 557.55
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 715.0
+      },
+      "Baumschulfläche": {
+        "ha": 831.0
+      }
+    },
+    "2005 | 2 bis unter 3 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 1506.0
+      },
+      "Obstanbaufläche": {
+        "ha": 3141.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1126.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 2197.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 347.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 111.82
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 630.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 884.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 492.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 264.63
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 417.0
+      },
+      "Baumschulfläche": {
+        "ha": 838.0
+      }
+    },
+    "2005 | 3 bis unter 5 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 1569.0
+      },
+      "Obstanbaufläche": {
+        "ha": 4996.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1280.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 4035.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 359.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 124.96
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 565.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 1135.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 405.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 258.9
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 500.0
+      },
+      "Baumschulfläche": {
+        "ha": 1675.0
+      }
+    },
+    "2005 | 5 bis unter 10 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 1682.0
+      },
+      "Obstanbaufläche": {
+        "ha": 9818.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1632.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 9593.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 335.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 168.23
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 493.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 1442.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 301.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 257.53
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 474.0
+      },
+      "Baumschulfläche": {
+        "ha": 2873.0
+      }
+    },
+    "2005 | 10 bis unter 20 ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 1368.0
+      },
+      "Obstanbaufläche": {
+        "ha": 15980.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1346.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 15373.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 228.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 133.24
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 254.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 1074.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 137.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 120.53
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 332.0
+      },
+      "Baumschulfläche": {
+        "ha": 3871.0
+      }
+    },
+    "2005 | 20 und mehr ha": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": 1117.0
+      },
+      "Obstanbaufläche": {
+        "ha": 40795.0
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 1321.0
+      },
+      "Gemüseanbaufläche": {
+        "ha": 62678.0
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": 155.0
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": 108.7
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": 166.0
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": 911.0
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": 73.0
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": 58.84
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": 292.0
+      },
+      "Baumschulfläche": {
+        "ha": 10536.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Obstanbau": {
+        "Anzahl": "<value>"
+      },
+      "Obstanbaufläche": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "<value>"
+      },
+      "Gemüseanbaufläche": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Gemüseanbau unter Glas": {
+        "Anzahl": "<value>"
+      },
+      "Gemüseanbaufläche unter Glas": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Blumen und Zierpflanzen": {
+        "Anzahl": "<value>"
+      },
+      "Blumen- und Zierpflanzenfläche": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Blumen und Zierpflanzen unter Glas": {
+        "Anzahl": "<value>"
+      },
+      "Blumen- und Zierpflanzenfläche unter Glas": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Baumschulen": {
+        "Anzahl": "<value>"
+      },
+      "Baumschulfläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2005",
+        "2005 | unter 0,5 ha",
+        "2005 | 0,5 bis unter 1 ha",
+        "2005 | 1 bis unter 2 ha",
+        "2005 | 2 bis unter 3 ha",
+        "2005 | 3 bis unter 5 ha",
+        "2005 | 5 bis unter 10 ha",
+        "2005 | 10 bis unter 20 ha",
+        "2005 | 20 und mehr ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2005']['Betriebe mit Obstanbau']['Anzahl']",
+      "data['2005 | 2 bis unter 3 ha']['Betriebe mit Blumen und Zierpflanzen']['Anzahl']",
+      "data['2005 | 20 und mehr ha']['Baumschulfläche']['ha']"
+    ]
+  }
+}

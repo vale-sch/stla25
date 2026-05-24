@@ -1,0 +1,161 @@
+{
+  "file_name": "32531-0003_1758637744712_de_flat.csv",
+  "sheet_name": "32531-0003_1758637744712_de_flat",
+  "title": [
+    "Erh. der Güter und Leistungen für den Umweltschutz",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2006": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 5430
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1614
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 22398
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 15354
+        }
+      }
+    },
+    "2007": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 6062
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1963
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 28292
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 20267
+        }
+      }
+    },
+    "2008": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 9134
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 2621
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 45454
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 33699
+        }
+      }
+    },
+    "2009": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 9578
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 3289
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 44616
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 31749
+        }
+      }
+    },
+    "2010": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 13923
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 5136
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 61159
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 42100
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bauleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Dienstleistungen": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Waren": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ]
+    },
+    "example_access_paths": [
+      "data['2006']['Bauleistungen']['Umweltschutzbezogener Umsatz']['Mill. EUR']",
+      "data['2008']['Insgesamt']['Umweltschutzbezogener Umsatz']['Mill. EUR']",
+      "data['2010']['Waren']['Umweltschutzbezogener Umsatz']['Mill. EUR']"
+    ]
+  }
+}

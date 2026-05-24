@@ -1,0 +1,946 @@
+{
+  "file_name": "23111-0001.xlsx",
+  "sheet_name": "23111-0001",
+  "title": [
+    "Krankenhäuser, Betten, Patienten: Deutschland, Jahre",
+    "Grunddaten der Krankenhäuser",
+    "Deutschland",
+    "Berechnungs-/Belegungstage Betten Betten je 100.000 Einwohner Durchschnittliche Bettenauslastung Durchschnittliche Verweildauer Jahr Krankenhäuser Patienten Patienten je 100.000 Einwohner"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:29:47"
+  ],
+  "data": {
+    "1991": {
+      "Krankenhäuser": {
+        "Anzahl": 2411.0
+      },
+      "Betten": {
+        "Anzahl": 665565.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 832.0
+      },
+      "Patienten": {
+        "Anzahl": 14576613.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 18224.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 204204.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 14.0
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 84.1
+      }
+    },
+    "1992": {
+      "Krankenhäuser": {
+        "Anzahl": 2381.0
+      },
+      "Betten": {
+        "Anzahl": 646995.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 803.0
+      },
+      "Patienten": {
+        "Anzahl": 14974845.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 18581.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 198769.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 13.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 83.9
+      }
+    },
+    "1993": {
+      "Krankenhäuser": {
+        "Anzahl": 2354.0
+      },
+      "Betten": {
+        "Anzahl": 628658.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 774.0
+      },
+      "Patienten": {
+        "Anzahl": 15191174.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 18713.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 190741.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 12.5
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 83.1
+      }
+    },
+    "1994": {
+      "Krankenhäuser": {
+        "Anzahl": 2337.0
+      },
+      "Betten": {
+        "Anzahl": 618176.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 759.0
+      },
+      "Patienten": {
+        "Anzahl": 15497702.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 19034.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 186049.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 11.9
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 82.5
+      }
+    },
+    "1995": {
+      "Krankenhäuser": {
+        "Anzahl": 2325.0
+      },
+      "Betten": {
+        "Anzahl": 609123.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 746.0
+      },
+      "Patienten": {
+        "Anzahl": 15931168.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 19509.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 182627.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 11.4
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 82.1
+      }
+    },
+    "1996": {
+      "Krankenhäuser": {
+        "Anzahl": 2269.0
+      },
+      "Betten": {
+        "Anzahl": 593743.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 725.0
+      },
+      "Patienten": {
+        "Anzahl": 16165019.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 19739.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 175247.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 10.8
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 80.6
+      }
+    },
+    "1997": {
+      "Krankenhäuser": {
+        "Anzahl": 2258.0
+      },
+      "Betten": {
+        "Anzahl": 580425.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 707.0
+      },
+      "Patienten": {
+        "Anzahl": 16429031.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20023.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 171837.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 10.4
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 81.1
+      }
+    },
+    "1998": {
+      "Krankenhäuser": {
+        "Anzahl": 2263.0
+      },
+      "Betten": {
+        "Anzahl": 571629.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 697.0
+      },
+      "Patienten": {
+        "Anzahl": 16847477.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20538.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 171802.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 10.1
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 82.3
+      }
+    },
+    "1999": {
+      "Krankenhäuser": {
+        "Anzahl": 2252.0
+      },
+      "Betten": {
+        "Anzahl": 565268.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 689.0
+      },
+      "Patienten": {
+        "Anzahl": 17092707.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20823.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 169696.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 9.9
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 82.2
+      }
+    },
+    "2000": {
+      "Krankenhäuser": {
+        "Anzahl": 2242.0
+      },
+      "Betten": {
+        "Anzahl": 559651.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 681.0
+      },
+      "Patienten": {
+        "Anzahl": 17262929.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 21004.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 167789.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 9.7
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 81.9
+      }
+    },
+    "2001": {
+      "Krankenhäuser": {
+        "Anzahl": 2240.0
+      },
+      "Betten": {
+        "Anzahl": 552680.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 671.0
+      },
+      "Patienten": {
+        "Anzahl": 17325083.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 21041.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 163536.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 9.4
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 81.1
+      }
+    },
+    "2002": {
+      "Krankenhäuser": {
+        "Anzahl": 2221.0
+      },
+      "Betten": {
+        "Anzahl": 547284.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 664.0
+      },
+      "Patienten": {
+        "Anzahl": 17432272.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 21135.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 159937.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 9.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 80.1
+      }
+    },
+    "2003": {
+      "Krankenhäuser": {
+        "Anzahl": 2197.0
+      },
+      "Betten": {
+        "Anzahl": 541901.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 657.0
+      },
+      "Patienten": {
+        "Anzahl": 17295910.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20960.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 153518.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.9
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.6
+      }
+    },
+    "2004": {
+      "Krankenhäuser": {
+        "Anzahl": 2166.0
+      },
+      "Betten": {
+        "Anzahl": 531333.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 644.0
+      },
+      "Patienten": {
+        "Anzahl": 16801649.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20365.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 146746.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.7
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 75.5
+      }
+    },
+    "2005": {
+      "Krankenhäuser": {
+        "Anzahl": 2139.0
+      },
+      "Betten": {
+        "Anzahl": 523824.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 635.0
+      },
+      "Patienten": {
+        "Anzahl": 16539398.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20056.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 143244.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.7
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 74.9
+      }
+    },
+    "2006": {
+      "Krankenhäuser": {
+        "Anzahl": 2104.0
+      },
+      "Betten": {
+        "Anzahl": 510767.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 620.0
+      },
+      "Patienten": {
+        "Anzahl": 16832883.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20437.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142251.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.5
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 76.3
+      }
+    },
+    "2007": {
+      "Krankenhäuser": {
+        "Anzahl": 2087.0
+      },
+      "Betten": {
+        "Anzahl": 506954.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 616.0
+      },
+      "Patienten": {
+        "Anzahl": 17178573.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20883.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142893.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.3
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.2
+      }
+    },
+    "2008": {
+      "Krankenhäuser": {
+        "Anzahl": 2083.0
+      },
+      "Betten": {
+        "Anzahl": 503360.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 613.0
+      },
+      "Patienten": {
+        "Anzahl": 17519579.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 21334.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142535.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.1
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.4
+      }
+    },
+    "2009": {
+      "Krankenhäuser": {
+        "Anzahl": 2084.0
+      },
+      "Betten": {
+        "Anzahl": 503341.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 615.0
+      },
+      "Patienten": {
+        "Anzahl": 17817180.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 21762.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142414.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 8.0
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.5
+      }
+    },
+    "2010": {
+      "Krankenhäuser": {
+        "Anzahl": 2064.0
+      },
+      "Betten": {
+        "Anzahl": 502749.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 615.0
+      },
+      "Patienten": {
+        "Anzahl": 18032903.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 22057.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141942.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.9
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.4
+      }
+    },
+    "2011": {
+      "Krankenhäuser": {
+        "Anzahl": 2045.0
+      },
+      "Betten": {
+        "Anzahl": 502029.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 626.0
+      },
+      "Patienten": {
+        "Anzahl": 18344156.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 22870.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141676.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.7
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.3
+      }
+    },
+    "2012": {
+      "Krankenhäuser": {
+        "Anzahl": 2017.0
+      },
+      "Betten": {
+        "Anzahl": 501475.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 624.0
+      },
+      "Patienten": {
+        "Anzahl": 18620442.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23156.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142024.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.6
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.4
+      }
+    },
+    "2013": {
+      "Krankenhäuser": {
+        "Anzahl": 1996.0
+      },
+      "Betten": {
+        "Anzahl": 500671.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 621.0
+      },
+      "Patienten": {
+        "Anzahl": 18787168.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23296.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141340.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.5
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.3
+      }
+    },
+    "2014": {
+      "Krankenhäuser": {
+        "Anzahl": 1980.0
+      },
+      "Betten": {
+        "Anzahl": 500680.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 618.0
+      },
+      "Patienten": {
+        "Anzahl": 19148626.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23645.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141534.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.4
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.4
+      }
+    },
+    "2015": {
+      "Krankenhäuser": {
+        "Anzahl": 1956.0
+      },
+      "Betten": {
+        "Anzahl": 499351.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 611.0
+      },
+      "Patienten": {
+        "Anzahl": 19239574.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23553.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141281.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.3
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.5
+      }
+    },
+    "2016": {
+      "Krankenhäuser": {
+        "Anzahl": 1951.0
+      },
+      "Betten": {
+        "Anzahl": 498718.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 606.0
+      },
+      "Patienten": {
+        "Anzahl": 19532779.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23720.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 142170.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.3
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.9
+      }
+    },
+    "2017": {
+      "Krankenhäuser": {
+        "Anzahl": 1942.0
+      },
+      "Betten": {
+        "Anzahl": 497182.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 602.0
+      },
+      "Patienten": {
+        "Anzahl": 19442810.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23522.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 141152.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.3
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.8
+      }
+    },
+    "2018": {
+      "Krankenhäuser": {
+        "Anzahl": 1925.0
+      },
+      "Betten": {
+        "Anzahl": 498192.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 601.0
+      },
+      "Patienten": {
+        "Anzahl": 19392466.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23391.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 140225.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.1
+      }
+    },
+    "2019": {
+      "Krankenhäuser": {
+        "Anzahl": 1914.0
+      },
+      "Betten": {
+        "Anzahl": 494326.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 595.0
+      },
+      "Patienten": {
+        "Anzahl": 19415555.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 23266.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 139268.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 77.2
+      }
+    },
+    "2020": {
+      "Krankenhäuser": {
+        "Anzahl": 1903.0
+      },
+      "Betten": {
+        "Anzahl": 487783.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 587.0
+      },
+      "Patienten": {
+        "Anzahl": 16793962.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20195.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 120202.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 67.3
+      }
+    },
+    "2021": {
+      "Krankenhäuser": {
+        "Anzahl": 1887.0
+      },
+      "Betten": {
+        "Anzahl": 483606.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 581.0
+      },
+      "Patienten": {
+        "Anzahl": 16742344.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20124.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 120421.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 68.2
+      }
+    },
+    "2022": {
+      "Krankenhäuser": {
+        "Anzahl": 1893.0
+      },
+      "Betten": {
+        "Anzahl": 480382.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 573.0
+      },
+      "Patienten": {
+        "Anzahl": 16802693.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20051.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 121049.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 69.0
+      }
+    },
+    "2023": {
+      "Krankenhäuser": {
+        "Anzahl": 1874.0
+      },
+      "Betten": {
+        "Anzahl": 476924.0
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": 564.0
+      },
+      "Patienten": {
+        "Anzahl": 17202131.0
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": 20354.0
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": 123894.0
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": 7.2
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": 71.2
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Krankenhäuser": {
+        "Anzahl": "<value>"
+      },
+      "Betten": {
+        "Anzahl": "<value>"
+      },
+      "Betten je 100.000 Einwohner": {
+        "Anzahl": "<value>"
+      },
+      "Patienten": {
+        "Anzahl": "<value>"
+      },
+      "Patienten je 100.000 Einwohner": {
+        "Anzahl": "<value>"
+      },
+      "Berechnungs-/Belegungstage": {
+        "1000": "<value>"
+      },
+      "Durchschnittliche Verweildauer": {
+        "Tage": "<value>"
+      },
+      "Durchschnittliche Bettenauslastung": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 33,
+      "total_count": 33,
+      "sampled_headers": [
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['1991']['Krankenhäuser']['Anzahl']",
+      "data['2007']['Patienten je 100.000 Einwohner']['Anzahl']",
+      "data['2023']['Durchschnittliche Bettenauslastung']['Prozent']"
+    ]
+  }
+}

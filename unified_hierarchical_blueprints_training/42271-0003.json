@@ -1,0 +1,6646 @@
+{
+  "file_name": "42271-0003.xlsx",
+  "sheet_name": "42271-0003",
+  "title": [
+    "Beschäftigte und Umsatz der Betriebe im Verarbeitenden Gewerbe: Deutschland, Jahre, Wirtschaftszweige (WZ2008 2-4-Steller Hierarchie)",
+    "Jahresbericht für Betriebe im Verarb. Gewerbe",
+    "Deutschland",
+    "Auslandsumsatz Beschäftigte Betriebe Bruttolohn- und -gehaltssumme Inlandsumsatz Umsatz WZ2008 (2-4-Steller): Verarbeitendes Gewerbe"
+  ],
+  "footnotes": [
+    "______________",
+    "Betriebe, Beschäftigte:",
+    "Stand: Ende September des Berichtsjahres.",
+    "2014:",
+    "Auf Grund revidierter Betriebsmeldungen sind die Umsatzwerte",
+    "ab dem Jahr 2014 im Wirtschaftszweig WZ08-2910 und den",
+    "darüber liegenden Aggregaten mit den vorhergehenden",
+    "Zeiträumen nur eingeschränkt vergleichbar.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:09:01"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Betriebe": {
+        "Anzahl": 2024
+      },
+      "Beschäftigte": {
+        "Anzahl": 2024
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2024
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2024
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2024
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2024
+      }
+    },
+    "2024 | 2024 | Kohlenbergbau": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7905.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 600765.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2292552.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Steinkohlenbergbau": {
+      "Betriebe": {
+        "Anzahl": 2.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Braunkohlenbergbau": {
+      "Betriebe": {
+        "Anzahl": 12.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2086325.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Gewinnung von Erdöl und Erdgas": {
+      "Betriebe": {
+        "Anzahl": 29.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 145862.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1544004.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1544004.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Gewinnung von Erdöl": {
+      "Betriebe": {
+        "Anzahl": 15.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 876.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 86282.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1138522.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1138522.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Gewinnung von Erdgas": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 59579.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 405482.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 405482.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Erzbergbau": {
+      "Betriebe": {
+        "Anzahl": 1.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Eisenerzbergbau": {
+      "Betriebe": {
+        "Anzahl": 1.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | NE-Metallerzbergbau": {
+      "Betriebe": {
+        "Anzahl": "-"
+      },
+      "Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Bergbau auf Uran- und Thoriumerze": {
+      "Betriebe": {
+        "Anzahl": "-"
+      },
+      "Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Sonstiger NE-Metallerzbergbau": {
+      "Betriebe": {
+        "Anzahl": "-"
+      },
+      "Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Gewinnung von Steinen und Erden, sonstiger Bergbau": {
+      "Betriebe": {
+        "Anzahl": 1056.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 26072.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1273969.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6417091.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5592063.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 825028.0
+      }
+    },
+    "2024 | 2024 | Gewinnung von Natursteinen,Kies,Sand,Ton u. Kaolin": {
+      "Betriebe": {
+        "Anzahl": 1004.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 21772.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1030332.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5114462.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4734303.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 380159.0
+      }
+    },
+    "2024 | 2024 | Gew. von Natursteinen,Kalk-u.Gipsstein,Kreide usw": {
+      "Betriebe": {
+        "Anzahl": 417.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 9079.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 419631.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2268628.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2174527.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 94101.0
+      }
+    },
+    "2024 | 2024 | Gewinnung von Kies, Sand, Ton und Kaolin": {
+      "Betriebe": {
+        "Anzahl": 587.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 12693.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 610702.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2845834.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2559776.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 286058.0
+      }
+    },
+    "2024 | 2024 | Sonst. Bergbau, Gewinnung v.Steinen u.Erden a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 52.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4300.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 243637.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1302630.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 857761.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 444869.0
+      }
+    },
+    "2024 | 2024 | Bergbau auf chem. Minerale u. Düngemittelminerale": {
+      "Betriebe": {
+        "Anzahl": 8.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 401.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 23323.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 102125.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 55491.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 46634.0
+      }
+    },
+    "2024 | 2024 | Torfgewinnung": {
+      "Betriebe": {
+        "Anzahl": 25.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 975.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 42886.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 304913.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 224330.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 80583.0
+      }
+    },
+    "2024 | 2024 | Gewinnung von Salz": {
+      "Betriebe": {
+        "Anzahl": 11.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2686.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 166302.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 791077.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 511721.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 279356.0
+      }
+    },
+    "2024 | 2024 | Gewinnung von Steinen und Erden a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 8.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 238.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 11126.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 104515.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 66218.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 38297.0
+      }
+    },
+    "2024 | 2024 | Dienstleistungen f.d.Bergbau u.Gewinnung v.Steinen": {
+      "Betriebe": {
+        "Anzahl": 20.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1691.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 236247.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Dienstleistungen f.d. Gewinnung v.Erdöl u.Erdgas": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1437.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 95793.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 337574.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Dienstleistungen für den sonstigen Bergbau usw": {
+      "Betriebe": {
+        "Anzahl": 6.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 254.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Herstellung von Nahrungs- und Futtermitteln": {
+      "Betriebe": {
+        "Anzahl": 5476.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 593876.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 22680907.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 204804140.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 154834393.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 49969748.0
+      }
+    },
+    "2024 | 2024 | Schlachten und Fleischverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 1450.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 150261.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4937398.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 49003724.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 41502493.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7501232.0
+      }
+    },
+    "2024 | 2024 | Schlachten (ohne Schlachten von Geflügel)": {
+      "Betriebe": {
+        "Anzahl": 278.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 37580.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1312111.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 20347657.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 15923123.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4424534.0
+      }
+    },
+    "2024 | 2024 | Schlachten von Geflügel": {
+      "Betriebe": {
+        "Anzahl": 51.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18426.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 615307.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5604572.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4843007.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 761566.0
+      }
+    },
+    "2024 | 2024 | Fleischverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 1121.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 94255.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3009979.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23051495.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 20736363.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2315132.0
+      }
+    },
+    "2024 | 2024 | Fischverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 52.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5599.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 188398.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2042346.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1555384.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 486961.0
+      }
+    },
+    "2024 | 2024 | Obst- und Gemüseverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 245.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 34068.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1474094.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14302676.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 11126974.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3175702.0
+      }
+    },
+    "2024 | 2024 | Kartoffelverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 37.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7499.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 322535.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3071703.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2426938.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 644765.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Frucht- und Gemüsesäften": {
+      "Betriebe": {
+        "Anzahl": 65.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6642.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 315960.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3646361.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2700031.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 946330.0
+      }
+    },
+    "2024 | 2024 | Sonstige Verarbeitung von Obst und Gemüse": {
+      "Betriebe": {
+        "Anzahl": 143.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 19927.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 835600.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7584611.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6000005.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1584607.0
+      }
+    },
+    "2024 | 2024 | H.v. pflanzlichen und tierischen Ölen und Fetten": {
+      "Betriebe": {
+        "Anzahl": 50.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4992.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 297045.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7291917.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3785833.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3506084.0
+      }
+    },
+    "2024 | 2024 | H.v. Ölen und Fetten (ohne Margarine u.ä.)": {
+      "Betriebe": {
+        "Anzahl": 43.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4037.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 250530.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6752002.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3320132.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3431870.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Margarine u. ä. Nahrungsfetten": {
+      "Betriebe": {
+        "Anzahl": 7.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 955.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 46515.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 539914.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 465701.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 74213.0
+      }
+    },
+    "2024 | 2024 | Milchverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 222.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 47098.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2577700.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 39587528.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 27426538.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 12160990.0
+      }
+    },
+    "2024 | 2024 | Milchverarbeitung (ohne Herstellung von Speiseeis)": {
+      "Betriebe": {
+        "Anzahl": 205.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 43402.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2402501.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 38076487.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 26132370.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11944117.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Speiseeis": {
+      "Betriebe": {
+        "Anzahl": 17.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3696.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 175199.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1511041.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1294169.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 216873.0
+      }
+    },
+    "2024 | 2024 | Mahl- u. Schälmühlen, H.v. Stärke u.Stärkeerzeugn.": {
+      "Betriebe": {
+        "Anzahl": 126.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 15826.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 776859.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8641250.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5699894.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2941356.0
+      }
+    },
+    "2024 | 2024 | Mahl- und Schälmühlen": {
+      "Betriebe": {
+        "Anzahl": 105.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 12413.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 555493.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6375601.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4782431.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1593170.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Stärke und Stärkeerzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 21.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3413.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 221366.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2265649.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 917463.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1348186.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Back- und Teigwaren": {
+      "Betriebe": {
+        "Anzahl": 2419.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 194689.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5550157.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26539554.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 23861569.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2677985.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Backwaren (ohne Dauerbackwaren)": {
+      "Betriebe": {
+        "Anzahl": 2310.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 179351.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4903579.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 22123296.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 20756341.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1366955.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Dauerbackwaren": {
+      "Betriebe": {
+        "Anzahl": 88.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 13730.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 581153.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3825561.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2623807.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1201754.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Teigwaren": {
+      "Betriebe": {
+        "Anzahl": 21.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1608.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 65425.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 590698.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 481421.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 109276.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Nahrungsmitteln": {
+      "Betriebe": {
+        "Anzahl": 604.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 120277.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5866545.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 44642565.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 29586250.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 15056315.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Zucker": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5951.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 404489.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4044454.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2922546.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1121908.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Süßwaren (ohne Dauerbackwaren)": {
+      "Betriebe": {
+        "Anzahl": 166.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 41461.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1849335.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13053321.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7003300.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 6050021.0
+      }
+    },
+    "2024 | 2024 | Verarbeitung von Kaffee u.Tee, H.v. Kaffee-Ersatz": {
+      "Betriebe": {
+        "Anzahl": 73.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11393.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 556044.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6175906.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4057077.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2118830.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Würzmitteln und Soßen": {
+      "Betriebe": {
+        "Anzahl": 84.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 13734.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 693350.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4682921.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3708264.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 974657.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Fertiggerichten": {
+      "Betriebe": {
+        "Anzahl": 75.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18614.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 791222.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6041222.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5014408.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1026815.0
+      }
+    },
+    "2024 | 2024 | H.v.homogenisierten u.diätetischen Nahrungsmitteln": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3153.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 169033.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1206564.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 667660.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 538904.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Nahrungsmitteln a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 170.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 25971.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1403072.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9438176.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6212995.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3225181.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Futtermitteln": {
+      "Betriebe": {
+        "Anzahl": 308.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 21066.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1012712.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12752581.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10289458.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2463122.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Futtermitteln für Nutztiere": {
+      "Betriebe": {
+        "Anzahl": 203.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 9265.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 410323.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7875294.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7244296.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 630998.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Futtermitteln für sonstige Tiere": {
+      "Betriebe": {
+        "Anzahl": 105.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11801.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 602389.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4877287.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3045163.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1832124.0
+      }
+    },
+    "2024 | 2024 | Getränkeherstellung": {
+      "Betriebe": {
+        "Anzahl": 561.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 63717.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3272124.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 25498320.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 21731349.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3766972.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Spirituosen": {
+      "Betriebe": {
+        "Anzahl": 55.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3523.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 156077.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2482018.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1949148.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 532869.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Traubenwein": {
+      "Betriebe": {
+        "Anzahl": 35.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4069.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 185181.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2397983.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2088486.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 309497.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Apfelwein und anderen Fruchtweinen": {
+      "Betriebe": {
+        "Anzahl": 5.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | H.v. Wermutwein u. sonstigen aromatisierten Weinen": {
+      "Betriebe": {
+        "Anzahl": 1.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Bier": {
+      "Betriebe": {
+        "Anzahl": 263.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 27303.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1439782.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9008250.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8003064.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1005186.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Malz": {
+      "Betriebe": {
+        "Anzahl": 32.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1064.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 56790.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 945637.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 522212.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 423425.0
+      }
+    },
+    "2024 | 2024 | H.v. Erfrischungsgetränken, Mineralwassergewinnung": {
+      "Betriebe": {
+        "Anzahl": 170.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 27268.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1413750.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10504045.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9024414.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1479630.0
+      }
+    },
+    "2024 | 2024 | Tabakverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 23.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7563.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 567863.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13010976.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 11611560.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1399416.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Textilien": {
+      "Betriebe": {
+        "Anzahl": 677.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 55376.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2390100.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12009509.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6147048.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5862461.0
+      }
+    },
+    "2024 | 2024 | Spinnstoffaufbereitung und Spinnerei": {
+      "Betriebe": {
+        "Anzahl": 31.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2595.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 104275.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 510501.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 207741.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 302761.0
+      }
+    },
+    "2024 | 2024 | Weberei": {
+      "Betriebe": {
+        "Anzahl": 80.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7426.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 313400.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1609570.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 659926.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 949643.0
+      }
+    },
+    "2024 | 2024 | Veredlung von Textilien und Bekleidung": {
+      "Betriebe": {
+        "Anzahl": 90.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5910.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 233169.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 988385.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 633314.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 355071.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Textilwaren": {
+      "Betriebe": {
+        "Anzahl": 476.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 39445.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1739256.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8901053.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4646067.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4254986.0
+      }
+    },
+    "2024 | 2024 | Herstellung von gewirktem und gestricktem Stoff": {
+      "Betriebe": {
+        "Anzahl": 40.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2383.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 93344.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 462130.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 233025.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 229104.0
+      }
+    },
+    "2024 | 2024 | H.v. konfektionierten Textilwaren (oh. Bekleidung)": {
+      "Betriebe": {
+        "Anzahl": 184.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 12317.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 461932.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2628028.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1914707.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 713321.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Teppichen": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1906.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 79132.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 428814.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 248991.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 179822.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Seilerwaren": {
+      "Betriebe": {
+        "Anzahl": 19.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1047.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 37952.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 190183.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 110381.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 79803.0
+      }
+    },
+    "2024 | 2024 | H.v. Vliesstoff u. Erzeugn. daraus (oh.Bekleidung)": {
+      "Betriebe": {
+        "Anzahl": 58.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8272.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 421600.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2109291.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 894186.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1215104.0
+      }
+    },
+    "2024 | 2024 | Herstellung von technischen Textilien": {
+      "Betriebe": {
+        "Anzahl": 124.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11126.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 547564.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2713922.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1069311.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1644611.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Textilwaren a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 29.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2394.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 97732.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 368686.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 175466.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 193220.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Bekleidung": {
+      "Betriebe": {
+        "Anzahl": 183.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 24500.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1100414.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7142635.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4289741.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2852893.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Bekleidung (ohne Pelzbekleidung)": {
+      "Betriebe": {
+        "Anzahl": 158.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18517.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 850510.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6098427.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3578935.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2519492.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Lederbekleidung": {
+      "Betriebe": {
+        "Anzahl": 2.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Arbeits- und Berufsbekleidung": {
+      "Betriebe": {
+        "Anzahl": 29.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 95674.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 829600.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 630256.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 199344.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstiger Oberbekleidung": {
+      "Betriebe": {
+        "Anzahl": 58.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 10052.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 534338.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4034968.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2062949.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1972020.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Wäsche": {
+      "Betriebe": {
+        "Anzahl": 28.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3605.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 123913.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 657998.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 521814.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 136184.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst.Bekleidung u.Bekleidungszubehör a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 41.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2456.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Pelzwaren": {
+      "Betriebe": {
+        "Anzahl": 1.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | H.v. Bekleidung aus gewirktem u. gestricktem Stoff": {
+      "Betriebe": {
+        "Anzahl": 24.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Strumpfwaren": {
+      "Betriebe": {
+        "Anzahl": 13.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5233.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 225463.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 917084.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 620770.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 296314.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst.Bekleidung aus gewirktem u.gestr.Stoff": {
+      "Betriebe": {
+        "Anzahl": 11.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Leder, Lederwaren und Schuhen": {
+      "Betriebe": {
+        "Anzahl": 111.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 13735.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 494599.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2770066.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2032728.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 737338.0
+      }
+    },
+    "2024 | 2024 | H.v. Leder und Lederwaren (oh.H.v.Lederbekleidung)": {
+      "Betriebe": {
+        "Anzahl": 51.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3641.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 143849.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 441666.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 240232.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 201434.0
+      }
+    },
+    "2024 | 2024 | H.v. Leder-u.-faserstoff,Zuricht.u.Färben v.Fellen": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1966.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 87071.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 263789.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 105617.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 158172.0
+      }
+    },
+    "2024 | 2024 | Lederverarbeitung (ohne H.v. Lederbekleidung)": {
+      "Betriebe": {
+        "Anzahl": 37.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1675.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 56778.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 177877.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 134615.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 43262.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Schuhen": {
+      "Betriebe": {
+        "Anzahl": 60.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 10094.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 350750.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2328400.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1792496.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 535904.0
+      }
+    },
+    "2024 | 2024 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)": {
+      "Betriebe": {
+        "Anzahl": 1211.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 88505.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3753811.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23652750.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 17829057.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5823693.0
+      }
+    },
+    "2024 | 2024 | Säge-, Hobel- und Holzimprägnierwerke": {
+      "Betriebe": {
+        "Anzahl": 332.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 19908.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 812279.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7474667.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4956783.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2517884.0
+      }
+    },
+    "2024 | 2024 | H.v. sonstigen Holz-, Kork-, Flecht- und Korbwaren": {
+      "Betriebe": {
+        "Anzahl": 879.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 68597.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2941532.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16178083.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 12872274.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3305809.0
+      }
+    },
+    "2024 | 2024 | H.v. Furnier-, Sperrh.-, Holzfaserpl.- u. -spanpl.": {
+      "Betriebe": {
+        "Anzahl": 84.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14152.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 685180.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4930234.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2874148.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2056086.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Parketttafeln": {
+      "Betriebe": {
+        "Anzahl": 5.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 993.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 42157.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 222052.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 120289.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 101763.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst.Konstr.-, Fertigbauteilen u.Ä. aus Holz": {
+      "Betriebe": {
+        "Anzahl": 517.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 41420.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1779575.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8393233.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7600757.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 792477.0
+      }
+    },
+    "2024 | 2024 | H.v. Verpackungsmitteln,Lagerbehältern u.Ä. a.Holz": {
+      "Betriebe": {
+        "Anzahl": 181.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7660.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 286806.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1737066.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1548556.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 188509.0
+      }
+    },
+    "2024 | 2024 | H.v. Holzwaren a.n.g., Kork-, Flecht- u. Korbwaren": {
+      "Betriebe": {
+        "Anzahl": 92.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4372.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 147814.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 895498.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 728523.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 166975.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Papier, Pappe und Waren daraus": {
+      "Betriebe": {
+        "Anzahl": 878.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 124289.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 6318241.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 41568705.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 24033650.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 17535055.0
+      }
+    },
+    "2024 | 2024 | H.v. Holz- u. Zellstoff, Papier, Karton u. Pappe": {
+      "Betriebe": {
+        "Anzahl": 168.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 35329.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2091164.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17171070.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7197130.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9973940.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Holz- und Zellstoff": {
+      "Betriebe": {
+        "Anzahl": 10.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2206.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 125628.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1263631.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 471916.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 791714.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Papier, Karton und Pappe": {
+      "Betriebe": {
+        "Anzahl": 158.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 33123.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1965536.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 15907439.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6725214.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9182226.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Waren aus Papier, Karton und Pappe": {
+      "Betriebe": {
+        "Anzahl": 710.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 88960.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4227077.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24397635.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 16836520.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7561115.0
+      }
+    },
+    "2024 | 2024 | H.v. Wellpapier und -pappe, Verpackungsmitteln": {
+      "Betriebe": {
+        "Anzahl": 439.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 53627.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2483437.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14205784.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10390937.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3814847.0
+      }
+    },
+    "2024 | 2024 | H.v. Haushalts- u. Hygieneartikeln a.Zellstoff usw": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 15571.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 857193.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5535026.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3481158.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2053868.0
+      }
+    },
+    "2024 | 2024 | H.v. Schreibwaren, Bürobedarf aus Papier und Pappe": {
+      "Betriebe": {
+        "Anzahl": 46.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4237.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 167741.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1160561.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 782269.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 378292.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Tapeten": {
+      "Betriebe": {
+        "Anzahl": 9.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1602.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 76392.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 360091.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 191672.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 168418.0
+      }
+    },
+    "2024 | 2024 | H.v. sonstigen Waren aus Papier, Karton und Pappe": {
+      "Betriebe": {
+        "Anzahl": 163.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 13923.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 642314.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3136174.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1990484.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1145690.0
+      }
+    },
+    "2024 | 2024 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern": {
+      "Betriebe": {
+        "Anzahl": 1015.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 74765.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2800015.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11680494.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10004753.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1675741.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Druckerzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 1007.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 73360.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2738868.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11406610.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9889015.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1517594.0
+      }
+    },
+    "2024 | 2024 | Drucken von Zeitungen": {
+      "Betriebe": {
+        "Anzahl": 41.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4283.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 174632.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 605567.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Drucken anderweitig nicht genannt": {
+      "Betriebe": {
+        "Anzahl": 734.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 56695.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2101058.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9630259.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8271248.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1359011.0
+      }
+    },
+    "2024 | 2024 | Druck- und Medienvorstufe": {
+      "Betriebe": {
+        "Anzahl": 153.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7610.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 309562.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 759562.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 643603.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 115959.0
+      }
+    },
+    "2024 | 2024 | Binden v.Druckerzeugn. u.damit verb. Dienstleistg.": {
+      "Betriebe": {
+        "Anzahl": 79.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4772.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 153615.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 411222.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Vervielf.v. bespielten Ton-, Bild- u. Datenträgern": {
+      "Betriebe": {
+        "Anzahl": 8.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1405.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 61148.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 273884.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 115738.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 158147.0
+      }
+    },
+    "2024 | 2024 | Kokerei und Mineralölverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 65.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18949.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1582819.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 118057746.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 101695284.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 16362461.0
+      }
+    },
+    "2024 | 2024 | Kokerei": {
+      "Betriebe": {
+        "Anzahl": 2.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Mineralölverarbeitung": {
+      "Betriebe": {
+        "Anzahl": 63.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von chemischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 1710.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 346685.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 24353255.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 163435240.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 61844221.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 101591019.0
+      }
+    },
+    "2024 | 2024 | Herstellung von chemischen Grundstoffen u.a.": {
+      "Betriebe": {
+        "Anzahl": 676.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 180323.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 13609056.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 98336867.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 35049505.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 63287363.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Industriegasen": {
+      "Betriebe": {
+        "Anzahl": 71.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3532.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 318897.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2722794.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2641176.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 81618.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Farbstoffen und Pigmenten": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8122.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 548795.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3555574.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1277053.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2278521.0
+      }
+    },
+    "2024 | 2024 | H.v.sonst.anorganischen Grundstoffen u.Chemikalien": {
+      "Betriebe": {
+        "Anzahl": 102.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 17565.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1296227.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7450002.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2463906.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4986097.0
+      }
+    },
+    "2024 | 2024 | H.v.sonst. organischen Grundstoffen u.Chemikalien": {
+      "Betriebe": {
+        "Anzahl": 166.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 92402.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7366546.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 53680467.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 17539077.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 36141390.0
+      }
+    },
+    "2024 | 2024 | H.v. Düngemitteln und Stickstoffverbindungen": {
+      "Betriebe": {
+        "Anzahl": 33.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 10356.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 658767.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5358576.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1759179.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3599397.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kunststoffen in Primärformen": {
+      "Betriebe": {
+        "Anzahl": 239.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 45950.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3237177.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24598769.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9191451.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 15407318.0
+      }
+    },
+    "2024 | 2024 | H.v. synthetischem Kautschuk in Primärformen": {
+      "Betriebe": {
+        "Anzahl": 12.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2396.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 182647.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 970684.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 177663.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 793021.0
+      }
+    },
+    "2024 | 2024 | H.v. Schädlingsbekämpfungs- u.Desinfektionsmitteln": {
+      "Betriebe": {
+        "Anzahl": 38.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6591.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 509218.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4015804.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1074700.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2941105.0
+      }
+    },
+    "2024 | 2024 | H.v. Anstrichmitteln, Druckfarben und Kitten": {
+      "Betriebe": {
+        "Anzahl": 234.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 35214.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2165271.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12136656.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6887041.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5249615.0
+      }
+    },
+    "2024 | 2024 | H.v.Seifen,Wasch-,Reinigungs-u.Körperpflegemitteln": {
+      "Betriebe": {
+        "Anzahl": 263.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 45163.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2638731.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14752181.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8249545.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 6502636.0
+      }
+    },
+    "2024 | 2024 | H.v. Seifen, Wasch-, Reinigungs- und Poliermitteln": {
+      "Betriebe": {
+        "Anzahl": 127.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 22208.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1514828.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8171288.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4366474.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3804814.0
+      }
+    },
+    "2024 | 2024 | H.v. Körperpflegemitteln und Duftstoffen": {
+      "Betriebe": {
+        "Anzahl": 136.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 22955.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1123903.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6580893.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3883071.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2697821.0
+      }
+    },
+    "2024 | 2024 | H.v. sonstigen chemischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 473.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 73679.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5127954.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32481423.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10156779.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 22324644.0
+      }
+    },
+    "2024 | 2024 | Herstellung von pyrotechnischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 18.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1592.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 87130.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 566925.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 341303.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 225622.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Klebstoffen": {
+      "Betriebe": {
+        "Anzahl": 47.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5817.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 351996.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2104178.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 722185.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1381994.0
+      }
+    },
+    "2024 | 2024 | Herstellung von etherischen Ölen": {
+      "Betriebe": {
+        "Anzahl": 26.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7059.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 423277.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3097394.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 920844.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2176550.0
+      }
+    },
+    "2024 | 2024 | H.v. sonstigen chemischen Erzeugnissen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 382.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 59211.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4265552.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26712926.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8172448.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 18540478.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Chemiefasern": {
+      "Betriebe": {
+        "Anzahl": 26.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5715.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 303025.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1712309.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 426651.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1285658.0
+      }
+    },
+    "2024 | 2024 | Herstellung von pharmazeutischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 373.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 133376.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 9633130.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 59237405.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 22259260.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 36978145.0
+      }
+    },
+    "2024 | 2024 | Herstellung von pharmazeutischen Grundstoffen": {
+      "Betriebe": {
+        "Anzahl": 76.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14511.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1123002.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4218658.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1279208.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2939450.0
+      }
+    },
+    "2024 | 2024 | H.v. pharmazeut. Spezialitäten u. sonst. Erzeugn.": {
+      "Betriebe": {
+        "Anzahl": 297.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 118865.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 8510128.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 55018747.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 20980052.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 34038694.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Gummi- und Kunststoffwaren": {
+      "Betriebe": {
+        "Anzahl": 3258.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 372274.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 17927435.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 85281750.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 49150846.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 36130905.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Gummiwaren": {
+      "Betriebe": {
+        "Anzahl": 329.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 63045.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3475736.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16564656.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8573817.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7990839.0
+      }
+    },
+    "2024 | 2024 | Herstellung und Runderneuerung von Bereifungen": {
+      "Betriebe": {
+        "Anzahl": 30.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14716.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 864689.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5384092.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2975171.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2408921.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Gummiwaren": {
+      "Betriebe": {
+        "Anzahl": 299.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 48329.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2611047.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11180564.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5598646.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5581918.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kunststoffwaren": {
+      "Betriebe": {
+        "Anzahl": 2929.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 309229.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 14451699.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 68717094.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 40577028.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 28140065.0
+      }
+    },
+    "2024 | 2024 | H.v. Platten, Folien usw aus Kunststoffen": {
+      "Betriebe": {
+        "Anzahl": 601.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 81383.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4271413.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 22754577.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 11404500.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11350077.0
+      }
+    },
+    "2024 | 2024 | H.v. Verpackungsmitteln aus Kunststoffen": {
+      "Betriebe": {
+        "Anzahl": 394.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 46032.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2107736.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11929252.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7108878.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4820375.0
+      }
+    },
+    "2024 | 2024 | H.v. Baubedarfsartikeln aus Kunststoffen": {
+      "Betriebe": {
+        "Anzahl": 512.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 43239.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1880086.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9112911.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6645025.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2467886.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Kunststoffwaren": {
+      "Betriebe": {
+        "Anzahl": 1422.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 138575.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 6192463.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24920353.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 15418626.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9501727.0
+      }
+    },
+    "2024 | 2024 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden": {
+      "Betriebe": {
+        "Anzahl": 3248.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 187959.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 9412293.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 47338680.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 35024805.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 12313876.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Glas und Glaswaren": {
+      "Betriebe": {
+        "Anzahl": 382.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 53608.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2624186.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11258343.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6526099.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4732244.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Flachglas": {
+      "Betriebe": {
+        "Anzahl": 15.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3450.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 178035.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1093211.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 444177.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 649034.0
+      }
+    },
+    "2024 | 2024 | Veredlung und Bearbeitung von Flachglas": {
+      "Betriebe": {
+        "Anzahl": 194.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 23457.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1096291.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4050188.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2432733.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1617455.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Hohlglas": {
+      "Betriebe": {
+        "Anzahl": 60.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14443.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 723806.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3124890.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2245624.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 879266.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Glasfasern und Waren daraus": {
+      "Betriebe": {
+        "Anzahl": 36.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3724.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 193788.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1165857.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 624785.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 541072.0
+      }
+    },
+    "2024 | 2024 | H.,Veredlg.u.Bearb.v.sonst.Glas, techn.Glaswaren": {
+      "Betriebe": {
+        "Anzahl": 77.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8534.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 432265.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1824197.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 778780.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1045417.0
+      }
+    },
+    "2024 | 2024 | H.v. feuerfesten keramischen Werkstoffen und Waren": {
+      "Betriebe": {
+        "Anzahl": 64.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6474.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 334198.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1743500.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 820540.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 922960.0
+      }
+    },
+    "2024 | 2024 | Herstellung von keramischen Baumaterialien": {
+      "Betriebe": {
+        "Anzahl": 122.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 9724.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 464813.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1630453.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1340034.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 290419.0
+      }
+    },
+    "2024 | 2024 | H.v. keramischen Wand- u.Bodenfliesen u.-platten": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2455.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 110482.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 385089.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 286205.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 98884.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Ziegeln und sonstiger Baukeramik": {
+      "Betriebe": {
+        "Anzahl": 100.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7269.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 354332.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1245364.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1053829.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 191535.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. Porzellan- u. keramischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 101.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 16711.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 770951.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2860857.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1193123.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1667734.0
+      }
+    },
+    "2024 | 2024 | H.v. keramischen Haushaltswaren u.Ziergegenständen": {
+      "Betriebe": {
+        "Anzahl": 30.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4374.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 161599.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 537954.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 279165.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 258789.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Sanitärkeramik": {
+      "Betriebe": {
+        "Anzahl": 7.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2875.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 146569.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 609301.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 199298.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 410003.0
+      }
+    },
+    "2024 | 2024 | H.v. Isolatoren und Isolierteilen aus Keramik": {
+      "Betriebe": {
+        "Anzahl": 11.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2334.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 106048.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 241910.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 91726.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 150184.0
+      }
+    },
+    "2024 | 2024 | H.v. keramischen Erzeugnissen f.sonst.techn.Zwecke": {
+      "Betriebe": {
+        "Anzahl": 36.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5183.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 273726.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1201268.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 501519.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 699750.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen keramischen Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 17.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1945.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 83009.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 270424.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 121415.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 149009.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Zement, Kalk und gebranntem Gips": {
+      "Betriebe": {
+        "Anzahl": 95.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 12375.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 855106.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5243177.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4457737.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 785440.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Zement": {
+      "Betriebe": {
+        "Anzahl": 54.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8182.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 595470.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3616646.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3072706.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 543940.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kalk und gebranntem Gips": {
+      "Betriebe": {
+        "Anzahl": 41.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4193.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 259636.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1626531.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1385030.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 241500.0
+      }
+    },
+    "2024 | 2024 | H.v. Erzeugnissen aus Beton, Zement und Gips": {
+      "Betriebe": {
+        "Anzahl": 1977.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 61528.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2934646.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16180272.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 14938701.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1241572.0
+      }
+    },
+    "2024 | 2024 | H.v. Erzeugn. aus Beton, Zement u. Kalksandstein": {
+      "Betriebe": {
+        "Anzahl": 768.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 40290.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1832692.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8693090.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7963828.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 729262.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Gipserzeugnissen für den Bau": {
+      "Betriebe": {
+        "Anzahl": 24.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3228.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 186721.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 968418.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 797576.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 170842.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Frischbeton (Transportbeton)": {
+      "Betriebe": {
+        "Anzahl": 1053.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 9582.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 443291.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3713134.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3689027.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 24107.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Mörtel u.a. Beton (Trockenbeton)": {
+      "Betriebe": {
+        "Anzahl": 106.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6059.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 360953.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2178189.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1961182.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 217007.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Faserzementwaren": {
+      "Betriebe": {
+        "Anzahl": 12.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1354.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 67092.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 291654.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 206562.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 85093.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. Erzeugnissen aus Beton, Zement u.Gips": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1015.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 43897.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 335786.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 320525.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 15261.0
+      }
+    },
+    "2024 | 2024 | Be- u. Verarb. v. Naturwerk- u.Natursteinen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 90.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4044.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 161093.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 628932.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 564582.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 64350.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. Erzeugn. aus nichtmetall. Mineralien": {
+      "Betriebe": {
+        "Anzahl": 417.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 23495.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1267299.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7793146.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5183989.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2609157.0
+      }
+    },
+    "2024 | 2024 | H.v. Schleifkörpern u.Schleifmitteln auf Unterlage": {
+      "Betriebe": {
+        "Anzahl": 42.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6798.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 362359.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1270906.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 518124.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 752782.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst.Erzeugn. aus nichtmetall.Mineralien ang": {
+      "Betriebe": {
+        "Anzahl": 375.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 16697.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 904940.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6522239.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4665865.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1856374.0
+      }
+    },
+    "2024 | 2024 | Metallerzeugung und -bearbeitung": {
+      "Betriebe": {
+        "Anzahl": 1006.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 236922.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 13716516.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 124945204.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 65557097.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 59388107.0
+      }
+    },
+    "2024 | 2024 | Erzeugung von Roheisen, Stahl und Ferrolegierungen": {
+      "Betriebe": {
+        "Anzahl": 92.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 71749.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4387093.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 38995546.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 23820117.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 15175429.0
+      }
+    },
+    "2024 | 2024 | H.v. Stahlrohren und Rohrstücken aus Stahl": {
+      "Betriebe": {
+        "Anzahl": 140.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 20813.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1102076.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6791994.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2862116.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3929878.0
+      }
+    },
+    "2024 | 2024 | Sonstige erste Bearbeitung von Eisen und Stahl": {
+      "Betriebe": {
+        "Anzahl": 174.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18731.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 992198.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8012673.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4848571.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3164102.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Blankstahl": {
+      "Betriebe": {
+        "Anzahl": 26.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2640.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 137470.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1078468.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 706570.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 371898.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kaltband unter 600 mm Breite": {
+      "Betriebe": {
+        "Anzahl": 40.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5466.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 310176.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2971615.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1743040.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1228575.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kaltprofilen": {
+      "Betriebe": {
+        "Anzahl": 58.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6281.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 314843.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2278403.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1367286.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 911117.0
+      }
+    },
+    "2024 | 2024 | Herstellung von kaltgezogenem Draht": {
+      "Betriebe": {
+        "Anzahl": 50.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4344.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 229709.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1684187.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1031675.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 652512.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von NE-Metallen": {
+      "Betriebe": {
+        "Anzahl": 236.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 56850.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3649013.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 56640685.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 24642031.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 31998654.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von Edelmetallen": {
+      "Betriebe": {
+        "Anzahl": 17.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4731.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 348398.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13522489.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4630271.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 8892218.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von Aluminium": {
+      "Betriebe": {
+        "Anzahl": 103.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 27086.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1682868.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 15266330.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7481390.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7784940.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von Blei,Zink u.Zinn": {
+      "Betriebe": {
+        "Anzahl": 20.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3081.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 216146.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3210649.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1752172.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1458477.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von Kupfer": {
+      "Betriebe": {
+        "Anzahl": 58.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 15742.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 990801.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 22086493.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9749481.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 12337012.0
+      }
+    },
+    "2024 | 2024 | Erzeugung und erste Bearb. von sonst. NE-Metallen": {
+      "Betriebe": {
+        "Anzahl": 38.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6210.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 410801.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2554725.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1028718.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1526007.0
+      }
+    },
+    "2024 | 2024 | Aufbereitung von Kernbrennstoffen": {
+      "Betriebe": {
+        "Anzahl": "-"
+      },
+      "Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2024 | 2024 | Gießereien": {
+      "Betriebe": {
+        "Anzahl": 364.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 68779.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3586136.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14504306.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9384261.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5120045.0
+      }
+    },
+    "2024 | 2024 | Eisengießereien": {
+      "Betriebe": {
+        "Anzahl": 129.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 27988.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1434866.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6076775.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3675776.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2400999.0
+      }
+    },
+    "2024 | 2024 | Stahlgießereien": {
+      "Betriebe": {
+        "Anzahl": 33.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6583.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 351612.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1572093.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 795825.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 776268.0
+      }
+    },
+    "2024 | 2024 | Leichtmetallgießereien": {
+      "Betriebe": {
+        "Anzahl": 161.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 26997.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1329687.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5665445.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4172955.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1492490.0
+      }
+    },
+    "2024 | 2024 | Buntmetallgießereien": {
+      "Betriebe": {
+        "Anzahl": 41.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7211.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 469972.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1189993.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 739705.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 450288.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Metallerzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 7960.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 645566.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 31135756.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 130175495.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 86988736.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 43186759.0
+      }
+    },
+    "2024 | 2024 | Stahl- und Leichtmetallbau": {
+      "Betriebe": {
+        "Anzahl": 1869.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 128690.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5773664.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26627679.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 21436663.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5191016.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Metallkonstruktionen": {
+      "Betriebe": {
+        "Anzahl": 1481.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 101984.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4560026.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21628622.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 17188769.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4439852.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Ausbauelementen aus Metall": {
+      "Betriebe": {
+        "Anzahl": 388.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 26706.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1213637.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4999057.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4247894.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 751164.0
+      }
+    },
+    "2024 | 2024 | H.v. Metalltanks, Heizkörpern und -kesseln": {
+      "Betriebe": {
+        "Anzahl": 168.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 20827.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1197049.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5908733.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4343666.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1565067.0
+      }
+    },
+    "2024 | 2024 | H.v. Heizkörpern, -kesseln für Zentralheizungen": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 10372.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 682889.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3774026.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2925144.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 848882.0
+      }
+    },
+    "2024 | 2024 | H.v. Tanks, Sammel- u.ä. Metallbehältern": {
+      "Betriebe": {
+        "Anzahl": 146.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 10455.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 514159.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2134708.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1418523.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 716185.0
+      }
+    },
+    "2024 | 2024 | H.v. Dampfkesseln (ohne Zentralheizungskessel)": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3121.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 193376.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 901488.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 328615.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 572872.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Waffen und Munition": {
+      "Betriebe": {
+        "Anzahl": 36.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 13809.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 923871.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5127151.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1782174.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3344977.0
+      }
+    },
+    "2024 | 2024 | H.v. Schmiede-, Press-, Zieh-, Stanzteilen u.Ä.": {
+      "Betriebe": {
+        "Anzahl": 939.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 106172.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5333267.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23485389.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 15208011.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 8277378.0
+      }
+    },
+    "2024 | 2024 | Oberflächenveredlung,Wärmebehandlung,Mechanik ang": {
+      "Betriebe": {
+        "Anzahl": 2921.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 163540.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 6953117.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24805716.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 19423983.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5381733.0
+      }
+    },
+    "2024 | 2024 | Oberflächenveredlung und Wärmebehandlung": {
+      "Betriebe": {
+        "Anzahl": 993.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 57030.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2392319.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8861102.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6490028.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2371074.0
+      }
+    },
+    "2024 | 2024 | Mechanik a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 1928.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 106510.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4560798.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 15944614.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 12933955.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3010659.0
+      }
+    },
+    "2024 | 2024 | H.v.Schneidwaren,Werkzeug.,Schlössern u.Beschlägen": {
+      "Betriebe": {
+        "Anzahl": 1003.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 106491.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5697596.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 20605710.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10692176.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9913534.0
+      }
+    },
+    "2024 | 2024 | H.v. Schneidwaren u.Bestecken aus unedlen Metallen": {
+      "Betriebe": {
+        "Anzahl": 37.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4105.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 232512.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1075159.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 345494.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 729665.0
+      }
+    },
+    "2024 | 2024 | H.v. Schlössern u.Beschlägen aus unedlen Metallen": {
+      "Betriebe": {
+        "Anzahl": 188.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 35762.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1955589.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8086014.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4071513.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4014501.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Werkzeugen": {
+      "Betriebe": {
+        "Anzahl": 778.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 66624.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3509496.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11444537.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6275169.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5169368.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Metallwaren": {
+      "Betriebe": {
+        "Anzahl": 1002.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 102916.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5063816.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 22713629.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 13773447.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 8940182.0
+      }
+    },
+    "2024 | 2024 | H.v. Fässern,Trommeln,Dosen,Eimern u.ä. aus Metall": {
+      "Betriebe": {
+        "Anzahl": 41.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3225.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 160154.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 887975.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 652541.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 235435.0
+      }
+    },
+    "2024 | 2024 | H.v. Verpackungen und Verschlüssen aus Metall": {
+      "Betriebe": {
+        "Anzahl": 51.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8895.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 492705.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2424471.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1194545.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1229926.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Drahtwaren, Ketten und Federn": {
+      "Betriebe": {
+        "Anzahl": 259.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 25171.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1226306.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5084183.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2682238.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2401945.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Schrauben und Nieten": {
+      "Betriebe": {
+        "Anzahl": 165.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 19705.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1027693.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4719345.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2694049.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2025296.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Metallwaren a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 486.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 45920.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2156957.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9597655.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6550075.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3047580.0
+      }
+    },
+    "2024 | 2024 | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 2002.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 347569.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 22730290.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 104721659.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 33995910.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 70725749.0
+      }
+    },
+    "2024 | 2024 | H.v. elektronischen Bauelementen und Leiterplatten": {
+      "Betriebe": {
+        "Anzahl": 386.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 87124.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5883084.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 31832867.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9682337.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 22150530.0
+      }
+    },
+    "2024 | 2024 | Herstellung von elektronischen Bauelementen": {
+      "Betriebe": {
+        "Anzahl": 285.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 78428.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5487697.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 29764031.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8292926.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 21471105.0
+      }
+    },
+    "2024 | 2024 | Herstellung von bestückten Leiterplatten": {
+      "Betriebe": {
+        "Anzahl": 101.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8696.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 395388.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2068835.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1389411.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 679424.0
+      }
+    },
+    "2024 | 2024 | H.v. DV-Geräten und peripheren Geräten": {
+      "Betriebe": {
+        "Anzahl": 119.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 16016.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 925850.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4295187.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2266128.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2029059.0
+      }
+    },
+    "2024 | 2024 | H.v. Geräten u. Einr. d. Telekommunikationstechnik": {
+      "Betriebe": {
+        "Anzahl": 144.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 20657.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1214627.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6140014.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3146357.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2993657.0
+      }
+    },
+    "2024 | 2024 | H.v. Geräten der Unterhaltungselektronik": {
+      "Betriebe": {
+        "Anzahl": 58.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | H.v. Mess-, Kontroll-, Navig.-u.ä. Instr., Uhren": {
+      "Betriebe": {
+        "Anzahl": 1028.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 150160.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 9485536.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 36694753.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 14601289.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 22093465.0
+      }
+    },
+    "2024 | 2024 | H.v. Mess-, Kontroll-, Navig.-u.ä. Instr. u.Vorr.": {
+      "Betriebe": {
+        "Anzahl": 996.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 147403.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 9353938.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 36239295.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 14434475.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 21804820.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Uhren": {
+      "Betriebe": {
+        "Anzahl": 32.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2757.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 131598.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 455459.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 166814.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 288645.0
+      }
+    },
+    "2024 | 2024 | H.v. Bestrahlungs- u.a. elektromed. Geräten": {
+      "Betriebe": {
+        "Anzahl": 54.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 25029.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1872901.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10582743.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1127169.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9455574.0
+      }
+    },
+    "2024 | 2024 | H.v. optischen und fotografischen Geräten": {
+      "Betriebe": {
+        "Anzahl": 210.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 42287.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2986021.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13506547.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2467829.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11038718.0
+      }
+    },
+    "2024 | 2024 | H.v. magnetischen und optischen Datenträgern": {
+      "Betriebe": {
+        "Anzahl": 3.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von elektrischen Ausrüstungen": {
+      "Betriebe": {
+        "Anzahl": 2272.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 418596.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 24742601.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 108299526.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 57294267.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 51005259.0
+      }
+    },
+    "2024 | 2024 | H.v. Elektromot.,Generatoren,Transformatoren usw": {
+      "Betriebe": {
+        "Anzahl": 1042.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 176443.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 10580406.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 46079065.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 25414957.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 20664108.0
+      }
+    },
+    "2024 | 2024 | H.v. Elektromotoren,Generatoren,Transformatoren": {
+      "Betriebe": {
+        "Anzahl": 335.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 53765.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3055456.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17273076.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8246209.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9026867.0
+      }
+    },
+    "2024 | 2024 | H.v. Elektriz.verteilungs- u. -schalteinrichtungen": {
+      "Betriebe": {
+        "Anzahl": 707.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 122678.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7524949.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 28805989.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 17168748.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11637241.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Batterien und Akkumulatoren": {
+      "Betriebe": {
+        "Anzahl": 68.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 23981.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1455047.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9046308.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6403256.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2643052.0
+      }
+    },
+    "2024 | 2024 | H.v. Kabeln und elektrischem Installationsmaterial": {
+      "Betriebe": {
+        "Anzahl": 366.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 74067.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4287297.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19346941.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8665543.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 10681398.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Glasfaserkabeln": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1463.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 79934.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 432654.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 168038.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 264616.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. elektron.u.elektr. Drähten u. Kabeln": {
+      "Betriebe": {
+        "Anzahl": 143.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 15687.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 800596.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5639416.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3179416.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2460000.0
+      }
+    },
+    "2024 | 2024 | Herstellung von elektrischem Installationsmaterial": {
+      "Betriebe": {
+        "Anzahl": 201.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 56917.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3406767.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13274871.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5318089.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7956782.0
+      }
+    },
+    "2024 | 2024 | Herstellung von elektrischen Lampen und Leuchten": {
+      "Betriebe": {
+        "Anzahl": 200.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 19564.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1009618.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4299831.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2520951.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1778880.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Haushaltsgeräten": {
+      "Betriebe": {
+        "Anzahl": 124.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 44404.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2652431.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10395328.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4613740.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5781588.0
+      }
+    },
+    "2024 | 2024 | Herstellung von elektrischen Haushaltsgeräten": {
+      "Betriebe": {
+        "Anzahl": 90.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 37906.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2223872.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8606263.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3654834.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4951429.0
+      }
+    },
+    "2024 | 2024 | H.v. nicht elektrischen Haushaltsgeräten": {
+      "Betriebe": {
+        "Anzahl": 34.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6498.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 428558.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1789064.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 958906.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 830159.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. elektr. Ausrüstungen u. Geräten a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 472.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 80137.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4757802.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19132054.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 9675820.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9456234.0
+      }
+    },
+    "2024 | 2024 | Maschinenbau": {
+      "Betriebe": {
+        "Anzahl": 6154.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1031585.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 64605890.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 274898803.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 98791473.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 176107329.0
+      }
+    },
+    "2024 | 2024 | H.v. nicht wirtschaftszweigspezifischen Maschinen": {
+      "Betriebe": {
+        "Anzahl": 1106.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 318888.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 21554972.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 89145823.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 31118460.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 58027363.0
+      }
+    },
+    "2024 | 2024 | H.v. Verbrenn.mot.u.Turbinen (oh.Straßenfahrz.usw)": {
+      "Betriebe": {
+        "Anzahl": 118.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 95602.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7870873.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 33354316.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 7888001.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 25466314.0
+      }
+    },
+    "2024 | 2024 | H.v. hydraulischen und pneumatischen Komponenten": {
+      "Betriebe": {
+        "Anzahl": 168.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 36968.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2442054.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 8699422.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3450220.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5249203.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Pumpen und Kompressoren a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 205.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 52550.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3406454.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14803468.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5116857.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9686611.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Armaturen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 250.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 43401.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2521431.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12403648.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5832222.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 6571426.0
+      }
+    },
+    "2024 | 2024 | H.v. Lagern,Getrieben,Zahnrädern,Antriebselementen": {
+      "Betriebe": {
+        "Anzahl": 365.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 90367.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5314160.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19884969.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8831160.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11053809.0
+      }
+    },
+    "2024 | 2024 | H.v.sonst. nicht wirtschaftszweigspezif. Maschinen": {
+      "Betriebe": {
+        "Anzahl": 1965.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 292789.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 17913630.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 77672197.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 30988484.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 46683713.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Öfen und Brennern": {
+      "Betriebe": {
+        "Anzahl": 123.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11478.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 665537.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3229125.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1575975.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1653151.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Hebezeugen und Fördermitteln": {
+      "Betriebe": {
+        "Anzahl": 568.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 77137.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4555383.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 22406838.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10276078.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 12130760.0
+      }
+    },
+    "2024 | 2024 | H.v. Büromaschinen (ohne DV-u.periphere Geräte)": {
+      "Betriebe": {
+        "Anzahl": 22.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2596.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 166742.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 524595.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 310547.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 214047.0
+      }
+    },
+    "2024 | 2024 | H.v. handgeführten Werkzeugen mit Motorantrieb": {
+      "Betriebe": {
+        "Anzahl": 36.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14016.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1041489.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6413973.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1573910.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4840063.0
+      }
+    },
+    "2024 | 2024 | H.v. kälte-u.lufttechn.Erzeugn.,nicht f.d.Haushalt": {
+      "Betriebe": {
+        "Anzahl": 418.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 55105.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3122926.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13040479.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6536401.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 6504078.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. nicht WZ-spezifischen Maschinen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 798.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 132457.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 8361554.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32057188.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10715573.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 21341614.0
+      }
+    },
+    "2024 | 2024 | H.v. land- und forstwirtschaftlichen Maschinen": {
+      "Betriebe": {
+        "Anzahl": 195.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 46130.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2664694.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 15410728.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5045551.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 10365177.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Werkzeugmaschinen": {
+      "Betriebe": {
+        "Anzahl": 706.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 100839.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 6187357.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23021674.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8688998.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 14332676.0
+      }
+    },
+    "2024 | 2024 | H.v. Werkzeugmaschinen für die Metallbearbeitung": {
+      "Betriebe": {
+        "Anzahl": 469.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 69145.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 4295441.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16062647.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 6080118.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9982529.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Werkzeugmaschinen": {
+      "Betriebe": {
+        "Anzahl": 237.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 31694.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1891916.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6959026.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2608880.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4350146.0
+      }
+    },
+    "2024 | 2024 | H.v. Maschinen f.sonst.best.Wirtschaftszweige": {
+      "Betriebe": {
+        "Anzahl": 2182.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 272939.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 16285237.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 69648381.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 22949981.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 46698400.0
+      }
+    },
+    "2024 | 2024 | H.v. Maschinen f.Metallerzeugung,Walzwerkseinr.usw": {
+      "Betriebe": {
+        "Anzahl": 37.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 7811.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 550735.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1573578.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 350927.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1222651.0
+      }
+    },
+    "2024 | 2024 | H.v. Bergwerks-, Bau- und Baustoffmaschinen": {
+      "Betriebe": {
+        "Anzahl": 199.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 42205.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2501703.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 15204402.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3835846.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 11368556.0
+      }
+    },
+    "2024 | 2024 | H.v. Maschinen f.Nahrungsm.erzg.u.ä.,Tabakverarb.": {
+      "Betriebe": {
+        "Anzahl": 205.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 26840.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1636914.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6798403.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2097361.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4701043.0
+      }
+    },
+    "2024 | 2024 | H.v.Masch.f.d.Textil-u.Bekleid.herst.,Lederverarb.": {
+      "Betriebe": {
+        "Anzahl": 116.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18140.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1025734.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3916629.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 731488.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3185141.0
+      }
+    },
+    "2024 | 2024 | H.v. Maschinen f.d.Papiererzeugung u.-verarbeitung": {
+      "Betriebe": {
+        "Anzahl": 85.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 9529.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 629408.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2385145.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 615272.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1769873.0
+      }
+    },
+    "2024 | 2024 | H.v. Maschinen f.d.Verarb.v.Kunststoff u.Kautschuk": {
+      "Betriebe": {
+        "Anzahl": 203.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 31813.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1944686.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9033084.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1984611.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7048473.0
+      }
+    },
+    "2024 | 2024 | H.v. Masch.f.sonst.best.Wirtschaftszweige a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 1337.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 136601.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7996058.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 30737140.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 13334476.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 17402664.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kraftwagen und Kraftwagenteilen": {
+      "Betriebe": {
+        "Anzahl": 1313.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 783096.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 61993708.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 544782716.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 167198040.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 377584676.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Kraftwagen und Kraftwagenmotoren": {
+      "Betriebe": {
+        "Anzahl": 107.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 465226.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 42047750.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 443952423.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 110002514.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 333949909.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Karosserien, Aufbauten u.Anhängern": {
+      "Betriebe": {
+        "Anzahl": 369.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 46554.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2234444.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 14006766.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 8049902.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5956864.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Teilen und Zubehör für Kraftwagen": {
+      "Betriebe": {
+        "Anzahl": 837.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 271316.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 17711514.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 86823528.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 49145625.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 37677903.0
+      }
+    },
+    "2024 | 2024 | H.v. elektr.u.elektron. Ausrüstg. für Kraftwagen": {
+      "Betriebe": {
+        "Anzahl": 86.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 20808.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1416479.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10298858.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5312073.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4986785.0
+      }
+    },
+    "2024 | 2024 | H.v. sonst. Teilen u. sonst. Zubehör f. Kraftwagen": {
+      "Betriebe": {
+        "Anzahl": 751.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 250508.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 16295035.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 76524670.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 43833552.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 32691118.0
+      }
+    },
+    "2024 | 2024 | Sonstiger Fahrzeugbau": {
+      "Betriebe": {
+        "Anzahl": 380.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 159691.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 12272590.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 65716894.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 24693395.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 41023498.0
+      }
+    },
+    "2024 | 2024 | Schiff- und Bootsbau": {
+      "Betriebe": {
+        "Anzahl": 83.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 16747.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1043743.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Schiffbau (ohne Boots- und Yachtbau)": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11285.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 722236.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4294040.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 799065.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3494976.0
+      }
+    },
+    "2024 | 2024 | Boots- und Yachtbau": {
+      "Betriebe": {
+        "Anzahl": 30.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5462.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 321507.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Schienenfahrzeugbau": {
+      "Betriebe": {
+        "Anzahl": 78.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 28585.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2050273.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9125598.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4960853.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 4164745.0
+      }
+    },
+    "2024 | 2024 | Luft- und Raumfahrzeugbau": {
+      "Betriebe": {
+        "Anzahl": 118.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 89818.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7668201.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 38397716.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 12797323.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 25600393.0
+      }
+    },
+    "2024 | 2024 | Herstellung von militärischen Kampffahrzeugen": {
+      "Betriebe": {
+        "Anzahl": 14.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": "."
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "."
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "."
+      }
+    },
+    "2024 | 2024 | Herstellung von Fahrzeugen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 87.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7031712.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3772807.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3258905.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Krafträdern": {
+      "Betriebe": {
+        "Anzahl": 25.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 6615.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 373857.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5018779.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2580361.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2438418.0
+      }
+    },
+    "2024 | 2024 | H.v. Fahrrädern sowie von Behindertenfahrzeugen": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5880.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 262255.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1893910.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1100931.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 792978.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Fahrzeugen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 9.0
+      },
+      "Beschäftigte": {
+        "Anzahl": "."
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "."
+      },
+      "Umsatz": {
+        "Tsd. EUR": 119024.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 91515.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 27509.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Möbeln": {
+      "Betriebe": {
+        "Anzahl": 951.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 87804.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 3808688.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 18508764.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 12819678.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 5689087.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Büro- und Ladenmöbeln": {
+      "Betriebe": {
+        "Anzahl": 339.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 27849.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1238713.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5107240.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4059179.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1048061.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Küchenmöbeln": {
+      "Betriebe": {
+        "Anzahl": 76.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 18988.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 910940.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5777337.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 3141738.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 2635599.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Matratzen": {
+      "Betriebe": {
+        "Anzahl": 42.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3047.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 111133.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 576435.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 489533.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 86902.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Möbeln": {
+      "Betriebe": {
+        "Anzahl": 494.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 37920.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1547902.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7047752.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 5129228.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1918524.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Waren": {
+      "Betriebe": {
+        "Anzahl": 1889.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 181720.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 9003734.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 38425291.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 16307690.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 22117601.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Münzen, Schmuck u.ä. Erzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 71.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4879.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 194805.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 819015.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 448849.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 370166.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Münzen": {
+      "Betriebe": {
+        "Anzahl": 10.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 445.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 18293.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 53387.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 44938.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 8449.0
+      }
+    },
+    "2024 | 2024 | H.v. Schmuck, Gold- und Silberschmiedewaren": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3883.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 156385.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 675957.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 378235.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 297722.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Fantasieschmuck": {
+      "Betriebe": {
+        "Anzahl": 8.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 551.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 20127.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 89671.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 25676.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 63996.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Musikinstrumenten": {
+      "Betriebe": {
+        "Anzahl": 53.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 3699.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 156074.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 437623.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 160983.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 276640.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Sportgeräten": {
+      "Betriebe": {
+        "Anzahl": 70.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5498.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 226645.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 847670.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 575630.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 272040.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Spielwaren": {
+      "Betriebe": {
+        "Anzahl": 51.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 8990.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 391141.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2319277.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1442118.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 877159.0
+      }
+    },
+    "2024 | 2024 | H.v. med. u. zahnmed. Apparaten und Materialien": {
+      "Betriebe": {
+        "Anzahl": 1454.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 140856.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7250834.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 30778110.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 12076666.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 18701444.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Erzeugnissen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 190.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 17798.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 784235.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3223595.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1603444.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1620151.0
+      }
+    },
+    "2024 | 2024 | Herstellung von Besen und Bürsten": {
+      "Betriebe": {
+        "Anzahl": 57.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 5772.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 225314.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 860429.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 456699.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 403730.0
+      }
+    },
+    "2024 | 2024 | Herstellung von sonstigen Erzeugnissen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 133.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 12026.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 558920.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2363166.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1146745.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1216421.0
+      }
+    },
+    "2024 | 2024 | Reparatur u.Installation von Masch.u.Ausrüstungen": {
+      "Betriebe": {
+        "Anzahl": 2640.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 217545.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 12704396.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 50850823.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 37647443.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 13203380.0
+      }
+    },
+    "2024 | 2024 | Reparatur v.Metallerzeugn., Masch.u.Ausrüstungen": {
+      "Betriebe": {
+        "Anzahl": 1665.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 126251.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 7058623.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32530098.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 22636856.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9893242.0
+      }
+    },
+    "2024 | 2024 | Reparatur von Metallerzeugnissen": {
+      "Betriebe": {
+        "Anzahl": 199.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 11758.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 581401.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1832616.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 1651389.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 181227.0
+      }
+    },
+    "2024 | 2024 | Reparatur von Maschinen": {
+      "Betriebe": {
+        "Anzahl": 901.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 52429.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 2912349.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12288319.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 10620166.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 1668153.0
+      }
+    },
+    "2024 | 2024 | Reparatur von elektronischen und optischen Geräten": {
+      "Betriebe": {
+        "Anzahl": 77.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 4119.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 215644.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 781616.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 663614.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 118002.0
+      }
+    },
+    "2024 | 2024 | Reparatur von elektrischen Ausrüstungen": {
+      "Betriebe": {
+        "Anzahl": 211.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 14603.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 862089.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2646944.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2304998.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 341945.0
+      }
+    },
+    "2024 | 2024 | Reparatur u.Instandh. v.Schiffen, Booten u.Yachten": {
+      "Betriebe": {
+        "Anzahl": 54.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 2882.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 138946.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 719963.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 569947.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 150016.0
+      }
+    },
+    "2024 | 2024 | Reparatur u.Instandh. von Luft- und Raumfahrzeugen": {
+      "Betriebe": {
+        "Anzahl": 75.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 21657.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 1396130.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11795120.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 4575443.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 7219677.0
+      }
+    },
+    "2024 | 2024 | Reparatur und Instandhaltung von Fahrzeugen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 117.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 17473.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 894932.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2300348.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 2095896.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 204452.0
+      }
+    },
+    "2024 | 2024 | Reparatur von sonstigen Ausrüstungen": {
+      "Betriebe": {
+        "Anzahl": 31.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 1330.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 57132.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 165173.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 155403.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 9770.0
+      }
+    },
+    "2024 | WZ08-332 | Installation von Maschinen und Ausrüstungen a.n.g.": {
+      "Betriebe": {
+        "Anzahl": 975.0
+      },
+      "Beschäftigte": {
+        "Anzahl": 91294.0
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": 5645774.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 18320725.0
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": 15010587.0
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": 3310138.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe": {
+        "Anzahl": "<value>"
+      },
+      "Beschäftigte": {
+        "Anzahl": "<value>"
+      },
+      "Bruttolohn- und -gehaltssumme": {
+        "Tsd. EUR": "<value>"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "<value>"
+      },
+      "Inlandsumsatz": {
+        "Tsd. EUR": "<value>"
+      },
+      "Auslandsumsatz": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 327,
+      "sampled_headers": [
+        "2024 | 2024 | Kohlenbergbau",
+        "2024 | 2024 | Gewinnung von Steinen und Erden, sonstiger Bergbau",
+        "2024 | 2024 | Gewinnung von Natursteinen,Kies,Sand,Ton u. Kaolin",
+        "2024 | 2024 | Gew. von Natursteinen,Kalk-u.Gipsstein,Kreide usw",
+        "2024 | 2024 | Gewinnung von Kies, Sand, Ton und Kaolin",
+        "2024 | 2024 | Sonst. Bergbau, Gewinnung v.Steinen u.Erden a.n.g.",
+        "2024 | 2024 | Schlachten (ohne Schlachten von Geflügel)",
+        "2024 | 2024 | H.v. Ölen und Fetten (ohne Margarine u.ä.)",
+        "2024 | 2024 | Milchverarbeitung (ohne Herstellung von Speiseeis)",
+        "2024 | 2024 | Mahl- u. Schälmühlen, H.v. Stärke u.Stärkeerzeugn.",
+        "2024 | 2024 | Herstellung von Backwaren (ohne Dauerbackwaren)",
+        "2024 | 2024 | Verarbeitung von Kaffee u.Tee, H.v. Kaffee-Ersatz",
+        "2024 | 2024 | H.v. Erfrischungsgetränken, Mineralwassergewinnung",
+        "2024 | 2024 | H.v. konfektionierten Textilwaren (oh. Bekleidung)",
+        "2024 | 2024 | H.v. Vliesstoff u. Erzeugn. daraus (oh.Bekleidung)",
+        "2024 | 2024 | Herstellung von Bekleidung (ohne Pelzbekleidung)",
+        "2024 | 2024 | Herstellung von Leder, Lederwaren und Schuhen",
+        "2024 | 2024 | H.v. Leder und Lederwaren (oh.H.v.Lederbekleidung)",
+        "2024 | 2024 | H.v. Leder-u.-faserstoff,Zuricht.u.Färben v.Fellen",
+        "2024 | 2024 | Lederverarbeitung (ohne H.v. Lederbekleidung)",
+        "2024 | 2024 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)",
+        "2024 | 2024 | Säge-, Hobel- und Holzimprägnierwerke",
+        "2024 | 2024 | H.v. sonstigen Holz-, Kork-, Flecht- und Korbwaren",
+        "2024 | 2024 | H.v. Furnier-, Sperrh.-, Holzfaserpl.- u. -spanpl.",
+        "2024 | 2024 | H.v. sonst.Konstr.-, Fertigbauteilen u.Ä. aus Holz",
+        "2024 | 2024 | H.v. Verpackungsmitteln,Lagerbehältern u.Ä. a.Holz",
+        "2024 | 2024 | H.v. Holzwaren a.n.g., Kork-, Flecht- u. Korbwaren",
+        "2024 | 2024 | Herstellung von Papier, Pappe und Waren daraus",
+        "2024 | 2024 | H.v. Holz- u. Zellstoff, Papier, Karton u. Pappe",
+        "2024 | 2024 | Herstellung von Papier, Karton und Pappe",
+        "2024 | 2024 | H.v. Wellpapier und -pappe, Verpackungsmitteln",
+        "2024 | 2024 | H.v. Schreibwaren, Bürobedarf aus Papier und Pappe",
+        "2024 | 2024 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern",
+        "2024 | 2024 | Vervielf.v. bespielten Ton-, Bild- u. Datenträgern",
+        "2024 | 2024 | H.v. Anstrichmitteln, Druckfarben und Kitten",
+        "2024 | 2024 | H.v.Seifen,Wasch-,Reinigungs-u.Körperpflegemitteln",
+        "2024 | 2024 | H.v. Seifen, Wasch-, Reinigungs- und Poliermitteln",
+        "2024 | 2024 | H.v. Platten, Folien usw aus Kunststoffen",
+        "2024 | 2024 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden",
+        "2024 | 2024 | H.,Veredlg.u.Bearb.v.sonst.Glas, techn.Glaswaren",
+        "2024 | 2024 | Herstellung von Zement, Kalk und gebranntem Gips",
+        "2024 | 2024 | H.v. Erzeugnissen aus Beton, Zement und Gips",
+        "2024 | 2024 | H.v. Erzeugn. aus Beton, Zement u. Kalksandstein",
+        "2024 | 2024 | Herstellung von Frischbeton (Transportbeton)",
+        "2024 | 2024 | Herstellung von Mörtel u.a. Beton (Trockenbeton)",
+        "2024 | 2024 | H.v. sonst. Erzeugnissen aus Beton, Zement u.Gips",
+        "2024 | 2024 | Erzeugung von Roheisen, Stahl und Ferrolegierungen",
+        "2024 | 2024 | Erzeugung und erste Bearb. von Blei,Zink u.Zinn",
+        "2024 | 2024 | H.v. Metalltanks, Heizkörpern und -kesseln",
+        "2024 | 2024 | H.v. Heizkörpern, -kesseln für Zentralheizungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Betriebe']['Anzahl']",
+      "data['2024 | 2024 | Herstellung von keramischen Baumaterialien']['Umsatz']['Tsd. EUR']",
+      "data['2024 | WZ08-332 | Installation von Maschinen und Ausrüstungen a.n.g.']['Auslandsumsatz']['Tsd. EUR']"
+    ]
+  }
+}

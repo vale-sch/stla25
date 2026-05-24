@@ -1,0 +1,2331 @@
+{
+  "file_name": "61261-0002.xlsx",
+  "sheet_name": "61261-0002",
+  "title": [
+    "Baupreisindizes: Deutschland, Berichtsmonat im Quartal, Messzahlen mit/ohne Umsatzsteuer, Gebäudearten, Bauarbeiten (Hochbau)",
+    "Preisindizes für die Bauwirtschaft",
+    "Deutschland",
+    "Baupreisindizes (2021=100)",
+    "August Februar Jahr Gebäudearten Bauarbeiten (Hochbau) Mai November"
+  ],
+  "footnotes": [
+    "______________",
+    "Bis 1990: Früheres Bundesgebiet.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:49:57"
+  ],
+  "data": {
+    "2025": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 2025,
+        "Indizes ohne Umsatzsteuer": 2025
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 2025,
+        "Indizes ohne Umsatzsteuer": 2025
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": 2025,
+        "Indizes ohne Umsatzsteuer": 2025
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": 2025,
+        "Indizes ohne Umsatzsteuer": 2025
+      }
+    },
+    "Wohngebäude | Bauleistungen am Bauwerk": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 132.6,
+        "Indizes ohne Umsatzsteuer": 132.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 133.6,
+        "Indizes ohne Umsatzsteuer": 133.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Rohbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 126.4,
+        "Indizes ohne Umsatzsteuer": 126.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 127.3,
+        "Indizes ohne Umsatzsteuer": 127.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Erdarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 133.1,
+        "Indizes ohne Umsatzsteuer": 133.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.5,
+        "Indizes ohne Umsatzsteuer": 134.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Verbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Ramm-, Rüttel- und Pressarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 125.0,
+        "Indizes ohne Umsatzsteuer": 125.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 126.6,
+        "Indizes ohne Umsatzsteuer": 126.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Entwässerungskanalarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.2,
+        "Indizes ohne Umsatzsteuer": 134.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.4,
+        "Indizes ohne Umsatzsteuer": 135.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Mauerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 122.2,
+        "Indizes ohne Umsatzsteuer": 122.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 122.5,
+        "Indizes ohne Umsatzsteuer": 122.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Betonarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 123.4,
+        "Indizes ohne Umsatzsteuer": 123.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 124.2,
+        "Indizes ohne Umsatzsteuer": 124.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Zimmer- und Holzbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 120.1,
+        "Indizes ohne Umsatzsteuer": 120.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 121.8,
+        "Indizes ohne Umsatzsteuer": 121.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Stahlbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 123.5,
+        "Indizes ohne Umsatzsteuer": 123.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 123.7,
+        "Indizes ohne Umsatzsteuer": 123.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Abdichtungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 131.5,
+        "Indizes ohne Umsatzsteuer": 131.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 132.9,
+        "Indizes ohne Umsatzsteuer": 132.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Dachdeckungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.2,
+        "Indizes ohne Umsatzsteuer": 139.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.5,
+        "Indizes ohne Umsatzsteuer": 140.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Klempnerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 137.3,
+        "Indizes ohne Umsatzsteuer": 137.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 138.2,
+        "Indizes ohne Umsatzsteuer": 138.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Gerüstarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.1,
+        "Indizes ohne Umsatzsteuer": 119.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 120.4,
+        "Indizes ohne Umsatzsteuer": 120.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Ausbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 137.5,
+        "Indizes ohne Umsatzsteuer": 137.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 138.5,
+        "Indizes ohne Umsatzsteuer": 138.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Naturwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 130.6,
+        "Indizes ohne Umsatzsteuer": 130.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 131.0,
+        "Indizes ohne Umsatzsteuer": 131.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Betonwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.7,
+        "Indizes ohne Umsatzsteuer": 134.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.6,
+        "Indizes ohne Umsatzsteuer": 134.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Putz- und Stuckarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.7,
+        "Indizes ohne Umsatzsteuer": 128.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.6,
+        "Indizes ohne Umsatzsteuer": 129.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Wärmedämm-Verbundsysteme": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 135.0,
+        "Indizes ohne Umsatzsteuer": 135.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 136.2,
+        "Indizes ohne Umsatzsteuer": 136.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Trockenbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.3,
+        "Indizes ohne Umsatzsteuer": 134.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.5,
+        "Indizes ohne Umsatzsteuer": 135.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Vorgehängte hinterlüftete Fassaden": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.6,
+        "Indizes ohne Umsatzsteuer": 138.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.5,
+        "Indizes ohne Umsatzsteuer": 139.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Fliesen- und Plattenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 126.2,
+        "Indizes ohne Umsatzsteuer": 126.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 126.9,
+        "Indizes ohne Umsatzsteuer": 126.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Estricharbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 135.6,
+        "Indizes ohne Umsatzsteuer": 135.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.9,
+        "Indizes ohne Umsatzsteuer": 135.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Tischlerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.8,
+        "Indizes ohne Umsatzsteuer": 138.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.8,
+        "Indizes ohne Umsatzsteuer": 139.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Parkett- und Holzpflasterarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.3,
+        "Indizes ohne Umsatzsteuer": 128.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 128.7,
+        "Indizes ohne Umsatzsteuer": 128.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Beschlagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 142.0,
+        "Indizes ohne Umsatzsteuer": 142.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 143.1,
+        "Indizes ohne Umsatzsteuer": 143.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Rollladenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.2,
+        "Indizes ohne Umsatzsteuer": 134.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.9,
+        "Indizes ohne Umsatzsteuer": 134.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Metallbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.5,
+        "Indizes ohne Umsatzsteuer": 134.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.1,
+        "Indizes ohne Umsatzsteuer": 135.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Verglasungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.6,
+        "Indizes ohne Umsatzsteuer": 139.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.3,
+        "Indizes ohne Umsatzsteuer": 141.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Maler- und Lackierarbeiten, Beschichtungen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 129.4,
+        "Indizes ohne Umsatzsteuer": 129.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 130.6,
+        "Indizes ohne Umsatzsteuer": 130.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Korrosionsschutzarbeiten an Stahlbauten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Bodenbelagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 127.6,
+        "Indizes ohne Umsatzsteuer": 127.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 128.2,
+        "Indizes ohne Umsatzsteuer": 128.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Tapezierarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.2,
+        "Indizes ohne Umsatzsteuer": 128.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.2,
+        "Indizes ohne Umsatzsteuer": 129.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Raumlufttechnische Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 142.7,
+        "Indizes ohne Umsatzsteuer": 142.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 143.9,
+        "Indizes ohne Umsatzsteuer": 143.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Heiz- und zentrale Wassererwärmungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 143.6,
+        "Indizes ohne Umsatzsteuer": 143.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 145.0,
+        "Indizes ohne Umsatzsteuer": 145.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Gas-, Wasser- und Entwässerungsanl. innerh. v.Geb.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 146.3,
+        "Indizes ohne Umsatzsteuer": 146.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 148.1,
+        "Indizes ohne Umsatzsteuer": 148.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Elektro-, Sicherheits- u. informationstechn. Anl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 143.4,
+        "Indizes ohne Umsatzsteuer": 143.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 144.4,
+        "Indizes ohne Umsatzsteuer": 144.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Blitzschutz-, Überspannungsschutz-, Erdungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.2,
+        "Indizes ohne Umsatzsteuer": 139.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.0,
+        "Indizes ohne Umsatzsteuer": 140.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Aufzugsanl., Fahrtreppen, Fahrsteige, Förderanl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.6,
+        "Indizes ohne Umsatzsteuer": 119.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 119.8,
+        "Indizes ohne Umsatzsteuer": 119.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Gebäudeautomation": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 147.6,
+        "Indizes ohne Umsatzsteuer": 147.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 148.5,
+        "Indizes ohne Umsatzsteuer": 148.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Wohngebäude | Dämm- und Brandschutzarbeiten an techn. Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 177.1,
+        "Indizes ohne Umsatzsteuer": 177.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 181.2,
+        "Indizes ohne Umsatzsteuer": 181.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Bauleistungen am Bauwerk": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.5,
+        "Indizes ohne Umsatzsteuer": 134.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.6,
+        "Indizes ohne Umsatzsteuer": 135.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Rohbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 126.8,
+        "Indizes ohne Umsatzsteuer": 126.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 127.8,
+        "Indizes ohne Umsatzsteuer": 127.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Erdarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 133.2,
+        "Indizes ohne Umsatzsteuer": 133.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.5,
+        "Indizes ohne Umsatzsteuer": 134.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Verbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 129.7,
+        "Indizes ohne Umsatzsteuer": 129.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 131.5,
+        "Indizes ohne Umsatzsteuer": 131.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Ramm-, Rüttel- und Pressarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Entwässerungskanalarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.1,
+        "Indizes ohne Umsatzsteuer": 134.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.3,
+        "Indizes ohne Umsatzsteuer": 135.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Mauerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 124.9,
+        "Indizes ohne Umsatzsteuer": 124.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 125.7,
+        "Indizes ohne Umsatzsteuer": 125.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Betonarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 123.0,
+        "Indizes ohne Umsatzsteuer": 123.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 123.7,
+        "Indizes ohne Umsatzsteuer": 123.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Zimmer- und Holzbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.8,
+        "Indizes ohne Umsatzsteuer": 119.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 121.8,
+        "Indizes ohne Umsatzsteuer": 121.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Stahlbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 123.5,
+        "Indizes ohne Umsatzsteuer": 123.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 123.7,
+        "Indizes ohne Umsatzsteuer": 123.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Abdichtungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 131.4,
+        "Indizes ohne Umsatzsteuer": 131.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 132.7,
+        "Indizes ohne Umsatzsteuer": 132.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Dachdeckungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.7,
+        "Indizes ohne Umsatzsteuer": 138.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.9,
+        "Indizes ohne Umsatzsteuer": 139.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Klempnerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 136.6,
+        "Indizes ohne Umsatzsteuer": 136.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 137.7,
+        "Indizes ohne Umsatzsteuer": 137.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Gerüstarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.1,
+        "Indizes ohne Umsatzsteuer": 119.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 120.4,
+        "Indizes ohne Umsatzsteuer": 120.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Ausbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.1,
+        "Indizes ohne Umsatzsteuer": 139.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.2,
+        "Indizes ohne Umsatzsteuer": 140.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Naturwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 130.6,
+        "Indizes ohne Umsatzsteuer": 130.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 131.1,
+        "Indizes ohne Umsatzsteuer": 131.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Betonwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.8,
+        "Indizes ohne Umsatzsteuer": 134.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.0,
+        "Indizes ohne Umsatzsteuer": 135.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Putz- und Stuckarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.8,
+        "Indizes ohne Umsatzsteuer": 128.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.6,
+        "Indizes ohne Umsatzsteuer": 129.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Wärmedämm-Verbundsysteme": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 135.0,
+        "Indizes ohne Umsatzsteuer": 135.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 136.2,
+        "Indizes ohne Umsatzsteuer": 136.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Trockenbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.9,
+        "Indizes ohne Umsatzsteuer": 134.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 136.1,
+        "Indizes ohne Umsatzsteuer": 136.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Vorgehängte hinterlüftete Fassaden": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 140.0,
+        "Indizes ohne Umsatzsteuer": 140.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.3,
+        "Indizes ohne Umsatzsteuer": 141.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Fliesen- und Plattenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 126.7,
+        "Indizes ohne Umsatzsteuer": 126.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 127.4,
+        "Indizes ohne Umsatzsteuer": 127.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Estricharbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 135.7,
+        "Indizes ohne Umsatzsteuer": 135.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 136.0,
+        "Indizes ohne Umsatzsteuer": 136.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Tischlerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.7,
+        "Indizes ohne Umsatzsteuer": 138.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.7,
+        "Indizes ohne Umsatzsteuer": 139.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Parkett- und Holzpflasterarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.3,
+        "Indizes ohne Umsatzsteuer": 128.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 128.7,
+        "Indizes ohne Umsatzsteuer": 128.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Beschlagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 142.2,
+        "Indizes ohne Umsatzsteuer": 142.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 143.7,
+        "Indizes ohne Umsatzsteuer": 143.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Rollladenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.5,
+        "Indizes ohne Umsatzsteuer": 134.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.4,
+        "Indizes ohne Umsatzsteuer": 135.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Metallbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.4,
+        "Indizes ohne Umsatzsteuer": 134.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.9,
+        "Indizes ohne Umsatzsteuer": 134.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Verglasungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.6,
+        "Indizes ohne Umsatzsteuer": 139.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.3,
+        "Indizes ohne Umsatzsteuer": 141.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Maler- und Lackierarbeiten, Beschichtungen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 129.4,
+        "Indizes ohne Umsatzsteuer": 129.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 130.6,
+        "Indizes ohne Umsatzsteuer": 130.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Korrosionsschutzarbeiten an Stahlbauten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Bodenbelagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 131.3,
+        "Indizes ohne Umsatzsteuer": 131.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 132.0,
+        "Indizes ohne Umsatzsteuer": 132.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Tapezierarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.2,
+        "Indizes ohne Umsatzsteuer": 128.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.2,
+        "Indizes ohne Umsatzsteuer": 129.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Raumlufttechnische Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 140.3,
+        "Indizes ohne Umsatzsteuer": 140.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.5,
+        "Indizes ohne Umsatzsteuer": 141.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Heiz- und zentrale Wassererwärmungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 147.4,
+        "Indizes ohne Umsatzsteuer": 147.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 149.2,
+        "Indizes ohne Umsatzsteuer": 149.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Gas-, Wasser- und Entwässerungsanl. innerh. v.Geb.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 147.1,
+        "Indizes ohne Umsatzsteuer": 147.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 149.0,
+        "Indizes ohne Umsatzsteuer": 149.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Elektro-, Sicherheits- u. informationstechn. Anl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 143.0,
+        "Indizes ohne Umsatzsteuer": 143.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 144.0,
+        "Indizes ohne Umsatzsteuer": 144.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Blitzschutz-, Überspannungsschutz-, Erdungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.2,
+        "Indizes ohne Umsatzsteuer": 139.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.0,
+        "Indizes ohne Umsatzsteuer": 140.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Aufzugsanl., Fahrtreppen, Fahrsteige, Förderanl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.6,
+        "Indizes ohne Umsatzsteuer": 119.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 119.8,
+        "Indizes ohne Umsatzsteuer": 119.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Gebäudeautomation": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 147.0,
+        "Indizes ohne Umsatzsteuer": 147.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 147.9,
+        "Indizes ohne Umsatzsteuer": 147.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Bürogebäude | Dämm- und Brandschutzarbeiten an techn. Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 174.3,
+        "Indizes ohne Umsatzsteuer": 174.3
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 177.8,
+        "Indizes ohne Umsatzsteuer": 177.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Bauleistungen am Bauwerk": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 133.6,
+        "Indizes ohne Umsatzsteuer": 133.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.7,
+        "Indizes ohne Umsatzsteuer": 134.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Rohbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 127.7,
+        "Indizes ohne Umsatzsteuer": 127.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 128.7,
+        "Indizes ohne Umsatzsteuer": 128.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Erdarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 132.7,
+        "Indizes ohne Umsatzsteuer": 132.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.1,
+        "Indizes ohne Umsatzsteuer": 134.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Verbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 129.7,
+        "Indizes ohne Umsatzsteuer": 129.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 131.5,
+        "Indizes ohne Umsatzsteuer": 131.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Ramm-, Rüttel- und Pressarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Entwässerungskanalarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.1,
+        "Indizes ohne Umsatzsteuer": 134.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.3,
+        "Indizes ohne Umsatzsteuer": 135.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Mauerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 122.5,
+        "Indizes ohne Umsatzsteuer": 122.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 122.9,
+        "Indizes ohne Umsatzsteuer": 122.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Betonarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 124.4,
+        "Indizes ohne Umsatzsteuer": 124.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 125.2,
+        "Indizes ohne Umsatzsteuer": 125.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Zimmer- und Holzbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 123.9,
+        "Indizes ohne Umsatzsteuer": 123.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 126.1,
+        "Indizes ohne Umsatzsteuer": 126.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Stahlbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 122.9,
+        "Indizes ohne Umsatzsteuer": 122.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 123.3,
+        "Indizes ohne Umsatzsteuer": 123.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Abdichtungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 132.1,
+        "Indizes ohne Umsatzsteuer": 132.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 133.4,
+        "Indizes ohne Umsatzsteuer": 133.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Dachdeckungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.9,
+        "Indizes ohne Umsatzsteuer": 138.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.0,
+        "Indizes ohne Umsatzsteuer": 140.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Klempnerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 136.6,
+        "Indizes ohne Umsatzsteuer": 136.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 137.7,
+        "Indizes ohne Umsatzsteuer": 137.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Gerüstarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.1,
+        "Indizes ohne Umsatzsteuer": 119.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 120.4,
+        "Indizes ohne Umsatzsteuer": 120.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Ausbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.9,
+        "Indizes ohne Umsatzsteuer": 139.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.1,
+        "Indizes ohne Umsatzsteuer": 141.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Naturwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 130.6,
+        "Indizes ohne Umsatzsteuer": 130.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 131.1,
+        "Indizes ohne Umsatzsteuer": 131.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Betonwerksteinarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.7,
+        "Indizes ohne Umsatzsteuer": 134.7
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.7,
+        "Indizes ohne Umsatzsteuer": 134.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Putz- und Stuckarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.8,
+        "Indizes ohne Umsatzsteuer": 128.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.6,
+        "Indizes ohne Umsatzsteuer": 129.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Wärmedämm-Verbundsysteme": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 135.0,
+        "Indizes ohne Umsatzsteuer": 135.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 136.2,
+        "Indizes ohne Umsatzsteuer": 136.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Trockenbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.2,
+        "Indizes ohne Umsatzsteuer": 134.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.5,
+        "Indizes ohne Umsatzsteuer": 135.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Vorgehängte hinterlüftete Fassaden": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 140.6,
+        "Indizes ohne Umsatzsteuer": 140.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 142.0,
+        "Indizes ohne Umsatzsteuer": 142.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Fliesen- und Plattenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 126.6,
+        "Indizes ohne Umsatzsteuer": 126.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 127.3,
+        "Indizes ohne Umsatzsteuer": 127.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Estricharbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.8,
+        "Indizes ohne Umsatzsteuer": 134.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 135.1,
+        "Indizes ohne Umsatzsteuer": 135.1
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Tischlerarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.8,
+        "Indizes ohne Umsatzsteuer": 138.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.8,
+        "Indizes ohne Umsatzsteuer": 139.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Parkett- und Holzpflasterarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "-",
+        "Indizes ohne Umsatzsteuer": "-"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Beschlagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 142.2,
+        "Indizes ohne Umsatzsteuer": 142.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 143.6,
+        "Indizes ohne Umsatzsteuer": 143.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Rollladenarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 134.2,
+        "Indizes ohne Umsatzsteuer": 134.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.9,
+        "Indizes ohne Umsatzsteuer": 134.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Metallbauarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 133.9,
+        "Indizes ohne Umsatzsteuer": 133.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 134.7,
+        "Indizes ohne Umsatzsteuer": 134.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Verglasungsarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.6,
+        "Indizes ohne Umsatzsteuer": 139.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 141.3,
+        "Indizes ohne Umsatzsteuer": 141.3
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Maler- und Lackierarbeiten, Beschichtungen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 129.4,
+        "Indizes ohne Umsatzsteuer": 129.4
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 130.7,
+        "Indizes ohne Umsatzsteuer": 130.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Korrosionsschutzarbeiten an Stahlbauten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 124.0,
+        "Indizes ohne Umsatzsteuer": 124.0
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 125.5,
+        "Indizes ohne Umsatzsteuer": 125.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Bodenbelagarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.1,
+        "Indizes ohne Umsatzsteuer": 128.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 128.7,
+        "Indizes ohne Umsatzsteuer": 128.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Tapezierarbeiten": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 128.2,
+        "Indizes ohne Umsatzsteuer": 128.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 129.2,
+        "Indizes ohne Umsatzsteuer": 129.2
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Raumlufttechnische Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 138.5,
+        "Indizes ohne Umsatzsteuer": 138.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 139.8,
+        "Indizes ohne Umsatzsteuer": 139.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Heiz- und zentrale Wassererwärmungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 149.5,
+        "Indizes ohne Umsatzsteuer": 149.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 151.4,
+        "Indizes ohne Umsatzsteuer": 151.4
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Gas-, Wasser- und Entwässerungsanl. innerh. v.Geb.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 147.8,
+        "Indizes ohne Umsatzsteuer": 147.8
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 149.6,
+        "Indizes ohne Umsatzsteuer": 149.6
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Elektro-, Sicherheits- u. informationstechn. Anl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 142.5,
+        "Indizes ohne Umsatzsteuer": 142.5
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 143.5,
+        "Indizes ohne Umsatzsteuer": 143.5
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Blitzschutz-, Überspannungsschutz-, Erdungsanlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 139.2,
+        "Indizes ohne Umsatzsteuer": 139.2
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 140.0,
+        "Indizes ohne Umsatzsteuer": 140.0
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Aufzugsanl., Fahrtreppen, Fahrsteige, Förderanl.": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 119.6,
+        "Indizes ohne Umsatzsteuer": 119.6
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 119.8,
+        "Indizes ohne Umsatzsteuer": 119.8
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Gebäudeautomation": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 145.1,
+        "Indizes ohne Umsatzsteuer": 145.1
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 145.9,
+        "Indizes ohne Umsatzsteuer": 145.9
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    },
+    "Gewerbliche Betriebsgebäude | Dämm- und Brandschutzarbeiten an techn. Anlagen": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": 175.9,
+        "Indizes ohne Umsatzsteuer": 175.9
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": 179.7,
+        "Indizes ohne Umsatzsteuer": 179.7
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "...",
+        "Indizes ohne Umsatzsteuer": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Februar": {
+        "Indizes einschließlich Umsatzsteuer": "<value>",
+        "Indizes ohne Umsatzsteuer": "<value>"
+      },
+      "Mai": {
+        "Indizes einschließlich Umsatzsteuer": "<value>",
+        "Indizes ohne Umsatzsteuer": "<value>"
+      },
+      "August": {
+        "Indizes einschließlich Umsatzsteuer": "<value>",
+        "Indizes ohne Umsatzsteuer": "<value>"
+      },
+      "November": {
+        "Indizes einschließlich Umsatzsteuer": "<value>",
+        "Indizes ohne Umsatzsteuer": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 124,
+      "sampled_headers": [
+        "2025",
+        "Wohngebäude | Bauleistungen am Bauwerk",
+        "Wohngebäude | Erdarbeiten",
+        "Wohngebäude | Ramm-, Rüttel- und Pressarbeiten",
+        "Wohngebäude | Entwässerungskanalarbeiten",
+        "Wohngebäude | Betonarbeiten",
+        "Wohngebäude | Stahlbauarbeiten",
+        "Wohngebäude | Dachdeckungsarbeiten",
+        "Wohngebäude | Gerüstarbeiten",
+        "Wohngebäude | Naturwerksteinarbeiten",
+        "Wohngebäude | Putz- und Stuckarbeiten",
+        "Wohngebäude | Trockenbauarbeiten",
+        "Wohngebäude | Fliesen- und Plattenarbeiten",
+        "Wohngebäude | Tischlerarbeiten",
+        "Wohngebäude | Beschlagarbeiten",
+        "Wohngebäude | Metallbauarbeiten",
+        "Wohngebäude | Maler- und Lackierarbeiten, Beschichtungen",
+        "Wohngebäude | Korrosionsschutzarbeiten an Stahlbauten",
+        "Wohngebäude | Tapezierarbeiten",
+        "Wohngebäude | Heiz- und zentrale Wassererwärmungsanlagen",
+        "Wohngebäude | Gas-, Wasser- und Entwässerungsanl. innerh. v.Geb.",
+        "Wohngebäude | Elektro-, Sicherheits- u. informationstechn. Anl.",
+        "Wohngebäude | Blitzschutz-, Überspannungsschutz-, Erdungsanlagen",
+        "Wohngebäude | Aufzugsanl., Fahrtreppen, Fahrsteige, Förderanl.",
+        "Wohngebäude | Dämm- und Brandschutzarbeiten an techn. Anlagen",
+        "Bürogebäude | Rohbauarbeiten",
+        "Bürogebäude | Verbauarbeiten",
+        "Bürogebäude | Entwässerungskanalarbeiten",
+        "Bürogebäude | Betonarbeiten",
+        "Bürogebäude | Stahlbauarbeiten",
+        "Bürogebäude | Dachdeckungsarbeiten",
+        "Bürogebäude | Gerüstarbeiten",
+        "Bürogebäude | Naturwerksteinarbeiten",
+        "Bürogebäude | Putz- und Stuckarbeiten",
+        "Bürogebäude | Trockenbauarbeiten",
+        "Bürogebäude | Fliesen- und Plattenarbeiten",
+        "Bürogebäude | Tischlerarbeiten",
+        "Bürogebäude | Beschlagarbeiten",
+        "Bürogebäude | Metallbauarbeiten",
+        "Bürogebäude | Maler- und Lackierarbeiten, Beschichtungen",
+        "Bürogebäude | Bodenbelagarbeiten",
+        "Bürogebäude | Raumlufttechnische Anlagen",
+        "Bürogebäude | Gas-, Wasser- und Entwässerungsanl. innerh. v.Geb.",
+        "Bürogebäude | Blitzschutz-, Überspannungsschutz-, Erdungsanlagen",
+        "Bürogebäude | Gebäudeautomation",
+        "Gewerbliche Betriebsgebäude | Bauleistungen am Bauwerk",
+        "Gewerbliche Betriebsgebäude | Erdarbeiten",
+        "Gewerbliche Betriebsgebäude | Ramm-, Rüttel- und Pressarbeiten",
+        "Gewerbliche Betriebsgebäude | Mauerarbeiten",
+        "Gewerbliche Betriebsgebäude | Zimmer- und Holzbauarbeiten"
+      ]
+    },
+    "example_access_paths": [
+      "data['2025']['Februar']['Indizes einschließlich Umsatzsteuer']",
+      "data['Bürogebäude | Vorgehängte hinterlüftete Fassaden']['August']['Indizes einschließlich Umsatzsteuer']",
+      "data['Gewerbliche Betriebsgebäude | Dämm- und Brandschutzarbeiten an techn. Anlagen']['November']['Indizes ohne Umsatzsteuer']"
+    ]
+  }
+}

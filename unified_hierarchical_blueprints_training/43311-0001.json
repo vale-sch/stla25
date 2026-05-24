@@ -1,0 +1,839 @@
+{
+  "file_name": "43311-0001.xlsx",
+  "sheet_name": "43311-0001",
+  "title": [
+    "Elektrizitätserzeugung, Nettowärmeerzeugung, Brennstoffeinsatz: Deutschland, Jahre, Energieträger",
+    "Monatserhebung ü. Elektrizitäts- u. Wärmeerzeugung",
+    "Deutschland",
+    "Brennstoffeinsatz Elektrizitätserzeugung (brutto) Elektrizitätserzeugung (netto) Jahr Energieträger Nettowärmeerzeugung"
+  ],
+  "footnotes": [
+    "______________",
+    "Elektrizitätserzeugung, Brennstoffeinsatz:",
+    "Einschließlich Verbrauch für Zünd- und Stützfeuerung.",
+    "MWh = Megawattstunden",
+    "GJ  = Gigajoule",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:50:37"
+  ],
+  "data": {
+    "2024": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 2024
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 2024
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 2024
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 2024
+      }
+    },
+    "2024 | Steinkohlen": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 26258109.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 23760336.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 11754721.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 256374038.0
+      }
+    },
+    "2024 | Steinkohlenkoks": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Steinkohlenbriketts": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Kohlenwertstoffe aus Steinkohle": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Sonstige Steinkohlen": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Rohbraunkohlen": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 76810776.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 71076760.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 4099447.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 723476391.0
+      }
+    },
+    "2024 | Hartbraunkohlen": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Braunkohlenbriketts": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Braunkohlenkoks": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Wirbelschichtkohle": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Staub- und Trockenkohle": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Sonstige Braunkohlen": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Dieselkraftstoff": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 994.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 706.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 10480.0
+      }
+    },
+    "2024 | Heizöl, leicht": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 571400.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 522879.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 332861.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 7029363.0
+      }
+    },
+    "2024 | Heizöl, schwer": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 171941.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 154814.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 20645.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 1779389.0
+      }
+    },
+    "2024 | Flüssiggas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Raffineriegas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Petrolkoks": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Sonstige Mineralölprodukte": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Erdgas, Erdölgas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 49271198.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 47744737.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 44938409.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 452294932.0
+      }
+    },
+    "2024 | Grubengas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 491218.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 486810.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 4705550.0
+      }
+    },
+    "2024 | Kokereigas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Hochofengas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Sonstige hergestellte Gase": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Wasserstoff": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Laufwasser": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 17549032.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 17400480.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Speicherwasser": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 938735.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 931104.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Pumpspeicherwasser": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Pumpspeicher mit natürlichem Zufluss": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 482884.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 482884.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Pumpspeicher ohne natürlichen Zufluss": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Windkraft": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Photovoltaik": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Geothermie": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Wärmepumpen (Erd- und Umweltwärme)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Solarthermie": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Feste biogene Stoffe": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 4591251.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 4074440.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 5876531.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 72989736.0
+      }
+    },
+    "2024 | Flüssige biogene Stoffe": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Biogas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 2654989.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 2564675.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 2157775.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 24857938.0
+      }
+    },
+    "2024 | Biomethan (Bioerdgas)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 884680.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 868104.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 1007180.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 8167011.0
+      }
+    },
+    "2024 | Klärgas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Deponiegas": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 62409.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 58672.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 30707.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 643783.0
+      }
+    },
+    "2024 | Sonstige erneuerbare Energien": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Klärschlamm": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 229265.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 198269.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 112146.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 2725670.0
+      }
+    },
+    "2024 | Abfall (Hausmüll, Industrie)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Abfall (Industrie)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 462155.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 302544.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 1129490.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 9949729.0
+      }
+    },
+    "2024 | Abfall (Hausmüll, Siedlungsabfälle)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 10360013.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 8103055.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 17764277.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 191374455.0
+      }
+    },
+    "2024 | Kernenergie": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Wärme": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 463821.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 449226.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 1454900.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 10094210.0
+      }
+    },
+    "2024 | Strom (Elektrokessel)": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 92187.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 338768.0
+      }
+    },
+    "2024 | Sonstige Energieträger": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "."
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "."
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      }
+    },
+    "2024 | Andere Speicher": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "-"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "-"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      }
+    },
+    "2024 | Insgesamt": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": 192629249.0
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": 179503950.0
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": 91628941.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 1772348638.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Elektrizitätserzeugung (brutto)": {
+        "MWh": "<value>"
+      },
+      "Elektrizitätserzeugung (netto)": {
+        "MWh": "<value>"
+      },
+      "Nettowärmeerzeugung": {
+        "MWh": "<value>"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 53,
+      "sampled_headers": [
+        "2024",
+        "2024 | Steinkohlen",
+        "2024 | Steinkohlenkoks",
+        "2024 | Steinkohlenbriketts",
+        "2024 | Kohlenwertstoffe aus Steinkohle",
+        "2024 | Sonstige Steinkohlen",
+        "2024 | Rohbraunkohlen",
+        "2024 | Hartbraunkohlen",
+        "2024 | Braunkohlenbriketts",
+        "2024 | Braunkohlenkoks",
+        "2024 | Wirbelschichtkohle",
+        "2024 | Staub- und Trockenkohle",
+        "2024 | Sonstige Braunkohlen",
+        "2024 | Dieselkraftstoff",
+        "2024 | Heizöl, leicht",
+        "2024 | Heizöl, schwer",
+        "2024 | Flüssiggas",
+        "2024 | Raffineriegas",
+        "2024 | Petrolkoks",
+        "2024 | Sonstige Mineralölprodukte",
+        "2024 | Erdgas, Erdölgas",
+        "2024 | Grubengas",
+        "2024 | Kokereigas",
+        "2024 | Hochofengas",
+        "2024 | Sonstige hergestellte Gase",
+        "2024 | Wasserstoff",
+        "2024 | Laufwasser",
+        "2024 | Speicherwasser",
+        "2024 | Pumpspeicherwasser",
+        "2024 | Pumpspeicher mit natürlichem Zufluss",
+        "2024 | Pumpspeicher ohne natürlichen Zufluss",
+        "2024 | Windkraft",
+        "2024 | Photovoltaik",
+        "2024 | Geothermie",
+        "2024 | Wärmepumpen (Erd- und Umweltwärme)",
+        "2024 | Solarthermie",
+        "2024 | Feste biogene Stoffe",
+        "2024 | Flüssige biogene Stoffe",
+        "2024 | Biogas",
+        "2024 | Biomethan (Bioerdgas)",
+        "2024 | Klärgas",
+        "2024 | Deponiegas",
+        "2024 | Sonstige erneuerbare Energien",
+        "2024 | Klärschlamm",
+        "2024 | Abfall (Hausmüll, Industrie)",
+        "2024 | Abfall (Industrie)",
+        "2024 | Abfall (Hausmüll, Siedlungsabfälle)",
+        "2024 | Kernenergie",
+        "2024 | Wärme",
+        "2024 | Strom (Elektrokessel)"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Elektrizitätserzeugung (brutto)']['MWh']",
+      "data['2024 | Laufwasser']['Nettowärmeerzeugung']['MWh']",
+      "data['2024 | Insgesamt']['Brennstoffeinsatz']['GJ']"
+    ]
+  }
+}

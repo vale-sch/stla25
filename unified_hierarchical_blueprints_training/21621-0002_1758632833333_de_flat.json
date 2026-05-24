@@ -1,0 +1,234 @@
+{
+  "file_name": "21621-0002_1758632833333_de_flat.csv",
+  "sheet_name": "21621-0002_1758632833333_de_flat",
+  "title": [
+    "Berichterstattung über öffentliche Kulturausgaben",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2021"
+  ],
+  "footnotes": [],
+  "data": {
+    "Bibliotheken und Archive": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 355.1
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 938.4
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 1791.8
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 498.3
+        }
+      }
+    },
+    "Denkmalschutz und -pflege": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 196.9
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 234.3
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 739.0
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 307.8
+        }
+      }
+    },
+    "Insgesamt": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 3498.8
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 5828.5
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 14940.1
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 5612.8
+        }
+      }
+    },
+    "Kulturelle Angelegenheiten im Ausland": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 723.5
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 731.2
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 7.7
+        }
+      }
+    },
+    "Museen, Sammlungen, Ausstellungen": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 721.2
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 1384.1
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 2879.0
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 773.7
+        }
+      }
+    },
+    "Sonstige Kulturpflege": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 1248.3
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 883.1
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 3109.7
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 978.2
+        }
+      }
+    },
+    "Theater und Musik": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 253.8
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 2316.5
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 4614.0
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 2043.7
+        }
+      }
+    },
+    "Verwaltung für kulturelle Angelegenheiten": {
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 72.0
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 363.4
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 291.4
+        }
+      }
+    },
+    "Öffentliche Kunsthochschulen": {
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 712.1
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": 712.1
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bund": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Gemeinden": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Länder": {
+        "Öffentliche Ausgaben für Kultur": {
+          "Mill. EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "Bibliotheken und Archive",
+        "Denkmalschutz und -pflege",
+        "Insgesamt",
+        "Kulturelle Angelegenheiten im Ausland",
+        "Museen, Sammlungen, Ausstellungen",
+        "Sonstige Kulturpflege",
+        "Theater und Musik",
+        "Verwaltung für kulturelle Angelegenheiten",
+        "Öffentliche Kunsthochschulen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bibliotheken und Archive']['Bund']['Öffentliche Ausgaben für Kultur']['Mill. EUR']",
+      "data['Museen, Sammlungen, Ausstellungen']['Insgesamt']['Öffentliche Ausgaben für Kultur']['Mill. EUR']",
+      "data['Öffentliche Kunsthochschulen']['Länder']['Öffentliche Ausgaben für Kultur']['Mill. EUR']"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "file_name": "73151-0002_1758650602403_de_flat.csv",
+  "sheet_name": "73151-0002_1758650602403_de_flat",
+  "title": [
+    "Lohnsteuerstatistik (Anmeldungen)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "11 bis 50 Arbeitnehmer": {
+      "Arbeitgeber": {
+        "Anzahl": 497444
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": 29351
+      },
+      "Arbeitnehmer": {
+        "Anzahl": 10458790
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": 118501
+      }
+    },
+    "251 und mehr Arbeitnehmer": {
+      "Arbeitgeber": {
+        "Anzahl": 23807
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": 3647
+      },
+      "Arbeitnehmer": {
+        "Anzahl": 29929966
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": 587908
+      }
+    },
+    "51 bis 250 Arbeitnehmer": {
+      "Arbeitgeber": {
+        "Anzahl": 101717
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": 8759
+      },
+      "Arbeitnehmer": {
+        "Anzahl": 10261608
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": 168236
+      }
+    },
+    "Insgesamt": {
+      "Arbeitgeber": {
+        "Anzahl": 2425552
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": 87585
+      },
+      "Arbeitnehmer": {
+        "Anzahl": 57135681
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": 953914
+      }
+    },
+    "bis 10 Arbeitnehmer": {
+      "Arbeitgeber": {
+        "Anzahl": 1802584
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": 45828
+      },
+      "Arbeitnehmer": {
+        "Anzahl": 6485317
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": 79269
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Arbeitgeber": {
+        "Anzahl": "<value>"
+      },
+      "Arbeitgeber, die BAV-Förderbetrag auszahlen": {
+        "Anzahl": "<value>"
+      },
+      "Arbeitnehmer": {
+        "Anzahl": "<value>"
+      },
+      "Arbeitnehmer mit BAV-Förderbetrag": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "11 bis 50 Arbeitnehmer",
+        "251 und mehr Arbeitnehmer",
+        "51 bis 250 Arbeitnehmer",
+        "Insgesamt",
+        "bis 10 Arbeitnehmer"
+      ]
+    },
+    "example_access_paths": [
+      "data['11 bis 50 Arbeitnehmer']['Arbeitgeber']['Anzahl']",
+      "data['51 bis 250 Arbeitnehmer']['Arbeitnehmer']['Anzahl']",
+      "data['bis 10 Arbeitnehmer']['Arbeitnehmer mit BAV-Förderbetrag']['Anzahl']"
+    ]
+  }
+}

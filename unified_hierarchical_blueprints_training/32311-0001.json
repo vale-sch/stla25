@@ -1,0 +1,208 @@
+{
+  "file_name": "32311-0001.xlsx",
+  "sheet_name": "32311-0001",
+  "title": [
+    "Unfälle mit wassergefährdenden Stoffen, Freigesetzte Menge, Wiedergewonnene Menge: Deutschland, Jahre",
+    "Erhebung d. Unfälle mit wassergefährdenden Stoffen",
+    "Deutschland",
+    "Freigesetzte Menge Jahr Unfälle Wiedergewonnene Menge"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:33:35"
+  ],
+  "data": {
+    "2010": {
+      "Unfälle": {
+        "Anzahl": 2460.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 24077.7
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 18857.6
+      }
+    },
+    "2011": {
+      "Unfälle": {
+        "Anzahl": 2253.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 7450.6
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 3951.0
+      }
+    },
+    "2012": {
+      "Unfälle": {
+        "Anzahl": 2292.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 14456.7
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 8268.3
+      }
+    },
+    "2013": {
+      "Unfälle": {
+        "Anzahl": 2538.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 11074.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 4677.2
+      }
+    },
+    "2014": {
+      "Unfälle": {
+        "Anzahl": 2539.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 11861.4
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 7272.5
+      }
+    },
+    "2015": {
+      "Unfälle": {
+        "Anzahl": 2600.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 15488.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 6103.4
+      }
+    },
+    "2016": {
+      "Unfälle": {
+        "Anzahl": 2721.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 7453.3
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 3789.3
+      }
+    },
+    "2017": {
+      "Unfälle": {
+        "Anzahl": 2714.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 10768.5
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 5119.7
+      }
+    },
+    "2018": {
+      "Unfälle": {
+        "Anzahl": 2448.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 10317.7
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 7092.1
+      }
+    },
+    "2019": {
+      "Unfälle": {
+        "Anzahl": 2351.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 31201.9
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 28433.7
+      }
+    },
+    "2020": {
+      "Unfälle": {
+        "Anzahl": 2023.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 7728.9
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 4754.4
+      }
+    },
+    "2021": {
+      "Unfälle": {
+        "Anzahl": 1979.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 16105.9
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 14736.1
+      }
+    },
+    "2022": {
+      "Unfälle": {
+        "Anzahl": 1878.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 7088.3
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 5109.9
+      }
+    },
+    "2023": {
+      "Unfälle": {
+        "Anzahl": 1876.0
+      },
+      "Freigesetzte Menge": {
+        "cbm": 20957.9
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 17635.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Unfälle": {
+        "Anzahl": "<value>"
+      },
+      "Freigesetzte Menge": {
+        "cbm": "<value>"
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010']['Unfälle']['Anzahl']",
+      "data['2017']['Freigesetzte Menge']['cbm']",
+      "data['2023']['Wiedergewonnene Menge']['cbm']"
+    ]
+  }
+}

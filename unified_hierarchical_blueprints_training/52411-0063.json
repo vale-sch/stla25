@@ -1,0 +1,136 @@
+{
+  "file_name": "52411-0063.xlsx",
+  "sheet_name": "52411-0063",
+  "title": [
+    "Insolvenzverfahren (Unternehmen), Voraussichtliche Forderungen (Unternehmen), Arbeitnehmer: Deutschland, Jahre, Unternehmensgrößenklassen",
+    "Statistik über beantragte Insolvenzverfahren",
+    "Deutschland",
+    "Insolvenzverfahren (Unternehmen) Jahr Unternehmensgrößenklassen Von Insolvenzverfahren betroffene Arbeitnehmer Voraussichtliche Forderungen (Unternehmen)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:45:53"
+  ],
+  "data": {
+    "2024": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 2024
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 2024
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | 1 Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 1572.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 2031861.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 1572.0
+      }
+    },
+    "2024 | 2 bis 5 Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 2484.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 1894118.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 8008.0
+      }
+    },
+    "2024 | 6 bis 10 Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 1304.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 1267241.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 10026.0
+      }
+    },
+    "2024 | 11 bis 100 Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 2233.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 7517377.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 64179.0
+      }
+    },
+    "2024 | Über 100 Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 259.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 13081950.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 100709.0
+      }
+    },
+    "2024 | Unbekannt oder kein Arbeitnehmer": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 13960.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 32286561.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": "x"
+      }
+    },
+    "2024 | Insgesamt": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": 21812.0
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": 58079107.0
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": 184494.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insolvenzverfahren (Unternehmen)": {
+        "Anzahl": "<value>"
+      },
+      "Voraussichtliche Forderungen (Unternehmen)": {
+        "Tsd. EUR": "<value>"
+      },
+      "Von Insolvenzverfahren betroffene Arbeitnehmer": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2024",
+        "2024 | 1 Arbeitnehmer",
+        "2024 | 2 bis 5 Arbeitnehmer",
+        "2024 | 6 bis 10 Arbeitnehmer",
+        "2024 | 11 bis 100 Arbeitnehmer",
+        "2024 | Über 100 Arbeitnehmer",
+        "2024 | Unbekannt oder kein Arbeitnehmer",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Insolvenzverfahren (Unternehmen)']['Anzahl']",
+      "data['2024 | 11 bis 100 Arbeitnehmer']['Voraussichtliche Forderungen (Unternehmen)']['Tsd. EUR']",
+      "data['2024 | Insgesamt']['Von Insolvenzverfahren betroffene Arbeitnehmer']['Anzahl']"
+    ]
+  }
+}

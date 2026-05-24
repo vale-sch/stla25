@@ -1,0 +1,208 @@
+{
+  "file_name": "41161-0010.xlsx",
+  "sheet_name": "41161-0010",
+  "title": [
+    "Waldfläche: Bundesländer, Jahre, Waldeigentumsarten",
+    "Strukturerhebung der Forstbetriebe",
+    "Waldfläche (ha)",
+    "Jahr Bundesländer Waldeigentumsarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:42:27"
+  ],
+  "data": {
+    "2022": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 2022,
+        "Landeswald": 2022,
+        "Körperschaftswald": 2022,
+        "Privatwald": 2022,
+        "Insgesamt": 2022
+      }
+    },
+    "2022 | Baden-Württemberg": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 7013.28,
+        "Landeswald": 333738.54,
+        "Körperschaftswald": 544641.07,
+        "Privatwald": 466911.05,
+        "Insgesamt": 1352303.94
+      }
+    },
+    "2022 | Bayern": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 36221.42,
+        "Landeswald": 813101.09,
+        "Körperschaftswald": 312979.23,
+        "Privatwald": 1342409.35,
+        "Insgesamt": 2504711.09
+      }
+    },
+    "2022 | Berlin": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 141.4,
+        "Landeswald": 29464.76,
+        "Körperschaftswald": "-",
+        "Privatwald": 3440.33,
+        "Insgesamt": 33046.49
+      }
+    },
+    "2022 | Brandenburg": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 55892.99,
+        "Landeswald": 273140.01,
+        "Körperschaftswald": 64895.94,
+        "Privatwald": 469493.14,
+        "Insgesamt": 863422.08
+      }
+    },
+    "2022 | Bremen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 197.76,
+        "Landeswald": "-",
+        "Körperschaftswald": "-",
+        "Privatwald": 183.06,
+        "Insgesamt": 380.82
+      }
+    },
+    "2022 | Hamburg": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 16.92,
+        "Landeswald": 4633.6,
+        "Körperschaftswald": "-",
+        "Privatwald": 913.13,
+        "Insgesamt": 5563.65
+      }
+    },
+    "2022 | Hessen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 6827.9,
+        "Landeswald": 340718.94,
+        "Körperschaftswald": 302822.93,
+        "Privatwald": 197886.88,
+        "Insgesamt": 848256.65
+      }
+    },
+    "2022 | Mecklenburg-Vorpommern": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 44322.82,
+        "Landeswald": 222045.63,
+        "Körperschaftswald": 43370.16,
+        "Privatwald": 146208.09,
+        "Insgesamt": 455946.7
+      }
+    },
+    "2022 | Niedersachsen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 40544.72,
+        "Landeswald": 301946.3,
+        "Körperschaftswald": 162624.69,
+        "Privatwald": 433947.17,
+        "Insgesamt": 939062.88
+      }
+    },
+    "2022 | Nordrhein-Westfalen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 16851.17,
+        "Landeswald": 118548.82,
+        "Körperschaftswald": 175735.62,
+        "Privatwald": 504918.6,
+        "Insgesamt": 816054.21
+      }
+    },
+    "2022 | Rheinland-Pfalz": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 11087.09,
+        "Landeswald": 214405.7,
+        "Körperschaftswald": 381173.42,
+        "Privatwald": 148631.44,
+        "Insgesamt": 755297.65
+      }
+    },
+    "2022 | Saarland": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 293.1,
+        "Landeswald": 38035.5,
+        "Körperschaftswald": 28099.18,
+        "Privatwald": 14157.42,
+        "Insgesamt": 80585.2
+      }
+    },
+    "2022 | Sachsen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 25583.2,
+        "Landeswald": 205357.69,
+        "Körperschaftswald": 43027.32,
+        "Privatwald": 180356.42,
+        "Insgesamt": 454324.63
+      }
+    },
+    "2022 | Sachsen-Anhalt": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 42136.19,
+        "Landeswald": 156060.0,
+        "Körperschaftswald": 24373.33,
+        "Privatwald": 206110.87,
+        "Insgesamt": 428680.39
+      }
+    },
+    "2022 | Schleswig-Holstein": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 2805.06,
+        "Landeswald": 50116.4,
+        "Körperschaftswald": 30294.55,
+        "Privatwald": 81841.32,
+        "Insgesamt": 165057.33
+      }
+    },
+    "2022 | Thüringen": {
+      "Waldeigentumsarten": {
+        "Bundeswald": 16201.31,
+        "Landeswald": 200078.56,
+        "Körperschaftswald": 85222.57,
+        "Privatwald": 177776.0,
+        "Insgesamt": 479278.44
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Waldeigentumsarten": {
+        "Bundeswald": "<value>",
+        "Landeswald": "<value>",
+        "Körperschaftswald": "<value>",
+        "Privatwald": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2022",
+        "2022 | Baden-Württemberg",
+        "2022 | Bayern",
+        "2022 | Berlin",
+        "2022 | Brandenburg",
+        "2022 | Bremen",
+        "2022 | Hamburg",
+        "2022 | Hessen",
+        "2022 | Mecklenburg-Vorpommern",
+        "2022 | Niedersachsen",
+        "2022 | Nordrhein-Westfalen",
+        "2022 | Rheinland-Pfalz",
+        "2022 | Saarland",
+        "2022 | Sachsen",
+        "2022 | Sachsen-Anhalt",
+        "2022 | Schleswig-Holstein",
+        "2022 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Waldeigentumsarten']['Bundeswald']",
+      "data['2022 | Mecklenburg-Vorpommern']['Waldeigentumsarten']['Körperschaftswald']",
+      "data['2022 | Thüringen']['Waldeigentumsarten']['Insgesamt']"
+    ]
+  }
+}

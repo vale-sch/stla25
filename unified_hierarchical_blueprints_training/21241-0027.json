@@ -1,0 +1,181 @@
+{
+  "file_name": "21241-0027.xlsx",
+  "sheet_name": "21241-0027",
+  "title": [
+    "Pflegeschulen: Bundesländer, Stichtag, Art der Trägerschaft der Pflegeschulen",
+    "Pflegeausbildungsstatistik",
+    "Pflegeschulen (Anzahl)",
+    "Art der Trägerschaft der Pflegeschulen Stichtag Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:39:30"
+  ],
+  "data": {
+    "31.12.2024 | Baden-Württemberg": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 69.0,
+        "Privat": 47.0,
+        "Freigemeinnützig": 53.0,
+        "Insgesamt": 169.0
+      }
+    },
+    "31.12.2024 | Bayern": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 73.0,
+        "Privat": 64.0,
+        "Freigemeinnützig": 60.0,
+        "Insgesamt": 197.0
+      }
+    },
+    "31.12.2024 | Berlin": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": "-",
+        "Privat": 5.0,
+        "Freigemeinnützig": 36.0,
+        "Insgesamt": 41.0
+      }
+    },
+    "31.12.2024 | Brandenburg": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 8.0,
+        "Privat": 6.0,
+        "Freigemeinnützig": 17.0,
+        "Insgesamt": 31.0
+      }
+    },
+    "31.12.2024 | Bremen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 2.0,
+        "Privat": 2.0,
+        "Freigemeinnützig": 8.0,
+        "Insgesamt": 12.0
+      }
+    },
+    "31.12.2024 | Hamburg": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 3.0,
+        "Privat": 2.0,
+        "Freigemeinnützig": 9.0,
+        "Insgesamt": 14.0
+      }
+    },
+    "31.12.2024 | Hessen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 24.0,
+        "Privat": 33.0,
+        "Freigemeinnützig": 42.0,
+        "Insgesamt": 99.0
+      }
+    },
+    "31.12.2024 | Mecklenburg-Vorpommern": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 7.0,
+        "Privat": 8.0,
+        "Freigemeinnützig": 13.0,
+        "Insgesamt": 28.0
+      }
+    },
+    "31.12.2024 | Niedersachsen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 57.0,
+        "Privat": 38.0,
+        "Freigemeinnützig": 59.0,
+        "Insgesamt": 154.0
+      }
+    },
+    "31.12.2024 | Nordrhein-Westfalen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 45.0,
+        "Privat": 50.0,
+        "Freigemeinnützig": 188.0,
+        "Insgesamt": 283.0
+      }
+    },
+    "31.12.2024 | Rheinland-Pfalz": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 32.0,
+        "Privat": 2.0,
+        "Freigemeinnützig": 29.0,
+        "Insgesamt": 63.0
+      }
+    },
+    "31.12.2024 | Saarland": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 5.0,
+        "Privat": 2.0,
+        "Freigemeinnützig": 10.0,
+        "Insgesamt": 17.0
+      }
+    },
+    "31.12.2024 | Sachsen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 22.0,
+        "Privat": 20.0,
+        "Freigemeinnützig": 47.0,
+        "Insgesamt": 89.0
+      }
+    },
+    "31.12.2024 | Sachsen-Anhalt": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 11.0,
+        "Privat": 10.0,
+        "Freigemeinnützig": 24.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "31.12.2024 | Schleswig-Holstein": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 4.0,
+        "Privat": 9.0,
+        "Freigemeinnützig": 22.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "31.12.2024 | Thüringen": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 10.0,
+        "Privat": 9.0,
+        "Freigemeinnützig": 24.0,
+        "Insgesamt": 43.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": "<value>",
+        "Privat": "<value>",
+        "Freigemeinnützig": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "31.12.2024 | Baden-Württemberg",
+        "31.12.2024 | Bayern",
+        "31.12.2024 | Berlin",
+        "31.12.2024 | Brandenburg",
+        "31.12.2024 | Bremen",
+        "31.12.2024 | Hamburg",
+        "31.12.2024 | Hessen",
+        "31.12.2024 | Mecklenburg-Vorpommern",
+        "31.12.2024 | Niedersachsen",
+        "31.12.2024 | Nordrhein-Westfalen",
+        "31.12.2024 | Rheinland-Pfalz",
+        "31.12.2024 | Saarland",
+        "31.12.2024 | Sachsen",
+        "31.12.2024 | Sachsen-Anhalt",
+        "31.12.2024 | Schleswig-Holstein",
+        "31.12.2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Baden-Württemberg']['Art der Trägerschaft der Pflegeschulen']['Öffentlich']",
+      "data['31.12.2024 | Niedersachsen']['Art der Trägerschaft der Pflegeschulen']['Freigemeinnützig']",
+      "data['31.12.2024 | Thüringen']['Art der Trägerschaft der Pflegeschulen']['Insgesamt']"
+    ]
+  }
+}

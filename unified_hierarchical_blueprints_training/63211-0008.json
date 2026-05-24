@@ -1,0 +1,2119 @@
+{
+  "file_name": "63211-0008.xlsx",
+  "sheet_name": "63211-0008",
+  "title": [
+    "Ausstattungsbestand je 100 Haushalte (EVS): Früheres Bundesgebiet/Neue Länder, Stichtag, Gebrauchsgüter, Haushaltsgröße",
+    "Einkommens- u.Verbrauchsstichproben: Allg. Angaben",
+    "Einheit Erfasste Haushalte ---------- Hochgerechnete Haushalte ---------- Ausstattungsbestand je 100 Haushalte Gebrauchsgüter Früheres Bundesgebiet Neue Länder"
+  ],
+  "footnotes": [
+    "______________",
+    "Früheres Bundesgebiet/Neue Länder:",
+    "1962: Früheres Bundesgebiet ohne Berlin-West.",
+    "1969 bis einschließlich 2008: Früheres Bundesgebiet",
+    "einschließlich Berlin-West.",
+    "Bis einschließlich 2008: Neue Länder und Berlin-Ost.",
+    "Ab 2013: Früheres Bundesgebiet ohne Berlin-West,",
+    "Neue Länder und Berlin.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 16:01:20"
+  ],
+  "data": {
+    "01.01.2018 | Erfasste Haushalte | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 14292.0,
+        "Haushalte mit 2 Personen": 17670.0,
+        "Haushalte mit 3 Personen": 6402.0,
+        "Haushalte mit 4 Personen": 5439.0,
+        "Haushalte mit 5 und mehr Personen": 1812.0,
+        "Insgesamt": 45615.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 4672.0,
+        "Haushalte mit 2 Personen": 5795.0,
+        "Haushalte mit 3 Personen": 1865.0,
+        "Haushalte mit 4 Personen": 1208.0,
+        "Haushalte mit 5 und mehr Personen": 312.0,
+        "Insgesamt": 13852.0
+      }
+    },
+    "01.01.2018 | Hochgerechnete Haushalte | 1000": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 13132.0,
+        "Haushalte mit 2 Personen": 10720.0,
+        "Haushalte mit 3 Personen": 3959.0,
+        "Haushalte mit 4 Personen": 3193.0,
+        "Haushalte mit 5 und mehr Personen": 1190.0,
+        "Insgesamt": 32193.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 3682.0,
+        "Haushalte mit 2 Personen": 2980.0,
+        "Haushalte mit 3 Personen": 959.0,
+        "Haushalte mit 4 Personen": 595.0,
+        "Haushalte mit 5 und mehr Personen": 187.0,
+        "Insgesamt": 8403.0
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 65.4,
+        "Haushalte mit 2 Personen": 123.3,
+        "Haushalte mit 3 Personen": 162.7,
+        "Haushalte mit 4 Personen": 177.5,
+        "Haushalte mit 5 und mehr Personen": 179.1,
+        "Insgesamt": 112.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 52.4,
+        "Haushalte mit 2 Personen": 112.4,
+        "Haushalte mit 3 Personen": 139.1,
+        "Haushalte mit 4 Personen": 159.9,
+        "Haushalte mit 5 und mehr Personen": 152.6,
+        "Insgesamt": 93.4
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen, Elektroauto, Plug-in-Hybrid | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen fabrikneu gekauft | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 23.2,
+        "Haushalte mit 2 Personen": 44.1,
+        "Haushalte mit 3 Personen": 46.3,
+        "Haushalte mit 4 Personen": 45.9,
+        "Haushalte mit 5 und mehr Personen": 41.0,
+        "Insgesamt": 35.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 18.2,
+        "Haushalte mit 2 Personen": 44.4,
+        "Haushalte mit 3 Personen": 39.4,
+        "Haushalte mit 4 Personen": 39.0,
+        "Haushalte mit 5 und mehr Personen": 35.8,
+        "Insgesamt": 31.8
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pkw fabrikneu gekauft, Elektroauto, Plug-in-Hybrid | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen gebraucht gekauft | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 38.8,
+        "Haushalte mit 2 Personen": 71.6,
+        "Haushalte mit 3 Personen": 105.1,
+        "Haushalte mit 4 Personen": 119.6,
+        "Haushalte mit 5 und mehr Personen": 126.2,
+        "Insgesamt": 69.2
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 32.4,
+        "Haushalte mit 2 Personen": 63.4,
+        "Haushalte mit 3 Personen": 92.8,
+        "Haushalte mit 4 Personen": 111.4,
+        "Haushalte mit 5 und mehr Personen": 110.9,
+        "Insgesamt": 57.6
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pkw gebraucht gekauft, Elektroauto, Plug-in-Hybrid | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen geleast | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 3.3,
+        "Haushalte mit 2 Personen": 7.6,
+        "Haushalte mit 3 Personen": 11.3,
+        "Haushalte mit 4 Personen": 12.0,
+        "Haushalte mit 5 und mehr Personen": 11.8,
+        "Insgesamt": 6.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 1.8,
+        "Haushalte mit 2 Personen": 4.6,
+        "Haushalte mit 3 Personen": 6.9,
+        "Haushalte mit 4 Personen": 9.6,
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": 4.0
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pkw geleast, Elektroauto, Plug-in-Hybrid | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Krafträder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 7.3,
+        "Haushalte mit 2 Personen": 15.1,
+        "Haushalte mit 3 Personen": 26.5,
+        "Haushalte mit 4 Personen": 28.7,
+        "Haushalte mit 5 und mehr Personen": 28.6,
+        "Insgesamt": 15.2
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 4.6,
+        "Haushalte mit 2 Personen": 12.0,
+        "Haushalte mit 3 Personen": 21.2,
+        "Haushalte mit 4 Personen": 26.3,
+        "Haushalte mit 5 und mehr Personen": 24.0,
+        "Insgesamt": 11.1
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | E-Roller, E-Bike mit Führerscheinpflicht | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Motorrad, Motorroller | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kleinkraftrad (Moped, Mofa, Mokick) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fahrrad | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 92.3,
+        "Haushalte mit 2 Personen": 179.1,
+        "Haushalte mit 3 Personen": 257.9,
+        "Haushalte mit 4 Personen": 354.4,
+        "Haushalte mit 5 und mehr Personen": 454.8,
+        "Insgesamt": 181.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 88.7,
+        "Haushalte mit 2 Personen": 175.6,
+        "Haushalte mit 3 Personen": 255.9,
+        "Haushalte mit 4 Personen": 358.5,
+        "Haushalte mit 5 und mehr Personen": 464.3,
+        "Insgesamt": 166.0
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pedelec (E-Bike ohne Führerscheinpflicht) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | E-Scooter (Tretroller m.Elektroantr. oh. Füh.pfl.) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 115.2,
+        "Haushalte mit 2 Personen": 168.2,
+        "Haushalte mit 3 Personen": 198.0,
+        "Haushalte mit 4 Personen": 206.3,
+        "Haushalte mit 5 und mehr Personen": 211.3,
+        "Insgesamt": 155.6
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 119.9,
+        "Haushalte mit 2 Personen": 179.3,
+        "Haushalte mit 3 Personen": 198.9,
+        "Haushalte mit 4 Personen": 205.7,
+        "Haushalte mit 5 und mehr Personen": 209.1,
+        "Insgesamt": 158.0
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | (Farb-)Fernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Schwarzweiß-Fernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Flachbildfernseher (LCD, Plasma) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 94.0,
+        "Haushalte mit 2 Personen": 147.2,
+        "Haushalte mit 3 Personen": 176.8,
+        "Haushalte mit 4 Personen": 186.2,
+        "Haushalte mit 5 und mehr Personen": 186.8,
+        "Insgesamt": 134.5
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 100.8,
+        "Haushalte mit 2 Personen": 159.4,
+        "Haushalte mit 3 Personen": 179.7,
+        "Haushalte mit 4 Personen": 186.7,
+        "Haushalte mit 5 und mehr Personen": 184.2,
+        "Insgesamt": 138.5
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | DVD-Player/Recorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 56.2,
+        "Haushalte mit 2 Personen": 81.2,
+        "Haushalte mit 3 Personen": 109.2,
+        "Haushalte mit 4 Personen": 120.2,
+        "Haushalte mit 5 und mehr Personen": 122.5,
+        "Insgesamt": 79.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 60.3,
+        "Haushalte mit 2 Personen": 86.1,
+        "Haushalte mit 3 Personen": 107.0,
+        "Haushalte mit 4 Personen": 120.2,
+        "Haushalte mit 5 und mehr Personen": 115.5,
+        "Insgesamt": 80.2
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Videorecorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 7.2,
+        "Haushalte mit 2 Personen": 15.9,
+        "Haushalte mit 3 Personen": 27.1,
+        "Haushalte mit 4 Personen": 31.9,
+        "Haushalte mit 5 und mehr Personen": 35.1,
+        "Insgesamt": 16.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 7.7,
+        "Haushalte mit 2 Personen": 18.8,
+        "Haushalte mit 3 Personen": 23.1,
+        "Haushalte mit 4 Personen": 28.0,
+        "Haushalte mit 5 und mehr Personen": 31.4,
+        "Insgesamt": 15.4
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) analog | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 2.8,
+        "Haushalte mit 2 Personen": 6.2,
+        "Haushalte mit 3 Personen": 8.9,
+        "Haushalte mit 4 Personen": 10.2,
+        "Haushalte mit 5 und mehr Personen": 11.6,
+        "Insgesamt": 5.7
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 2.6,
+        "Haushalte mit 2 Personen": 7.4,
+        "Haushalte mit 3 Personen": 8.1,
+        "Haushalte mit 4 Personen": 9.4,
+        "Haushalte mit 5 und mehr Personen": 10.7,
+        "Insgesamt": 5.6
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) digital | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 4.4,
+        "Haushalte mit 2 Personen": 9.7,
+        "Haushalte mit 3 Personen": 18.2,
+        "Haushalte mit 4 Personen": 21.6,
+        "Haushalte mit 5 und mehr Personen": 23.5,
+        "Insgesamt": 10.3
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 5.1,
+        "Haushalte mit 2 Personen": 11.4,
+        "Haushalte mit 3 Personen": 15.0,
+        "Haushalte mit 4 Personen": 18.6,
+        "Haushalte mit 5 und mehr Personen": 20.6,
+        "Insgesamt": 9.8
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Schmalfilmkamera | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Projektionsapparat | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Projektionsapparat für Dia | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Projektionsapparat für Schmalfilm | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fotoapparat | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 86.7,
+        "Haushalte mit 2 Personen": 137.9,
+        "Haushalte mit 3 Personen": 156.2,
+        "Haushalte mit 4 Personen": 170.5,
+        "Haushalte mit 5 und mehr Personen": 181.2,
+        "Insgesamt": 124.1
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 86.4,
+        "Haushalte mit 2 Personen": 132.2,
+        "Haushalte mit 3 Personen": 143.8,
+        "Haushalte mit 4 Personen": 171.5,
+        "Haushalte mit 5 und mehr Personen": 172.0,
+        "Insgesamt": 117.1
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Spiegelreflexkamera | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kleinbildsucherkamera | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pocket-Kamera | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fotoapparat analog | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 27.1,
+        "Haushalte mit 2 Personen": 38.3,
+        "Haushalte mit 3 Personen": 32.1,
+        "Haushalte mit 4 Personen": 29.8,
+        "Haushalte mit 5 und mehr Personen": 32.3,
+        "Insgesamt": 31.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 28.6,
+        "Haushalte mit 2 Personen": 37.1,
+        "Haushalte mit 3 Personen": 29.2,
+        "Haushalte mit 4 Personen": 31.4,
+        "Haushalte mit 5 und mehr Personen": 28.0,
+        "Insgesamt": 31.8
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fotoapparat digital | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 59.6,
+        "Haushalte mit 2 Personen": 99.6,
+        "Haushalte mit 3 Personen": 124.1,
+        "Haushalte mit 4 Personen": 140.8,
+        "Haushalte mit 5 und mehr Personen": 148.9,
+        "Insgesamt": 92.2
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 57.9,
+        "Haushalte mit 2 Personen": 95.1,
+        "Haushalte mit 3 Personen": 114.6,
+        "Haushalte mit 4 Personen": 140.1,
+        "Haushalte mit 5 und mehr Personen": 144.0,
+        "Insgesamt": 85.3
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Übrige Kameras | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Radiorecorder/Stereorundfunkgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Plattenspieler | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kassettenrecorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Radiorecorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Tonbandgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Tonbandgerät, Kassetten- und Radiorecorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereo-Anlage | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereo-Anlage nur mit Plattenspieler | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereo-Anlage nur mit Kassettengerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereo-Anlage mit Plattenspieler u. Kassettengerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereorundfunkgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Rundfunkgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Phonokombination mit Fernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Phonokombination mit Farbfernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Phonokombination ohne Fernsehgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Sonstige Phonokombination | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Satellitenempfangsanlage | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kabelanschluss | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | DVB-T-Gerät (Decoder) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pay-TV-Decoder/Receiver | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Antennen-TV-Anschluss (DVB-T2 HD) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | TV über DSL/Internet (IPTV) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | DVD- und Blu-ray-Gerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Blu-ray-Gerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | CD-Player | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | CD-Recorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | CD-Player/CD-Recorder (auch im PC) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | MP3-Player | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 29.6,
+        "Haushalte mit 2 Personen": 47.5,
+        "Haushalte mit 3 Personen": 78.7,
+        "Haushalte mit 4 Personen": 95.5,
+        "Haushalte mit 5 und mehr Personen": 104.3,
+        "Insgesamt": 50.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 27.2,
+        "Haushalte mit 2 Personen": 40.6,
+        "Haushalte mit 3 Personen": 68.5,
+        "Haushalte mit 4 Personen": 88.9,
+        "Haushalte mit 5 und mehr Personen": 111.1,
+        "Insgesamt": 42.9
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | MiniDisc-Player/Recorder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Spielekonsole | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 24.2,
+        "Haushalte mit 2 Personen": 48.7,
+        "Haushalte mit 3 Personen": 98.3,
+        "Haushalte mit 4 Personen": 121.8,
+        "Haushalte mit 5 und mehr Personen": 141.0,
+        "Insgesamt": 55.5
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 16.7,
+        "Haushalte mit 2 Personen": 35.0,
+        "Haushalte mit 3 Personen": 90.6,
+        "Haushalte mit 4 Personen": 118.1,
+        "Haushalte mit 5 und mehr Personen": 136.3,
+        "Insgesamt": 41.5
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personalcomputer | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 141.6,
+        "Haushalte mit 2 Personen": 239.5,
+        "Haushalte mit 3 Personen": 329.5,
+        "Haushalte mit 4 Personen": 365.2,
+        "Haushalte mit 5 und mehr Personen": 403.9,
+        "Insgesamt": 229.2
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 131.3,
+        "Haushalte mit 2 Personen": 215.7,
+        "Haushalte mit 3 Personen": 298.6,
+        "Haushalte mit 4 Personen": 356.6,
+        "Haushalte mit 5 und mehr Personen": 374.3,
+        "Insgesamt": 201.7
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC stationär | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 36.2,
+        "Haushalte mit 2 Personen": 61.4,
+        "Haushalte mit 3 Personen": 75.7,
+        "Haushalte mit 4 Personen": 81.9,
+        "Haushalte mit 5 und mehr Personen": 92.2,
+        "Insgesamt": 56.1
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 32.8,
+        "Haushalte mit 2 Personen": 54.6,
+        "Haushalte mit 3 Personen": 63.6,
+        "Haushalte mit 4 Personen": 73.7,
+        "Haushalte mit 5 und mehr Personen": 77.3,
+        "Insgesamt": 47.9
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC mobil (Notebook, Laptop, Palmtop) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 105.3,
+        "Haushalte mit 2 Personen": 178.1,
+        "Haushalte mit 3 Personen": 253.7,
+        "Haushalte mit 4 Personen": 283.3,
+        "Haushalte mit 5 und mehr Personen": 311.7,
+        "Insgesamt": 173.1
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 98.5,
+        "Haushalte mit 2 Personen": 161.1,
+        "Haushalte mit 3 Personen": 235.0,
+        "Haushalte mit 4 Personen": 282.9,
+        "Haushalte mit 5 und mehr Personen": 297.0,
+        "Insgesamt": 153.7
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Laptop/Notebook, Netbook | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Tablet | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC mit CD-ROM Laufwerk | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC ohne CD-ROM Laufwerk | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC-Drucker (auch in Kombigeräten) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 65.5,
+        "Haushalte mit 2 Personen": 95.0,
+        "Haushalte mit 3 Personen": 104.3,
+        "Haushalte mit 4 Personen": 109.2,
+        "Haushalte mit 5 und mehr Personen": 113.4,
+        "Insgesamt": 86.2
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 64.7,
+        "Haushalte mit 2 Personen": 89.3,
+        "Haushalte mit 3 Personen": 99.1,
+        "Haushalte mit 4 Personen": 108.1,
+        "Haushalte mit 5 und mehr Personen": 116.1,
+        "Insgesamt": 81.6
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Modem für Datenübertragung | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang stationär | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang mobil | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | ISDN-Anschluss | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefon | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 194.1,
+        "Haushalte mit 2 Personen": 313.7,
+        "Haushalte mit 3 Personen": 393.6,
+        "Haushalte mit 4 Personen": 451.3,
+        "Haushalte mit 5 und mehr Personen": 522.7,
+        "Insgesamt": 296.1
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 187.0,
+        "Haushalte mit 2 Personen": 296.0,
+        "Haushalte mit 3 Personen": 361.0,
+        "Haushalte mit 4 Personen": 419.8,
+        "Haushalte mit 5 und mehr Personen": 466.0,
+        "Insgesamt": 268.2
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefon stationär (auch schnurlos) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 86.1,
+        "Haushalte mit 2 Personen": 120.7,
+        "Haushalte mit 3 Personen": 130.2,
+        "Haushalte mit 4 Personen": 139.8,
+        "Haushalte mit 5 und mehr Personen": 145.0,
+        "Insgesamt": 110.6
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 78.6,
+        "Haushalte mit 2 Personen": 105.2,
+        "Haushalte mit 3 Personen": 103.8,
+        "Haushalte mit 4 Personen": 111.2,
+        "Haushalte mit 5 und mehr Personen": 117.4,
+        "Insgesamt": 94.1
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefon mobil (Autotelefon, Handy) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 108.0,
+        "Haushalte mit 2 Personen": 193.0,
+        "Haushalte mit 3 Personen": 263.4,
+        "Haushalte mit 4 Personen": 311.4,
+        "Haushalte mit 5 und mehr Personen": 377.7,
+        "Insgesamt": 185.5
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 108.4,
+        "Haushalte mit 2 Personen": 190.8,
+        "Haushalte mit 3 Personen": 257.2,
+        "Haushalte mit 4 Personen": 308.5,
+        "Haushalte mit 5 und mehr Personen": 348.5,
+        "Insgesamt": 174.1
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Smartphone | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Anrufbeantworter | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefaxgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Navigationssystem | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 32.2,
+        "Haushalte mit 2 Personen": 65.6,
+        "Haushalte mit 3 Personen": 79.1,
+        "Haushalte mit 4 Personen": 83.1,
+        "Haushalte mit 5 und mehr Personen": 82.3,
+        "Insgesamt": 56.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 25.0,
+        "Haushalte mit 2 Personen": 61.2,
+        "Haushalte mit 3 Personen": 62.7,
+        "Haushalte mit 4 Personen": 66.8,
+        "Haushalte mit 5 und mehr Personen": 57.9,
+        "Insgesamt": 45.8
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kühlschrank (auch Gefrier- und Kühlkombination) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 106.7,
+        "Haushalte mit 2 Personen": 132.0,
+        "Haushalte mit 3 Personen": 137.7,
+        "Haushalte mit 4 Personen": 145.4,
+        "Haushalte mit 5 und mehr Personen": 150.6,
+        "Insgesamt": 124.4
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 105.4,
+        "Haushalte mit 2 Personen": 125.8,
+        "Haushalte mit 3 Personen": 125.1,
+        "Haushalte mit 4 Personen": 131.4,
+        "Haushalte mit 5 und mehr Personen": 134.5,
+        "Insgesamt": 117.4
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Gefrierschrank, Gefriertruhe (Einzelgeräte) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 37.2,
+        "Haushalte mit 2 Personen": 67.5,
+        "Haushalte mit 3 Personen": 67.2,
+        "Haushalte mit 4 Personen": 73.4,
+        "Haushalte mit 5 und mehr Personen": 84.4,
+        "Insgesamt": 56.3
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 29.1,
+        "Haushalte mit 2 Personen": 57.6,
+        "Haushalte mit 3 Personen": 53.7,
+        "Haushalte mit 4 Personen": 53.8,
+        "Haushalte mit 5 und mehr Personen": 65.8,
+        "Insgesamt": 44.6
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kühl-, Gefrierkombination | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Geschirrspülmaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 54.2,
+        "Haushalte mit 2 Personen": 85.1,
+        "Haushalte mit 3 Personen": 94.1,
+        "Haushalte mit 4 Personen": 98.7,
+        "Haushalte mit 5 und mehr Personen": 99.8,
+        "Insgesamt": 75.5
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 44.5,
+        "Haushalte mit 2 Personen": 78.7,
+        "Haushalte mit 3 Personen": 87.0,
+        "Haushalte mit 4 Personen": 93.2,
+        "Haushalte mit 5 und mehr Personen": 97.4,
+        "Insgesamt": 66.1
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Mikrowellengerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 62.8,
+        "Haushalte mit 2 Personen": 76.8,
+        "Haushalte mit 3 Personen": 83.9,
+        "Haushalte mit 4 Personen": 84.8,
+        "Haushalte mit 5 und mehr Personen": 82.7,
+        "Insgesamt": 73.0
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 66.7,
+        "Haushalte mit 2 Personen": 78.3,
+        "Haushalte mit 3 Personen": 85.1,
+        "Haushalte mit 4 Personen": 87.5,
+        "Haushalte mit 5 und mehr Personen": 90.6,
+        "Insgesamt": 74.9
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Bügelmaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Waschmaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 89.9,
+        "Haushalte mit 2 Personen": 101.1,
+        "Haushalte mit 3 Personen": 103.5,
+        "Haushalte mit 4 Personen": 104.8,
+        "Haushalte mit 5 und mehr Personen": 109.3,
+        "Insgesamt": 97.5
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 94.4,
+        "Haushalte mit 2 Personen": 102.1,
+        "Haushalte mit 3 Personen": 103.6,
+        "Haushalte mit 4 Personen": 105.8,
+        "Haushalte mit 5 und mehr Personen": 108.8,
+        "Insgesamt": 99.3
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Waschmaschine mit eingebauter Schleuder, Automat | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Waschmaschine ohne eingebauter Schleuder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Wäscheschleuder | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Wäschetrockner (auch in Kombigeräten) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 28.2,
+        "Haushalte mit 2 Personen": 52.7,
+        "Haushalte mit 3 Personen": 64.2,
+        "Haushalte mit 4 Personen": 71.8,
+        "Haushalte mit 5 und mehr Personen": 75.4,
+        "Insgesamt": 46.9
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 13.6,
+        "Haushalte mit 2 Personen": 31.5,
+        "Haushalte mit 3 Personen": 39.2,
+        "Haushalte mit 4 Personen": 50.0,
+        "Haushalte mit 5 und mehr Personen": 64.7,
+        "Insgesamt": 26.6
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Elektroherd | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 95.0,
+        "Haushalte mit 2 Personen": 101.9,
+        "Haushalte mit 3 Personen": 103.5,
+        "Haushalte mit 4 Personen": 101.9,
+        "Haushalte mit 5 und mehr Personen": 102.7,
+        "Insgesamt": 99.3
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 88.6,
+        "Haushalte mit 2 Personen": 95.9,
+        "Haushalte mit 3 Personen": 96.3,
+        "Haushalte mit 4 Personen": 100.0,
+        "Haushalte mit 5 und mehr Personen": 106.0,
+        "Insgesamt": 93.2
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Gasherd | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Grillgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Nähmaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Nähmaschine (elektrisch) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Nähmaschine (mechanisch) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Staubsauger, Klopfsauger | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Küchenmaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Mixgerät | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kaffeemaschine | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Wohnwagen | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Motor-, Segelboot | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Sportgeräte (Heimtrainer) | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": 17.3,
+        "Haushalte mit 2 Personen": 34.8,
+        "Haushalte mit 3 Personen": 37.5,
+        "Haushalte mit 4 Personen": 38.2,
+        "Haushalte mit 5 und mehr Personen": 38.6,
+        "Insgesamt": 28.4
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": 16.1,
+        "Haushalte mit 2 Personen": 31.7,
+        "Haushalte mit 3 Personen": 27.8,
+        "Haushalte mit 4 Personen": 31.5,
+        "Haushalte mit 5 und mehr Personen": 33.9,
+        "Insgesamt": 24.4
+      }
+    },
+    "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kein Gegenstand | Anzahl": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "Insgesamt": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Früheres Bundesgebiet": {
+        "Haushalte mit 1 Person": "<value>",
+        "Haushalte mit 2 Personen": "<value>",
+        "Haushalte mit 3 Personen": "<value>",
+        "Haushalte mit 4 Personen": "<value>",
+        "Haushalte mit 5 und mehr Personen": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Neue Länder": {
+        "Haushalte mit 1 Person": "<value>",
+        "Haushalte mit 2 Personen": "<value>",
+        "Haushalte mit 3 Personen": "<value>",
+        "Haushalte mit 4 Personen": "<value>",
+        "Haushalte mit 5 und mehr Personen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 112,
+      "sampled_headers": [
+        "01.01.2018 | Erfasste Haushalte | Anzahl",
+        "01.01.2018 | Hochgerechnete Haushalte | 1000",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personenkraftwagen, Elektroauto, Plug-in-Hybrid | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pkw gebraucht gekauft, Elektroauto, Plug-in-Hybrid | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | E-Roller, E-Bike mit Führerscheinpflicht | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Motorrad, Motorroller | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kleinkraftrad (Moped, Mofa, Mokick) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pedelec (E-Bike ohne Führerscheinpflicht) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | E-Scooter (Tretroller m.Elektroantr. oh. Füh.pfl.) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Fernsehgerät | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | (Farb-)Fernsehgerät | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Flachbildfernseher (LCD, Plasma) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) analog | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Camcorder (Videokamera) digital | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Projektionsapparat | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kleinbildsucherkamera | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Radiorecorder/Stereorundfunkgerät | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Tonbandgerät, Kassetten- und Radiorecorder | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Stereo-Anlage | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Rundfunkgerät | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Satellitenempfangsanlage | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | DVB-T-Gerät (Decoder) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Antennen-TV-Anschluss (DVB-T2 HD) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | TV über DSL/Internet (IPTV) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | CD-Player | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | CD-Player/CD-Recorder (auch im PC) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Personalcomputer | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC mobil (Notebook, Laptop, Palmtop) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Laptop/Notebook, Netbook | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | PC-Drucker (auch in Kombigeräten) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Modem für Datenübertragung | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang stationär | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Internetanschluss, -zugang mobil | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefon stationär (auch schnurlos) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefon mobil (Autotelefon, Handy) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Telefaxgerät | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kühlschrank (auch Gefrier- und Kühlkombination) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Gefrierschrank, Gefriertruhe (Einzelgeräte) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kühl-, Gefrierkombination | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Waschmaschine | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Waschmaschine mit eingebauter Schleuder, Automat | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Gasherd | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Nähmaschine (elektrisch) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Nähmaschine (mechanisch) | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Staubsauger, Klopfsauger | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kaffeemaschine | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Motor-, Segelboot | Anzahl",
+        "01.01.2018 | Ausstattungsbestand je 100 Haushalte | Sportgeräte (Heimtrainer) | Anzahl"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2018 | Erfasste Haushalte | Anzahl']['Früheres Bundesgebiet']['Haushalte mit 1 Person']",
+      "data['01.01.2018 | Ausstattungsbestand je 100 Haushalte | Pay-TV-Decoder/Receiver | Anzahl']['Neue Länder']['Haushalte mit 1 Person']",
+      "data['01.01.2018 | Ausstattungsbestand je 100 Haushalte | Kein Gegenstand | Anzahl']['Neue Länder']['Insgesamt']"
+    ]
+  }
+}

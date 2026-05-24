@@ -1,0 +1,3046 @@
+{
+  "file_name": "42241-0002.xlsx",
+  "sheet_name": "42241-0002",
+  "title": [
+    "Material- und Wareneingang im Verarbeitenden Gewerbe: Deutschland, Jahre, Material- und Warenarten, Wirtschaftszweige (2-4-Steller Hierarchie)",
+    "Material- und Wareneingang im Verarb. Gewerbe",
+    "Deutschland",
+    "Material- und Wareneingang (Tsd. EUR)",
+    "Jahr WZ2008 (2-4-Steller): Verarbeitendes Gewerbe Material- und Warenarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte:",
+    "Einschließlich Handelsware.",
+    "Betriebsstoffe (ohne Verpackungsmaterial):",
+    "Einschließlich Küchen- und Kantinenwaren, ohne Brenn- und",
+    "Treibstoffe sowie ohne Energie.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:42:36"
+  ],
+  "data": {
+    "2014 | 2014": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2014,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2014,
+        "Verpackungsmaterial": 2014,
+        "Brenn- und Treibstoffe sowie Energie": 2014,
+        "Insgesamt": 2014
+      }
+    },
+    "2014 | 2014 | Kohlenbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 169932.0,
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Steinkohlenbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Braunkohlenbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Gewinnung von Erdöl und Erdgas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1467696.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 70986.0,
+        "Insgesamt": 1557311.0
+      }
+    },
+    "2014 | 2014 | Gewinnung von Erdöl": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Gewinnung von Erdgas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1467696.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 70986.0,
+        "Insgesamt": 1557311.0
+      }
+    },
+    "2014 | 2014 | Erzbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Eisenerzbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | NE-Metallerzbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Bergbau auf Uran- und Thoriumerze": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Sonstiger NE-Metallerzbergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Gewinnung von Steinen und Erden, sonstiger Bergbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1152352.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 152961.0,
+        "Verpackungsmaterial": 50618.0,
+        "Brenn- und Treibstoffe sowie Energie": 514475.0,
+        "Insgesamt": 1870406.0
+      }
+    },
+    "2014 | 2014 | Gewinnung von Natursteinen,Kies,Sand,Ton u. Kaolin": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 832167.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 123978.0,
+        "Verpackungsmaterial": 13367.0,
+        "Brenn- und Treibstoffe sowie Energie": 455119.0,
+        "Insgesamt": 1424632.0
+      }
+    },
+    "2014 | 2014 | Gew. von Natursteinen,Kalk-u.Gipsstein,Kreide usw": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 375720.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 60713.0,
+        "Verpackungsmaterial": 5556.0,
+        "Brenn- und Treibstoffe sowie Energie": 241133.0,
+        "Insgesamt": 683121.0
+      }
+    },
+    "2014 | 2014 | Gewinnung von Kies, Sand, Ton und Kaolin": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 456447.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 63265.0,
+        "Verpackungsmaterial": 7811.0,
+        "Brenn- und Treibstoffe sowie Energie": 213987.0,
+        "Insgesamt": 741510.0
+      }
+    },
+    "2014 | 2014 | Sonst. Bergbau, Gewinnung v.Steinen u.Erden a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 320184.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 28983.0,
+        "Verpackungsmaterial": 37250.0,
+        "Brenn- und Treibstoffe sowie Energie": 59356.0,
+        "Insgesamt": 445774.0
+      }
+    },
+    "2014 | 2014 | Bergbau auf chem. Minerale u. Düngemittelminerale": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 17660.0
+      }
+    },
+    "2014 | 2014 | Torfgewinnung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 162500.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 3998.0,
+        "Verpackungsmaterial": 13219.0,
+        "Brenn- und Treibstoffe sowie Energie": 8477.0,
+        "Insgesamt": 188193.0
+      }
+    },
+    "2014 | 2014 | Gewinnung von Salz": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 21796.0,
+        "Verpackungsmaterial": 20921.0,
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 145926.0
+      }
+    },
+    "2014 | 2014 | Gewinnung von Steinen und Erden a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 84225.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 6494.0,
+        "Insgesamt": 93995.0
+      }
+    },
+    "2014 | 2014 | Dienstleistungen f.d.Bergbau u.Gewinnung v.Steinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 67336.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 9414.0,
+        "Verpackungsmaterial": 38.0,
+        "Brenn- und Treibstoffe sowie Energie": 14501.0,
+        "Insgesamt": 91288.0
+      }
+    },
+    "2014 | 2014 | Dienstleistungen f.d. Gewinnung v.Erdöl u.Erdgas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Dienstleistungen für den sonstigen Bergbau usw": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Nahrungs- und Futtermitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 96790212.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1764987.0,
+        "Verpackungsmaterial": 7722319.0,
+        "Brenn- und Treibstoffe sowie Energie": 3724524.0,
+        "Insgesamt": 110002042.0
+      }
+    },
+    "2014 | 2014 | Schlachten und Fleischverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 29302047.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 571170.0,
+        "Verpackungsmaterial": 1062373.0,
+        "Brenn- und Treibstoffe sowie Energie": 708123.0,
+        "Insgesamt": 31643712.0
+      }
+    },
+    "2014 | 2014 | Schlachten (ohne Schlachten von Geflügel)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 13058474.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 132391.0,
+        "Verpackungsmaterial": 149100.0,
+        "Brenn- und Treibstoffe sowie Energie": 194874.0,
+        "Insgesamt": 13534840.0
+      }
+    },
+    "2014 | 2014 | Schlachten von Geflügel": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3455744.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 198482.0,
+        "Verpackungsmaterial": 130358.0,
+        "Brenn- und Treibstoffe sowie Energie": 86469.0,
+        "Insgesamt": 3871053.0
+      }
+    },
+    "2014 | 2014 | Fleischverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 12787828.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 240296.0,
+        "Verpackungsmaterial": 782916.0,
+        "Brenn- und Treibstoffe sowie Energie": 426780.0,
+        "Insgesamt": 14237819.0
+      }
+    },
+    "2014 | 2014 | Fischverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1155173.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 44156.0,
+        "Verpackungsmaterial": 126924.0,
+        "Brenn- und Treibstoffe sowie Energie": 44083.0,
+        "Insgesamt": 1370336.0
+      }
+    },
+    "2014 | 2014 | Obst- und Gemüseverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4750777.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 92026.0,
+        "Verpackungsmaterial": 1072728.0,
+        "Brenn- und Treibstoffe sowie Energie": 275410.0,
+        "Insgesamt": 6190940.0
+      }
+    },
+    "2014 | 2014 | Kartoffelverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 710095.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 26582.0,
+        "Verpackungsmaterial": 135395.0,
+        "Brenn- und Treibstoffe sowie Energie": 92189.0,
+        "Insgesamt": 964262.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Frucht- und Gemüsesäften": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1453318.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 30972.0,
+        "Verpackungsmaterial": 401364.0,
+        "Brenn- und Treibstoffe sowie Energie": 79369.0,
+        "Insgesamt": 1965023.0
+      }
+    },
+    "2014 | 2014 | Sonstige Verarbeitung von Obst und Gemüse": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2587363.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 34472.0,
+        "Verpackungsmaterial": 535969.0,
+        "Brenn- und Treibstoffe sowie Energie": 103852.0,
+        "Insgesamt": 3261656.0
+      }
+    },
+    "2014 | 2014 | H.v. pflanzlichen und tierischen Ölen und Fetten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5222237.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 96116.0,
+        "Verpackungsmaterial": 71754.0,
+        "Brenn- und Treibstoffe sowie Energie": 163454.0,
+        "Insgesamt": 5553560.0
+      }
+    },
+    "2014 | 2014 | H.v. Ölen und Fetten (ohne Margarine u.ä.)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4918565.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 33233.0,
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 5144658.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Margarine u. ä. Nahrungsfetten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 303672.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 38521.0,
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 408902.0
+      }
+    },
+    "2014 | 2014 | Milchverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 21348667.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 326365.0,
+        "Verpackungsmaterial": 1859135.0,
+        "Brenn- und Treibstoffe sowie Energie": 521778.0,
+        "Insgesamt": 24055945.0
+      }
+    },
+    "2014 | 2014 | Milchverarbeitung (ohne Herstellung von Speiseeis)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 20688666.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 302202.0,
+        "Verpackungsmaterial": 1738728.0,
+        "Brenn- und Treibstoffe sowie Energie": 472426.0,
+        "Insgesamt": 23202022.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Speiseeis": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 660001.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 24163.0,
+        "Verpackungsmaterial": 120406.0,
+        "Brenn- und Treibstoffe sowie Energie": 49352.0,
+        "Insgesamt": 853923.0
+      }
+    },
+    "2014 | 2014 | Mahl- u. Schälmühlen, H.v. Stärke u.Stärkeerzeugn.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3657776.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 58994.0,
+        "Verpackungsmaterial": 157088.0,
+        "Brenn- und Treibstoffe sowie Energie": 276554.0,
+        "Insgesamt": 4150411.0
+      }
+    },
+    "2014 | 2014 | Mahl- und Schälmühlen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2479160.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29306.0,
+        "Verpackungsmaterial": 129107.0,
+        "Brenn- und Treibstoffe sowie Energie": 124686.0,
+        "Insgesamt": 2762259.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Stärke und Stärkeerzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1178617.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29688.0,
+        "Verpackungsmaterial": 27980.0,
+        "Brenn- und Treibstoffe sowie Energie": 151868.0,
+        "Insgesamt": 1388152.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Back- und Teigwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6141001.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 215307.0,
+        "Verpackungsmaterial": 800181.0,
+        "Brenn- und Treibstoffe sowie Energie": 736003.0,
+        "Insgesamt": 7892492.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Backwaren (ohne Dauerbackwaren)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4542156.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 194754.0,
+        "Verpackungsmaterial": 486551.0,
+        "Brenn- und Treibstoffe sowie Energie": 638844.0,
+        "Insgesamt": 5862304.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Dauerbackwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1429446.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16758.0,
+        "Verpackungsmaterial": 285935.0,
+        "Brenn- und Treibstoffe sowie Energie": 83651.0,
+        "Insgesamt": 1815789.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Teigwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 169399.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 3796.0,
+        "Verpackungsmaterial": 27696.0,
+        "Brenn- und Treibstoffe sowie Energie": 13508.0,
+        "Insgesamt": 214399.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Nahrungsmitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 17313254.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 290565.0,
+        "Verpackungsmaterial": 2220918.0,
+        "Brenn- und Treibstoffe sowie Energie": 820896.0,
+        "Insgesamt": 20645632.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Zucker": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2035447.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 48572.0,
+        "Verpackungsmaterial": 38110.0,
+        "Brenn- und Treibstoffe sowie Energie": 219790.0,
+        "Insgesamt": 2341918.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Süßwaren (ohne Dauerbackwaren)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6018758.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 68217.0,
+        "Verpackungsmaterial": 930183.0,
+        "Brenn- und Treibstoffe sowie Energie": 179033.0,
+        "Insgesamt": 7196191.0
+      }
+    },
+    "2014 | 2014 | Verarbeitung von Kaffee u.Tee, H.v. Kaffee-Ersatz": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1558990.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 24689.0,
+        "Verpackungsmaterial": 160225.0,
+        "Brenn- und Treibstoffe sowie Energie": 94465.0,
+        "Insgesamt": 1838370.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Würzmitteln und Soßen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2558643.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 43608.0,
+        "Verpackungsmaterial": 516354.0,
+        "Brenn- und Treibstoffe sowie Energie": 95879.0,
+        "Insgesamt": 3214484.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Fertiggerichten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1359533.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 40409.0,
+        "Verpackungsmaterial": 241152.0,
+        "Brenn- und Treibstoffe sowie Energie": 81945.0,
+        "Insgesamt": 1723040.0
+      }
+    },
+    "2014 | 2014 | H.v.homogenisierten u.diätetischen Nahrungsmitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 720134.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5033.0,
+        "Verpackungsmaterial": 93716.0,
+        "Brenn- und Treibstoffe sowie Energie": 15240.0,
+        "Insgesamt": 834123.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Nahrungsmitteln a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3061750.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 60036.0,
+        "Verpackungsmaterial": 241178.0,
+        "Brenn- und Treibstoffe sowie Energie": 134544.0,
+        "Insgesamt": 3497507.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Futtermitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7899280.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 70288.0,
+        "Verpackungsmaterial": 351219.0,
+        "Brenn- und Treibstoffe sowie Energie": 178224.0,
+        "Insgesamt": 8499011.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Futtermitteln für Nutztiere": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6444998.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 48806.0,
+        "Verpackungsmaterial": 41097.0,
+        "Brenn- und Treibstoffe sowie Energie": 128685.0,
+        "Insgesamt": 6663586.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Futtermitteln für sonstige Tiere": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1454282.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 21482.0,
+        "Verpackungsmaterial": 310122.0,
+        "Brenn- und Treibstoffe sowie Energie": 49540.0,
+        "Insgesamt": 1835425.0
+      }
+    },
+    "2014 | 2014 | Getränkeherstellung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4965841.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 348870.0,
+        "Verpackungsmaterial": 1853418.0,
+        "Brenn- und Treibstoffe sowie Energie": 527848.0,
+        "Insgesamt": 7695977.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Spirituosen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 804262.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 46321.0,
+        "Verpackungsmaterial": 194979.0,
+        "Brenn- und Treibstoffe sowie Energie": 10233.0,
+        "Insgesamt": 1055796.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Traubenwein": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 584854.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 14680.0,
+        "Verpackungsmaterial": 233095.0,
+        "Brenn- und Treibstoffe sowie Energie": 12545.0,
+        "Insgesamt": 845173.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Apfelwein und anderen Fruchtweinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. Wermutwein u. sonstigen aromatisierten Weinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Bier": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1260642.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 167235.0,
+        "Verpackungsmaterial": 535306.0,
+        "Brenn- und Treibstoffe sowie Energie": 253898.0,
+        "Insgesamt": 2217082.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Malz": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 365007.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 15292.0,
+        "Verpackungsmaterial": 50716.0,
+        "Brenn- und Treibstoffe sowie Energie": 43153.0,
+        "Insgesamt": 474169.0
+      }
+    },
+    "2014 | 2014 | H.v. Erfrischungsgetränken, Mineralwassergewinnung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1889196.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 100937.0,
+        "Verpackungsmaterial": 814057.0,
+        "Brenn- und Treibstoffe sowie Energie": 204881.0,
+        "Insgesamt": 3009070.0
+      }
+    },
+    "2014 | 2014 | Tabakverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4821528.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 58793.0,
+        "Verpackungsmaterial": 52449.0,
+        "Brenn- und Treibstoffe sowie Energie": 51687.0,
+        "Insgesamt": 4984457.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Textilien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5333429.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 185590.0,
+        "Verpackungsmaterial": 105207.0,
+        "Brenn- und Treibstoffe sowie Energie": 381745.0,
+        "Insgesamt": 6005971.0
+      }
+    },
+    "2014 | 2014 | Spinnstoffaufbereitung und Spinnerei": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 291631.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 10368.0,
+        "Verpackungsmaterial": 3668.0,
+        "Brenn- und Treibstoffe sowie Energie": 29969.0,
+        "Insgesamt": 335635.0
+      }
+    },
+    "2014 | 2014 | Weberei": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 814201.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 26207.0,
+        "Verpackungsmaterial": 12828.0,
+        "Brenn- und Treibstoffe sowie Energie": 61614.0,
+        "Insgesamt": 914850.0
+      }
+    },
+    "2014 | 2014 | Veredlung von Textilien und Bekleidung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 338577.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 19423.0,
+        "Verpackungsmaterial": 5709.0,
+        "Brenn- und Treibstoffe sowie Energie": 68548.0,
+        "Insgesamt": 432257.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Textilwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3889019.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 129591.0,
+        "Verpackungsmaterial": 83003.0,
+        "Brenn- und Treibstoffe sowie Energie": 221615.0,
+        "Insgesamt": 4323228.0
+      }
+    },
+    "2014 | 2014 | Herstellung von gewirktem und gestricktem Stoff": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 289842.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 7856.0,
+        "Verpackungsmaterial": 3302.0,
+        "Brenn- und Treibstoffe sowie Energie": 12658.0,
+        "Insgesamt": 313658.0
+      }
+    },
+    "2014 | 2014 | H.v. konfektionierten Textilwaren (oh. Bekleidung)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 981252.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 39369.0,
+        "Verpackungsmaterial": 24433.0,
+        "Brenn- und Treibstoffe sowie Energie": 28040.0,
+        "Insgesamt": 1073094.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Teppichen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 328571.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 15619.0,
+        "Verpackungsmaterial": 4253.0,
+        "Brenn- und Treibstoffe sowie Energie": 23017.0,
+        "Insgesamt": 371460.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Seilerwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. Vliesstoff u. Erzeugn. daraus (oh.Bekleidung)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 821080.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 35785.0,
+        "Verpackungsmaterial": 22440.0,
+        "Brenn- und Treibstoffe sowie Energie": 72138.0,
+        "Insgesamt": 951444.0
+      }
+    },
+    "2014 | 2014 | Herstellung von technischen Textilien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1182785.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 25185.0,
+        "Verpackungsmaterial": 24715.0,
+        "Brenn- und Treibstoffe sowie Energie": 71412.0,
+        "Insgesamt": 1304098.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Textilwaren a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Bekleidung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3636807.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 34716.0,
+        "Verpackungsmaterial": 28755.0,
+        "Brenn- und Treibstoffe sowie Energie": 51959.0,
+        "Insgesamt": 3752238.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Bekleidung (ohne Pelzbekleidung)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3426590.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 24891.0,
+        "Verpackungsmaterial": 18656.0,
+        "Brenn- und Treibstoffe sowie Energie": 38647.0,
+        "Insgesamt": 3508784.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Lederbekleidung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 26084.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 173.0,
+        "Insgesamt": 26843.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Arbeits- und Berufsbekleidung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 236716.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2162.0,
+        "Verpackungsmaterial": 1199.0,
+        "Brenn- und Treibstoffe sowie Energie": 2521.0,
+        "Insgesamt": 242598.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstiger Oberbekleidung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2463743.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 11311.0,
+        "Verpackungsmaterial": 7874.0,
+        "Brenn- und Treibstoffe sowie Energie": 22679.0,
+        "Insgesamt": 2505607.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Wäsche": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 474307.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8347.0,
+        "Verpackungsmaterial": 7125.0,
+        "Brenn- und Treibstoffe sowie Energie": 9746.0,
+        "Insgesamt": 499526.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst.Bekleidung u.Bekleidungszubehör a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 225739.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2582.0,
+        "Verpackungsmaterial": 2362.0,
+        "Brenn- und Treibstoffe sowie Energie": 3528.0,
+        "Insgesamt": 234211.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Pelzwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. Bekleidung aus gewirktem u. gestricktem Stoff": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Strumpfwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. sonst.Bekleidung aus gewirktem u.gestr.Stoff": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Leder, Lederwaren und Schuhen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1626883.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29310.0,
+        "Verpackungsmaterial": 20508.0,
+        "Brenn- und Treibstoffe sowie Energie": 23432.0,
+        "Insgesamt": 1700133.0
+      }
+    },
+    "2014 | 2014 | H.v. Leder und Lederwaren (oh.H.v.Lederbekleidung)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 568412.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 12876.0,
+        "Verpackungsmaterial": 1968.0,
+        "Brenn- und Treibstoffe sowie Energie": 15377.0,
+        "Insgesamt": 598633.0
+      }
+    },
+    "2014 | 2014 | H.v. Leder-u.-faserstoff,Zuricht.u.Färben v.Fellen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 464699.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 9549.0,
+        "Verpackungsmaterial": 772.0,
+        "Brenn- und Treibstoffe sowie Energie": 13338.0,
+        "Insgesamt": 488358.0
+      }
+    },
+    "2014 | 2014 | Lederverarbeitung (ohne H.v. Lederbekleidung)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 103713.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 3327.0,
+        "Verpackungsmaterial": 1196.0,
+        "Brenn- und Treibstoffe sowie Energie": 2038.0,
+        "Insgesamt": 110274.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Schuhen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1058471.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16434.0,
+        "Verpackungsmaterial": 18540.0,
+        "Brenn- und Treibstoffe sowie Energie": 8055.0,
+        "Insgesamt": 1101500.0
+      }
+    },
+    "2014 | 2014 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 11277022.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 232174.0,
+        "Verpackungsmaterial": 127124.0,
+        "Brenn- und Treibstoffe sowie Energie": 670632.0,
+        "Insgesamt": 12306952.0
+      }
+    },
+    "2014 | 2014 | Säge-, Hobel- und Holzimprägnierwerke": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3727936.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 67384.0,
+        "Verpackungsmaterial": 22990.0,
+        "Brenn- und Treibstoffe sowie Energie": 190207.0,
+        "Insgesamt": 4008517.0
+      }
+    },
+    "2014 | 2014 | H.v. sonstigen Holz-, Kork-, Flecht- und Korbwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7549085.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 164790.0,
+        "Verpackungsmaterial": 104134.0,
+        "Brenn- und Treibstoffe sowie Energie": 480426.0,
+        "Insgesamt": 8298435.0
+      }
+    },
+    "2014 | 2014 | H.v. Furnier-, Sperrh.-, Holzfaserpl.- u. -spanpl.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3362245.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 57550.0,
+        "Verpackungsmaterial": 55439.0,
+        "Brenn- und Treibstoffe sowie Energie": 297930.0,
+        "Insgesamt": 3773165.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Parketttafeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2429.0,
+        "Verpackungsmaterial": 1446.0,
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 148887.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst.Konstr.-, Fertigbauteilen u.Ä. aus Holz": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2603168.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 69072.0,
+        "Verpackungsmaterial": 31263.0,
+        "Brenn- und Treibstoffe sowie Energie": 88774.0,
+        "Insgesamt": 2792277.0
+      }
+    },
+    "2014 | 2014 | H.v. Verpackungsmitteln,Lagerbehältern u.Ä. a.Holz": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 790887.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 11596.0,
+        "Verpackungsmaterial": 6429.0,
+        "Brenn- und Treibstoffe sowie Energie": 24215.0,
+        "Insgesamt": 833127.0
+      }
+    },
+    "2014 | 2014 | H.v. Holzwaren a.n.g., Kork-, Flecht- u. Korbwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 24142.0,
+        "Verpackungsmaterial": 9559.0,
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": 750980.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Papier, Pappe und Waren daraus": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 19134984.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 794631.0,
+        "Verpackungsmaterial": 566170.0,
+        "Brenn- und Treibstoffe sowie Energie": 2335537.0,
+        "Insgesamt": 22831321.0
+      }
+    },
+    "2014 | 2014 | H.v. Holz- u. Zellstoff, Papier, Karton u. Pappe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8150955.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 353195.0,
+        "Verpackungsmaterial": 224167.0,
+        "Brenn- und Treibstoffe sowie Energie": 1662005.0,
+        "Insgesamt": 10390322.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Holz- und Zellstoff": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 517443.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 14239.0,
+        "Verpackungsmaterial": 13562.0,
+        "Brenn- und Treibstoffe sowie Energie": 39452.0,
+        "Insgesamt": 584696.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Papier, Karton und Pappe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7633511.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 338956.0,
+        "Verpackungsmaterial": 210605.0,
+        "Brenn- und Treibstoffe sowie Energie": 1622553.0,
+        "Insgesamt": 9805626.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Waren aus Papier, Karton und Pappe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10984029.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 441435.0,
+        "Verpackungsmaterial": 342003.0,
+        "Brenn- und Treibstoffe sowie Energie": 673532.0,
+        "Insgesamt": 12440999.0
+      }
+    },
+    "2014 | 2014 | H.v. Wellpapier und -pappe, Verpackungsmitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6162899.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 164286.0,
+        "Verpackungsmaterial": 113843.0,
+        "Brenn- und Treibstoffe sowie Energie": 297830.0,
+        "Insgesamt": 6738858.0
+      }
+    },
+    "2014 | 2014 | H.v. Haushalts- u. Hygieneartikeln a.Zellstoff usw": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2507913.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 222370.0,
+        "Verpackungsmaterial": 180512.0,
+        "Brenn- und Treibstoffe sowie Energie": 258525.0,
+        "Insgesamt": 3169319.0
+      }
+    },
+    "2014 | 2014 | H.v. Schreibwaren, Bürobedarf aus Papier und Pappe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 572933.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 12021.0,
+        "Verpackungsmaterial": 10286.0,
+        "Brenn- und Treibstoffe sowie Energie": 16687.0,
+        "Insgesamt": 611928.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Tapeten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 211363.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4758.0,
+        "Verpackungsmaterial": 7284.0,
+        "Brenn- und Treibstoffe sowie Energie": 14903.0,
+        "Insgesamt": 238308.0
+      }
+    },
+    "2014 | 2014 | H.v. sonstigen Waren aus Papier, Karton und Pappe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1528921.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 38000.0,
+        "Verpackungsmaterial": 30077.0,
+        "Brenn- und Treibstoffe sowie Energie": 85587.0,
+        "Insgesamt": 1682585.0
+      }
+    },
+    "2014 | 2014 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5737815.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 152979.0,
+        "Verpackungsmaterial": 90805.0,
+        "Brenn- und Treibstoffe sowie Energie": 426875.0,
+        "Insgesamt": 6408474.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Druckerzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5558786.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 143444.0,
+        "Verpackungsmaterial": 78216.0,
+        "Brenn- und Treibstoffe sowie Energie": 407569.0,
+        "Insgesamt": 6188015.0
+      }
+    },
+    "2014 | 2014 | Drucken von Zeitungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 355560.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8972.0,
+        "Verpackungsmaterial": 3450.0,
+        "Brenn- und Treibstoffe sowie Energie": 34122.0,
+        "Insgesamt": 402104.0
+      }
+    },
+    "2014 | 2014 | Drucken anderweitig nicht genannt": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4888120.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 114808.0,
+        "Verpackungsmaterial": 66863.0,
+        "Brenn- und Treibstoffe sowie Energie": 339757.0,
+        "Insgesamt": 5409547.0
+      }
+    },
+    "2014 | 2014 | Druck- und Medienvorstufe": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 176707.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 10899.0,
+        "Verpackungsmaterial": 3390.0,
+        "Brenn- und Treibstoffe sowie Energie": 14036.0,
+        "Insgesamt": 205032.0
+      }
+    },
+    "2014 | 2014 | Binden v.Druckerzeugn. u.damit verb. Dienstleistg.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 138400.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8766.0,
+        "Verpackungsmaterial": 4514.0,
+        "Brenn- und Treibstoffe sowie Energie": 19654.0,
+        "Insgesamt": 171333.0
+      }
+    },
+    "2014 | 2014 | Vervielf.v. bespielten Ton-, Bild- u. Datenträgern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 179029.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 9534.0,
+        "Verpackungsmaterial": 12589.0,
+        "Brenn- und Treibstoffe sowie Energie": 19307.0,
+        "Insgesamt": 220459.0
+      }
+    },
+    "2014 | 2014 | Kokerei und Mineralölverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 87308782.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 391948.0,
+        "Verpackungsmaterial": 34184.0,
+        "Brenn- und Treibstoffe sowie Energie": 1000257.0,
+        "Insgesamt": 88735171.0
+      }
+    },
+    "2014 | 2014 | Kokerei": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Mineralölverarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von chemischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 82319707.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2250054.0,
+        "Verpackungsmaterial": 3002119.0,
+        "Brenn- und Treibstoffe sowie Energie": 6780813.0,
+        "Insgesamt": 94352693.0
+      }
+    },
+    "2014 | 2014 | Herstellung von chemischen Grundstoffen u.a.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 56266683.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1639293.0,
+        "Verpackungsmaterial": 831014.0,
+        "Brenn- und Treibstoffe sowie Energie": 5792556.0,
+        "Insgesamt": 64529547.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Industriegasen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 331590.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8872.0,
+        "Verpackungsmaterial": 3986.0,
+        "Brenn- und Treibstoffe sowie Energie": 431893.0,
+        "Insgesamt": 776341.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Farbstoffen und Pigmenten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1685400.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 35784.0,
+        "Verpackungsmaterial": 33754.0,
+        "Brenn- und Treibstoffe sowie Energie": 190977.0,
+        "Insgesamt": 1945915.0
+      }
+    },
+    "2014 | 2014 | H.v.sonst.anorganischen Grundstoffen u.Chemikalien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2293125.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 108880.0,
+        "Verpackungsmaterial": 46831.0,
+        "Brenn- und Treibstoffe sowie Energie": 585140.0,
+        "Insgesamt": 3033976.0
+      }
+    },
+    "2014 | 2014 | H.v.sonst. organischen Grundstoffen u.Chemikalien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 35130125.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 704046.0,
+        "Verpackungsmaterial": 457071.0,
+        "Brenn- und Treibstoffe sowie Energie": 2836943.0,
+        "Insgesamt": 39128185.0
+      }
+    },
+    "2014 | 2014 | H.v. Düngemitteln und Stickstoffverbindungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1421531.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 197297.0,
+        "Verpackungsmaterial": 19220.0,
+        "Brenn- und Treibstoffe sowie Energie": 270275.0,
+        "Insgesamt": 1908323.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kunststoffen in Primärformen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 14988422.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 557294.0,
+        "Verpackungsmaterial": 266434.0,
+        "Brenn- und Treibstoffe sowie Energie": 1393803.0,
+        "Insgesamt": 17205953.0
+      }
+    },
+    "2014 | 2014 | H.v. synthetischem Kautschuk in Primärformen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 416490.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 27121.0,
+        "Verpackungsmaterial": 3718.0,
+        "Brenn- und Treibstoffe sowie Energie": 83524.0,
+        "Insgesamt": 530854.0
+      }
+    },
+    "2014 | 2014 | H.v. Schädlingsbekämpfungs- u.Desinfektionsmitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 451935.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 14874.0,
+        "Verpackungsmaterial": 57892.0,
+        "Brenn- und Treibstoffe sowie Energie": 18937.0,
+        "Insgesamt": 543638.0
+      }
+    },
+    "2014 | 2014 | H.v. Anstrichmitteln, Druckfarben und Kitten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5695722.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 147867.0,
+        "Verpackungsmaterial": 353002.0,
+        "Brenn- und Treibstoffe sowie Energie": 153762.0,
+        "Insgesamt": 6350354.0
+      }
+    },
+    "2014 | 2014 | H.v.Seifen,Wasch-,Reinigungs-u.Körperpflegemitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6126783.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 169017.0,
+        "Verpackungsmaterial": 1373506.0,
+        "Brenn- und Treibstoffe sowie Energie": 175660.0,
+        "Insgesamt": 7844966.0
+      }
+    },
+    "2014 | 2014 | H.v. Seifen, Wasch-, Reinigungs- und Poliermitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4030400.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 74216.0,
+        "Verpackungsmaterial": 405698.0,
+        "Brenn- und Treibstoffe sowie Energie": 123410.0,
+        "Insgesamt": 4633723.0
+      }
+    },
+    "2014 | 2014 | H.v. Körperpflegemitteln und Duftstoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2096383.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 94801.0,
+        "Verpackungsmaterial": 967808.0,
+        "Brenn- und Treibstoffe sowie Energie": 52250.0,
+        "Insgesamt": 3211243.0
+      }
+    },
+    "2014 | 2014 | H.v. sonstigen chemischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 12672787.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 244283.0,
+        "Verpackungsmaterial": 358324.0,
+        "Brenn- und Treibstoffe sowie Energie": 441026.0,
+        "Insgesamt": 13716420.0
+      }
+    },
+    "2014 | 2014 | Herstellung von pyrotechnischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 317477.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5083.0,
+        "Verpackungsmaterial": 6071.0,
+        "Brenn- und Treibstoffe sowie Energie": 12366.0,
+        "Insgesamt": 340997.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Klebstoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 734708.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 17085.0,
+        "Verpackungsmaterial": 48504.0,
+        "Brenn- und Treibstoffe sowie Energie": 16345.0,
+        "Insgesamt": 816643.0
+      }
+    },
+    "2014 | 2014 | Herstellung von etherischen Ölen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 835378.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 11076.0,
+        "Verpackungsmaterial": 27534.0,
+        "Brenn- und Treibstoffe sowie Energie": 31468.0,
+        "Insgesamt": 905455.0
+      }
+    },
+    "2014 | 2014 | H.v. sonstigen chemischen Erzeugnissen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10785223.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 211039.0,
+        "Verpackungsmaterial": 276215.0,
+        "Brenn- und Treibstoffe sowie Energie": 380848.0,
+        "Insgesamt": 11653326.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Chemiefasern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1105797.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 34720.0,
+        "Verpackungsmaterial": 28380.0,
+        "Brenn- und Treibstoffe sowie Energie": 198871.0,
+        "Insgesamt": 1367769.0
+      }
+    },
+    "2014 | 2014 | Herstellung von pharmazeutischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 14955207.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 721046.0,
+        "Verpackungsmaterial": 1334263.0,
+        "Brenn- und Treibstoffe sowie Energie": 574406.0,
+        "Insgesamt": 17584922.0
+      }
+    },
+    "2014 | 2014 | Herstellung von pharmazeutischen Grundstoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 418957.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 71217.0,
+        "Verpackungsmaterial": 15760.0,
+        "Brenn- und Treibstoffe sowie Energie": 100035.0,
+        "Insgesamt": 605969.0
+      }
+    },
+    "2014 | 2014 | H.v. pharmazeut. Spezialitäten u. sonst. Erzeugn.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 14536249.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 649829.0,
+        "Verpackungsmaterial": 1318503.0,
+        "Brenn- und Treibstoffe sowie Energie": 474372.0,
+        "Insgesamt": 16978953.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Gummi- und Kunststoffwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 38819367.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 964201.0,
+        "Verpackungsmaterial": 770646.0,
+        "Brenn- und Treibstoffe sowie Energie": 2219721.0,
+        "Insgesamt": 42773935.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Gummiwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8985526.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 228316.0,
+        "Verpackungsmaterial": 101426.0,
+        "Brenn- und Treibstoffe sowie Energie": 426041.0,
+        "Insgesamt": 9741309.0
+      }
+    },
+    "2014 | 2014 | Herstellung und Runderneuerung von Bereifungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4105568.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 107725.0,
+        "Verpackungsmaterial": 6665.0,
+        "Brenn- und Treibstoffe sowie Energie": 171001.0,
+        "Insgesamt": 4390958.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Gummiwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4879958.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 120591.0,
+        "Verpackungsmaterial": 94761.0,
+        "Brenn- und Treibstoffe sowie Energie": 255040.0,
+        "Insgesamt": 5350350.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kunststoffwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 29833841.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 735885.0,
+        "Verpackungsmaterial": 669221.0,
+        "Brenn- und Treibstoffe sowie Energie": 1793680.0,
+        "Insgesamt": 33032627.0
+      }
+    },
+    "2014 | 2014 | H.v. Platten, Folien usw aus Kunststoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 11256700.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 308835.0,
+        "Verpackungsmaterial": 263551.0,
+        "Brenn- und Treibstoffe sowie Energie": 651968.0,
+        "Insgesamt": 12481054.0
+      }
+    },
+    "2014 | 2014 | H.v. Verpackungsmitteln aus Kunststoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4520450.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 104683.0,
+        "Verpackungsmaterial": 113052.0,
+        "Brenn- und Treibstoffe sowie Energie": 351816.0,
+        "Insgesamt": 5090001.0
+      }
+    },
+    "2014 | 2014 | H.v. Baubedarfsartikeln aus Kunststoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3681040.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 111484.0,
+        "Verpackungsmaterial": 67715.0,
+        "Brenn- und Treibstoffe sowie Energie": 119153.0,
+        "Insgesamt": 3979393.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Kunststoffwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10375650.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 210882.0,
+        "Verpackungsmaterial": 224903.0,
+        "Brenn- und Treibstoffe sowie Energie": 670743.0,
+        "Insgesamt": 11482179.0
+      }
+    },
+    "2014 | 2014 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 15456273.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 719144.0,
+        "Verpackungsmaterial": 606115.0,
+        "Brenn- und Treibstoffe sowie Energie": 2971499.0,
+        "Insgesamt": 19753031.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Glas und Glaswaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3341145.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 168638.0,
+        "Verpackungsmaterial": 182987.0,
+        "Brenn- und Treibstoffe sowie Energie": 922760.0,
+        "Insgesamt": 4615531.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Flachglas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 425635.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 17131.0,
+        "Verpackungsmaterial": 13896.0,
+        "Brenn- und Treibstoffe sowie Energie": 216232.0,
+        "Insgesamt": 672894.0
+      }
+    },
+    "2014 | 2014 | Veredlung und Bearbeitung von Flachglas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1436781.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 47970.0,
+        "Verpackungsmaterial": 25844.0,
+        "Brenn- und Treibstoffe sowie Energie": 159425.0,
+        "Insgesamt": 1670021.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Hohlglas": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 622563.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 44753.0,
+        "Verpackungsmaterial": 103381.0,
+        "Brenn- und Treibstoffe sowie Energie": 331644.0,
+        "Insgesamt": 1102341.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Glasfasern und Waren daraus": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 371559.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 22714.0,
+        "Verpackungsmaterial": 22752.0,
+        "Brenn- und Treibstoffe sowie Energie": 72259.0,
+        "Insgesamt": 489284.0
+      }
+    },
+    "2014 | 2014 | H.,Veredlg.u.Bearb.v.sonst.Glas, techn.Glaswaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 484607.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 36070.0,
+        "Verpackungsmaterial": 17114.0,
+        "Brenn- und Treibstoffe sowie Energie": 143200.0,
+        "Insgesamt": 680991.0
+      }
+    },
+    "2014 | 2014 | H.v. feuerfesten keramischen Werkstoffen und Waren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 756633.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 30062.0,
+        "Verpackungsmaterial": 21497.0,
+        "Brenn- und Treibstoffe sowie Energie": 71304.0,
+        "Insgesamt": 879496.0
+      }
+    },
+    "2014 | 2014 | Herstellung von keramischen Baumaterialien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 623880.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 58325.0,
+        "Verpackungsmaterial": 58929.0,
+        "Brenn- und Treibstoffe sowie Energie": 340198.0,
+        "Insgesamt": 1081332.0
+      }
+    },
+    "2014 | 2014 | H.v. keramischen Wand- u.Bodenfliesen u.-platten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 226733.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 27640.0,
+        "Verpackungsmaterial": 15016.0,
+        "Brenn- und Treibstoffe sowie Energie": 89167.0,
+        "Insgesamt": 358556.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Ziegeln und sonstiger Baukeramik": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 397148.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 30685.0,
+        "Verpackungsmaterial": 43913.0,
+        "Brenn- und Treibstoffe sowie Energie": 251030.0,
+        "Insgesamt": 722776.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. Porzellan- u. keramischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 751404.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 65325.0,
+        "Verpackungsmaterial": 33538.0,
+        "Brenn- und Treibstoffe sowie Energie": 110423.0,
+        "Insgesamt": 960690.0
+      }
+    },
+    "2014 | 2014 | H.v. keramischen Haushaltswaren u.Ziergegenständen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 255218.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16294.0,
+        "Verpackungsmaterial": 15137.0,
+        "Brenn- und Treibstoffe sowie Energie": 35615.0,
+        "Insgesamt": 322264.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Sanitärkeramik": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. Isolatoren und Isolierteilen aus Keramik": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. keramischen Erzeugnissen f.sonst.techn.Zwecke": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 216358.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29252.0,
+        "Verpackungsmaterial": 6663.0,
+        "Brenn- und Treibstoffe sowie Energie": 37503.0,
+        "Insgesamt": 289775.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen keramischen Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 39457.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4234.0,
+        "Verpackungsmaterial": 5659.0,
+        "Brenn- und Treibstoffe sowie Energie": 16095.0,
+        "Insgesamt": 65446.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Zement, Kalk und gebranntem Gips": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 647956.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 102715.0,
+        "Verpackungsmaterial": 31412.0,
+        "Brenn- und Treibstoffe sowie Energie": 693221.0,
+        "Insgesamt": 1475304.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Zement": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 491427.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 82203.0,
+        "Verpackungsmaterial": 22287.0,
+        "Brenn- und Treibstoffe sowie Energie": 466937.0,
+        "Insgesamt": 1062854.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kalk und gebranntem Gips": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 156529.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 20512.0,
+        "Verpackungsmaterial": 9125.0,
+        "Brenn- und Treibstoffe sowie Energie": 226284.0,
+        "Insgesamt": 412450.0
+      }
+    },
+    "2014 | 2014 | H.v. Erzeugnissen aus Beton, Zement und Gips": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5628255.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 169239.0,
+        "Verpackungsmaterial": 171134.0,
+        "Brenn- und Treibstoffe sowie Energie": 499048.0,
+        "Insgesamt": 6467676.0
+      }
+    },
+    "2014 | 2014 | H.v. Erzeugn. aus Beton, Zement u. Kalksandstein": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2434217.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 87827.0,
+        "Verpackungsmaterial": 67508.0,
+        "Brenn- und Treibstoffe sowie Energie": 228820.0,
+        "Insgesamt": 2818373.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Gipserzeugnissen für den Bau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 631777.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16919.0,
+        "Verpackungsmaterial": 19275.0,
+        "Brenn- und Treibstoffe sowie Energie": 101634.0,
+        "Insgesamt": 769604.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Frischbeton (Transportbeton)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1367938.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 26051.0,
+        "Verpackungsmaterial": 11612.0,
+        "Brenn- und Treibstoffe sowie Energie": 107648.0,
+        "Insgesamt": 1513248.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Mörtel u.a. Beton (Trockenbeton)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 811493.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29247.0,
+        "Verpackungsmaterial": 62298.0,
+        "Brenn- und Treibstoffe sowie Energie": 43119.0,
+        "Insgesamt": 946157.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Faserzementwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 114542.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4214.0,
+        "Verpackungsmaterial": 5632.0,
+        "Brenn- und Treibstoffe sowie Energie": 9485.0,
+        "Insgesamt": 133874.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. Erzeugnissen aus Beton, Zement u.Gips": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 268288.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4981.0,
+        "Verpackungsmaterial": 4808.0,
+        "Brenn- und Treibstoffe sowie Energie": 8342.0,
+        "Insgesamt": 286420.0
+      }
+    },
+    "2014 | 2014 | Be- u. Verarb. v. Naturwerk- u.Natursteinen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 184198.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 7636.0,
+        "Verpackungsmaterial": 2892.0,
+        "Brenn- und Treibstoffe sowie Energie": 16013.0,
+        "Insgesamt": 210739.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. Erzeugn. aus nichtmetall. Mineralien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3522801.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 117204.0,
+        "Verpackungsmaterial": 103726.0,
+        "Brenn- und Treibstoffe sowie Energie": 318532.0,
+        "Insgesamt": 4062263.0
+      }
+    },
+    "2014 | 2014 | H.v. Schleifkörpern u.Schleifmitteln auf Unterlage": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 492498.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 21063.0,
+        "Verpackungsmaterial": 12751.0,
+        "Brenn- und Treibstoffe sowie Energie": 29712.0,
+        "Insgesamt": 556024.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst.Erzeugn. aus nichtmetall.Mineralien ang": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3030303.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 96141.0,
+        "Verpackungsmaterial": 90975.0,
+        "Brenn- und Treibstoffe sowie Energie": 288820.0,
+        "Insgesamt": 3506239.0
+      }
+    },
+    "2014 | 2014 | Metallerzeugung und -bearbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 59438376.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2147453.0,
+        "Verpackungsmaterial": 363797.0,
+        "Brenn- und Treibstoffe sowie Energie": 4710086.0,
+        "Insgesamt": 66659712.0
+      }
+    },
+    "2014 | 2014 | Erzeugung von Roheisen, Stahl und Ferrolegierungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 20797431.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 801896.0,
+        "Verpackungsmaterial": 76753.0,
+        "Brenn- und Treibstoffe sowie Energie": 2304448.0,
+        "Insgesamt": 23980528.0
+      }
+    },
+    "2014 | 2014 | H.v. Stahlrohren und Rohrstücken aus Stahl": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4164584.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 195098.0,
+        "Verpackungsmaterial": 27707.0,
+        "Brenn- und Treibstoffe sowie Energie": 240216.0,
+        "Insgesamt": 4627605.0
+      }
+    },
+    "2014 | 2014 | Sonstige erste Bearbeitung von Eisen und Stahl": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4618017.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 121348.0,
+        "Verpackungsmaterial": 63829.0,
+        "Brenn- und Treibstoffe sowie Energie": 193420.0,
+        "Insgesamt": 4996615.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Blankstahl": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 594213.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 20440.0,
+        "Verpackungsmaterial": 4023.0,
+        "Brenn- und Treibstoffe sowie Energie": 19103.0,
+        "Insgesamt": 637778.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kaltband unter 600 mm Breite": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1793683.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 52731.0,
+        "Verpackungsmaterial": 25094.0,
+        "Brenn- und Treibstoffe sowie Energie": 97205.0,
+        "Insgesamt": 1968714.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kaltprofilen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 995738.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 10181.0,
+        "Verpackungsmaterial": 15812.0,
+        "Brenn- und Treibstoffe sowie Energie": 20032.0,
+        "Insgesamt": 1041763.0
+      }
+    },
+    "2014 | 2014 | Herstellung von kaltgezogenem Draht": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1234384.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 37996.0,
+        "Verpackungsmaterial": 18900.0,
+        "Brenn- und Treibstoffe sowie Energie": 57081.0,
+        "Insgesamt": 1348360.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von NE-Metallen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 24189670.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 495825.0,
+        "Verpackungsmaterial": 134593.0,
+        "Brenn- und Treibstoffe sowie Energie": 1140332.0,
+        "Insgesamt": 25960420.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von Edelmetallen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2344996.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 19727.0,
+        "Verpackungsmaterial": 2795.0,
+        "Brenn- und Treibstoffe sowie Energie": 17567.0,
+        "Insgesamt": 2385085.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von Aluminium": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8530261.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 279531.0,
+        "Verpackungsmaterial": 84802.0,
+        "Brenn- und Treibstoffe sowie Energie": 746931.0,
+        "Insgesamt": 9641525.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von Blei,Zink u.Zinn": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1482300.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 38115.0,
+        "Verpackungsmaterial": 9540.0,
+        "Brenn- und Treibstoffe sowie Energie": 89841.0,
+        "Insgesamt": 1619796.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von Kupfer": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10950987.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 139913.0,
+        "Verpackungsmaterial": 33649.0,
+        "Brenn- und Treibstoffe sowie Energie": 244767.0,
+        "Insgesamt": 11369316.0
+      }
+    },
+    "2014 | 2014 | Erzeugung und erste Bearb. von sonst. NE-Metallen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 881125.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 18540.0,
+        "Verpackungsmaterial": 3806.0,
+        "Brenn- und Treibstoffe sowie Energie": 41226.0,
+        "Insgesamt": 944698.0
+      }
+    },
+    "2014 | 2014 | Aufbereitung von Kernbrennstoffen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "-",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "-",
+        "Verpackungsmaterial": "-",
+        "Brenn- und Treibstoffe sowie Energie": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2014 | 2014 | Gießereien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5668673.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 533286.0,
+        "Verpackungsmaterial": 60914.0,
+        "Brenn- und Treibstoffe sowie Energie": 831671.0,
+        "Insgesamt": 7094545.0
+      }
+    },
+    "2014 | 2014 | Eisengießereien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2126268.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 304930.0,
+        "Verpackungsmaterial": 26522.0,
+        "Brenn- und Treibstoffe sowie Energie": 463780.0,
+        "Insgesamt": 2921499.0
+      }
+    },
+    "2014 | 2014 | Stahlgießereien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 358265.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 51250.0,
+        "Verpackungsmaterial": 3265.0,
+        "Brenn- und Treibstoffe sowie Energie": 64101.0,
+        "Insgesamt": 476881.0
+      }
+    },
+    "2014 | 2014 | Leichtmetallgießereien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1832358.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 143190.0,
+        "Verpackungsmaterial": 22407.0,
+        "Brenn- und Treibstoffe sowie Energie": 240812.0,
+        "Insgesamt": 2238767.0
+      }
+    },
+    "2014 | 2014 | Buntmetallgießereien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1351784.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 33916.0,
+        "Verpackungsmaterial": 8720.0,
+        "Brenn- und Treibstoffe sowie Energie": 62978.0,
+        "Insgesamt": 1457398.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Metallerzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 42535775.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1536227.0,
+        "Verpackungsmaterial": 624083.0,
+        "Brenn- und Treibstoffe sowie Energie": 2591679.0,
+        "Insgesamt": 47287764.0
+      }
+    },
+    "2014 | 2014 | Stahl- und Leichtmetallbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8020528.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 148086.0,
+        "Verpackungsmaterial": 101702.0,
+        "Brenn- und Treibstoffe sowie Energie": 270645.0,
+        "Insgesamt": 8540961.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Metallkonstruktionen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6454520.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 119361.0,
+        "Verpackungsmaterial": 73059.0,
+        "Brenn- und Treibstoffe sowie Energie": 231953.0,
+        "Insgesamt": 6878893.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Ausbauelementen aus Metall": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1566008.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 28725.0,
+        "Verpackungsmaterial": 28642.0,
+        "Brenn- und Treibstoffe sowie Energie": 38691.0,
+        "Insgesamt": 1662067.0
+      }
+    },
+    "2014 | 2014 | H.v. Metalltanks, Heizkörpern und -kesseln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1986785.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 38600.0,
+        "Verpackungsmaterial": 24594.0,
+        "Brenn- und Treibstoffe sowie Energie": 59812.0,
+        "Insgesamt": 2109791.0
+      }
+    },
+    "2014 | 2014 | H.v. Heizkörpern, -kesseln für Zentralheizungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1343109.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 18177.0,
+        "Verpackungsmaterial": 20076.0,
+        "Brenn- und Treibstoffe sowie Energie": 37646.0,
+        "Insgesamt": 1419009.0
+      }
+    },
+    "2014 | 2014 | H.v. Tanks, Sammel- u.ä. Metallbehältern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 643676.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 20423.0,
+        "Verpackungsmaterial": 4518.0,
+        "Brenn- und Treibstoffe sowie Energie": 22166.0,
+        "Insgesamt": 690783.0
+      }
+    },
+    "2014 | 2014 | H.v. Dampfkesseln (ohne Zentralheizungskessel)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 510632.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8873.0,
+        "Verpackungsmaterial": 4045.0,
+        "Brenn- und Treibstoffe sowie Energie": 9766.0,
+        "Insgesamt": 533317.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Waffen und Munition": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 874411.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 20421.0,
+        "Verpackungsmaterial": 15918.0,
+        "Brenn- und Treibstoffe sowie Energie": 30910.0,
+        "Insgesamt": 941660.0
+      }
+    },
+    "2014 | 2014 | H.v. Schmiede-, Press-, Zieh-, Stanzteilen u.Ä.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 9167192.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 294545.0,
+        "Verpackungsmaterial": 92625.0,
+        "Brenn- und Treibstoffe sowie Energie": 617093.0,
+        "Insgesamt": 10171455.0
+      }
+    },
+    "2014 | 2014 | Oberflächenveredlung,Wärmebehandlung,Mechanik ang": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6074557.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 394428.0,
+        "Verpackungsmaterial": 63631.0,
+        "Brenn- und Treibstoffe sowie Energie": 753439.0,
+        "Insgesamt": 7286054.0
+      }
+    },
+    "2014 | 2014 | Oberflächenveredlung und Wärmebehandlung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2185458.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 197827.0,
+        "Verpackungsmaterial": 27162.0,
+        "Brenn- und Treibstoffe sowie Energie": 454198.0,
+        "Insgesamt": 2864645.0
+      }
+    },
+    "2014 | 2014 | Mechanik a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3889099.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 196601.0,
+        "Verpackungsmaterial": 36469.0,
+        "Brenn- und Treibstoffe sowie Energie": 299241.0,
+        "Insgesamt": 4421409.0
+      }
+    },
+    "2014 | 2014 | H.v.Schneidwaren,Werkzeug.,Schlössern u.Beschlägen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6913719.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 296125.0,
+        "Verpackungsmaterial": 129067.0,
+        "Brenn- und Treibstoffe sowie Energie": 373632.0,
+        "Insgesamt": 7712543.0
+      }
+    },
+    "2014 | 2014 | H.v. Schneidwaren u.Bestecken aus unedlen Metallen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 303513.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 27619.0,
+        "Verpackungsmaterial": 20368.0,
+        "Brenn- und Treibstoffe sowie Energie": 21010.0,
+        "Insgesamt": 372511.0
+      }
+    },
+    "2014 | 2014 | H.v. Schlössern u.Beschlägen aus unedlen Metallen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3324164.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 78372.0,
+        "Verpackungsmaterial": 59550.0,
+        "Brenn- und Treibstoffe sowie Energie": 118447.0,
+        "Insgesamt": 3580532.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Werkzeugen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3286042.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 190134.0,
+        "Verpackungsmaterial": 49149.0,
+        "Brenn- und Treibstoffe sowie Energie": 234175.0,
+        "Insgesamt": 3759500.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Metallwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8987950.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 335149.0,
+        "Verpackungsmaterial": 192502.0,
+        "Brenn- und Treibstoffe sowie Energie": 476381.0,
+        "Insgesamt": 9991983.0
+      }
+    },
+    "2014 | 2014 | H.v. Fässern,Trommeln,Dosen,Eimern u.ä. aus Metall": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 331450.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 14626.0,
+        "Verpackungsmaterial": 6538.0,
+        "Brenn- und Treibstoffe sowie Energie": 17542.0,
+        "Insgesamt": 370156.0
+      }
+    },
+    "2014 | 2014 | H.v. Verpackungen und Verschlüssen aus Metall": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1179618.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 36160.0,
+        "Verpackungsmaterial": 31320.0,
+        "Brenn- und Treibstoffe sowie Energie": 69651.0,
+        "Insgesamt": 1316748.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Drahtwaren, Ketten und Federn": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2515165.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 85861.0,
+        "Verpackungsmaterial": 40952.0,
+        "Brenn- und Treibstoffe sowie Energie": 130925.0,
+        "Insgesamt": 2772902.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Schrauben und Nieten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1236473.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 63545.0,
+        "Verpackungsmaterial": 31813.0,
+        "Brenn- und Treibstoffe sowie Energie": 109216.0,
+        "Insgesamt": 1441047.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Metallwaren a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3725244.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 134958.0,
+        "Verpackungsmaterial": 81879.0,
+        "Brenn- und Treibstoffe sowie Energie": 149047.0,
+        "Insgesamt": 4091128.0
+      }
+    },
+    "2014 | 2014 | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 702214.0,
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. elektronischen Bauelementen und Leiterplatten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8468628.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 227535.0,
+        "Verpackungsmaterial": 32972.0,
+        "Brenn- und Treibstoffe sowie Energie": 368561.0,
+        "Insgesamt": 9097696.0
+      }
+    },
+    "2014 | 2014 | Herstellung von elektronischen Bauelementen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6728148.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 186413.0,
+        "Verpackungsmaterial": 27001.0,
+        "Brenn- und Treibstoffe sowie Energie": 319121.0,
+        "Insgesamt": 7260684.0
+      }
+    },
+    "2014 | 2014 | Herstellung von bestückten Leiterplatten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1740480.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 41122.0,
+        "Verpackungsmaterial": 5970.0,
+        "Brenn- und Treibstoffe sowie Energie": 49441.0,
+        "Insgesamt": 1837012.0
+      }
+    },
+    "2014 | 2014 | H.v. DV-Geräten und peripheren Geräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2362101.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16033.0,
+        "Verpackungsmaterial": 18257.0,
+        "Brenn- und Treibstoffe sowie Energie": 23054.0,
+        "Insgesamt": 2419445.0
+      }
+    },
+    "2014 | 2014 | H.v. Geräten u. Einr. d. Telekommunikationstechnik": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2580846.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 47389.0,
+        "Verpackungsmaterial": 41706.0,
+        "Brenn- und Treibstoffe sowie Energie": 28170.0,
+        "Insgesamt": 2698110.0
+      }
+    },
+    "2014 | 2014 | H.v. Geräten der Unterhaltungselektronik": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1580253.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4488.0,
+        "Verpackungsmaterial": 7106.0,
+        "Brenn- und Treibstoffe sowie Energie": 15350.0,
+        "Insgesamt": 1607197.0
+      }
+    },
+    "2014 | 2014 | H.v. Mess-, Kontroll-, Navig.-u.ä. Instr., Uhren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10843814.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 233354.0,
+        "Verpackungsmaterial": 91231.0,
+        "Brenn- und Treibstoffe sowie Energie": 200957.0,
+        "Insgesamt": 11369357.0
+      }
+    },
+    "2014 | 2014 | H.v. Mess-, Kontroll-, Navig.-u.ä. Instr. u.Vorr.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10664916.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 227939.0,
+        "Verpackungsmaterial": 90050.0,
+        "Brenn- und Treibstoffe sowie Energie": 196852.0,
+        "Insgesamt": 11179757.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Uhren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 178898.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5415.0,
+        "Verpackungsmaterial": 1181.0,
+        "Brenn- und Treibstoffe sowie Energie": 4105.0,
+        "Insgesamt": 189600.0
+      }
+    },
+    "2014 | 2014 | H.v. Bestrahlungs- u.a. elektromed. Geräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1191886.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 18030.0,
+        "Verpackungsmaterial": 11073.0,
+        "Brenn- und Treibstoffe sowie Energie": 11958.0,
+        "Insgesamt": 1232947.0
+      }
+    },
+    "2014 | 2014 | H.v. optischen und fotografischen Geräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2337993.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 33118.0,
+        "Verpackungsmaterial": 20676.0,
+        "Brenn- und Treibstoffe sowie Energie": 53431.0,
+        "Insgesamt": 2445218.0
+      }
+    },
+    "2014 | 2014 | H.v. magnetischen und optischen Datenträgern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 732.0,
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von elektrischen Ausrüstungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 55626277.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1495250.0,
+        "Verpackungsmaterial": 518053.0,
+        "Brenn- und Treibstoffe sowie Energie": 1003379.0,
+        "Insgesamt": 58642959.0
+      }
+    },
+    "2014 | 2014 | H.v. Elektromot.,Generatoren,Transformatoren usw": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 28244083.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 999573.0,
+        "Verpackungsmaterial": 172082.0,
+        "Brenn- und Treibstoffe sowie Energie": 454749.0,
+        "Insgesamt": 29870488.0
+      }
+    },
+    "2014 | 2014 | H.v. Elektromotoren,Generatoren,Transformatoren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7170704.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 129829.0,
+        "Insgesamt": 7505163.0
+      }
+    },
+    "2014 | 2014 | H.v. Elektriz.verteilungs- u. -schalteinrichtungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 21073379.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": 324921.0,
+        "Insgesamt": 22365325.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Batterien und Akkumulatoren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2355154.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 10646.0,
+        "Verpackungsmaterial": 34252.0,
+        "Brenn- und Treibstoffe sowie Energie": 45152.0,
+        "Insgesamt": 2445204.0
+      }
+    },
+    "2014 | 2014 | H.v. Kabeln und elektrischem Installationsmaterial": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8446025.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 219400.0,
+        "Verpackungsmaterial": 103225.0,
+        "Brenn- und Treibstoffe sowie Energie": 199822.0,
+        "Insgesamt": 8968471.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Glasfaserkabeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 127645.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2030.0,
+        "Verpackungsmaterial": 2079.0,
+        "Brenn- und Treibstoffe sowie Energie": 3063.0,
+        "Insgesamt": 134817.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. elektron.u.elektr. Drähten u. Kabeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3716072.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 158299.0,
+        "Verpackungsmaterial": 31189.0,
+        "Brenn- und Treibstoffe sowie Energie": 93074.0,
+        "Insgesamt": 3998634.0
+      }
+    },
+    "2014 | 2014 | Herstellung von elektrischem Installationsmaterial": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4602308.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 59071.0,
+        "Verpackungsmaterial": 69957.0,
+        "Brenn- und Treibstoffe sowie Energie": 103685.0,
+        "Insgesamt": 4835021.0
+      }
+    },
+    "2014 | 2014 | Herstellung von elektrischen Lampen und Leuchten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4288108.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 104950.0,
+        "Verpackungsmaterial": 66770.0,
+        "Brenn- und Treibstoffe sowie Energie": 103172.0,
+        "Insgesamt": 4563000.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Haushaltsgeräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8207580.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 86240.0,
+        "Verpackungsmaterial": 114932.0,
+        "Brenn- und Treibstoffe sowie Energie": 108958.0,
+        "Insgesamt": 8517711.0
+      }
+    },
+    "2014 | 2014 | Herstellung von elektrischen Haushaltsgeräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7430562.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 79156.0,
+        "Verpackungsmaterial": 103875.0,
+        "Brenn- und Treibstoffe sowie Energie": 95748.0,
+        "Insgesamt": 7709341.0
+      }
+    },
+    "2014 | 2014 | H.v. nicht elektrischen Haushaltsgeräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 777018.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 7085.0,
+        "Verpackungsmaterial": 11057.0,
+        "Brenn- und Treibstoffe sowie Energie": 13210.0,
+        "Insgesamt": 808370.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. elektr. Ausrüstungen u. Geräten a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4085327.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 74441.0,
+        "Verpackungsmaterial": 26791.0,
+        "Brenn- und Treibstoffe sowie Energie": 91527.0,
+        "Insgesamt": 4278085.0
+      }
+    },
+    "2014 | 2014 | Maschinenbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 117956796.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 3004272.0,
+        "Verpackungsmaterial": 1070445.0,
+        "Brenn- und Treibstoffe sowie Energie": 2483289.0,
+        "Insgesamt": 124514802.0
+      }
+    },
+    "2014 | 2014 | H.v. nicht wirtschaftszweigspezifischen Maschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 45017803.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1652741.0,
+        "Verpackungsmaterial": 420452.0,
+        "Brenn- und Treibstoffe sowie Energie": 1121353.0,
+        "Insgesamt": 48212348.0
+      }
+    },
+    "2014 | 2014 | H.v. Verbrenn.mot.u.Turbinen (oh.Straßenfahrz.usw)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 175375.0,
+        "Brenn- und Treibstoffe sowie Energie": 410828.0,
+        "Insgesamt": 24094156.0
+      }
+    },
+    "2014 | 2014 | H.v. hydraulischen und pneumatischen Komponenten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 31380.0,
+        "Brenn- und Treibstoffe sowie Energie": 137104.0,
+        "Insgesamt": 3915464.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Pumpen und Kompressoren a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5682114.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 147040.0,
+        "Verpackungsmaterial": 59358.0,
+        "Brenn- und Treibstoffe sowie Energie": 121429.0,
+        "Insgesamt": 6009940.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Armaturen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 4158640.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 129334.0,
+        "Verpackungsmaterial": 54029.0,
+        "Brenn- und Treibstoffe sowie Energie": 117243.0,
+        "Insgesamt": 4459245.0
+      }
+    },
+    "2014 | 2014 | H.v. Lagern,Getrieben,Zahnrädern,Antriebselementen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 9084895.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 213588.0,
+        "Verpackungsmaterial": 100311.0,
+        "Brenn- und Treibstoffe sowie Energie": 334748.0,
+        "Insgesamt": 9733543.0
+      }
+    },
+    "2014 | 2014 | H.v.sonst. nicht wirtschaftszweigspezif. Maschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 28389810.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 636363.0,
+        "Verpackungsmaterial": 351886.0,
+        "Brenn- und Treibstoffe sowie Energie": 549080.0,
+        "Insgesamt": 29927138.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Öfen und Brennern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1242267.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 22355.0,
+        "Verpackungsmaterial": 9603.0,
+        "Brenn- und Treibstoffe sowie Energie": 23145.0,
+        "Insgesamt": 1297369.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Hebezeugen und Fördermitteln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7643974.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 223258.0,
+        "Verpackungsmaterial": 48269.0,
+        "Brenn- und Treibstoffe sowie Energie": 137582.0,
+        "Insgesamt": 8053082.0
+      }
+    },
+    "2014 | 2014 | H.v. Büromaschinen (ohne DV-u.periphere Geräte)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 547263.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 3761.0,
+        "Verpackungsmaterial": 7854.0,
+        "Brenn- und Treibstoffe sowie Energie": 6068.0,
+        "Insgesamt": 564945.0
+      }
+    },
+    "2014 | 2014 | H.v. handgeführten Werkzeugen mit Motorantrieb": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1095352.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 41208.0,
+        "Verpackungsmaterial": 15781.0,
+        "Brenn- und Treibstoffe sowie Energie": 23360.0,
+        "Insgesamt": 1175700.0
+      }
+    },
+    "2014 | 2014 | H.v. kälte-u.lufttechn.Erzeugn.,nicht f.d.Haushalt": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7060129.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 119659.0,
+        "Verpackungsmaterial": 88019.0,
+        "Brenn- und Treibstoffe sowie Energie": 130730.0,
+        "Insgesamt": 7398537.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. nicht WZ-spezifischen Maschinen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10800826.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 226122.0,
+        "Verpackungsmaterial": 182360.0,
+        "Brenn- und Treibstoffe sowie Energie": 228196.0,
+        "Insgesamt": 11437504.0
+      }
+    },
+    "2014 | 2014 | H.v. land- und forstwirtschaftlichen Maschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6995734.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 132380.0,
+        "Verpackungsmaterial": 35741.0,
+        "Brenn- und Treibstoffe sowie Energie": 99313.0,
+        "Insgesamt": 7263167.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Werkzeugmaschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10031412.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 160198.0,
+        "Verpackungsmaterial": 58307.0,
+        "Brenn- und Treibstoffe sowie Energie": 195075.0,
+        "Insgesamt": 10444993.0
+      }
+    },
+    "2014 | 2014 | H.v. Werkzeugmaschinen für die Metallbearbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7715791.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 124414.0,
+        "Verpackungsmaterial": 41419.0,
+        "Brenn- und Treibstoffe sowie Energie": 146573.0,
+        "Insgesamt": 8028198.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Werkzeugmaschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2315621.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 35783.0,
+        "Verpackungsmaterial": 16888.0,
+        "Brenn- und Treibstoffe sowie Energie": 48502.0,
+        "Insgesamt": 2416795.0
+      }
+    },
+    "2014 | 2014 | H.v. Maschinen f.sonst.best.Wirtschaftszweige": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 27522037.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 422591.0,
+        "Verpackungsmaterial": 204060.0,
+        "Brenn- und Treibstoffe sowie Energie": 518468.0,
+        "Insgesamt": 28667156.0
+      }
+    },
+    "2014 | 2014 | H.v. Maschinen f.Metallerzeugung,Walzwerkseinr.usw": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1380465.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 19202.0,
+        "Verpackungsmaterial": 4809.0,
+        "Brenn- und Treibstoffe sowie Energie": 23532.0,
+        "Insgesamt": 1428008.0
+      }
+    },
+    "2014 | 2014 | H.v. Bergwerks-, Bau- und Baustoffmaschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7878113.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 109252.0,
+        "Verpackungsmaterial": 46506.0,
+        "Brenn- und Treibstoffe sowie Energie": 117744.0,
+        "Insgesamt": 8151614.0
+      }
+    },
+    "2014 | 2014 | H.v. Maschinen f.Nahrungsm.erzg.u.ä.,Tabakverarb.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2576935.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 37980.0,
+        "Verpackungsmaterial": 33739.0,
+        "Brenn- und Treibstoffe sowie Energie": 40706.0,
+        "Insgesamt": 2689360.0
+      }
+    },
+    "2014 | 2014 | H.v.Masch.f.d.Textil-u.Bekleid.herst.,Lederverarb.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2269663.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29786.0,
+        "Verpackungsmaterial": 20636.0,
+        "Brenn- und Treibstoffe sowie Energie": 46404.0,
+        "Insgesamt": 2366489.0
+      }
+    },
+    "2014 | 2014 | H.v. Maschinen f.d.Papiererzeugung u.-verarbeitung": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 731881.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 22275.0,
+        "Verpackungsmaterial": 8059.0,
+        "Brenn- und Treibstoffe sowie Energie": 23959.0,
+        "Insgesamt": 786174.0
+      }
+    },
+    "2014 | 2014 | H.v. Maschinen f.d.Verarb.v.Kunststoff u.Kautschuk": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2953215.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 38896.0,
+        "Verpackungsmaterial": 23316.0,
+        "Brenn- und Treibstoffe sowie Energie": 50917.0,
+        "Insgesamt": 3066344.0
+      }
+    },
+    "2014 | 2014 | H.v. Masch.f.sonst.best.Wirtschaftszweige a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 9731765.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 165200.0,
+        "Verpackungsmaterial": 66994.0,
+        "Brenn- und Treibstoffe sowie Energie": 215206.0,
+        "Insgesamt": 10179165.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kraftwagen und Kraftwagenteilen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 271537978.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 7349743.0,
+        "Verpackungsmaterial": 746789.0,
+        "Brenn- und Treibstoffe sowie Energie": 2999079.0,
+        "Insgesamt": 282633590.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Kraftwagen und Kraftwagenmotoren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 223466284.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5452114.0,
+        "Verpackungsmaterial": 487426.0,
+        "Brenn- und Treibstoffe sowie Energie": 1814775.0,
+        "Insgesamt": 231220599.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Karosserien, Aufbauten u.Anhängern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6155619.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 51706.0,
+        "Verpackungsmaterial": 8571.0,
+        "Brenn- und Treibstoffe sowie Energie": 80794.0,
+        "Insgesamt": 6296691.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Teilen und Zubehör für Kraftwagen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 41916075.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1845923.0,
+        "Verpackungsmaterial": 250791.0,
+        "Brenn- und Treibstoffe sowie Energie": 1103510.0,
+        "Insgesamt": 45116299.0
+      }
+    },
+    "2014 | 2014 | H.v. elektr.u.elektron. Ausrüstg. für Kraftwagen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5460035.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 120192.0,
+        "Verpackungsmaterial": 26095.0,
+        "Brenn- und Treibstoffe sowie Energie": 51708.0,
+        "Insgesamt": 5658030.0
+      }
+    },
+    "2014 | 2014 | H.v. sonst. Teilen u. sonst. Zubehör f. Kraftwagen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 36456040.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1725731.0,
+        "Verpackungsmaterial": 224696.0,
+        "Brenn- und Treibstoffe sowie Energie": 1051802.0,
+        "Insgesamt": 39458269.0
+      }
+    },
+    "2014 | 2014 | Sonstiger Fahrzeugbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 20173907.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 242446.0,
+        "Verpackungsmaterial": 47565.0,
+        "Brenn- und Treibstoffe sowie Energie": 321233.0,
+        "Insgesamt": 20785152.0
+      }
+    },
+    "2014 | 2014 | Schiff- und Bootsbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3322749.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 46966.0,
+        "Verpackungsmaterial": 3997.0,
+        "Brenn- und Treibstoffe sowie Energie": 78472.0,
+        "Insgesamt": 3452184.0
+      }
+    },
+    "2014 | 2014 | Schiffbau (ohne Boots- und Yachtbau)": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2719998.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 33053.0,
+        "Verpackungsmaterial": 3747.0,
+        "Brenn- und Treibstoffe sowie Energie": 57082.0,
+        "Insgesamt": 2813879.0
+      }
+    },
+    "2014 | 2014 | Boots- und Yachtbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 602751.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 13913.0,
+        "Verpackungsmaterial": 250.0,
+        "Brenn- und Treibstoffe sowie Energie": 21391.0,
+        "Insgesamt": 638305.0
+      }
+    },
+    "2014 | 2014 | Schienenfahrzeugbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3104830.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16377.0,
+        "Verpackungsmaterial": 14152.0,
+        "Brenn- und Treibstoffe sowie Energie": 55960.0,
+        "Insgesamt": 3191318.0
+      }
+    },
+    "2014 | 2014 | Luft- und Raumfahrzeugbau": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 11980521.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 163324.0,
+        "Verpackungsmaterial": 21340.0,
+        "Brenn- und Treibstoffe sowie Energie": 169305.0,
+        "Insgesamt": 12334490.0
+      }
+    },
+    "2014 | 2014 | Herstellung von militärischen Kampffahrzeugen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Fahrzeugen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Krafträdern": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | H.v. Fahrrädern sowie von Behindertenfahrzeugen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 561706.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5661.0,
+        "Verpackungsmaterial": 4330.0,
+        "Brenn- und Treibstoffe sowie Energie": 4960.0,
+        "Insgesamt": 576657.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Fahrzeugen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": ".",
+        "Brenn- und Treibstoffe sowie Energie": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Herstellung von Möbeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 8038241.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 185395.0,
+        "Verpackungsmaterial": 168819.0,
+        "Brenn- und Treibstoffe sowie Energie": 260647.0,
+        "Insgesamt": 8653102.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Büro- und Ladenmöbeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1817886.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 32029.0,
+        "Verpackungsmaterial": 31480.0,
+        "Brenn- und Treibstoffe sowie Energie": 62441.0,
+        "Insgesamt": 1943836.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Küchenmöbeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1872873.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 45816.0,
+        "Verpackungsmaterial": 42916.0,
+        "Brenn- und Treibstoffe sowie Energie": 50155.0,
+        "Insgesamt": 2011760.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Matratzen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 490832.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5985.0,
+        "Verpackungsmaterial": 7788.0,
+        "Brenn- und Treibstoffe sowie Energie": 8043.0,
+        "Insgesamt": 512648.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Möbeln": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3856650.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 101565.0,
+        "Verpackungsmaterial": 86636.0,
+        "Brenn- und Treibstoffe sowie Energie": 140008.0,
+        "Insgesamt": 4184858.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Waren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 10373073.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 243779.0,
+        "Verpackungsmaterial": 214702.0,
+        "Brenn- und Treibstoffe sowie Energie": 316235.0,
+        "Insgesamt": 11147789.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Münzen, Schmuck u.ä. Erzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 298226.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 6049.0,
+        "Verpackungsmaterial": 929.0,
+        "Brenn- und Treibstoffe sowie Energie": 4705.0,
+        "Insgesamt": 309910.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Münzen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 3481.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 192.0,
+        "Verpackungsmaterial": 45.0,
+        "Brenn- und Treibstoffe sowie Energie": 513.0,
+        "Insgesamt": 4231.0
+      }
+    },
+    "2014 | 2014 | H.v. Schmuck, Gold- und Silberschmiedewaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 279134.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 4960.0,
+        "Verpackungsmaterial": 694.0,
+        "Brenn- und Treibstoffe sowie Energie": 3559.0,
+        "Insgesamt": 288347.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Fantasieschmuck": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 15610.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 898.0,
+        "Verpackungsmaterial": 190.0,
+        "Brenn- und Treibstoffe sowie Energie": 633.0,
+        "Insgesamt": 17332.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Musikinstrumenten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 137289.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 2398.0,
+        "Verpackungsmaterial": 3296.0,
+        "Brenn- und Treibstoffe sowie Energie": 6315.0,
+        "Insgesamt": 149299.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Sportgeräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 313012.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 16405.0,
+        "Verpackungsmaterial": 4411.0,
+        "Brenn- und Treibstoffe sowie Energie": 11555.0,
+        "Insgesamt": 345383.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Spielwaren": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 911885.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 10237.0,
+        "Verpackungsmaterial": 29417.0,
+        "Brenn- und Treibstoffe sowie Energie": 26456.0,
+        "Insgesamt": 977995.0
+      }
+    },
+    "2014 | 2014 | H.v. med. u. zahnmed. Apparaten und Materialien": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 7396557.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 173752.0,
+        "Verpackungsmaterial": 106806.0,
+        "Brenn- und Treibstoffe sowie Energie": 209899.0,
+        "Insgesamt": 7887015.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Erzeugnissen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1316104.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 34938.0,
+        "Verpackungsmaterial": 69842.0,
+        "Brenn- und Treibstoffe sowie Energie": 57303.0,
+        "Insgesamt": 1478188.0
+      }
+    },
+    "2014 | 2014 | Herstellung von Besen und Bürsten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 316958.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 5533.0,
+        "Verpackungsmaterial": 18630.0,
+        "Brenn- und Treibstoffe sowie Energie": 15273.0,
+        "Insgesamt": 356395.0
+      }
+    },
+    "2014 | 2014 | Herstellung von sonstigen Erzeugnissen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 999146.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 29405.0,
+        "Verpackungsmaterial": 51213.0,
+        "Brenn- und Treibstoffe sowie Energie": 42030.0,
+        "Insgesamt": 1121793.0
+      }
+    },
+    "2014 | 2014 | Reparatur u.Installation von Masch.u.Ausrüstungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 11448108.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 326790.0,
+        "Verpackungsmaterial": 43097.0,
+        "Brenn- und Treibstoffe sowie Energie": 265919.0,
+        "Insgesamt": 12083915.0
+      }
+    },
+    "2014 | 2014 | Reparatur v.Metallerzeugn., Masch.u.Ausrüstungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 6230466.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 222426.0,
+        "Verpackungsmaterial": 31878.0,
+        "Brenn- und Treibstoffe sowie Energie": 178819.0,
+        "Insgesamt": 6663590.0
+      }
+    },
+    "2014 | 2014 | Reparatur von Metallerzeugnissen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 245590.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8544.0,
+        "Verpackungsmaterial": 1576.0,
+        "Brenn- und Treibstoffe sowie Energie": 14147.0,
+        "Insgesamt": 269857.0
+      }
+    },
+    "2014 | 2014 | Reparatur von Maschinen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1895971.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 103363.0,
+        "Verpackungsmaterial": 20422.0,
+        "Brenn- und Treibstoffe sowie Energie": 46577.0,
+        "Insgesamt": 2066333.0
+      }
+    },
+    "2014 | 2014 | Reparatur von elektronischen und optischen Geräten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 310.0,
+        "Brenn- und Treibstoffe sowie Energie": 2476.0,
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Reparatur von elektrischen Ausrüstungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 223740.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 9290.0,
+        "Verpackungsmaterial": 1513.0,
+        "Brenn- und Treibstoffe sowie Energie": 6265.0,
+        "Insgesamt": 240809.0
+      }
+    },
+    "2014 | 2014 | Reparatur u.Instandh. v.Schiffen, Booten u.Yachten": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 109993.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 8246.0,
+        "Verpackungsmaterial": 688.0,
+        "Brenn- und Treibstoffe sowie Energie": 14297.0,
+        "Insgesamt": 133224.0
+      }
+    },
+    "2014 | 2014 | Reparatur u.Instandh. von Luft- und Raumfahrzeugen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 2331308.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 53870.0,
+        "Verpackungsmaterial": 5931.0,
+        "Brenn- und Treibstoffe sowie Energie": 58474.0,
+        "Insgesamt": 2449582.0
+      }
+    },
+    "2014 | 2014 | Reparatur und Instandhaltung von Fahrzeugen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": ".",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": ".",
+        "Verpackungsmaterial": 716.0,
+        "Brenn- und Treibstoffe sowie Energie": 34254.0,
+        "Insgesamt": "."
+      }
+    },
+    "2014 | 2014 | Reparatur von sonstigen Ausrüstungen": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 34839.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 1323.0,
+        "Verpackungsmaterial": 722.0,
+        "Brenn- und Treibstoffe sowie Energie": 2329.0,
+        "Insgesamt": 39212.0
+      }
+    },
+    "2014 | WZ08-332 | Installation von Maschinen und Ausrüstungen a.n.g.": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 5217642.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 104364.0,
+        "Verpackungsmaterial": 11219.0,
+        "Brenn- und Treibstoffe sowie Energie": 87100.0,
+        "Insgesamt": 5420325.0
+      }
+    },
+    "2014 | WZ08-332 | Insgesamt": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": 1021404075.0,
+        "Betriebsstoffe (ohne Verpackungsmaterial)": 26331124.0,
+        "Verpackungsmaterial": 20389882.0,
+        "Brenn- und Treibstoffe sowie Energie": 38164591.0,
+        "Insgesamt": 1106289671.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Material- und Warenarten": {
+        "Roh-, Hilfsstoffe, fremdbezogene Vorprodukte": "<value>",
+        "Betriebsstoffe (ohne Verpackungsmaterial)": "<value>",
+        "Verpackungsmaterial": "<value>",
+        "Brenn- und Treibstoffe sowie Energie": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 328,
+      "sampled_headers": [
+        "2014 | 2014 | Kohlenbergbau",
+        "2014 | 2014 | Gewinnung von Steinen und Erden, sonstiger Bergbau",
+        "2014 | 2014 | Gewinnung von Natursteinen,Kies,Sand,Ton u. Kaolin",
+        "2014 | 2014 | Gew. von Natursteinen,Kalk-u.Gipsstein,Kreide usw",
+        "2014 | 2014 | Gewinnung von Kies, Sand, Ton und Kaolin",
+        "2014 | 2014 | Sonst. Bergbau, Gewinnung v.Steinen u.Erden a.n.g.",
+        "2014 | 2014 | Schlachten (ohne Schlachten von Geflügel)",
+        "2014 | 2014 | H.v. Ölen und Fetten (ohne Margarine u.ä.)",
+        "2014 | 2014 | Milchverarbeitung (ohne Herstellung von Speiseeis)",
+        "2014 | 2014 | Mahl- u. Schälmühlen, H.v. Stärke u.Stärkeerzeugn.",
+        "2014 | 2014 | Herstellung von Backwaren (ohne Dauerbackwaren)",
+        "2014 | 2014 | Verarbeitung von Kaffee u.Tee, H.v. Kaffee-Ersatz",
+        "2014 | 2014 | H.v. Erfrischungsgetränken, Mineralwassergewinnung",
+        "2014 | 2014 | H.v. konfektionierten Textilwaren (oh. Bekleidung)",
+        "2014 | 2014 | H.v. Vliesstoff u. Erzeugn. daraus (oh.Bekleidung)",
+        "2014 | 2014 | Herstellung von Bekleidung (ohne Pelzbekleidung)",
+        "2014 | 2014 | Herstellung von Leder, Lederwaren und Schuhen",
+        "2014 | 2014 | H.v. Leder und Lederwaren (oh.H.v.Lederbekleidung)",
+        "2014 | 2014 | H.v. Leder-u.-faserstoff,Zuricht.u.Färben v.Fellen",
+        "2014 | 2014 | Lederverarbeitung (ohne H.v. Lederbekleidung)",
+        "2014 | 2014 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)",
+        "2014 | 2014 | Säge-, Hobel- und Holzimprägnierwerke",
+        "2014 | 2014 | H.v. sonstigen Holz-, Kork-, Flecht- und Korbwaren",
+        "2014 | 2014 | H.v. Furnier-, Sperrh.-, Holzfaserpl.- u. -spanpl.",
+        "2014 | 2014 | H.v. sonst.Konstr.-, Fertigbauteilen u.Ä. aus Holz",
+        "2014 | 2014 | H.v. Verpackungsmitteln,Lagerbehältern u.Ä. a.Holz",
+        "2014 | 2014 | H.v. Holzwaren a.n.g., Kork-, Flecht- u. Korbwaren",
+        "2014 | 2014 | Herstellung von Papier, Pappe und Waren daraus",
+        "2014 | 2014 | H.v. Holz- u. Zellstoff, Papier, Karton u. Pappe",
+        "2014 | 2014 | Herstellung von Papier, Karton und Pappe",
+        "2014 | 2014 | H.v. Wellpapier und -pappe, Verpackungsmitteln",
+        "2014 | 2014 | H.v. Schreibwaren, Bürobedarf aus Papier und Pappe",
+        "2014 | 2014 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern",
+        "2014 | 2014 | Vervielf.v. bespielten Ton-, Bild- u. Datenträgern",
+        "2014 | 2014 | H.v. Anstrichmitteln, Druckfarben und Kitten",
+        "2014 | 2014 | H.v.Seifen,Wasch-,Reinigungs-u.Körperpflegemitteln",
+        "2014 | 2014 | H.v. Seifen, Wasch-, Reinigungs- und Poliermitteln",
+        "2014 | 2014 | H.v. Platten, Folien usw aus Kunststoffen",
+        "2014 | 2014 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden",
+        "2014 | 2014 | H.,Veredlg.u.Bearb.v.sonst.Glas, techn.Glaswaren",
+        "2014 | 2014 | Herstellung von Zement, Kalk und gebranntem Gips",
+        "2014 | 2014 | H.v. Erzeugnissen aus Beton, Zement und Gips",
+        "2014 | 2014 | H.v. Erzeugn. aus Beton, Zement u. Kalksandstein",
+        "2014 | 2014 | Herstellung von Frischbeton (Transportbeton)",
+        "2014 | 2014 | Herstellung von Mörtel u.a. Beton (Trockenbeton)",
+        "2014 | 2014 | H.v. sonst. Erzeugnissen aus Beton, Zement u.Gips",
+        "2014 | 2014 | Erzeugung von Roheisen, Stahl und Ferrolegierungen",
+        "2014 | 2014 | Erzeugung und erste Bearb. von Blei,Zink u.Zinn",
+        "2014 | 2014 | H.v. Metalltanks, Heizkörpern und -kesseln",
+        "2014 | 2014 | H.v. Heizkörpern, -kesseln für Zentralheizungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014 | 2014']['Material- und Warenarten']['Roh-, Hilfsstoffe, fremdbezogene Vorprodukte']",
+      "data['2014 | 2014 | H.v. keramischen Wand- u.Bodenfliesen u.-platten']['Material- und Warenarten']['Verpackungsmaterial']",
+      "data['2014 | WZ08-332 | Insgesamt']['Material- und Warenarten']['Insgesamt']"
+    ]
+  }
+}

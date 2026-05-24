@@ -1,0 +1,323 @@
+{
+  "file_name": "23611-0006.xlsx",
+  "sheet_name": "23611-0006",
+  "title": [
+    "Laufende Gesundheitsausgaben: Deutschland, Jahre, Ausgabenträger, Finanzierungsarten",
+    "Gesundheitsausgabenrechnung",
+    "Deutschland",
+    "Laufende Gesundheitsausgaben (Mill. EUR)",
+    "Ausgabenträger Jahr Finanzierungsarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:29:25"
+  ],
+  "data": {
+    "2023": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 2023,
+        "Gesetzliche Krankenversicherung": 2023,
+        "Soziale Pflegeversicherung": 2023,
+        "Gesetzliche Rentenversicherung": 2023,
+        "Gesetzliche Unfallversicherung": 2023,
+        "Private Krankenversicherung": 2023,
+        "Arbeitgeber": 2023,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "2023 | Transf.v.staatl.Inlandseinn. (f.Gesundheitszwecke)": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 19791.0,
+        "Gesetzliche Krankenversicherung": 22149.0,
+        "Soziale Pflegeversicherung": 2458.0,
+        "Gesetzliche Rentenversicherung": 1336.0,
+        "Gesetzliche Unfallversicherung": 1209.0,
+        "Private Krankenversicherung": 985.0,
+        "Arbeitgeber": 19058.0,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 1999.0,
+        "Insgesamt": 68987.0
+      }
+    },
+    "2023 | Innerstaatliche Transfers und Zuschüsse": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 19791.0,
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": 1336.0,
+        "Gesetzliche Unfallversicherung": 722.0,
+        "Private Krankenversicherung": 985.0,
+        "Arbeitgeber": 19058.0,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 41893.0
+      }
+    },
+    "2023 | Staatliche Transfers zu Gunsten von best. Gruppen": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": 22149.0,
+        "Soziale Pflegeversicherung": 2458.0,
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": 487.0,
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 25095.0
+      }
+    },
+    "2023 | Sonst. Transfers von staatlichen Inlandseinnahmen": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 1999.0,
+        "Insgesamt": 1999.0
+      }
+    },
+    "2023 | Sozialversicherungsbeiträge": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 38.0,
+        "Gesetzliche Krankenversicherung": 255244.0,
+        "Soziale Pflegeversicherung": 54636.0,
+        "Gesetzliche Rentenversicherung": 4338.0,
+        "Gesetzliche Unfallversicherung": 5669.0,
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 319925.0
+      }
+    },
+    "2023 | Sozialversicherungsbeiträge der Arbeitnehmer": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 18.0,
+        "Gesetzliche Krankenversicherung": 101094.0,
+        "Soziale Pflegeversicherung": 21662.0,
+        "Gesetzliche Rentenversicherung": 2168.0,
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 124942.0
+      }
+    },
+    "2023 | Sozialversicherungsbeiträge der Arbeitgeber": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 19.0,
+        "Gesetzliche Krankenversicherung": 99299.0,
+        "Soziale Pflegeversicherung": 20638.0,
+        "Gesetzliche Rentenversicherung": 2170.0,
+        "Gesetzliche Unfallversicherung": 5669.0,
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 127795.0
+      }
+    },
+    "2023 | Sonstige Sozialversicherungsbeiträge": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": 54851.0,
+        "Soziale Pflegeversicherung": 12336.0,
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 67187.0
+      }
+    },
+    "2023 | Pflichtprämien": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": 33317.0,
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 33317.0
+      }
+    },
+    "2023 | Pflichtprämien von Einzelpersonen/Haushalten": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": 26420.0,
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 26420.0
+      }
+    },
+    "2023 | Pflichtprämien der Arbeitgeber": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": 6896.0,
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 6896.0
+      }
+    },
+    "2023 | Freiwillige Prämien": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": 6495.0,
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 6495.0
+      }
+    },
+    "2023 | Freiwillige Prämien von Einzelpersonen/Haushalten": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": 6495.0,
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 6495.0
+      }
+    },
+    "2023 | Freiwillige Prämien der Arbeitgeber": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2023 | Sonstige inländische Einnahmen, a.n.g.": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 0.0,
+        "Gesetzliche Krankenversicherung": 1686.0,
+        "Soziale Pflegeversicherung": 381.0,
+        "Gesetzliche Rentenversicherung": 35.0,
+        "Gesetzliche Unfallversicherung": 95.0,
+        "Private Krankenversicherung": 25.0,
+        "Arbeitgeber": 2286.0,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 58331.0,
+        "Insgesamt": 62840.0
+      }
+    },
+    "2023 | Sonst. inländische Einnahmen v. Haushalten, a.n.g.": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": 4.0,
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 55132.0,
+        "Insgesamt": 55136.0
+      }
+    },
+    "2023 | Sonst. inländische Einnahmen v. Unternehmen,a.n.g.": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 0.0,
+        "Gesetzliche Krankenversicherung": 1682.0,
+        "Soziale Pflegeversicherung": 381.0,
+        "Gesetzliche Rentenversicherung": 35.0,
+        "Gesetzliche Unfallversicherung": 95.0,
+        "Private Krankenversicherung": 25.0,
+        "Arbeitgeber": 2286.0,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "-",
+        "Insgesamt": 4505.0
+      }
+    },
+    "2023 | Sonst.inl.Einnahmen.v.priv.Org.o.Erwerbszw.,a.n.g.": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "-",
+        "Gesetzliche Krankenversicherung": "-",
+        "Soziale Pflegeversicherung": "-",
+        "Gesetzliche Rentenversicherung": "-",
+        "Gesetzliche Unfallversicherung": "-",
+        "Private Krankenversicherung": "-",
+        "Arbeitgeber": "-",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 3199.0,
+        "Insgesamt": 3199.0
+      }
+    },
+    "2023 | Insgesamt": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": 19829.0,
+        "Gesetzliche Krankenversicherung": 279079.0,
+        "Soziale Pflegeversicherung": 57475.0,
+        "Gesetzliche Rentenversicherung": 5709.0,
+        "Gesetzliche Unfallversicherung": 6974.0,
+        "Private Krankenversicherung": 40822.0,
+        "Arbeitgeber": 21344.0,
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": 60330.0,
+        "Insgesamt": 491563.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausgabenträger": {
+        "Öffentliche Haushalte": "<value>",
+        "Gesetzliche Krankenversicherung": "<value>",
+        "Soziale Pflegeversicherung": "<value>",
+        "Gesetzliche Rentenversicherung": "<value>",
+        "Gesetzliche Unfallversicherung": "<value>",
+        "Private Krankenversicherung": "<value>",
+        "Arbeitgeber": "<value>",
+        "Private Haushalte/Priv.Organisat.oh.Erwerbszweck": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "2023",
+        "2023 | Transf.v.staatl.Inlandseinn. (f.Gesundheitszwecke)",
+        "2023 | Innerstaatliche Transfers und Zuschüsse",
+        "2023 | Staatliche Transfers zu Gunsten von best. Gruppen",
+        "2023 | Sonst. Transfers von staatlichen Inlandseinnahmen",
+        "2023 | Sozialversicherungsbeiträge",
+        "2023 | Sozialversicherungsbeiträge der Arbeitnehmer",
+        "2023 | Sozialversicherungsbeiträge der Arbeitgeber",
+        "2023 | Sonstige Sozialversicherungsbeiträge",
+        "2023 | Pflichtprämien",
+        "2023 | Pflichtprämien von Einzelpersonen/Haushalten",
+        "2023 | Pflichtprämien der Arbeitgeber",
+        "2023 | Freiwillige Prämien",
+        "2023 | Freiwillige Prämien von Einzelpersonen/Haushalten",
+        "2023 | Freiwillige Prämien der Arbeitgeber",
+        "2023 | Sonstige inländische Einnahmen, a.n.g.",
+        "2023 | Sonst. inländische Einnahmen v. Haushalten, a.n.g.",
+        "2023 | Sonst. inländische Einnahmen v. Unternehmen,a.n.g.",
+        "2023 | Sonst.inl.Einnahmen.v.priv.Org.o.Erwerbszw.,a.n.g.",
+        "2023 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Ausgabenträger']['Öffentliche Haushalte']",
+      "data['2023 | Pflichtprämien von Einzelpersonen/Haushalten']['Ausgabenträger']['Gesetzliche Unfallversicherung']",
+      "data['2023 | Insgesamt']['Ausgabenträger']['Insgesamt']"
+    ]
+  }
+}

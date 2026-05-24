@@ -1,0 +1,116 @@
+{
+  "file_name": "21711-0002.xlsx",
+  "sheet_name": "21711-0002",
+  "title": [
+    "Ausgaben für öffentliche Schulen je Schüler: Deutschland, Jahre",
+    "Bildungsberichterstattung für nationale Zwecke",
+    "Deutschland",
+    "Ausgaben für öffentliche Schulen je Schüler Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:32:40"
+  ],
+  "data": {
+    "2010": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6000.0
+      }
+    },
+    "2011": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6200.0
+      }
+    },
+    "2012": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6300.0
+      }
+    },
+    "2013": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6500.0
+      }
+    },
+    "2014": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6800.0
+      }
+    },
+    "2015": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 6900.0
+      }
+    },
+    "2016": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 7100.0
+      }
+    },
+    "2017": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 7300.0
+      }
+    },
+    "2018": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 7700.0
+      }
+    },
+    "2019": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 8300.0
+      }
+    },
+    "2020": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 8700.0
+      }
+    },
+    "2021": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 9100.0
+      }
+    },
+    "2022": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 9500.0
+      }
+    },
+    "2023": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": 9800.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausgaben für öffentliche Schulen je Schüler": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010']['Ausgaben für öffentliche Schulen je Schüler']['EUR']"
+    ]
+  }
+}

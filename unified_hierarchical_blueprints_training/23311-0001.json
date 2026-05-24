@@ -1,0 +1,206 @@
+{
+  "file_name": "23311-0001.xlsx",
+  "sheet_name": "23311-0001",
+  "title": [
+    "Schwangerschaftsabbrüche: Deutschland, Jahre",
+    "Statistik der Schwangerschaftsabbrüche",
+    "Deutschland",
+    "Jahr Schwangerschaftsabbrüche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:31:08"
+  ],
+  "data": {
+    "1996": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 130899.0
+      }
+    },
+    "1997": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 130890.0
+      }
+    },
+    "1998": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 131795.0
+      }
+    },
+    "1999": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 130471.0
+      }
+    },
+    "2000": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 134609.0
+      }
+    },
+    "2001": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 134964.0
+      }
+    },
+    "2002": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 130387.0
+      }
+    },
+    "2003": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 128030.0
+      }
+    },
+    "2004": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 129650.0
+      }
+    },
+    "2005": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 124023.0
+      }
+    },
+    "2006": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 119710.0
+      }
+    },
+    "2007": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 116871.0
+      }
+    },
+    "2008": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 114484.0
+      }
+    },
+    "2009": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 110694.0
+      }
+    },
+    "2010": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 110431.0
+      }
+    },
+    "2011": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 108867.0
+      }
+    },
+    "2012": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 106815.0
+      }
+    },
+    "2013": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 102802.0
+      }
+    },
+    "2014": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 99715.0
+      }
+    },
+    "2015": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 99237.0
+      }
+    },
+    "2016": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 98721.0
+      }
+    },
+    "2017": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 101209.0
+      }
+    },
+    "2018": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 100986.0
+      }
+    },
+    "2019": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 100893.0
+      }
+    },
+    "2020": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 99948.0
+      }
+    },
+    "2021": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 94596.0
+      }
+    },
+    "2022": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 103927.0
+      }
+    },
+    "2023": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 106218.0
+      }
+    },
+    "2024": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": 106455.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Schwangerschaftsabbrüche": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 29,
+      "total_count": 29,
+      "sampled_headers": [
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['1996']['Schwangerschaftsabbrüche']['Anzahl']"
+    ]
+  }
+}

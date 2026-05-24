@@ -1,0 +1,101 @@
+{
+  "file_name": "22421-0002.xlsx",
+  "sheet_name": "22421-0002",
+  "title": [
+    "Pflegebedürftige: Deutschland, Stichtag, Pflegestufe/Pflegegrad",
+    "Statistik über d. Empfänger v.Pflegegeldleistungen",
+    "Deutschland",
+    "Pflegebedürftige (Anzahl)",
+    "Pflegegrad Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:33:55"
+  ],
+  "data": {
+    "Pflegegrad 1": {
+      "Stichtag": {
+        "31.12.2017": 46126.0,
+        "31.12.2019": 298117.0,
+        "31.12.2021": 667044.0,
+        "31.12.2023": 785822.0
+      }
+    },
+    "Pflegegrad 2": {
+      "Stichtag": {
+        "31.12.2017": 1566689.0,
+        "31.12.2019": 1796006.0,
+        "31.12.2021": 2022875.0,
+        "31.12.2023": 2300753.0
+      }
+    },
+    "Pflegegrad 3": {
+      "Stichtag": {
+        "31.12.2017": 1022450.0,
+        "31.12.2019": 1215758.0,
+        "31.12.2021": 1415552.0,
+        "31.12.2023": 1686286.0
+      }
+    },
+    "Pflegegrad 4": {
+      "Stichtag": {
+        "31.12.2017": 549375.0,
+        "31.12.2019": 573145.0,
+        "31.12.2021": 611160.0,
+        "31.12.2023": 669263.0
+      }
+    },
+    "Pflegegrad 5": {
+      "Stichtag": {
+        "31.12.2017": 224176.0,
+        "31.12.2019": 241643.0,
+        "31.12.2021": 241708.0,
+        "31.12.2023": 244252.0
+      }
+    },
+    "Bisher ohne Zuordnung": {
+      "Stichtag": {
+        "31.12.2017": 5562.0,
+        "31.12.2019": 2936.0,
+        "31.12.2021": 2807.0,
+        "31.12.2023": 2097.0
+      }
+    },
+    "Insgesamt": {
+      "Stichtag": {
+        "31.12.2017": 3414378.0,
+        "31.12.2019": 4127605.0,
+        "31.12.2021": 4961146.0,
+        "31.12.2023": 5688473.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag": {
+        "31.12.2017": "<value>",
+        "31.12.2019": "<value>",
+        "31.12.2021": "<value>",
+        "31.12.2023": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "Pflegegrad 1",
+        "Pflegegrad 2",
+        "Pflegegrad 3",
+        "Pflegegrad 4",
+        "Pflegegrad 5",
+        "Bisher ohne Zuordnung",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Pflegegrad 1']['Stichtag']['31.12.2017']",
+      "data['Pflegegrad 4']['Stichtag']['31.12.2021']",
+      "data['Insgesamt']['Stichtag']['31.12.2023']"
+    ]
+  }
+}

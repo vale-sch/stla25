@@ -1,0 +1,127 @@
+{
+  "file_name": "24211-0003.xlsx",
+  "sheet_name": "24211-0003",
+  "title": [
+    "Ermittlungsverfahren: Deutschland, Jahre, Zuständigkeit, Stand der Erledigung",
+    "Statistik bei den Staats- und Amtsanwaltschaften",
+    "Deutschland",
+    "Ermittlungsverfahren (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:03:01"
+  ],
+  "data": {
+    "Staatsanwaltschaft | Anhängige Verfahren zu Jahresbeginn": {
+      "2018": 506684.0,
+      "2019": 489086.0,
+      "2020": 520946.0,
+      "2021": 513368.0,
+      "2022": 546602.0,
+      "2023": 629423.0
+    },
+    "Staatsanwaltschaft | Neuzugänge (oh. Abgaben innerh.d.Staats-/Amtsanw.)": {
+      "2018": 3192891.0,
+      "2019": 3254749.0,
+      "2020": 3268402.0,
+      "2021": 3276451.0,
+      "2022": 3513112.0,
+      "2023": 3781395.0
+    },
+    "Staatsanwaltschaft | Abgaben innerhalb der Staats-/Amtsanwaltschaft": {
+      "2018": 234826.0,
+      "2019": 239188.0,
+      "2020": 259264.0,
+      "2021": 267850.0,
+      "2022": 288168.0,
+      "2023": 334453.0
+    },
+    "Staatsanwaltschaft | Erledigte Verfahren (oh.Abg.innerh.Staats-/Amtsa.)": {
+      "2018": 3213534.0,
+      "2019": 3222960.0,
+      "2020": 3275555.0,
+      "2021": 3243301.0,
+      "2022": 3430322.0,
+      "2023": 3731904.0
+    },
+    "Staatsanwaltschaft | Anhängige Verfahren am Jahresende": {
+      "2018": 489077.0,
+      "2019": 520944.0,
+      "2020": 513364.0,
+      "2021": 546606.0,
+      "2022": 629448.0,
+      "2023": 678917.0
+    },
+    "Amtsanwaltschaft | Anhängige Verfahren zu Jahresbeginn": {
+      "2018": 216884.0,
+      "2019": 212763.0,
+      "2020": 208910.0,
+      "2021": 196008.0,
+      "2022": 193549.0,
+      "2023": 227546.0
+    },
+    "Amtsanwaltschaft | Neuzugänge (oh. Abgaben innerh.d.Staats-/Amtsanw.)": {
+      "2018": 1722040.0,
+      "2019": 1712011.0,
+      "2020": 1708067.0,
+      "2021": 1633790.0,
+      "2022": 1704750.0,
+      "2023": 1788501.0
+    },
+    "Amtsanwaltschaft | Abgaben innerhalb der Staats-/Amtsanwaltschaft": {
+      "2018": 136317.0,
+      "2019": 134111.0,
+      "2020": 144788.0,
+      "2021": 151324.0,
+      "2022": 154308.0,
+      "2023": 160435.0
+    },
+    "Amtsanwaltschaft | Erledigte Verfahren (oh.Abg.innerh.Staats-/Amtsa.)": {
+      "2018": 1725640.0,
+      "2019": 1715691.0,
+      "2020": 1720939.0,
+      "2021": 1636485.0,
+      "2022": 1670747.0,
+      "2023": 1771527.0
+    },
+    "Amtsanwaltschaft | Anhängige Verfahren am Jahresende": {
+      "2018": 212775.0,
+      "2019": 208904.0,
+      "2020": 196003.0,
+      "2021": 193518.0,
+      "2022": 227547.0,
+      "2023": 244535.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "Staatsanwaltschaft | Anhängige Verfahren zu Jahresbeginn",
+        "Staatsanwaltschaft | Neuzugänge (oh. Abgaben innerh.d.Staats-/Amtsanw.)",
+        "Staatsanwaltschaft | Abgaben innerhalb der Staats-/Amtsanwaltschaft",
+        "Staatsanwaltschaft | Erledigte Verfahren (oh.Abg.innerh.Staats-/Amtsa.)",
+        "Staatsanwaltschaft | Anhängige Verfahren am Jahresende",
+        "Amtsanwaltschaft | Anhängige Verfahren zu Jahresbeginn",
+        "Amtsanwaltschaft | Neuzugänge (oh. Abgaben innerh.d.Staats-/Amtsanw.)",
+        "Amtsanwaltschaft | Abgaben innerhalb der Staats-/Amtsanwaltschaft",
+        "Amtsanwaltschaft | Erledigte Verfahren (oh.Abg.innerh.Staats-/Amtsa.)",
+        "Amtsanwaltschaft | Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Staatsanwaltschaft | Anhängige Verfahren zu Jahresbeginn']['2018']",
+      "data['Amtsanwaltschaft | Anhängige Verfahren zu Jahresbeginn']['2021']",
+      "data['Amtsanwaltschaft | Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

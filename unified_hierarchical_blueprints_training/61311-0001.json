@@ -1,0 +1,72 @@
+{
+  "file_name": "61311-0001.xlsx",
+  "sheet_name": "61311-0001",
+  "title": [
+    "Erzeugerpreisindex für Dienstleistungen: Deutschland, Jahre",
+    "Erzeugerpreisindizes für Dienstleistungen",
+    "Deutschland",
+    "Erzeugerpreisindex für Dienstleistungen Jahr Veränderung zum Vorjahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:53:57"
+  ],
+  "data": {
+    "2021": {
+      "Erzeugerpreisindex für Dienstleistungen": {
+        "2021=100": 100.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": "."
+      }
+    },
+    "2022": {
+      "Erzeugerpreisindex für Dienstleistungen": {
+        "2021=100": 105.3
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 5.3
+      }
+    },
+    "2023": {
+      "Erzeugerpreisindex für Dienstleistungen": {
+        "2021=100": 106.4
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 1.0
+      }
+    },
+    "2024": {
+      "Erzeugerpreisindex für Dienstleistungen": {
+        "2021=100": 109.1
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 2.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erzeugerpreisindex für Dienstleistungen": {
+        "2021=100": "<value>"
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2021']['Erzeugerpreisindex für Dienstleistungen']['2021=100']",
+      "data['2023']['Veränderung zum Vorjahr']['in (%)']"
+    ]
+  }
+}

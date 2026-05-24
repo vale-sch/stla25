@@ -1,0 +1,5718 @@
+{
+  "file_name": "48121-0001.xlsx",
+  "sheet_name": "48121-0001",
+  "title": [
+    "Unternehmen, Tätige Personen, Umsatz und weitere betriebs- und volkswirtschaftliche Kennzahlen: Deutschland, Jahre, Unternehmensgröße",
+    "Statistik für kleine und mittlere Unternehmen",
+    "Deutschland",
+    "Aufwendungen für Leiharbeitnehmer Bruttobetriebsüberschuss Bruttobetriebsüberschuss je tätige Person Bruttoinvestitionen in Sachanl. je tätige Person Bruttoinvestitionen in Sachanlagen Bruttolöhne und -gehälter Bruttowertschöpf. zu Faktorkosten je tätige Person Bruttowertschöpfung zu Faktorkosten Kosten für Mieten und Pachten Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust. Lohn- und Gehaltsempfänger Lohn- und Gehaltsempfänger in Vollzeiteinheiten Personalaufwendungen Personalaufwendungen je tätige Person Produktionswert Sozialversicherungskosten Tätige Personen Umsatz Umsatz je tätige Person Unternehmen Unternehmen (EU) Unternehmen mit Investitionen Unternehmensgröße Jahr Vorratsveränderungen bei Waren Waren- und Dienstleistungskäufe"
+  ],
+  "footnotes": [
+    "______________",
+    "Kleinstunternehmen:",
+    "Bis 9 Beschäftigte und bis 2 Millionen Euro Umsatz.",
+    "Kleine Unternehmen:",
+    "Bis 49 Beschäftigte und bis 10 Millionen Euro Umsatz und",
+    "kein Kleinstunternehmen.",
+    "Mittlere Unternehmen:",
+    "Bis 249 Beschäftigte und bis 50 Millionen Euro Umsatz und",
+    "kein kleines Unternehmen.",
+    "Großunternehmen:",
+    "Über 249 Beschäftigte oder über 50 Millionen Euro Umsatz.",
+    "2018:",
+    "Ab dem Berichtsjahr 2018 werden die Ergebnisse für",
+    "Unternehmen entsprechend der EU-Unternehmensdefinition",
+    "veröffentlicht. Bis einschließlich Berichtsjahr 2017 wurden",
+    "\"Rechtliche Einheiten\" als Unternehmen bezeichnet.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:16:23"
+  ],
+  "data": {
+    "Kleinstunternehmen | 2008": {
+      "Unternehmen": {
+        "Anzahl": 1528297.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4234508.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 314643.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74304.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 29592.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6988.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 584960.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 140055.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 33075.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "."
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "."
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2009": {
+      "Unternehmen": {
+        "Anzahl": 1651590.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4536537.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 321030.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 70765.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 20960.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4620.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 590437.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 142247.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 31356.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2010": {
+      "Unternehmen": {
+        "Anzahl": 1678283.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4665889.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 337927.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 72425.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 24576.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5267.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 667023.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 147649.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 31644.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2011": {
+      "Unternehmen": {
+        "Anzahl": 1732573.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4719481.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 347543.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 73640.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 21769.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4613.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 701525.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 155670.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 32985.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2012": {
+      "Unternehmen": {
+        "Anzahl": 1769678.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4861563.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 360009.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74052.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 19380.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 3986.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 703424.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 160653.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 33045.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 98168.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 20193.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 62313.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 12817.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2013": {
+      "Unternehmen": {
+        "Anzahl": 1770114.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4832479.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 358851.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74258.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 19693.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4075.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 685998.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 165179.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 34181.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 102244.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21158.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 62713.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 12977.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2014": {
+      "Unternehmen": {
+        "Anzahl": 2062498.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5448192.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 404556.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74255.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 26271.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4822.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 798461.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 188071.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 34520.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 117103.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21494.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 70735.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 12983.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2015": {
+      "Unternehmen": {
+        "Anzahl": 1949137.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5338723.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 397860.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74523.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 21985.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4118.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 804923.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 175587.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 32889.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 103262.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 19342.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 72175.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 13519.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2016": {
+      "Unternehmen": {
+        "Anzahl": 1983076.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5416503.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 419801.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 77504.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 36110.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6667.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 872716.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 190611.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 35191.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 114323.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21107.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 76287.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 14084.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2017": {
+      "Unternehmen": {
+        "Anzahl": 2013322.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5496567.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 431920.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 78580.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 41209.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7497.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 810107.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 193866.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 35270.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 114207.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 20778.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 79659.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 14493.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleinstunternehmen | 2018": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2126937.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5721920.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 453405.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 79240.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 37027.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6471.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 800714.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 204966.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 35821.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 123807.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21637.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 81159.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 14184.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 66059.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 15100.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 355302.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 244813.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 103277.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 720.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 3484941.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 2614836.0
+      }
+    },
+    "Kleinstunternehmen | 2019": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2123862.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5730320.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 448135.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 78204.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 35506.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6196.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 784102.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 206056.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 35959.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 122414.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21363.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 83642.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 14596.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 67850.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 15792.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 354872.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 241165.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 102509.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 647.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 3522078.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 2683683.0
+      }
+    },
+    "Kleinstunternehmen | 2020": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2061145.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5379944.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 438309.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81471.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 32448.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6031.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 732961.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 201480.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 37450.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 122650.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 22798.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 78830.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 14653.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 63622.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 15208.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 343780.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 237840.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 98384.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 598.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 3276764.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 2522531.0
+      }
+    },
+    "Kleinstunternehmen | 2021": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2599499.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7162248.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 581379.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81173.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 50731.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7083.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 935562.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 335619.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 46860.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 212761.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 29706.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 122859.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 17154.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 99939.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 22920.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 37738.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 521490.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 271784.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 85876.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 11601.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 939.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 4625541.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4096911.0
+      }
+    },
+    "Kleinstunternehmen | 2022": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2592288.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7493063.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 645692.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 86172.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 63266.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 8443.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 959751.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 355914.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 47499.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 211730.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 28257.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 144184.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 19242.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 117484.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 26700.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 40720.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 564104.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 307431.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 102907.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 5259.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 1332.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 4999052.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 3952907.0
+      }
+    },
+    "Kleine Unternehmen | 2008": {
+      "Unternehmen": {
+        "Anzahl": 280082.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4873652.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 558036.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 114501.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 30804.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6321.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 200143.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 215365.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 44190.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2009": {
+      "Unternehmen": {
+        "Anzahl": 300101.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5328915.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 562780.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 105609.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 24728.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4640.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 206767.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 220939.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 41460.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2010": {
+      "Unternehmen": {
+        "Anzahl": 317514.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5557177.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 579073.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 104203.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 25173.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4530.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 234634.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 214603.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 38617.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2011": {
+      "Unternehmen": {
+        "Anzahl": 342331.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5883907.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 645292.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109671.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 25168.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4277.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 252378.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 236810.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 40247.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2012": {
+      "Unternehmen": {
+        "Anzahl": 337299.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5842066.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 628628.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 107604.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 25020.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4283.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 244273.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 231338.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 39599.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 80848.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 13839.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 150077.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 25689.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2013": {
+      "Unternehmen": {
+        "Anzahl": 342783.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5933155.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 643150.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 108399.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 24699.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4163.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 245957.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 242789.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 40921.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 87003.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 14664.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 155160.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 26151.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2014": {
+      "Unternehmen": {
+        "Anzahl": 364196.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 6254974.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 681435.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 108943.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 28269.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4519.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 263003.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 260710.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 41680.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 93560.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 14958.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 166468.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 26614.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2015": {
+      "Unternehmen": {
+        "Anzahl": 372161.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 6354553.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 693513.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109136.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 31054.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4887.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 273442.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 264897.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 41686.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 93367.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 14693.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 171087.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 26924.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2016": {
+      "Unternehmen": {
+        "Anzahl": 394596.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 6742562.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 746186.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 110668.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 37607.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5578.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 292431.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 292668.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 43406.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 107014.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 15871.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 185654.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 27535.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2017": {
+      "Unternehmen": {
+        "Anzahl": 398128.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 6853521.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 770860.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112476.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 37653.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5494.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 289824.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 299663.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 43724.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 105529.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 15398.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 194135.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 28326.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Kleine Unternehmen | 2018": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 392298.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6890040.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 769758.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111720.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 37668.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5467.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 283336.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 306481.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 44482.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 113599.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 16487.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 192882.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 27994.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 157603.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 35278.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 552419.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 468215.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 228084.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 2461.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 6515808.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 5101270.0
+      }
+    },
+    "Kleine Unternehmen | 2019": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 385616.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6786266.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 756990.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111547.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 38192.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5628.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 276289.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 298386.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 43969.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 101169.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 14908.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 197217.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 29061.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 160607.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 36609.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 544570.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 465586.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 224886.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 1931.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 6425072.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 5052723.0
+      }
+    },
+    "Kleine Unternehmen | 2020": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 346934.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6037918.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 738054.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122236.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 29389.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 4867.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 241574.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 281131.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 46561.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 94507.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 15652.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 186624.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 30909.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 151629.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 34996.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 511914.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 459930.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 229189.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 1754.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 5717621.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4643907.0
+      }
+    },
+    "Kleine Unternehmen | 2021": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 458996.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7850334.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 893345.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 113797.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 58192.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7413.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 322055.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 420630.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 53581.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 171524.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21849.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 249106.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 31732.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 203085.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 46021.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 42876.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 709590.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 507286.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 217291.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 9897.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 2146.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 7405175.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 6252214.0
+      }
+    },
+    "Kleine Unternehmen | 2022": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 468335.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7748264.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 969658.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 125145.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 65774.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 8489.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 339960.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 432995.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55883.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 175127.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 22602.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 257868.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 33281.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 210682.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 47186.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 44701.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 752088.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 560093.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 242443.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 9854.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 2744.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 7302993.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 5965250.0
+      }
+    },
+    "Mittlere Unternehmen | 2008": {
+      "Unternehmen": {
+        "Anzahl": 54327.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4384071.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 734492.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 167536.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 33420.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7623.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 45484.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 240014.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 54747.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2009": {
+      "Unternehmen": {
+        "Anzahl": 62706.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4886154.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 790038.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 161689.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 29449.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6027.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 50226.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 248795.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 50918.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2010": {
+      "Unternehmen": {
+        "Anzahl": 63553.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 4963209.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 810462.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 163294.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 27197.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5480.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 52462.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 244080.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 49178.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2011": {
+      "Unternehmen": {
+        "Anzahl": 67168.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5179845.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 873330.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 168602.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 30119.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5815.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 55411.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 263830.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 50934.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2012": {
+      "Unternehmen": {
+        "Anzahl": 66541.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5204288.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 865445.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 166295.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 28871.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5548.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 55449.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 257907.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 49557.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 77547.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 14901.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 179565.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 34503.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2013": {
+      "Unternehmen": {
+        "Anzahl": 63996.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5121477.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 831123.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 162282.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 28084.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 5484.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 52657.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 262641.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 51282.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 81805.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 15973.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 179843.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 35115.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2014": {
+      "Unternehmen": {
+        "Anzahl": 66964.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5292366.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 873786.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 165103.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 33098.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6254.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 55326.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 280607.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 53021.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 89323.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 16878.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 190254.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 35949.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2015": {
+      "Unternehmen": {
+        "Anzahl": 69612.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5459737.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 924077.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 169253.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 33037.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6051.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 57856.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 295353.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 54097.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 93822.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 17184.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 200631.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 36747.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2016": {
+      "Unternehmen": {
+        "Anzahl": 72155.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5627840.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 928176.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 164926.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 33791.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6004.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 59899.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 306460.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 54454.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 100109.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 17788.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 206351.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 36666.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2017": {
+      "Unternehmen": {
+        "Anzahl": 74333.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 5756784.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 976248.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 169582.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 35094.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6096.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 61950.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 320616.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55694.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 102319.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 17774.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 218297.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 37920.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Mittlere Unternehmen | 2018": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 65921.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5202654.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 835347.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 160562.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 36741.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7062.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 56933.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 286544.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55077.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 94343.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 18134.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 192202.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 36943.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 159076.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 33126.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 580543.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 556209.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 266479.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 5009.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 5123920.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4290115.0
+      }
+    },
+    "Mittlere Unternehmen | 2019": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 66596.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5249140.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 863323.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 164469.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 38161.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7270.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 57189.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 299470.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 57051.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 97686.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 18610.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 201784.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 38441.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 166297.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 35487.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 603748.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 571369.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 272839.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 4598.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 5170308.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4340087.0
+      }
+    },
+    "Mittlere Unternehmen | 2020": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 62217.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4805634.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 855899.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 178103.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 33899.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7054.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 52438.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 287084.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 59739.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 94803.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 19727.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 192281.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 40012.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 158245.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 34036.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 580225.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 568574.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 279050.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 3990.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 4733618.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4078295.0
+      }
+    },
+    "Mittlere Unternehmen | 2021": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 76293.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6014050.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 985163.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 163810.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 57005.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9479.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 64138.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 387135.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 64372.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 146097.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 24293.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 241038.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 40079.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 198039.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 42999.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 27105.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 722976.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 629775.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 288434.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 15349.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 4978.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 5924942.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 5071078.0
+      }
+    },
+    "Mittlere Unternehmen | 2022": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 78412.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5925737.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 1063082.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 179401.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 65057.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10979.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 67891.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 408209.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 68888.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 155528.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 26246.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 252681.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 42641.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 207691.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 44990.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 33174.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 779587.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 685067.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 305582.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 17373.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 5790.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 5831222.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 4986335.0
+      }
+    },
+    "Großunternehmen | 2008": {
+      "Unternehmen": {
+        "Anzahl": 14281.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 9714118.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3325302.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 342316.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 103185.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10622.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 12602.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 692172.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 71254.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2009": {
+      "Unternehmen": {
+        "Anzahl": 13904.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 9548742.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3029771.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 317295.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 92525.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9690.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 12114.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 630658.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 66046.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2010": {
+      "Unternehmen": {
+        "Anzahl": 14597.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 9684924.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3275825.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 338240.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 90958.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9392.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 12959.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 690990.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 71347.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2011": {
+      "Unternehmen": {
+        "Anzahl": 15974.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 10390029.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3672684.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 353482.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 102717.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9886.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14089.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 724835.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 69763.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2012": {
+      "Unternehmen": {
+        "Anzahl": 16195.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 10427222.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3874839.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 371608.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 102918.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9870.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14162.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 732772.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 70275.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 245203.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 23516.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 485502.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 46561.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2013": {
+      "Unternehmen": {
+        "Anzahl": 16221.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 10510227.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3904917.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 371535.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 102286.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9732.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14199.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 751247.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 71478.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 245663.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 23374.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 503326.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 47889.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2014": {
+      "Unternehmen": {
+        "Anzahl": 16696.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 10800619.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 3995378.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 369921.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 110907.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10269.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14793.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 803227.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 74369.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 270692.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 25063.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 529447.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 49020.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2015": {
+      "Unternehmen": {
+        "Anzahl": 17282.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 11029583.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4008802.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 363459.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 118111.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10709.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 15369.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 823260.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 74641.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 263381.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 23879.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 558010.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 50592.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2016": {
+      "Unternehmen": {
+        "Anzahl": 17859.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 11299510.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4101281.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 362961.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 122606.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10851.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 15832.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 869591.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 76958.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 294700.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 26081.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 574891.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 50878.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2017": {
+      "Unternehmen": {
+        "Anzahl": 18589.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 11661458.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4394132.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 376808.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 150943.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 12944.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 16435.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 923504.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 79193.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 313989.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 26925.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 609514.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 52267.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Großunternehmen | 2018": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 15769.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13306226.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4771891.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 358621.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 173925.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 13071.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14830.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1059670.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 79637.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 347407.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 26109.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 712263.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 53529.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 583921.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 128342.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 3213293.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 3720786.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 1609806.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 26200.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 13267951.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 11480085.0
+      }
+    },
+    "Großunternehmen | 2019": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 16605.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13798474.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4957730.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 359295.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 189857.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 13759.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 15510.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1108133.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 80308.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 352501.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 25546.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 755632.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 54762.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 619835.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 135797.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 3316221.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 3844507.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 1687739.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 23350.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 13753803.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 11872865.0
+      }
+    },
+    "Großunternehmen | 2020": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 15507.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13207283.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4672955.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 353817.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 176337.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 13352.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 14517.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1048886.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 79417.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 317050.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 24006.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 731836.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 55412.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 599029.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 132807.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 3086596.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 3609110.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 1621641.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 20794.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 13166904.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 11452337.0
+      }
+    },
+    "Großunternehmen | 2021": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 19894.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 17338223.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6101190.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 351892.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 229352.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 13228.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 18688.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1554454.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 89655.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 576054.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 33225.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 978400.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 56430.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 792447.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 185954.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 103306.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 4202681.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 4443201.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 1744869.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 65179.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 25629.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 17280969.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 14955337.0
+      }
+    },
+    "Großunternehmen | 2022": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 20681.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 17548730.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 7442283.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 424092.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 248633.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 14168.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 19713.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1678497.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 95648.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 627497.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 35757.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1051000.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 59890.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 839723.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 211277.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 117462.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 5247625.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 5714391.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2090593.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 102208.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 30777.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 17490646.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 15143146.0
+      }
+    },
+    "Insgesamt | 2008": {
+      "Unternehmen": {
+        "Anzahl": 1876986.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 23206349.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4932472.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 212548.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 197002.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 8489.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 843188.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1287605.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55485.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "."
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "."
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2009": {
+      "Unternehmen": {
+        "Anzahl": 2028301.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 24300348.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 4703618.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 193562.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 167662.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6900.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 859543.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1242639.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 51137.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2010": {
+      "Unternehmen": {
+        "Anzahl": 2073947.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 24871199.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 5003287.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 201168.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 167904.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6751.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 967079.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1297323.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 52162.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2011": {
+      "Unternehmen": {
+        "Anzahl": 2158046.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 26173262.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 5538850.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 211622.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 179772.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6869.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1023403.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1381146.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 52769.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "-"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "-"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "-"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "-"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2012": {
+      "Unternehmen": {
+        "Anzahl": 2189713.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 26335138.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 5728921.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 217539.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 176188.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6690.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1017307.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1382669.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 52503.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 501765.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 19053.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 877457.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 33319.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2013": {
+      "Unternehmen": {
+        "Anzahl": 2193113.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 26397338.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 5738041.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 217372.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 174762.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 6620.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 998811.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1421856.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 53864.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 516715.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 19575.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 901042.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 34134.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2014": {
+      "Unternehmen": {
+        "Anzahl": 2510355.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 27796151.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 5955155.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 214244.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 198545.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7143.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1131583.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1532615.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55138.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 570679.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 20531.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 956904.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 34426.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2015": {
+      "Unternehmen": {
+        "Anzahl": 2408192.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 28182596.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6024251.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 213758.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 204188.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7245.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1151589.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1559096.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 55321.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 553832.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 19652.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1001903.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 35550.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2016": {
+      "Unternehmen": {
+        "Anzahl": 2467686.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 29086414.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6195443.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 213001.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 230114.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 7911.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1240878.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1659330.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 57048.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 616147.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21183.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1043183.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 35865.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2017": {
+      "Unternehmen": {
+        "Anzahl": 2504372.0
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "."
+      },
+      "Tätige Personen": {
+        "Anzahl": 29768330.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6573160.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 220810.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 264898.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 8899.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1178316.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1737650.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 58372.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 636045.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21366.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1101605.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 37006.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "."
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "."
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "."
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "."
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "."
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "."
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "."
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "."
+      }
+    },
+    "Insgesamt | 2018": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2600925.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31120840.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6830401.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 219480.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 285361.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9169.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1155811.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1857661.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 59692.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 679156.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21823.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1178505.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 37869.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 966659.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 211846.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 4701556.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 4990023.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2207646.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 34390.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 28392620.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 23486305.0
+      }
+    },
+    "Insgesamt | 2019": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2592680.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31564200.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 7026178.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 222600.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 301717.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9559.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1133091.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1912045.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 60576.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 673770.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21346.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1238275.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 39230.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 1014590.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 223686.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 4819410.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 5122628.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2287973.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 30526.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 28871260.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 23949358.0
+      }
+    },
+    "Insgesamt | 2020": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 2485804.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 29430778.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 6705217.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 227830.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 272073.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 9245.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1041490.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 1818581.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 61792.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 629010.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 21373.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1189571.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 40419.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 972524.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 217047.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "-"
+      },
+      "Produktionswert": {
+        "Mill. EUR": 4522515.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 4875453.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2228264.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "-"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 27136.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 26894907.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 22697070.0
+      }
+    },
+    "Insgesamt | 2021": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 3154683.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38364855.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 8561077.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 223149.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 395280.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 10303.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1340443.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 2697838.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 70321.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 1106436.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 28840.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1591403.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 41481.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 1293510.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 297893.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 211023.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 6156737.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 5852046.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2336469.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 102026.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 33692.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 35236628.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 30375540.0
+      }
+    },
+    "Insgesamt | 2022": {
+      "Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": 3159716.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38715794.0
+      },
+      "Umsatz": {
+        "Mill. EUR": 10120715.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 261411.0
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": 442730.0
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": 11435.0
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": 1387314.0
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": 2875615.0
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": 74275.0
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": 1169883.0
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": 30217.0
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": 1705732.0
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": 44058.0
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": 1375579.0
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": 330153.0
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": 236057.0
+      },
+      "Produktionswert": {
+        "Mill. EUR": 7343404.0
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": 7266981.0
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": 2741525.0
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": 134694.0
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": 40643.0
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": 35623912.0
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": 30047639.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Unternehmen": {
+        "Anzahl": "<value>"
+      },
+      "Unternehmen (EU)": {
+        "Anzahl": "<value>"
+      },
+      "Tätige Personen": {
+        "Anzahl": "<value>"
+      },
+      "Umsatz": {
+        "Mill. EUR": "<value>"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "<value>"
+      },
+      "Bruttoinvestitionen in Sachanlagen": {
+        "Mill. EUR": "<value>"
+      },
+      "Bruttoinvestitionen in Sachanl. je tätige Person": {
+        "EUR": "<value>"
+      },
+      "Unternehmen mit Investitionen": {
+        "Anzahl": "<value>"
+      },
+      "Bruttowertschöpfung zu Faktorkosten": {
+        "Mill. EUR": "<value>"
+      },
+      "Bruttowertschöpf. zu Faktorkosten je tätige Person": {
+        "EUR": "<value>"
+      },
+      "Bruttobetriebsüberschuss": {
+        "Mill. EUR": "<value>"
+      },
+      "Bruttobetriebsüberschuss je tätige Person": {
+        "EUR": "<value>"
+      },
+      "Personalaufwendungen": {
+        "Mill. EUR": "<value>"
+      },
+      "Personalaufwendungen je tätige Person": {
+        "EUR": "<value>"
+      },
+      "Bruttolöhne und -gehälter": {
+        "Mill. EUR": "<value>"
+      },
+      "Sozialversicherungskosten": {
+        "Mill. EUR": "<value>"
+      },
+      "Kosten für Mieten und Pachten": {
+        "Mill. EUR": "<value>"
+      },
+      "Produktionswert": {
+        "Mill. EUR": "<value>"
+      },
+      "Waren- und Dienstleistungskäufe": {
+        "Mill. EUR": "<value>"
+      },
+      "Käufe v.Waren u.DL z.Wiederverk. i.unveränd. Zust.": {
+        "Mill. EUR": "<value>"
+      },
+      "Vorratsveränderungen bei Waren": {
+        "Mill. EUR": "<value>"
+      },
+      "Aufwendungen für Leiharbeitnehmer": {
+        "Mill. EUR": "<value>"
+      },
+      "Lohn- und Gehaltsempfänger": {
+        "Anzahl": "<value>"
+      },
+      "Lohn- und Gehaltsempfänger in Vollzeiteinheiten": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 75,
+      "sampled_headers": [
+        "Kleinstunternehmen | 2008",
+        "Kleinstunternehmen | 2009",
+        "Kleinstunternehmen | 2010",
+        "Kleinstunternehmen | 2011",
+        "Kleinstunternehmen | 2012",
+        "Kleinstunternehmen | 2013",
+        "Kleinstunternehmen | 2014",
+        "Kleinstunternehmen | 2015",
+        "Kleinstunternehmen | 2016",
+        "Kleinstunternehmen | 2017",
+        "Kleinstunternehmen | 2018",
+        "Kleinstunternehmen | 2019",
+        "Kleinstunternehmen | 2020",
+        "Kleinstunternehmen | 2021",
+        "Kleinstunternehmen | 2022",
+        "Kleine Unternehmen | 2008",
+        "Kleine Unternehmen | 2009",
+        "Kleine Unternehmen | 2010",
+        "Kleine Unternehmen | 2011",
+        "Kleine Unternehmen | 2012",
+        "Kleine Unternehmen | 2013",
+        "Kleine Unternehmen | 2014",
+        "Kleine Unternehmen | 2015",
+        "Kleine Unternehmen | 2016",
+        "Kleine Unternehmen | 2017",
+        "Kleine Unternehmen | 2018",
+        "Kleine Unternehmen | 2019",
+        "Kleine Unternehmen | 2020",
+        "Kleine Unternehmen | 2021",
+        "Kleine Unternehmen | 2022",
+        "Mittlere Unternehmen | 2008",
+        "Mittlere Unternehmen | 2009",
+        "Mittlere Unternehmen | 2010",
+        "Mittlere Unternehmen | 2011",
+        "Mittlere Unternehmen | 2012",
+        "Mittlere Unternehmen | 2013",
+        "Mittlere Unternehmen | 2014",
+        "Mittlere Unternehmen | 2015",
+        "Mittlere Unternehmen | 2016",
+        "Mittlere Unternehmen | 2017",
+        "Mittlere Unternehmen | 2018",
+        "Mittlere Unternehmen | 2019",
+        "Mittlere Unternehmen | 2020",
+        "Mittlere Unternehmen | 2021",
+        "Mittlere Unternehmen | 2022",
+        "Großunternehmen | 2008",
+        "Großunternehmen | 2009",
+        "Großunternehmen | 2010",
+        "Großunternehmen | 2011",
+        "Großunternehmen | 2012"
+      ]
+    },
+    "example_access_paths": [
+      "data['Kleinstunternehmen | 2008']['Unternehmen']['Anzahl']",
+      "data['Mittlere Unternehmen | 2015']['Personalaufwendungen']['Mill. EUR']",
+      "data['Insgesamt | 2022']['Lohn- und Gehaltsempfänger in Vollzeiteinheiten']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "file_name": "41232-0013_1758638292335_de_flat.csv",
+  "sheet_name": "41232-0013_1758638292335_de_flat",
+  "title": [
+    "Erhebung über Strauchbeeren",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 41
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 373.8
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 167.17
+      }
+    },
+    "Bayern": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 69
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 727.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 406.7
+      }
+    },
+    "Brandenburg": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 19
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 612.8
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 630.46
+      }
+    },
+    "Hessen": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 19
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 52.3
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 99.86
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 14
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 99.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 113.98
+      }
+    },
+    "Niedersachsen": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 48
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 1353.3
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 560.0
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 28
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 286.2
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 144.45
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 12
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 313.8
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 239.15
+      }
+    },
+    "Sachsen": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 17
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 45.1
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 284.48
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 10
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": "."
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 279.57
+      }
+    },
+    "Schleswig-Holstein": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 13
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 40.3
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 36.13
+      }
+    },
+    "Thüringen": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 7
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": "."
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 21.44
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": "<value>"
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": "<value>"
+      },
+      "Ökologische Anbaufläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Brandenburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Betriebe mit ökologischem Strauchbeerenanbau']['Anzahl']",
+      "data['Nordrhein-Westfalen']['Ökologisch erzeugte Erntemenge']['t']",
+      "data['Thüringen']['Ökologische Anbaufläche']['ha']"
+    ]
+  }
+}

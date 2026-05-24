@@ -1,0 +1,57 @@
+{
+  "file_name": "32181-0002.xlsx",
+  "sheet_name": "32181-0002",
+  "title": [
+    "Gesammelte/zurückgenommene Verpackungen: Deutschland, Jahre, Art des Verpackungsmaterials",
+    "Erh. systembeteiligungspflichtiger Verpackungen",
+    "Deutschland",
+    "Gesammelte/zurückgenommene Verpackungen (1000 t)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:38:23"
+  ],
+  "data": {
+    "Glas": {
+      "2022": 1947.919,
+      "2023": 1902.155
+    },
+    "Papier, Pappe, Karton": {
+      "2022": 4712.341,
+      "2023": 4393.985
+    },
+    "Leichtverpackungen": {
+      "2022": 2546.856,
+      "2023": 2588.03
+    },
+    "Sonstige Materialien": {
+      "2022": 0.0,
+      "2023": 0.0
+    },
+    "Insgesamt": {
+      "2022": 9207.116,
+      "2023": 8884.169
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Glas",
+        "Papier, Pappe, Karton",
+        "Leichtverpackungen",
+        "Sonstige Materialien",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Glas']['2022']",
+      "data['Leichtverpackungen']['2023']"
+    ]
+  }
+}

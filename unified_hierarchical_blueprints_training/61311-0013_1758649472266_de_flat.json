@@ -1,0 +1,271 @@
+{
+  "file_name": "61311-0013_1758649472266_de_flat.csv",
+  "sheet_name": "61311-0013_1758649472266_de_flat",
+  "title": [
+    "Erzeugerpreisindizes für Dienstleistungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2024": {
+      "April": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 76.4
+        },
+        "in": {
+          "%": -2.3
+        }
+      },
+      "August": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 86.8
+        },
+        "in": {
+          "%": 31.1
+        }
+      },
+      "Dezember": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 80.1
+        },
+        "in": {
+          "%": 24.6
+        }
+      },
+      "Februar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 79.2
+        },
+        "in": {
+          "%": -12.4
+        }
+      },
+      "Januar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 81.9
+        },
+        "in": {
+          "%": -15.7
+        }
+      },
+      "Juli": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 89.3
+        },
+        "in": {
+          "%": 35.7
+        }
+      },
+      "Juni": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 83.3
+        },
+        "in": {
+          "%": 15.4
+        }
+      },
+      "Mai": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 77.6
+        },
+        "in": {
+          "%": 0.6
+        }
+      },
+      "März": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 77.4
+        },
+        "in": {
+          "%": -9.4
+        }
+      },
+      "November": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 77.8
+        },
+        "in": {
+          "%": 23.7
+        }
+      },
+      "Oktober": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 74.7
+        },
+        "in": {
+          "%": 19.7
+        }
+      },
+      "September": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 77.4
+        },
+        "in": {
+          "%": 18.5
+        }
+      }
+    },
+    "2025": {
+      "April": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 74.3
+        },
+        "in": {
+          "%": -2.7
+        }
+      },
+      "Februar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 79.2
+        },
+        "in": {
+          "%": -1.4
+        }
+      },
+      "Januar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 80.3
+        },
+        "in": {
+          "%": -2.0
+        }
+      },
+      "Juni": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 73.8
+        },
+        "in": {
+          "%": -11.4
+        }
+      },
+      "Mai": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 73.1
+        },
+        "in": {
+          "%": -5.8
+        }
+      },
+      "März": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": 76.3
+        },
+        "in": {
+          "%": -1.4
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "August": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Dezember": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Februar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Januar": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Juli": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Juni": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Mai": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "März": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "November": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Oktober": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "September": {
+        "Erzeugerpreisindex für See- und Küstenschifffahrt": {
+          "2021=100": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['April']['Erzeugerpreisindex für See- und Küstenschifffahrt']['2021=100']",
+      "data['2025']['Juni']['Erzeugerpreisindex für See- und Küstenschifffahrt']['2021=100']"
+    ]
+  }
+}

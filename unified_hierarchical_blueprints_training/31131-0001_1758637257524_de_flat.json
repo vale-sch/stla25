@@ -1,0 +1,221 @@
+{
+  "file_name": "31131-0001_1758637257524_de_flat.csv",
+  "sheet_name": "31131-0001_1758637257524_de_flat",
+  "title": [
+    "Statistik des Bauüberhangs",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2015": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 348891
+      },
+      "Nutzfläche": {
+        "1000 qm": 67373
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 602404
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 54263
+      },
+      "Wohnungen": {
+        "Anzahl": 522655
+      }
+    },
+    "31.12.2016": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 369978
+      },
+      "Nutzfläche": {
+        "1000 qm": 71284
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 656288
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 60581
+      },
+      "Wohnungen": {
+        "Anzahl": 605771
+      }
+    },
+    "31.12.2017": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 381764
+      },
+      "Nutzfläche": {
+        "1000 qm": 75108
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 690971
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 64217
+      },
+      "Wohnungen": {
+        "Anzahl": 653301
+      }
+    },
+    "31.12.2018": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 390668
+      },
+      "Nutzfläche": {
+        "1000 qm": 79685
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 728951
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 67583
+      },
+      "Wohnungen": {
+        "Anzahl": 692948
+      }
+    },
+    "31.12.2019": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 404040
+      },
+      "Nutzfläche": {
+        "1000 qm": 83977
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 768883
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 71016
+      },
+      "Wohnungen": {
+        "Anzahl": 740367
+      }
+    },
+    "31.12.2020": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 416100
+      },
+      "Nutzfläche": {
+        "1000 qm": 88123
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 816583
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 73863
+      },
+      "Wohnungen": {
+        "Anzahl": 779432
+      }
+    },
+    "31.12.2021": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 461078
+      },
+      "Nutzfläche": {
+        "1000 qm": 95007
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 882142
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 80949
+      },
+      "Wohnungen": {
+        "Anzahl": 846467
+      }
+    },
+    "31.12.2022": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 473959
+      },
+      "Nutzfläche": {
+        "1000 qm": 100083
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 933502
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 84503
+      },
+      "Wohnungen": {
+        "Anzahl": 884826
+      }
+    },
+    "31.12.2023": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 440662
+      },
+      "Nutzfläche": {
+        "1000 qm": 96360
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 889774
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 77480
+      },
+      "Wohnungen": {
+        "Anzahl": 826756
+      }
+    },
+    "31.12.2024": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 406583
+      },
+      "Nutzfläche": {
+        "1000 qm": 91825
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 848005
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 69811
+      },
+      "Wohnungen": {
+        "Anzahl": 759743
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": "<value>"
+      },
+      "Nutzfläche": {
+        "1000 qm": "<value>"
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "<value>"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "<value>"
+      },
+      "Wohnungen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "31.12.2015",
+        "31.12.2016",
+        "31.12.2017",
+        "31.12.2018",
+        "31.12.2019",
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2015']['Gebäude/Baumaßnahmen']['Anzahl']",
+      "data['31.12.2020']['Rauminhalt in neuen Gebäuden']['1000 cbm']",
+      "data['31.12.2024']['Wohnungen']['Anzahl']"
+    ]
+  }
+}

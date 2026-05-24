@@ -1,0 +1,112 @@
+{
+  "file_name": "63511-0015_1758650315617_de_flat.csv",
+  "sheet_name": "63511-0015_1758650315617_de_flat",
+  "title": [
+    "Überschuldungsstatistik",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Alleinerziehende Frau mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 5202
+      }
+    },
+    "Alleinerziehende Frau mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 16321
+      }
+    },
+    "Alleinerziehende Frau mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 9671
+      }
+    },
+    "Alleinerziehender Mann mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 546
+      }
+    },
+    "Alleinerziehender Mann mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 4021
+      }
+    },
+    "Alleinerziehender Mann mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 1340
+      }
+    },
+    "Alleinlebende Frau": {
+      "Beendete Verfahren": {
+        "Anzahl": 47031
+      }
+    },
+    "Alleinlebender Mann": {
+      "Beendete Verfahren": {
+        "Anzahl": 69292
+      }
+    },
+    "Insgesamt": {
+      "Beendete Verfahren": {
+        "Anzahl": 236017
+      }
+    },
+    "Paar mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 12151
+      }
+    },
+    "Paar mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 16138
+      }
+    },
+    "Paar mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 13785
+      }
+    },
+    "Paar ohne Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 28321
+      }
+    },
+    "Sonstige Lebensform": {
+      "Beendete Verfahren": {
+        "Anzahl": 12198
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beendete Verfahren": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Alleinerziehende Frau mit drei und mehr Kindern",
+        "Alleinerziehende Frau mit einem Kind",
+        "Alleinerziehende Frau mit zwei Kindern",
+        "Alleinerziehender Mann mit drei und mehr Kindern",
+        "Alleinerziehender Mann mit einem Kind",
+        "Alleinerziehender Mann mit zwei Kindern",
+        "Alleinlebende Frau",
+        "Alleinlebender Mann",
+        "Insgesamt",
+        "Paar mit drei und mehr Kindern",
+        "Paar mit einem Kind",
+        "Paar mit zwei Kindern",
+        "Paar ohne Kind",
+        "Sonstige Lebensform"
+      ]
+    },
+    "example_access_paths": [
+      "data['Alleinerziehende Frau mit drei und mehr Kindern']['Beendete Verfahren']['Anzahl']"
+    ]
+  }
+}

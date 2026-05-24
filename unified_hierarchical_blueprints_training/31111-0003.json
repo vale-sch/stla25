@@ -1,0 +1,4175 @@
+{
+  "file_name": "31111-0003.xlsx",
+  "sheet_name": "31111-0003",
+  "title": [
+    "Baugenehmigungen im Fertigteilbau (Neubau): Deutschland, Jahre, Gebäudeart",
+    "Statistik der Baugenehmigungen",
+    "Fertigteilbau (Neubau)",
+    "Deutschland",
+    "Gebäude Gebäudeart Jahr Nutzfläche Rauminhalt Sonstige Wohneinheiten Veranschlagte Kosten des Bauwerks Wohnfläche der Wohnungen Wohnfläche der sonstigen Wohneinheiten Wohnräume Wohnungen"
+  ],
+  "footnotes": [
+    "______________",
+    "Sonstige Wohneinheiten:",
+    "Ab Berichtsjahr 2012 werden die \"Sonstigen Wohneinheiten\"",
+    "als \"Wohnungen\" erfasst.",
+    "Wohnfläche der sonstigen Wohneinheiten:",
+    "Ab Berichtsjahr 2012 wird die \"Wohnfläche der sonstigen",
+    "Wohneinheiten\" als \"Wohnfläche der Wohnungen\" erfasst.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:03:41"
+  ],
+  "data": {
+    "Wohn- und Nichtwohngebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 22898.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 92820.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11466.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16551.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2047.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 113.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 3.0
+      },
+      "Wohnräume": {
+        "Anzahl": 86822.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 9078154.0
+      }
+    },
+    "Wohn- und Nichtwohngebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 25832.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 110346.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 12996.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19360.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2397.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 306.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 9.0
+      },
+      "Wohnräume": {
+        "Anzahl": 100521.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 10739316.0
+      }
+    },
+    "Wohn- und Nichtwohngebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 33666.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 146775.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15883.0
+      },
+      "Wohnungen": {
+        "Anzahl": 41503.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4520.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 173985.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 21092728.0
+      }
+    },
+    "Wohn- und Nichtwohngebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 36587.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 147848.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 16161.0
+      },
+      "Wohnungen": {
+        "Anzahl": 42708.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4838.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 185342.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 23453941.0
+      }
+    },
+    "Wohn- und Nichtwohngebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 31872.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 147971.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15986.0
+      },
+      "Wohnungen": {
+        "Anzahl": 41368.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4410.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 170552.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 25312777.0
+      }
+    },
+    "Wohngebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 13305.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 10743.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 551.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16275.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2024.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 113.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 3.0
+      },
+      "Wohnräume": {
+        "Anzahl": 85929.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2865841.0
+      }
+    },
+    "Wohngebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 15711.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 12546.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 634.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18943.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2358.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 292.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 9.0
+      },
+      "Wohnräume": {
+        "Anzahl": 98973.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 3443361.0
+      }
+    },
+    "Wohngebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 24570.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 23192.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1078.0
+      },
+      "Wohnungen": {
+        "Anzahl": 40813.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4460.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 171762.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 8666577.0
+      }
+    },
+    "Wohngebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 26466.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 24979.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1172.0
+      },
+      "Wohnungen": {
+        "Anzahl": 41873.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4771.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 182972.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 9970767.0
+      }
+    },
+    "Wohngebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 22865.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 22621.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1015.0
+      },
+      "Wohnungen": {
+        "Anzahl": 40578.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4345.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 168133.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 9940872.0
+      }
+    },
+    "Wohngebäude mit 1 Wohnung | 2010": {
+      "Gebäude": {
+        "Anzahl": 12149.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 9039.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 464.0
+      },
+      "Wohnungen": {
+        "Anzahl": 12149.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1700.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 16.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 71345.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2416401.0
+      }
+    },
+    "Wohngebäude mit 1 Wohnung | 2011": {
+      "Gebäude": {
+        "Anzahl": 14522.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 10752.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 544.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14522.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2022.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 16.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 84128.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2957946.0
+      }
+    },
+    "Wohngebäude mit 1 Wohnung | 2020": {
+      "Gebäude": {
+        "Anzahl": 21222.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 16057.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 727.0
+      },
+      "Wohnungen": {
+        "Anzahl": 21222.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3092.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 118535.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 5991393.0
+      }
+    },
+    "Wohngebäude mit 1 Wohnung | 2021": {
+      "Gebäude": {
+        "Anzahl": 22227.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 16872.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 766.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22227.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3236.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 123545.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6653248.0
+      }
+    },
+    "Wohngebäude mit 1 Wohnung | 2022": {
+      "Gebäude": {
+        "Anzahl": 18987.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 14321.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 619.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18987.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2770.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 105869.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6243399.0
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen | 2010": {
+      "Gebäude": {
+        "Anzahl": 953.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1026.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 55.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1906.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 196.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 0.0
+      },
+      "Wohnräume": {
+        "Anzahl": 8415.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 278630.0
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen | 2011": {
+      "Gebäude": {
+        "Anzahl": 962.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1010.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 52.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1924.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 194.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 8316.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 278732.0
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen | 2020": {
+      "Gebäude": {
+        "Anzahl": 2323.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2573.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 122.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4646.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 490.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 19176.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 962776.0
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen | 2021": {
+      "Gebäude": {
+        "Anzahl": 3179.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 3531.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 176.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6358.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 666.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 25517.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1415444.0
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen | 2022": {
+      "Gebäude": {
+        "Anzahl": 2656.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2890.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 136.0
+      },
+      "Wohnungen": {
+        "Anzahl": 5312.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 552.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 21180.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1268846.0
+      }
+    },
+    "Wohngebäude mit 1 oder 2 Wohnungen | 2010": {
+      "Gebäude": {
+        "Anzahl": 13102.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 10065.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 519.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14055.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1896.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 17.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 79760.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2695031.0
+      }
+    },
+    "Wohngebäude mit 1 oder 2 Wohnungen | 2011": {
+      "Gebäude": {
+        "Anzahl": 15484.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 11762.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 596.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16446.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2216.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 16.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 92444.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 3236678.0
+      }
+    },
+    "Wohngebäude mit 1 oder 2 Wohnungen | 2020": {
+      "Gebäude": {
+        "Anzahl": 23545.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 18630.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 849.0
+      },
+      "Wohnungen": {
+        "Anzahl": 25868.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3582.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 137711.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6954169.0
+      }
+    },
+    "Wohngebäude mit 1 oder 2 Wohnungen | 2021": {
+      "Gebäude": {
+        "Anzahl": 25406.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 20403.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 942.0
+      },
+      "Wohnungen": {
+        "Anzahl": 28585.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3903.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 149062.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 8068692.0
+      }
+    },
+    "Wohngebäude mit 1 oder 2 Wohnungen | 2022": {
+      "Gebäude": {
+        "Anzahl": 21643.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 17211.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 756.0
+      },
+      "Wohnungen": {
+        "Anzahl": 24299.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3322.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 127049.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 7512245.0
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen | 2010": {
+      "Gebäude": {
+        "Anzahl": 182.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 543.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 23.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1386.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 107.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 5108.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 137450.0
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen | 2011": {
+      "Gebäude": {
+        "Anzahl": 213.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 643.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 32.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1738.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 123.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 3.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 0.0
+      },
+      "Wohnräume": {
+        "Anzahl": 5365.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 164712.0
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen | 2020": {
+      "Gebäude": {
+        "Anzahl": 969.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 3977.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 201.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11260.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 762.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 29219.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1485617.0
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen | 2021": {
+      "Gebäude": {
+        "Anzahl": 1030.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4397.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 225.0
+      },
+      "Wohnungen": {
+        "Anzahl": 12171.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 833.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 32270.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1824250.0
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen | 2022": {
+      "Gebäude": {
+        "Anzahl": 1177.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 5036.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 245.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13854.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 947.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 37036.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2218447.0
+      }
+    },
+    "Wohnheime | 2010": {
+      "Gebäude": {
+        "Anzahl": 21.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 135.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 834.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 20.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 96.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 2.0
+      },
+      "Wohnräume": {
+        "Anzahl": 1061.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 33360.0
+      }
+    },
+    "Wohnheime | 2011": {
+      "Gebäude": {
+        "Anzahl": 14.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 141.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 759.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 18.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 273.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 8.0
+      },
+      "Wohnräume": {
+        "Anzahl": 1164.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 41971.0
+      }
+    },
+    "Wohnheime | 2020": {
+      "Gebäude": {
+        "Anzahl": 56.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 585.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 27.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3685.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 116.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 4832.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 226791.0
+      }
+    },
+    "Wohnheime | 2021": {
+      "Gebäude": {
+        "Anzahl": 30.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 180.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1117.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 35.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 1640.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 77825.0
+      }
+    },
+    "Wohnheime | 2022": {
+      "Gebäude": {
+        "Anzahl": 45.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 374.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2425.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 76.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 4048.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 210180.0
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen | 2010": {
+      "Gebäude": {
+        "Anzahl": 149.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 273.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 12.0
+      },
+      "Wohnungen": {
+        "Anzahl": 571.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 54.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 0.0
+      },
+      "Wohnräume": {
+        "Anzahl": 2292.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 70709.0
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen | 2011": {
+      "Gebäude": {
+        "Anzahl": 161.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 342.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15.0
+      },
+      "Wohnungen": {
+        "Anzahl": 766.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 67.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 0.0
+      },
+      "Wohnräume": {
+        "Anzahl": 2798.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 83961.0
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen | 2020": {
+      "Gebäude": {
+        "Anzahl": 441.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1386.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 77.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2949.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 259.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 9490.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 531476.0
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen | 2021": {
+      "Gebäude": {
+        "Anzahl": 388.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1704.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 90.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4040.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 315.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 11476.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 684722.0
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen | 2022": {
+      "Gebäude": {
+        "Anzahl": 507.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1862.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 110.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4324.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 341.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 12892.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 778529.0
+      }
+    },
+    "Nichtwohngebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 9593.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 82077.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 10916.0
+      },
+      "Wohnungen": {
+        "Anzahl": 276.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 23.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 893.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6212313.0
+      }
+    },
+    "Nichtwohngebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 10121.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 97800.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 12361.0
+      },
+      "Wohnungen": {
+        "Anzahl": 417.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 39.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 1548.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 7295955.0
+      }
+    },
+    "Nichtwohngebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 9096.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 123583.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 14805.0
+      },
+      "Wohnungen": {
+        "Anzahl": 690.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 60.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 2223.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 12426151.0
+      }
+    },
+    "Nichtwohngebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 10121.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 122868.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 14988.0
+      },
+      "Wohnungen": {
+        "Anzahl": 835.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 66.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 2370.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 13483174.0
+      }
+    },
+    "Nichtwohngebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 9007.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 125349.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 14972.0
+      },
+      "Wohnungen": {
+        "Anzahl": 790.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 65.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 2419.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 15371905.0
+      }
+    },
+    "Anstaltsgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 44.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 543.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 104.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 188356.0
+      }
+    },
+    "Anstaltsgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 67.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 411.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 89.0
+      },
+      "Wohnungen": {
+        "Anzahl": 63.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 97.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 142431.0
+      }
+    },
+    "Anstaltsgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 66.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 347.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 63.0
+      },
+      "Wohnungen": {
+        "Anzahl": 21.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 42.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 218738.0
+      }
+    },
+    "Anstaltsgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 127.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 406.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 81.0
+      },
+      "Wohnungen": {
+        "Anzahl": 145.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 195.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 181892.0
+      }
+    },
+    "Anstaltsgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 107.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 554.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 106.0
+      },
+      "Wohnungen": {
+        "Anzahl": 175.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 321.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 248861.0
+      }
+    },
+    "Büro- und Verwaltungsgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 383.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2450.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 494.0
+      },
+      "Wohnungen": {
+        "Anzahl": 62.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 193.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 616277.0
+      }
+    },
+    "Büro- und Verwaltungsgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 442.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 3168.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 603.0
+      },
+      "Wohnungen": {
+        "Anzahl": 52.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 209.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 701231.0
+      }
+    },
+    "Büro- und Verwaltungsgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 523.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4937.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 867.0
+      },
+      "Wohnungen": {
+        "Anzahl": 189.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 19.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 677.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1505173.0
+      }
+    },
+    "Büro- und Verwaltungsgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 599.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 6605.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1158.0
+      },
+      "Wohnungen": {
+        "Anzahl": 109.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 389.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2132560.0
+      }
+    },
+    "Büro- und Verwaltungsgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 561.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 5697.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 993.0
+      },
+      "Wohnungen": {
+        "Anzahl": 178.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 16.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 587.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2098334.0
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 2966.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 15425.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2344.0
+      },
+      "Wohnungen": {
+        "Anzahl": 33.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 119.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 553271.0
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 2568.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 12875.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1923.0
+      },
+      "Wohnungen": {
+        "Anzahl": 42.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 137.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 518962.0
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 1703.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 9113.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1354.0
+      },
+      "Wohnungen": {
+        "Anzahl": 25.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 115.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 452737.0
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 1884.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 11675.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1676.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 80.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 524141.0
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 1521.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 7465.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1071.0
+      },
+      "Wohnungen": {
+        "Anzahl": 28.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 117.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 435290.0
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 5482.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 59373.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7235.0
+      },
+      "Wohnungen": {
+        "Anzahl": 106.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 452.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 3854018.0
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 6400.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 77828.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9104.0
+      },
+      "Wohnungen": {
+        "Anzahl": 236.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 26.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 1011.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 5181794.0
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 5939.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 104435.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11710.0
+      },
+      "Wohnungen": {
+        "Anzahl": 248.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 26.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 887.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 8472681.0
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 6609.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 99778.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11334.0
+      },
+      "Wohnungen": {
+        "Anzahl": 454.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 41.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 1443.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 8926928.0
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 6012.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 106649.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 12008.0
+      },
+      "Wohnungen": {
+        "Anzahl": 309.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 28.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 1047.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 10496170.0
+      }
+    },
+    "Fabrik- und Werkstattgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 1428.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 16882.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2094.0
+      },
+      "Wohnungen": {
+        "Anzahl": 43.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 188.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1359416.0
+      }
+    },
+    "Fabrik- und Werkstattgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 1802.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 25213.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2907.0
+      },
+      "Wohnungen": {
+        "Anzahl": 83.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 10.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 391.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1998552.0
+      }
+    },
+    "Fabrik- und Werkstattgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 1297.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 24465.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2652.0
+      },
+      "Wohnungen": {
+        "Anzahl": 92.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 10.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 350.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2573794.0
+      }
+    },
+    "Fabrik- und Werkstattgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 1413.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 22418.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2660.0
+      },
+      "Wohnungen": {
+        "Anzahl": 118.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 15.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 493.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2919652.0
+      }
+    },
+    "Fabrik- und Werkstattgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 1348.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 23605.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2552.0
+      },
+      "Wohnungen": {
+        "Anzahl": 84.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 360.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2869505.0
+      }
+    },
+    "Handels- und Lagergebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 3182.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 39776.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4609.0
+      },
+      "Wohnungen": {
+        "Anzahl": 57.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 247.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2183232.0
+      }
+    },
+    "Handels- und Lagergebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 3674.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 49366.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5505.0
+      },
+      "Wohnungen": {
+        "Anzahl": 141.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 14.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": 1.0
+      },
+      "Wohnräume": {
+        "Anzahl": 575.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2702985.0
+      }
+    },
+    "Handels- und Lagergebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Handels- und Lagergebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Handels- und Lagergebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Handelsgebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Handelsgebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Handelsgebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 315.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4177.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 600.0
+      },
+      "Wohnungen": {
+        "Anzahl": 30.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 134.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 524097.0
+      }
+    },
+    "Handelsgebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 330.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4495.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 595.0
+      },
+      "Wohnungen": {
+        "Anzahl": 62.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 170.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 557342.0
+      }
+    },
+    "Handelsgebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 316.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 5149.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 672.0
+      },
+      "Wohnungen": {
+        "Anzahl": 86.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 229.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 667737.0
+      }
+    },
+    "Warenlagergebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Warenlagergebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Warenlagergebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 2953.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 69275.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6989.0
+      },
+      "Wohnungen": {
+        "Anzahl": 59.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 238.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 4328262.0
+      }
+    },
+    "Warenlagergebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 3232.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 65046.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6392.0
+      },
+      "Wohnungen": {
+        "Anzahl": 87.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 345.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 4039125.0
+      }
+    },
+    "Warenlagergebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 2968.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 71213.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7370.0
+      },
+      "Wohnungen": {
+        "Anzahl": 51.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 226.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 4996717.0
+      }
+    },
+    "Hotels und Gaststätten | 2010": {
+      "Gebäude": {
+        "Anzahl": 90.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 285.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 54.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 7.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 74308.0
+      }
+    },
+    "Hotels und Gaststätten | 2011": {
+      "Gebäude": {
+        "Anzahl": 91.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 473.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 100.0
+      },
+      "Wohnungen": {
+        "Anzahl": 5.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 21.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 140352.0
+      }
+    },
+    "Hotels und Gaststätten | 2020": {
+      "Gebäude": {
+        "Anzahl": 154.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 660.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 133.0
+      },
+      "Wohnungen": {
+        "Anzahl": 8.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 24.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 279239.0
+      }
+    },
+    "Hotels und Gaststätten | 2021": {
+      "Gebäude": {
+        "Anzahl": 272.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 993.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 206.0
+      },
+      "Wohnungen": {
+        "Anzahl": 172.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 386.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 396956.0
+      }
+    },
+    "Hotels und Gaststätten | 2022": {
+      "Gebäude": {
+        "Anzahl": 186.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 499.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 100.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 62.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 233689.0
+      }
+    },
+    "Sonstige Nichtwohngebäude | 2010": {
+      "Gebäude": {
+        "Anzahl": 718.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4287.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 740.0
+      },
+      "Wohnungen": {
+        "Anzahl": 75.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 129.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1000391.0
+      }
+    },
+    "Sonstige Nichtwohngebäude | 2011": {
+      "Gebäude": {
+        "Anzahl": 644.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 3517.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 643.0
+      },
+      "Wohnungen": {
+        "Anzahl": 24.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 94.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 751537.0
+      }
+    },
+    "Sonstige Nichtwohngebäude | 2020": {
+      "Gebäude": {
+        "Anzahl": 865.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4750.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 811.0
+      },
+      "Wohnungen": {
+        "Anzahl": 207.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 502.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1776822.0
+      }
+    },
+    "Sonstige Nichtwohngebäude | 2021": {
+      "Gebäude": {
+        "Anzahl": 902.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4405.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 740.0
+      },
+      "Wohnungen": {
+        "Anzahl": 105.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 263.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1717653.0
+      }
+    },
+    "Sonstige Nichtwohngebäude | 2022": {
+      "Gebäude": {
+        "Anzahl": 806.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4984.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 793.0
+      },
+      "Wohnungen": {
+        "Anzahl": 100.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 347.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2093250.0
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2010": {
+      "Gebäude": {
+        "Anzahl": 996.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 7463.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1123.0
+      },
+      "Wohnungen": {
+        "Anzahl": 78.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 136.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1383244.0
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2011": {
+      "Gebäude": {
+        "Anzahl": 944.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 5147.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 872.0
+      },
+      "Wohnungen": {
+        "Anzahl": 86.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 190.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1006721.0
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2020": {
+      "Gebäude": {
+        "Anzahl": 1066.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 6157.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 996.0
+      },
+      "Wohnungen": {
+        "Anzahl": 218.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 518.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2157035.0
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2021": {
+      "Gebäude": {
+        "Anzahl": 1179.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 6284.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 988.0
+      },
+      "Wohnungen": {
+        "Anzahl": 249.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 451.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2109449.0
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2022": {
+      "Gebäude": {
+        "Anzahl": 1081.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 6700.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1047.0
+      },
+      "Wohnungen": {
+        "Anzahl": 236.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 14.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 541.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2520793.0
+      }
+    },
+    "Gebäude für öffentliche Sicherheit und Ordnung | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für öffentliche Sicherheit und Ordnung | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für öffentliche Sicherheit und Ordnung | 2020": {
+      "Gebäude": {
+        "Anzahl": 45.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 164.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 25.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 51655.0
+      }
+    },
+    "Gebäude für öffentliche Sicherheit und Ordnung | 2021": {
+      "Gebäude": {
+        "Anzahl": 48.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 175.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 30.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 72238.0
+      }
+    },
+    "Gebäude für öffentliche Sicherheit und Ordnung | 2022": {
+      "Gebäude": {
+        "Anzahl": 47.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 230.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 40.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 95742.0
+      }
+    },
+    "Gebäude im kulturellen Bereich | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude im kulturellen Bereich | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude im kulturellen Bereich | 2020": {
+      "Gebäude": {
+        "Anzahl": 25.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 216.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 25.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 3.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 102572.0
+      }
+    },
+    "Gebäude im kulturellen Bereich | 2021": {
+      "Gebäude": {
+        "Anzahl": 31.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 190.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 28.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 7.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 85461.0
+      }
+    },
+    "Gebäude im kulturellen Bereich | 2022": {
+      "Gebäude": {
+        "Anzahl": 32.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 162.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 22.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 6.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 65300.0
+      }
+    },
+    "Gebäude für Bildung, Wissenschaft und Forschung | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für Bildung, Wissenschaft und Forschung | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für Bildung, Wissenschaft und Forschung | 2020": {
+      "Gebäude": {
+        "Anzahl": 216.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2031.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 355.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 71.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 886024.0
+      }
+    },
+    "Gebäude für Bildung, Wissenschaft und Forschung | 2021": {
+      "Gebäude": {
+        "Anzahl": 253.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1839.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 324.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 3.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 782687.0
+      }
+    },
+    "Gebäude für Bildung, Wissenschaft und Forschung | 2022": {
+      "Gebäude": {
+        "Anzahl": 222.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2558.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 416.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 4.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1219443.0
+      }
+    },
+    "Gebäude des Gesundheitswesens | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Gesundheitswesens | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Gesundheitswesens | 2020": {
+      "Gebäude": {
+        "Anzahl": 70.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 258.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 41.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 53.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 173129.0
+      }
+    },
+    "Gebäude des Gesundheitswesens | 2021": {
+      "Gebäude": {
+        "Anzahl": 82.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 372.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 70.0
+      },
+      "Wohnungen": {
+        "Anzahl": 37.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 120.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 162730.0
+      }
+    },
+    "Gebäude des Gesundheitswesens | 2022": {
+      "Gebäude": {
+        "Anzahl": 60.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 215.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 35.0
+      },
+      "Wohnungen": {
+        "Anzahl": 12.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 36.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 105585.0
+      }
+    },
+    "Gebäude des Sozialwesens | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Sozialwesens | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Sozialwesens | 2020": {
+      "Gebäude": {
+        "Anzahl": 288.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1155.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 238.0
+      },
+      "Wohnungen": {
+        "Anzahl": 78.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 272.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 506977.0
+      }
+    },
+    "Gebäude des Sozialwesens | 2021": {
+      "Gebäude": {
+        "Anzahl": 276.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1062.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 222.0
+      },
+      "Wohnungen": {
+        "Anzahl": 168.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 257.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 524678.0
+      }
+    },
+    "Gebäude des Sozialwesens | 2022": {
+      "Gebäude": {
+        "Anzahl": 228.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1039.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 204.0
+      },
+      "Wohnungen": {
+        "Anzahl": 211.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 469.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 522303.0
+      }
+    },
+    "Gebäude für Freizeit, Erholung und Sport | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für Freizeit, Erholung und Sport | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude für Freizeit, Erholung und Sport | 2020": {
+      "Gebäude": {
+        "Anzahl": 206.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1254.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 185.0
+      },
+      "Wohnungen": {
+        "Anzahl": 105.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 119.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 288204.0
+      }
+    },
+    "Gebäude für Freizeit, Erholung und Sport | 2021": {
+      "Gebäude": {
+        "Anzahl": 260.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1081.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 142.0
+      },
+      "Wohnungen": {
+        "Anzahl": 41.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 64.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 280837.0
+      }
+    },
+    "Gebäude für Freizeit, Erholung und Sport | 2022": {
+      "Gebäude": {
+        "Anzahl": 247.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1350.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 184.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 18.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 357664.0
+      }
+    },
+    "Gebäude der Ver- und Entsorgung | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude der Ver- und Entsorgung | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude der Ver- und Entsorgung | 2020": {
+      "Gebäude": {
+        "Anzahl": 161.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 953.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 102.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 129814.0
+      }
+    },
+    "Gebäude der Ver- und Entsorgung | 2021": {
+      "Gebäude": {
+        "Anzahl": 172.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 716.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 88.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 110311.0
+      }
+    },
+    "Gebäude der Ver- und Entsorgung | 2022": {
+      "Gebäude": {
+        "Anzahl": 202.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 767.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 82.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 110346.0
+      }
+    },
+    "Gebäude des Verkehrs- und Nachrichtenwesens | 2010": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Verkehrs- und Nachrichtenwesens | 2011": {
+      "Gebäude": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "Gebäude des Verkehrs- und Nachrichtenwesens | 2020": {
+      "Gebäude": {
+        "Anzahl": 55.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 126.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 26.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 18660.0
+      }
+    },
+    "Gebäude des Verkehrs- und Nachrichtenwesens | 2021": {
+      "Gebäude": {
+        "Anzahl": 57.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 849.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 85.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 90507.0
+      }
+    },
+    "Gebäude des Verkehrs- und Nachrichtenwesens | 2022": {
+      "Gebäude": {
+        "Anzahl": 43.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 376.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 64.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "-"
+      },
+      "Wohnräume": {
+        "Anzahl": 8.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 44410.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gebäude": {
+        "Anzahl": "<value>"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "<value>"
+      },
+      "Nutzfläche": {
+        "1000 qm": "<value>"
+      },
+      "Wohnungen": {
+        "Anzahl": "<value>"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "<value>"
+      },
+      "Sonstige Wohneinheiten": {
+        "Anzahl": "<value>"
+      },
+      "Wohnfläche der sonstigen Wohneinheiten": {
+        "1000 qm": "<value>"
+      },
+      "Wohnräume": {
+        "Anzahl": "<value>"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 140,
+      "sampled_headers": [
+        "Wohn- und Nichtwohngebäude | 2010",
+        "Wohn- und Nichtwohngebäude | 2011",
+        "Wohn- und Nichtwohngebäude | 2022",
+        "Wohngebäude | 2020",
+        "Wohngebäude mit 1 Wohnung | 2010",
+        "Wohngebäude mit 1 Wohnung | 2021",
+        "Wohngebäude mit 2 Wohnungen | 2011",
+        "Wohngebäude mit 2 Wohnungen | 2022",
+        "Wohngebäude mit 1 oder 2 Wohnungen | 2020",
+        "Wohngebäude mit 3 oder mehr Wohnungen | 2010",
+        "Wohngebäude mit 3 oder mehr Wohnungen | 2021",
+        "Wohnheime | 2011",
+        "Wohnheime | 2022",
+        "Wohngebäude mit Eigentumswohnungen | 2020",
+        "Nichtwohngebäude | 2010",
+        "Nichtwohngebäude | 2021",
+        "Anstaltsgebäude | 2011",
+        "Anstaltsgebäude | 2022",
+        "Büro- und Verwaltungsgebäude | 2020",
+        "Landwirtschaftliche Betriebsgebäude | 2010",
+        "Landwirtschaftliche Betriebsgebäude | 2021",
+        "Nichtlandwirtschaftliche Betriebsgebäude | 2011",
+        "Nichtlandwirtschaftliche Betriebsgebäude | 2022",
+        "Fabrik- und Werkstattgebäude | 2020",
+        "Handels- und Lagergebäude | 2010",
+        "Handels- und Lagergebäude | 2021",
+        "Handelsgebäude | 2011",
+        "Handelsgebäude | 2022",
+        "Warenlagergebäude | 2020",
+        "Hotels und Gaststätten | 2010",
+        "Hotels und Gaststätten | 2021",
+        "Sonstige Nichtwohngebäude | 2011",
+        "Sonstige Nichtwohngebäude | 2022",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2010",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2011",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2020",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2021",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude) | 2022",
+        "Gebäude für öffentliche Sicherheit und Ordnung | 2020",
+        "Gebäude im kulturellen Bereich | 2010",
+        "Gebäude im kulturellen Bereich | 2021",
+        "Gebäude für Bildung, Wissenschaft und Forschung | 2010",
+        "Gebäude für Bildung, Wissenschaft und Forschung | 2011",
+        "Gebäude für Bildung, Wissenschaft und Forschung | 2020",
+        "Gebäude für Bildung, Wissenschaft und Forschung | 2021",
+        "Gebäude für Bildung, Wissenschaft und Forschung | 2022",
+        "Gebäude des Gesundheitswesens | 2011",
+        "Gebäude des Gesundheitswesens | 2022",
+        "Gebäude des Sozialwesens | 2020",
+        "Gebäude für Freizeit, Erholung und Sport | 2010"
+      ]
+    },
+    "example_access_paths": [
+      "data['Wohn- und Nichtwohngebäude | 2010']['Gebäude']['Anzahl']",
+      "data['Handels- und Lagergebäude | 2010']['Wohnfläche der Wohnungen']['1000 qm']",
+      "data['Gebäude des Verkehrs- und Nachrichtenwesens | 2022']['Veranschlagte Kosten des Bauwerks']['Tsd. EUR']"
+    ]
+  }
+}

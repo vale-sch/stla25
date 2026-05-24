@@ -1,0 +1,152 @@
+{
+  "file_name": "41231-0002_1758638244917_de_flat.csv",
+  "sheet_name": "41231-0002_1758638244917_de_flat",
+  "title": [
+    "Baumobstanbauerhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Tafelbirnen": {
+      "1600 bis 2399 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 506
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 602
+        }
+      },
+      "2400 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 355
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 436
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 92
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 159
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 414
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 846
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 61
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 241
+        }
+      }
+    },
+    "Tafeläpfel": {
+      "1600 bis 2399 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 6535
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1642
+        }
+      },
+      "2400 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 14327
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1791
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 4110
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 841
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 2135
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1262
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 315
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 344
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1600 bis 2399 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "2400 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Tafelbirnen",
+        "Tafeläpfel"
+      ]
+    },
+    "example_access_paths": [
+      "data['Tafelbirnen']['1600 bis 2399 Bäume/ha']['Anbaufläche']['ha']",
+      "data['Tafeläpfel']['3200 und mehr Bäume/ha']['Betriebe mit Baumobstflächen']['Anzahl']"
+    ]
+  }
+}

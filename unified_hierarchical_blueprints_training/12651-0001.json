@@ -1,0 +1,58 @@
+{
+  "file_name": "12651-0001.xlsx",
+  "sheet_name": "12651-0001",
+  "title": [
+    "Begründungen von Lebenspartnerschaften: Deutschland, Jahre (bis 2017), Geschlecht",
+    "Begründung von Lebenspartnerschaften",
+    "Deutschland",
+    "Begründungen von Lebenspartnerschaften (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:25:27"
+  ],
+  "data": {
+    "2014": {
+      "männlich": 3558.0,
+      "weiblich": 3554.0,
+      "Insgesamt": 7112.0
+    },
+    "2015": {
+      "männlich": 3602.0,
+      "weiblich": 3799.0,
+      "Insgesamt": 7401.0
+    },
+    "2016": {
+      "männlich": 3727.0,
+      "weiblich": 4006.0,
+      "Insgesamt": 7733.0
+    },
+    "2017": {
+      "männlich": 2762.0,
+      "weiblich": 3156.0,
+      "Insgesamt": 5918.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": "<value>",
+      "weiblich": "<value>",
+      "Insgesamt": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014']['männlich']",
+      "data['2016']['weiblich']",
+      "data['2017']['Insgesamt']"
+    ]
+  }
+}

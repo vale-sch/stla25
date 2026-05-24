@@ -1,0 +1,113 @@
+{
+  "file_name": "22542-0001_1758633836987_de_flat.csv",
+  "sheet_name": "22542-0001_1758633836987_de_flat",
+  "title": [
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2010": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": 32676
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": 315533
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": 195112
+      },
+      "Tätige Personen": {
+        "Anzahl": 219993
+      }
+    },
+    "31.12.2014": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": 32893
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": 310596
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": 206734
+      },
+      "Tätige Personen": {
+        "Anzahl": 231123
+      }
+    },
+    "31.12.2016": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": 36754
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": 298950
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": 236545
+      },
+      "Tätige Personen": {
+        "Anzahl": 263287
+      }
+    },
+    "31.12.2018": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": 37150
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": 309358
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": 253017
+      },
+      "Tätige Personen": {
+        "Anzahl": 279613
+      }
+    },
+    "31.12.2020": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": 38785
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": 298195
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": 263106
+      },
+      "Tätige Personen": {
+        "Anzahl": 291297
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Anzahl": "<value>"
+      },
+      "Genehmigte Plätze": {
+        "Anzahl": "<value>"
+      },
+      "Pädagogisches und Verwaltungspersonal": {
+        "Anzahl": "<value>"
+      },
+      "Tätige Personen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2010",
+        "31.12.2014",
+        "31.12.2016",
+        "31.12.2018",
+        "31.12.2020"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2010']['Einrichtungen der Kinder- und Jugendhilfe']['Anzahl']",
+      "data['31.12.2016']['Pädagogisches und Verwaltungspersonal']['Anzahl']",
+      "data['31.12.2020']['Tätige Personen']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "file_name": "32181-0002_1758637494458_de_flat.csv",
+  "sheet_name": "32181-0002_1758637494458_de_flat",
+  "title": [
+    "Erh. systembeteiligungspflichtiger Verpackungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Glas": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 1947.919
+        }
+      },
+      "Insgesamt": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 9207.116
+        }
+      },
+      "Leichtverpackungen": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 2546.856
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 4712.341
+        }
+      },
+      "Sonstige Materialien": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 0.0
+        }
+      }
+    },
+    "2023": {
+      "Glas": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 1902.155
+        }
+      },
+      "Insgesamt": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 8884.169
+        }
+      },
+      "Leichtverpackungen": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 2588.03
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 4393.985
+        }
+      },
+      "Sonstige Materialien": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": 0.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Glas": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Leichtverpackungen": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Sonstige Materialien": {
+        "Gesammelte/zurückgenommene Verpackungen": {
+          "1000 t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Glas']['Gesammelte/zurückgenommene Verpackungen']['1000 t']",
+      "data['2023']['Leichtverpackungen']['Gesammelte/zurückgenommene Verpackungen']['1000 t']"
+    ]
+  }
+}

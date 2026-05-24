@@ -1,0 +1,119 @@
+{
+  "file_name": "71811-0003.xlsx",
+  "sheet_name": "71811-0003",
+  "title": [
+    "Öffentliche Fonds, Einrichtungen und Unternehmen (FEU): Deutschland, Jahre, Ebenen des öffentlichen Bereichs, Rechtsform",
+    "Jahresabschlüsse kfm. b. Extrahh., sonst. öff. FEU",
+    "Deutschland",
+    "Öffentliche Fonds, Einrichtungen und Unternehmen (Anzahl)",
+    "Ebenen des öffentlichen Bereichs Jahr Rechtsform"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:16:53"
+  ],
+  "data": {
+    "2022": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 2022,
+        "Länder": 2022,
+        "Gemeinden / Gemeindeverbände": 2022,
+        "Sozialversicherung": 2022,
+        "Insgesamt": 2022
+      }
+    },
+    "2022 | GmbH": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 271.0,
+        "Länder": 1198.0,
+        "Gemeinden / Gemeindeverbände": 10675.0,
+        "Sozialversicherung": 128.0,
+        "Insgesamt": 12272.0
+      }
+    },
+    "2022 | OHG, KG u.Ä.": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 15.0,
+        "Länder": 258.0,
+        "Gemeinden / Gemeindeverbände": 1631.0,
+        "Sozialversicherung": 3.0,
+        "Insgesamt": 1907.0
+      }
+    },
+    "2022 | Sonstige privatrechtliche Rechtsformen": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 22.0,
+        "Länder": 70.0,
+        "Gemeinden / Gemeindeverbände": 669.0,
+        "Sozialversicherung": 29.0,
+        "Insgesamt": 790.0
+      }
+    },
+    "2022 | Eigenbetriebe u.Ä.": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 7.0,
+        "Länder": 228.0,
+        "Gemeinden / Gemeindeverbände": 3216.0,
+        "Sozialversicherung": 5.0,
+        "Insgesamt": 3456.0
+      }
+    },
+    "2022 | Zweckverbände": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": "-",
+        "Länder": "-",
+        "Gemeinden / Gemeindeverbände": 1145.0,
+        "Sozialversicherung": "-",
+        "Insgesamt": 1145.0
+      }
+    },
+    "2022 | Sonstige öffentlich-rechtliche Rechtsformen": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 12.0,
+        "Länder": 239.0,
+        "Gemeinden / Gemeindeverbände": 566.0,
+        "Sozialversicherung": 20.0,
+        "Insgesamt": 837.0
+      }
+    },
+    "2022 | Insgesamt": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": 327.0,
+        "Länder": 1993.0,
+        "Gemeinden / Gemeindeverbände": 17902.0,
+        "Sozialversicherung": 185.0,
+        "Insgesamt": 20407.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ebenen des öffentlichen Bereichs": {
+        "Bund": "<value>",
+        "Länder": "<value>",
+        "Gemeinden / Gemeindeverbände": "<value>",
+        "Sozialversicherung": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2022",
+        "2022 | GmbH",
+        "2022 | OHG, KG u.Ä.",
+        "2022 | Sonstige privatrechtliche Rechtsformen",
+        "2022 | Eigenbetriebe u.Ä.",
+        "2022 | Zweckverbände",
+        "2022 | Sonstige öffentlich-rechtliche Rechtsformen",
+        "2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Ebenen des öffentlichen Bereichs']['Bund']",
+      "data['2022 | Eigenbetriebe u.Ä.']['Ebenen des öffentlichen Bereichs']['Gemeinden / Gemeindeverbände']",
+      "data['2022 | Insgesamt']['Ebenen des öffentlichen Bereichs']['Insgesamt']"
+    ]
+  }
+}

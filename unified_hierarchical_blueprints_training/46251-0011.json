@@ -1,0 +1,1700 @@
+{
+  "file_name": "46251-0011.xlsx",
+  "sheet_name": "46251-0011",
+  "title": [
+    "Personenkraftwagen: Bundesländer, Stichtag, Kraftstoffarten, Emissionsgruppen",
+    "Statistik des Kraftfahrzeug- und Anhängerbestandes",
+    "Personenkraftwagen (Anzahl)",
+    "Bundesländer Stichtag Kraftstoffarten Emissionsgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Kraftfahrt-Bundesamt, Flensburg",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:24:35"
+  ],
+  "data": {
+    "01.01.2025 | Benzin | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 46615.0,
+        "Bayern": 48663.0,
+        "Berlin": 8901.0,
+        "Brandenburg": 8837.0,
+        "Bremen": 1845.0,
+        "Hamburg": 5476.0,
+        "Hessen": 23626.0,
+        "Mecklenburg-Vorpommern": 3580.0,
+        "Niedersachsen": 28135.0,
+        "Nordrhein-Westfalen": 61221.0,
+        "Rheinland-Pfalz": 16215.0,
+        "Saarland": 4109.0,
+        "Sachsen": 12129.0,
+        "Sachsen-Anhalt": 6629.0,
+        "Schleswig-Holstein": 9714.0,
+        "Thüringen": 6111.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 176175.0,
+        "Bayern": 174687.0,
+        "Berlin": 34624.0,
+        "Brandenburg": 37974.0,
+        "Bremen": 6962.0,
+        "Hamburg": 17703.0,
+        "Hessen": 92131.0,
+        "Mecklenburg-Vorpommern": 15585.0,
+        "Niedersachsen": 117967.0,
+        "Nordrhein-Westfalen": 247349.0,
+        "Rheinland-Pfalz": 65311.0,
+        "Saarland": 15948.0,
+        "Sachsen": 48724.0,
+        "Sachsen-Anhalt": 26267.0,
+        "Schleswig-Holstein": 38056.0,
+        "Thüringen": 22117.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150713.0,
+        "Bayern": 146910.0,
+        "Berlin": 33627.0,
+        "Brandenburg": 35108.0,
+        "Bremen": 7351.0,
+        "Hamburg": 15860.0,
+        "Hessen": 81898.0,
+        "Mecklenburg-Vorpommern": 15774.0,
+        "Niedersachsen": 98354.0,
+        "Nordrhein-Westfalen": 241878.0,
+        "Rheinland-Pfalz": 61281.0,
+        "Saarland": 17925.0,
+        "Sachsen": 46761.0,
+        "Sachsen-Anhalt": 26436.0,
+        "Schleswig-Holstein": 33687.0,
+        "Thüringen": 20601.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 955369.0,
+        "Bayern": 1022428.0,
+        "Berlin": 197058.0,
+        "Brandenburg": 231569.0,
+        "Bremen": 48362.0,
+        "Hamburg": 105851.0,
+        "Hessen": 526101.0,
+        "Mecklenburg-Vorpommern": 125189.0,
+        "Niedersachsen": 705621.0,
+        "Nordrhein-Westfalen": 1592595.0,
+        "Rheinland-Pfalz": 373548.0,
+        "Saarland": 94485.0,
+        "Sachsen": 332526.0,
+        "Sachsen-Anhalt": 184341.0,
+        "Schleswig-Holstein": 246096.0,
+        "Thüringen": 155667.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 831043.0,
+        "Bayern": 952722.0,
+        "Berlin": 158600.0,
+        "Brandenburg": 202709.0,
+        "Bremen": 36448.0,
+        "Hamburg": 92574.0,
+        "Hessen": 446037.0,
+        "Mecklenburg-Vorpommern": 119273.0,
+        "Niedersachsen": 588943.0,
+        "Nordrhein-Westfalen": 1294644.0,
+        "Rheinland-Pfalz": 316413.0,
+        "Saarland": 80232.0,
+        "Sachsen": 312880.0,
+        "Sachsen-Anhalt": 173054.0,
+        "Schleswig-Holstein": 212081.0,
+        "Thüringen": 159448.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 999134.0,
+        "Bayern": 1206225.0,
+        "Berlin": 184019.0,
+        "Brandenburg": 221702.0,
+        "Bremen": 40137.0,
+        "Hamburg": 116133.0,
+        "Hessen": 573065.0,
+        "Mecklenburg-Vorpommern": 131218.0,
+        "Niedersachsen": 681803.0,
+        "Nordrhein-Westfalen": 1535804.0,
+        "Rheinland-Pfalz": 381631.0,
+        "Saarland": 98159.0,
+        "Sachsen": 339951.0,
+        "Sachsen-Anhalt": 189567.0,
+        "Schleswig-Holstein": 239550.0,
+        "Thüringen": 187983.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 453329.0,
+        "Bayern": 554501.0,
+        "Berlin": 81488.0,
+        "Brandenburg": 104833.0,
+        "Bremen": 17774.0,
+        "Hamburg": 47452.0,
+        "Hessen": 254750.0,
+        "Mecklenburg-Vorpommern": 64218.0,
+        "Niedersachsen": 304696.0,
+        "Nordrhein-Westfalen": 722867.0,
+        "Rheinland-Pfalz": 183602.0,
+        "Saarland": 47035.0,
+        "Sachsen": 159310.0,
+        "Sachsen-Anhalt": 91559.0,
+        "Schleswig-Holstein": 111853.0,
+        "Thüringen": 92972.0
+      }
+    },
+    "01.01.2025 | Benzin | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 433606.0,
+        "Bayern": 584989.0,
+        "Berlin": 88314.0,
+        "Brandenburg": 87844.0,
+        "Bremen": 18196.0,
+        "Hamburg": 60026.0,
+        "Hessen": 272143.0,
+        "Mecklenburg-Vorpommern": 53717.0,
+        "Niedersachsen": 296282.0,
+        "Nordrhein-Westfalen": 715488.0,
+        "Rheinland-Pfalz": 171014.0,
+        "Saarland": 45537.0,
+        "Sachsen": 148331.0,
+        "Sachsen-Anhalt": 80138.0,
+        "Schleswig-Holstein": 104289.0,
+        "Thüringen": 87062.0
+      }
+    },
+    "01.01.2025 | Benzin | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 131243.0,
+        "Bayern": 164139.0,
+        "Berlin": 20697.0,
+        "Brandenburg": 26853.0,
+        "Bremen": 5972.0,
+        "Hamburg": 17224.0,
+        "Hessen": 75700.0,
+        "Mecklenburg-Vorpommern": 11749.0,
+        "Niedersachsen": 83253.0,
+        "Nordrhein-Westfalen": 194837.0,
+        "Rheinland-Pfalz": 44643.0,
+        "Saarland": 11268.0,
+        "Sachsen": 38143.0,
+        "Sachsen-Anhalt": 19051.0,
+        "Schleswig-Holstein": 27938.0,
+        "Thüringen": 20465.0
+      }
+    },
+    "01.01.2025 | Benzin | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4177227.0,
+        "Bayern": 4855264.0,
+        "Berlin": 807328.0,
+        "Brandenburg": 957429.0,
+        "Bremen": 183047.0,
+        "Hamburg": 478299.0,
+        "Hessen": 2345451.0,
+        "Mecklenburg-Vorpommern": 540303.0,
+        "Niedersachsen": 2905054.0,
+        "Nordrhein-Westfalen": 6606683.0,
+        "Rheinland-Pfalz": 1613658.0,
+        "Saarland": 414698.0,
+        "Sachsen": 1438755.0,
+        "Sachsen-Anhalt": 797042.0,
+        "Schleswig-Holstein": 1023264.0,
+        "Thüringen": 752426.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6175.0,
+        "Bayern": 8484.0,
+        "Berlin": 1050.0,
+        "Brandenburg": 1319.0,
+        "Bremen": 311.0,
+        "Hamburg": 1282.0,
+        "Hessen": 2754.0,
+        "Mecklenburg-Vorpommern": 819.0,
+        "Niedersachsen": 5787.0,
+        "Nordrhein-Westfalen": 7924.0,
+        "Rheinland-Pfalz": 2328.0,
+        "Saarland": 595.0,
+        "Sachsen": 1442.0,
+        "Sachsen-Anhalt": 840.0,
+        "Schleswig-Holstein": 3163.0,
+        "Thüringen": 815.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 46686.0,
+        "Bayern": 56410.0,
+        "Berlin": 7306.0,
+        "Brandenburg": 11157.0,
+        "Bremen": 1935.0,
+        "Hamburg": 5941.0,
+        "Hessen": 20179.0,
+        "Mecklenburg-Vorpommern": 6862.0,
+        "Niedersachsen": 37990.0,
+        "Nordrhein-Westfalen": 54000.0,
+        "Rheinland-Pfalz": 16330.0,
+        "Saarland": 3508.0,
+        "Sachsen": 13310.0,
+        "Sachsen-Anhalt": 6464.0,
+        "Schleswig-Holstein": 18519.0,
+        "Thüringen": 6702.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 119156.0,
+        "Bayern": 140731.0,
+        "Berlin": 17425.0,
+        "Brandenburg": 27240.0,
+        "Bremen": 5267.0,
+        "Hamburg": 12690.0,
+        "Hessen": 57325.0,
+        "Mecklenburg-Vorpommern": 16845.0,
+        "Niedersachsen": 95085.0,
+        "Nordrhein-Westfalen": 160834.0,
+        "Rheinland-Pfalz": 45517.0,
+        "Saarland": 10422.0,
+        "Sachsen": 33457.0,
+        "Sachsen-Anhalt": 18129.0,
+        "Schleswig-Holstein": 39100.0,
+        "Thüringen": 17007.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 207926.0,
+        "Bayern": 254915.0,
+        "Berlin": 26990.0,
+        "Brandenburg": 40202.0,
+        "Bremen": 10437.0,
+        "Hamburg": 20755.0,
+        "Hessen": 111280.0,
+        "Mecklenburg-Vorpommern": 26599.0,
+        "Niedersachsen": 174088.0,
+        "Nordrhein-Westfalen": 313185.0,
+        "Rheinland-Pfalz": 87160.0,
+        "Saarland": 21391.0,
+        "Sachsen": 52607.0,
+        "Sachsen-Anhalt": 30686.0,
+        "Schleswig-Holstein": 61404.0,
+        "Thüringen": 27662.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 555428.0,
+        "Bayern": 760054.0,
+        "Berlin": 65218.0,
+        "Brandenburg": 116206.0,
+        "Bremen": 23541.0,
+        "Hamburg": 52330.0,
+        "Hessen": 292369.0,
+        "Mecklenburg-Vorpommern": 83092.0,
+        "Niedersachsen": 467918.0,
+        "Nordrhein-Westfalen": 790594.0,
+        "Rheinland-Pfalz": 235018.0,
+        "Saarland": 55102.0,
+        "Sachsen": 160799.0,
+        "Sachsen-Anhalt": 95111.0,
+        "Schleswig-Holstein": 162480.0,
+        "Thüringen": 96426.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 561300.0,
+        "Bayern": 751139.0,
+        "Berlin": 71168.0,
+        "Brandenburg": 115593.0,
+        "Bremen": 22863.0,
+        "Hamburg": 58105.0,
+        "Hessen": 312204.0,
+        "Mecklenburg-Vorpommern": 85017.0,
+        "Niedersachsen": 454240.0,
+        "Nordrhein-Westfalen": 764953.0,
+        "Rheinland-Pfalz": 219012.0,
+        "Saarland": 47708.0,
+        "Sachsen": 169474.0,
+        "Sachsen-Anhalt": 102727.0,
+        "Schleswig-Holstein": 151926.0,
+        "Thüringen": 106973.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 192787.0,
+        "Bayern": 262708.0,
+        "Berlin": 25873.0,
+        "Brandenburg": 40855.0,
+        "Bremen": 7891.0,
+        "Hamburg": 21278.0,
+        "Hessen": 107576.0,
+        "Mecklenburg-Vorpommern": 30661.0,
+        "Niedersachsen": 155746.0,
+        "Nordrhein-Westfalen": 277675.0,
+        "Rheinland-Pfalz": 75343.0,
+        "Saarland": 15351.0,
+        "Sachsen": 63171.0,
+        "Sachsen-Anhalt": 37975.0,
+        "Schleswig-Holstein": 56057.0,
+        "Thüringen": 40353.0
+      }
+    },
+    "01.01.2025 | Diesel | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 232743.0,
+        "Bayern": 293156.0,
+        "Berlin": 32099.0,
+        "Brandenburg": 37748.0,
+        "Bremen": 11084.0,
+        "Hamburg": 32408.0,
+        "Hessen": 142470.0,
+        "Mecklenburg-Vorpommern": 26575.0,
+        "Niedersachsen": 162375.0,
+        "Nordrhein-Westfalen": 338933.0,
+        "Rheinland-Pfalz": 72796.0,
+        "Saarland": 16082.0,
+        "Sachsen": 64895.0,
+        "Sachsen-Anhalt": 34765.0,
+        "Schleswig-Holstein": 56831.0,
+        "Thüringen": 39132.0
+      }
+    },
+    "01.01.2025 | Diesel | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 24383.0,
+        "Bayern": 28346.0,
+        "Berlin": 4309.0,
+        "Brandenburg": 4152.0,
+        "Bremen": 1076.0,
+        "Hamburg": 3199.0,
+        "Hessen": 10919.0,
+        "Mecklenburg-Vorpommern": 2243.0,
+        "Niedersachsen": 18622.0,
+        "Nordrhein-Westfalen": 32419.0,
+        "Rheinland-Pfalz": 8032.0,
+        "Saarland": 1801.0,
+        "Sachsen": 4562.0,
+        "Sachsen-Anhalt": 2433.0,
+        "Schleswig-Holstein": 7805.0,
+        "Thüringen": 2330.0
+      }
+    },
+    "01.01.2025 | Diesel | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1946584.0,
+        "Bayern": 2555943.0,
+        "Berlin": 251438.0,
+        "Brandenburg": 394472.0,
+        "Bremen": 84405.0,
+        "Hamburg": 207988.0,
+        "Hessen": 1057076.0,
+        "Mecklenburg-Vorpommern": 278713.0,
+        "Niedersachsen": 1571851.0,
+        "Nordrhein-Westfalen": 2740517.0,
+        "Rheinland-Pfalz": 761536.0,
+        "Saarland": 171960.0,
+        "Sachsen": 563717.0,
+        "Sachsen-Anhalt": 329130.0,
+        "Schleswig-Holstein": 557285.0,
+        "Thüringen": 337400.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 227.0,
+        "Bayern": 233.0,
+        "Berlin": 142.0,
+        "Brandenburg": 75.0,
+        "Bremen": 19.0,
+        "Hamburg": 49.0,
+        "Hessen": 130.0,
+        "Mecklenburg-Vorpommern": 33.0,
+        "Niedersachsen": 249.0,
+        "Nordrhein-Westfalen": 657.0,
+        "Rheinland-Pfalz": 95.0,
+        "Saarland": 10.0,
+        "Sachsen": 68.0,
+        "Sachsen-Anhalt": 46.0,
+        "Schleswig-Holstein": 78.0,
+        "Thüringen": 24.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2065.0,
+        "Bayern": 2317.0,
+        "Berlin": 1051.0,
+        "Brandenburg": 825.0,
+        "Bremen": 167.0,
+        "Hamburg": 334.0,
+        "Hessen": 1523.0,
+        "Mecklenburg-Vorpommern": 323.0,
+        "Niedersachsen": 3043.0,
+        "Nordrhein-Westfalen": 7803.0,
+        "Rheinland-Pfalz": 1032.0,
+        "Saarland": 157.0,
+        "Sachsen": 882.0,
+        "Sachsen-Anhalt": 407.0,
+        "Schleswig-Holstein": 817.0,
+        "Thüringen": 356.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2596.0,
+        "Bayern": 2649.0,
+        "Berlin": 976.0,
+        "Brandenburg": 944.0,
+        "Bremen": 164.0,
+        "Hamburg": 275.0,
+        "Hessen": 1864.0,
+        "Mecklenburg-Vorpommern": 360.0,
+        "Niedersachsen": 2998.0,
+        "Nordrhein-Westfalen": 9354.0,
+        "Rheinland-Pfalz": 1192.0,
+        "Saarland": 168.0,
+        "Sachsen": 916.0,
+        "Sachsen-Anhalt": 502.0,
+        "Schleswig-Holstein": 763.0,
+        "Thüringen": 451.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12465.0,
+        "Bayern": 12969.0,
+        "Berlin": 4153.0,
+        "Brandenburg": 4092.0,
+        "Bremen": 858.0,
+        "Hamburg": 1325.0,
+        "Hessen": 8669.0,
+        "Mecklenburg-Vorpommern": 1744.0,
+        "Niedersachsen": 15763.0,
+        "Nordrhein-Westfalen": 44905.0,
+        "Rheinland-Pfalz": 5407.0,
+        "Saarland": 812.0,
+        "Sachsen": 4253.0,
+        "Sachsen-Anhalt": 2298.0,
+        "Schleswig-Holstein": 3292.0,
+        "Thüringen": 1967.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6443.0,
+        "Bayern": 7099.0,
+        "Berlin": 1905.0,
+        "Brandenburg": 2185.0,
+        "Bremen": 434.0,
+        "Hamburg": 758.0,
+        "Hessen": 4235.0,
+        "Mecklenburg-Vorpommern": 974.0,
+        "Niedersachsen": 7708.0,
+        "Nordrhein-Westfalen": 18457.0,
+        "Rheinland-Pfalz": 2647.0,
+        "Saarland": 389.0,
+        "Sachsen": 2119.0,
+        "Sachsen-Anhalt": 1276.0,
+        "Schleswig-Holstein": 1687.0,
+        "Thüringen": 1091.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6221.0,
+        "Bayern": 7419.0,
+        "Berlin": 1495.0,
+        "Brandenburg": 1713.0,
+        "Bremen": 337.0,
+        "Hamburg": 690.0,
+        "Hessen": 3839.0,
+        "Mecklenburg-Vorpommern": 804.0,
+        "Niedersachsen": 5720.0,
+        "Nordrhein-Westfalen": 15194.0,
+        "Rheinland-Pfalz": 2455.0,
+        "Saarland": 409.0,
+        "Sachsen": 1906.0,
+        "Sachsen-Anhalt": 1003.0,
+        "Schleswig-Holstein": 1443.0,
+        "Thüringen": 892.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3176.0,
+        "Bayern": 4158.0,
+        "Berlin": 581.0,
+        "Brandenburg": 814.0,
+        "Bremen": 143.0,
+        "Hamburg": 299.0,
+        "Hessen": 1940.0,
+        "Mecklenburg-Vorpommern": 458.0,
+        "Niedersachsen": 2891.0,
+        "Nordrhein-Westfalen": 7457.0,
+        "Rheinland-Pfalz": 1194.0,
+        "Saarland": 186.0,
+        "Sachsen": 981.0,
+        "Sachsen-Anhalt": 607.0,
+        "Schleswig-Holstein": 614.0,
+        "Thüringen": 467.0
+      }
+    },
+    "01.01.2025 | Gas | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6304.0,
+        "Bayern": 7499.0,
+        "Berlin": 1048.0,
+        "Brandenburg": 1731.0,
+        "Bremen": 299.0,
+        "Hamburg": 627.0,
+        "Hessen": 3902.0,
+        "Mecklenburg-Vorpommern": 873.0,
+        "Niedersachsen": 5179.0,
+        "Nordrhein-Westfalen": 14387.0,
+        "Rheinland-Pfalz": 3066.0,
+        "Saarland": 715.0,
+        "Sachsen": 2714.0,
+        "Sachsen-Anhalt": 1395.0,
+        "Schleswig-Holstein": 1448.0,
+        "Thüringen": 1414.0
+      }
+    },
+    "01.01.2025 | Gas | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 730.0,
+        "Bayern": 734.0,
+        "Berlin": 256.0,
+        "Brandenburg": 277.0,
+        "Bremen": 64.0,
+        "Hamburg": 132.0,
+        "Hessen": 472.0,
+        "Mecklenburg-Vorpommern": 121.0,
+        "Niedersachsen": 776.0,
+        "Nordrhein-Westfalen": 2083.0,
+        "Rheinland-Pfalz": 285.0,
+        "Saarland": 44.0,
+        "Sachsen": 264.0,
+        "Sachsen-Anhalt": 135.0,
+        "Schleswig-Holstein": 263.0,
+        "Thüringen": 140.0
+      }
+    },
+    "01.01.2025 | Gas | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 40227.0,
+        "Bayern": 45077.0,
+        "Berlin": 11607.0,
+        "Brandenburg": 12656.0,
+        "Bremen": 2485.0,
+        "Hamburg": 4489.0,
+        "Hessen": 26574.0,
+        "Mecklenburg-Vorpommern": 5690.0,
+        "Niedersachsen": 44327.0,
+        "Nordrhein-Westfalen": 120297.0,
+        "Rheinland-Pfalz": 17373.0,
+        "Saarland": 2890.0,
+        "Sachsen": 14103.0,
+        "Sachsen-Anhalt": 7669.0,
+        "Schleswig-Holstein": 10405.0,
+        "Thüringen": 6802.0
+      }
+    },
+    "01.01.2025 | Elektro | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Elektro | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 268123.0,
+        "Bayern": 317954.0,
+        "Berlin": 41988.0,
+        "Brandenburg": 33278.0,
+        "Bremen": 8337.0,
+        "Hamburg": 35572.0,
+        "Hessen": 145946.0,
+        "Mecklenburg-Vorpommern": 14620.0,
+        "Niedersachsen": 176774.0,
+        "Nordrhein-Westfalen": 366309.0,
+        "Rheinland-Pfalz": 83379.0,
+        "Saarland": 17071.0,
+        "Sachsen": 38571.0,
+        "Sachsen-Anhalt": 19343.0,
+        "Schleswig-Holstein": 60539.0,
+        "Thüringen": 21921.0
+      }
+    },
+    "01.01.2025 | Elektro | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 268123.0,
+        "Bayern": 317954.0,
+        "Berlin": 41988.0,
+        "Brandenburg": 33278.0,
+        "Bremen": 8337.0,
+        "Hamburg": 35572.0,
+        "Hessen": 145946.0,
+        "Mecklenburg-Vorpommern": 14620.0,
+        "Niedersachsen": 176774.0,
+        "Nordrhein-Westfalen": 366309.0,
+        "Rheinland-Pfalz": 83379.0,
+        "Saarland": 17071.0,
+        "Sachsen": 38571.0,
+        "Sachsen-Anhalt": 19343.0,
+        "Schleswig-Holstein": 60539.0,
+        "Thüringen": 21921.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1.0,
+        "Bayern": 1.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 1.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.0,
+        "Bayern": 3.0,
+        "Berlin": 4.0,
+        "Brandenburg": 5.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 3.0,
+        "Nordrhein-Westfalen": 6.0,
+        "Rheinland-Pfalz": 2.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.0,
+        "Bayern": 8.0,
+        "Berlin": 2.0,
+        "Brandenburg": 6.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 4.0,
+        "Nordrhein-Westfalen": 7.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": 1.0,
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 3.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1700.0,
+        "Bayern": 1545.0,
+        "Berlin": 990.0,
+        "Brandenburg": 545.0,
+        "Bremen": 111.0,
+        "Hamburg": 283.0,
+        "Hessen": 974.0,
+        "Mecklenburg-Vorpommern": 184.0,
+        "Niedersachsen": 875.0,
+        "Nordrhein-Westfalen": 2173.0,
+        "Rheinland-Pfalz": 517.0,
+        "Saarland": 127.0,
+        "Sachsen": 481.0,
+        "Sachsen-Anhalt": 232.0,
+        "Schleswig-Holstein": 345.0,
+        "Thüringen": 174.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8473.0,
+        "Bayern": 9433.0,
+        "Berlin": 4306.0,
+        "Brandenburg": 2500.0,
+        "Bremen": 462.0,
+        "Hamburg": 1187.0,
+        "Hessen": 5055.0,
+        "Mecklenburg-Vorpommern": 1075.0,
+        "Niedersachsen": 4555.0,
+        "Nordrhein-Westfalen": 12046.0,
+        "Rheinland-Pfalz": 3055.0,
+        "Saarland": 886.0,
+        "Sachsen": 2902.0,
+        "Sachsen-Anhalt": 1192.0,
+        "Schleswig-Holstein": 1885.0,
+        "Thüringen": 1068.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 93434.0,
+        "Bayern": 116940.0,
+        "Berlin": 19395.0,
+        "Brandenburg": 13848.0,
+        "Bremen": 4052.0,
+        "Hamburg": 18074.0,
+        "Hessen": 59566.0,
+        "Mecklenburg-Vorpommern": 6745.0,
+        "Niedersachsen": 44697.0,
+        "Nordrhein-Westfalen": 118344.0,
+        "Rheinland-Pfalz": 24967.0,
+        "Saarland": 7616.0,
+        "Sachsen": 20075.0,
+        "Sachsen-Anhalt": 9783.0,
+        "Schleswig-Holstein": 14275.0,
+        "Thüringen": 9893.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 36508.0,
+        "Bayern": 42990.0,
+        "Berlin": 8939.0,
+        "Brandenburg": 7972.0,
+        "Bremen": 1628.0,
+        "Hamburg": 4472.0,
+        "Hessen": 22632.0,
+        "Mecklenburg-Vorpommern": 4840.0,
+        "Niedersachsen": 23322.0,
+        "Nordrhein-Westfalen": 56007.0,
+        "Rheinland-Pfalz": 13567.0,
+        "Saarland": 3287.0,
+        "Sachsen": 10942.0,
+        "Sachsen-Anhalt": 6637.0,
+        "Schleswig-Holstein": 8327.0,
+        "Thüringen": 6295.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 234856.0,
+        "Bayern": 297652.0,
+        "Berlin": 57715.0,
+        "Brandenburg": 47224.0,
+        "Bremen": 10186.0,
+        "Hamburg": 35913.0,
+        "Hessen": 150916.0,
+        "Mecklenburg-Vorpommern": 25957.0,
+        "Niedersachsen": 127133.0,
+        "Nordrhein-Westfalen": 380664.0,
+        "Rheinland-Pfalz": 83004.0,
+        "Saarland": 23330.0,
+        "Sachsen": 71285.0,
+        "Sachsen-Anhalt": 37500.0,
+        "Schleswig-Holstein": 49342.0,
+        "Thüringen": 40780.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 104.0,
+        "Bayern": 1241.0,
+        "Berlin": 89.0,
+        "Brandenburg": 24.0,
+        "Bremen": 4.0,
+        "Hamburg": 27.0,
+        "Hessen": 88.0,
+        "Mecklenburg-Vorpommern": 11.0,
+        "Niedersachsen": 240.0,
+        "Nordrhein-Westfalen": 179.0,
+        "Rheinland-Pfalz": 79.0,
+        "Saarland": 7.0,
+        "Sachsen": 37.0,
+        "Sachsen-Anhalt": 12.0,
+        "Schleswig-Holstein": 26.0,
+        "Thüringen": 22.0
+      }
+    },
+    "01.01.2025 | Hybrid (ohne Plug-in) | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 375084.0,
+        "Bayern": 469813.0,
+        "Berlin": 91440.0,
+        "Brandenburg": 72124.0,
+        "Bremen": 16443.0,
+        "Hamburg": 59956.0,
+        "Hessen": 239236.0,
+        "Mecklenburg-Vorpommern": 38813.0,
+        "Niedersachsen": 200829.0,
+        "Nordrhein-Westfalen": 569427.0,
+        "Rheinland-Pfalz": 125194.0,
+        "Saarland": 35254.0,
+        "Sachsen": 105725.0,
+        "Sachsen-Anhalt": 55358.0,
+        "Schleswig-Holstein": 74200.0,
+        "Thüringen": 58235.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 2.0,
+        "Berlin": "-",
+        "Brandenburg": 1.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 1.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.0,
+        "Bayern": 4.0,
+        "Berlin": 3.0,
+        "Brandenburg": 1.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 2.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 441.0,
+        "Bayern": 467.0,
+        "Berlin": 130.0,
+        "Brandenburg": 106.0,
+        "Bremen": 13.0,
+        "Hamburg": 45.0,
+        "Hessen": 272.0,
+        "Mecklenburg-Vorpommern": 45.0,
+        "Niedersachsen": 256.0,
+        "Nordrhein-Westfalen": 554.0,
+        "Rheinland-Pfalz": 157.0,
+        "Saarland": 28.0,
+        "Sachsen": 96.0,
+        "Sachsen-Anhalt": 64.0,
+        "Schleswig-Holstein": 104.0,
+        "Thüringen": 51.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 32009.0,
+        "Bayern": 27242.0,
+        "Berlin": 4038.0,
+        "Brandenburg": 2679.0,
+        "Bremen": 1046.0,
+        "Hamburg": 4215.0,
+        "Hessen": 14441.0,
+        "Mecklenburg-Vorpommern": 1241.0,
+        "Niedersachsen": 12286.0,
+        "Nordrhein-Westfalen": 32830.0,
+        "Rheinland-Pfalz": 5799.0,
+        "Saarland": 1309.0,
+        "Sachsen": 3471.0,
+        "Sachsen-Anhalt": 1773.0,
+        "Schleswig-Holstein": 3448.0,
+        "Thüringen": 1708.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11646.0,
+        "Bayern": 12977.0,
+        "Berlin": 2514.0,
+        "Brandenburg": 2521.0,
+        "Bremen": 473.0,
+        "Hamburg": 1594.0,
+        "Hessen": 6866.0,
+        "Mecklenburg-Vorpommern": 1160.0,
+        "Niedersachsen": 6946.0,
+        "Nordrhein-Westfalen": 17542.0,
+        "Rheinland-Pfalz": 4056.0,
+        "Saarland": 985.0,
+        "Sachsen": 2638.0,
+        "Sachsen-Anhalt": 1426.0,
+        "Schleswig-Holstein": 2700.0,
+        "Thüringen": 1478.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 117973.0,
+        "Bayern": 126125.0,
+        "Berlin": 21713.0,
+        "Brandenburg": 16439.0,
+        "Bremen": 4679.0,
+        "Hamburg": 18283.0,
+        "Hessen": 70814.0,
+        "Mecklenburg-Vorpommern": 7414.0,
+        "Niedersachsen": 63245.0,
+        "Nordrhein-Westfalen": 174564.0,
+        "Rheinland-Pfalz": 35937.0,
+        "Saarland": 9268.0,
+        "Sachsen": 22572.0,
+        "Sachsen-Anhalt": 11399.0,
+        "Schleswig-Holstein": 21702.0,
+        "Thüringen": 12265.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 262.0,
+        "Bayern": 1450.0,
+        "Berlin": 24.0,
+        "Brandenburg": 15.0,
+        "Bremen": 5.0,
+        "Hamburg": 8.0,
+        "Hessen": 27.0,
+        "Mecklenburg-Vorpommern": 2.0,
+        "Niedersachsen": 89.0,
+        "Nordrhein-Westfalen": 53.0,
+        "Rheinland-Pfalz": 10.0,
+        "Saarland": 2.0,
+        "Sachsen": 11.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 12.0,
+        "Thüringen": 4.0
+      }
+    },
+    "01.01.2025 | Plug-in-Hybrid | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 162333.0,
+        "Bayern": 168267.0,
+        "Berlin": 28422.0,
+        "Brandenburg": 21762.0,
+        "Bremen": 6216.0,
+        "Hamburg": 24145.0,
+        "Hessen": 92421.0,
+        "Mecklenburg-Vorpommern": 9862.0,
+        "Niedersachsen": 82823.0,
+        "Nordrhein-Westfalen": 225545.0,
+        "Rheinland-Pfalz": 45959.0,
+        "Saarland": 11592.0,
+        "Sachsen": 28789.0,
+        "Sachsen-Anhalt": 14668.0,
+        "Schleswig-Holstein": 27966.0,
+        "Thüringen": 15507.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.0,
+        "Bayern": 3.0,
+        "Berlin": 1.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 3.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.0,
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8.0,
+        "Bayern": 4.0,
+        "Berlin": "-",
+        "Brandenburg": 2.0,
+        "Bremen": "-",
+        "Hamburg": 2.0,
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 7.0,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": 1.0,
+        "Sachsen": 1.0,
+        "Sachsen-Anhalt": 1.0,
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.0,
+        "Bayern": 8.0,
+        "Berlin": 4.0,
+        "Brandenburg": 2.0,
+        "Bremen": 3.0,
+        "Hamburg": 3.0,
+        "Hessen": 5.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 9.0,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": 3.0,
+        "Sachsen": 2.0,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 170.0,
+        "Bayern": 195.0,
+        "Berlin": 44.0,
+        "Brandenburg": 64.0,
+        "Bremen": 12.0,
+        "Hamburg": 22.0,
+        "Hessen": 126.0,
+        "Mecklenburg-Vorpommern": 50.0,
+        "Niedersachsen": 240.0,
+        "Nordrhein-Westfalen": 390.0,
+        "Rheinland-Pfalz": 58.0,
+        "Saarland": 17.0,
+        "Sachsen": 133.0,
+        "Sachsen-Anhalt": 73.0,
+        "Schleswig-Holstein": 86.0,
+        "Thüringen": 39.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 641.0,
+        "Bayern": 744.0,
+        "Berlin": 199.0,
+        "Brandenburg": 339.0,
+        "Bremen": 23.0,
+        "Hamburg": 53.0,
+        "Hessen": 367.0,
+        "Mecklenburg-Vorpommern": 177.0,
+        "Niedersachsen": 414.0,
+        "Nordrhein-Westfalen": 816.0,
+        "Rheinland-Pfalz": 261.0,
+        "Saarland": 83.0,
+        "Sachsen": 572.0,
+        "Sachsen-Anhalt": 302.0,
+        "Schleswig-Holstein": 120.0,
+        "Thüringen": 234.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 40.0,
+        "Bayern": 32.0,
+        "Berlin": 4.0,
+        "Brandenburg": 9.0,
+        "Bremen": 1.0,
+        "Hamburg": 11.0,
+        "Hessen": 17.0,
+        "Mecklenburg-Vorpommern": 9.0,
+        "Niedersachsen": 22.0,
+        "Nordrhein-Westfalen": 40.0,
+        "Rheinland-Pfalz": 4.0,
+        "Saarland": 1.0,
+        "Sachsen": 5.0,
+        "Sachsen-Anhalt": 4.0,
+        "Schleswig-Holstein": 16.0,
+        "Thüringen": 2.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.0,
+        "Bayern": 5.0,
+        "Berlin": "-",
+        "Brandenburg": 2.0,
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 4.0,
+        "Nordrhein-Westfalen": 6.0,
+        "Rheinland-Pfalz": 2.0,
+        "Saarland": "-",
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": 1.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5.0,
+        "Bayern": 9.0,
+        "Berlin": "-",
+        "Brandenburg": 5.0,
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": 4.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 11.0,
+        "Nordrhein-Westfalen": 19.0,
+        "Rheinland-Pfalz": 10.0,
+        "Saarland": 1.0,
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 5.0,
+        "Thüringen": 3.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 261.0,
+        "Bayern": 370.0,
+        "Berlin": 214.0,
+        "Brandenburg": 44.0,
+        "Bremen": 11.0,
+        "Hamburg": 95.0,
+        "Hessen": 208.0,
+        "Mecklenburg-Vorpommern": 12.0,
+        "Niedersachsen": 156.0,
+        "Nordrhein-Westfalen": 540.0,
+        "Rheinland-Pfalz": 41.0,
+        "Saarland": 23.0,
+        "Sachsen": 88.0,
+        "Sachsen-Anhalt": 14.0,
+        "Schleswig-Holstein": 129.0,
+        "Thüringen": 33.0
+      }
+    },
+    "01.01.2025 | Sonstige Kraftstoffarten | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1142.0,
+        "Bayern": 1370.0,
+        "Berlin": 466.0,
+        "Brandenburg": 467.0,
+        "Bremen": 52.0,
+        "Hamburg": 186.0,
+        "Hessen": 731.0,
+        "Mecklenburg-Vorpommern": 253.0,
+        "Niedersachsen": 851.0,
+        "Nordrhein-Westfalen": 1830.0,
+        "Rheinland-Pfalz": 378.0,
+        "Saarland": 129.0,
+        "Sachsen": 807.0,
+        "Sachsen-Anhalt": 399.0,
+        "Schleswig-Holstein": 359.0,
+        "Thüringen": 312.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 1": {
+      "Bundesländer": {
+        "Baden-Württemberg": 53021.0,
+        "Bayern": 57384.0,
+        "Berlin": 10094.0,
+        "Brandenburg": 10231.0,
+        "Bremen": 2175.0,
+        "Hamburg": 6807.0,
+        "Hessen": 26512.0,
+        "Mecklenburg-Vorpommern": 4433.0,
+        "Niedersachsen": 34173.0,
+        "Nordrhein-Westfalen": 69806.0,
+        "Rheinland-Pfalz": 18638.0,
+        "Saarland": 4714.0,
+        "Sachsen": 13639.0,
+        "Sachsen-Anhalt": 7516.0,
+        "Schleswig-Holstein": 12956.0,
+        "Thüringen": 6950.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 2": {
+      "Bundesländer": {
+        "Baden-Württemberg": 224936.0,
+        "Bayern": 233423.0,
+        "Berlin": 42985.0,
+        "Brandenburg": 49964.0,
+        "Bremen": 9064.0,
+        "Hamburg": 23980.0,
+        "Hessen": 113837.0,
+        "Mecklenburg-Vorpommern": 22770.0,
+        "Niedersachsen": 159004.0,
+        "Nordrhein-Westfalen": 309165.0,
+        "Rheinland-Pfalz": 82676.0,
+        "Saarland": 19614.0,
+        "Sachsen": 62917.0,
+        "Sachsen-Anhalt": 33139.0,
+        "Schleswig-Holstein": 57393.0,
+        "Thüringen": 29176.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 3": {
+      "Bundesländer": {
+        "Baden-Württemberg": 272478.0,
+        "Bayern": 290306.0,
+        "Berlin": 52034.0,
+        "Brandenburg": 63300.0,
+        "Bremen": 12785.0,
+        "Hamburg": 28828.0,
+        "Hessen": 141094.0,
+        "Mecklenburg-Vorpommern": 32981.0,
+        "Niedersachsen": 196443.0,
+        "Nordrhein-Westfalen": 412082.0,
+        "Rheinland-Pfalz": 107994.0,
+        "Saarland": 28519.0,
+        "Sachsen": 81140.0,
+        "Sachsen-Anhalt": 45071.0,
+        "Schleswig-Holstein": 73550.0,
+        "Thüringen": 38062.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 4": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1177632.0,
+        "Bayern": 1292056.0,
+        "Berlin": 229238.0,
+        "Brandenburg": 276473.0,
+        "Bremen": 59780.0,
+        "Hamburg": 128236.0,
+        "Hessen": 647151.0,
+        "Mecklenburg-Vorpommern": 153766.0,
+        "Niedersachsen": 896587.0,
+        "Nordrhein-Westfalen": 1953250.0,
+        "Rheinland-Pfalz": 466690.0,
+        "Saarland": 116832.0,
+        "Sachsen": 390000.0,
+        "Sachsen-Anhalt": 217630.0,
+        "Schleswig-Holstein": 311223.0,
+        "Thüringen": 185509.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 5": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1402469.0,
+        "Bayern": 1730519.0,
+        "Berlin": 230358.0,
+        "Brandenburg": 324045.0,
+        "Bremen": 60921.0,
+        "Hamburg": 146947.0,
+        "Hessen": 748335.0,
+        "Mecklenburg-Vorpommern": 204636.0,
+        "Niedersachsen": 1069794.0,
+        "Nordrhein-Westfalen": 2117111.0,
+        "Rheinland-Pfalz": 557551.0,
+        "Saarland": 136720.0,
+        "Sachsen": 479368.0,
+        "Sachsen-Anhalt": 270999.0,
+        "Schleswig-Holstein": 378357.0,
+        "Thüringen": 258318.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 6 (ohne 6d und 6d-temp)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1692138.0,
+        "Bayern": 2108997.0,
+        "Berlin": 280119.0,
+        "Brandenburg": 355544.0,
+        "Bremen": 68436.0,
+        "Hamburg": 197228.0,
+        "Hessen": 963132.0,
+        "Mecklenburg-Vorpommern": 225034.0,
+        "Niedersachsen": 1198768.0,
+        "Nordrhein-Westfalen": 2467165.0,
+        "Rheinland-Pfalz": 633868.0,
+        "Saarland": 155202.0,
+        "Sachsen": 534882.0,
+        "Sachsen-Anhalt": 304857.0,
+        "Schleswig-Holstein": 410658.0,
+        "Thüringen": 307451.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 6d-temp": {
+      "Bundesländer": {
+        "Baden-Württemberg": 697453.0,
+        "Bayern": 877339.0,
+        "Berlin": 119395.0,
+        "Brandenburg": 156997.0,
+        "Bremen": 27910.0,
+        "Hamburg": 75095.0,
+        "Hessen": 393765.0,
+        "Mecklenburg-Vorpommern": 101340.0,
+        "Niedersachsen": 493605.0,
+        "Nordrhein-Westfalen": 1081554.0,
+        "Rheinland-Pfalz": 277764.0,
+        "Saarland": 66844.0,
+        "Sachsen": 237045.0,
+        "Sachsen-Anhalt": 138206.0,
+        "Schleswig-Holstein": 179552.0,
+        "Thüringen": 141566.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Euro 6d": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1025487.0,
+        "Bayern": 1309430.0,
+        "Berlin": 200889.0,
+        "Brandenburg": 190991.0,
+        "Bremen": 44445.0,
+        "Hamburg": 147257.0,
+        "Hessen": 640249.0,
+        "Mecklenburg-Vorpommern": 114536.0,
+        "Niedersachsen": 654225.0,
+        "Nordrhein-Westfalen": 1624055.0,
+        "Rheinland-Pfalz": 365827.0,
+        "Saarland": 94933.0,
+        "Sachsen": 309800.0,
+        "Sachsen-Anhalt": 165197.0,
+        "Schleswig-Holstein": 233617.0,
+        "Thüringen": 180656.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Sonstige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 425106.0,
+        "Bayern": 514234.0,
+        "Berlin": 67577.0,
+        "Brandenburg": 64643.0,
+        "Bremen": 15469.0,
+        "Hamburg": 56257.0,
+        "Hessen": 233360.0,
+        "Mecklenburg-Vorpommern": 28758.0,
+        "Niedersachsen": 279910.0,
+        "Nordrhein-Westfalen": 596420.0,
+        "Rheinland-Pfalz": 136469.0,
+        "Saarland": 30216.0,
+        "Sachsen": 81676.0,
+        "Sachsen-Anhalt": 40994.0,
+        "Schleswig-Holstein": 96712.0,
+        "Thüringen": 44915.0
+      }
+    },
+    "01.01.2025 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6970720.0,
+        "Bayern": 8413688.0,
+        "Berlin": 1232689.0,
+        "Brandenburg": 1492188.0,
+        "Bremen": 300985.0,
+        "Hamburg": 810635.0,
+        "Hessen": 3907435.0,
+        "Mecklenburg-Vorpommern": 888254.0,
+        "Niedersachsen": 4982509.0,
+        "Nordrhein-Westfalen": 10630608.0,
+        "Rheinland-Pfalz": 2647477.0,
+        "Saarland": 653594.0,
+        "Sachsen": 2190467.0,
+        "Sachsen-Anhalt": 1223609.0,
+        "Schleswig-Holstein": 1754018.0,
+        "Thüringen": 1192603.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 80,
+      "sampled_headers": [
+        "01.01.2025 | Benzin | Euro 1",
+        "01.01.2025 | Benzin | Euro 2",
+        "01.01.2025 | Benzin | Euro 3",
+        "01.01.2025 | Benzin | Euro 4",
+        "01.01.2025 | Benzin | Euro 5",
+        "01.01.2025 | Benzin | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Benzin | Euro 6d-temp",
+        "01.01.2025 | Benzin | Euro 6d",
+        "01.01.2025 | Benzin | Sonstige",
+        "01.01.2025 | Benzin | Insgesamt",
+        "01.01.2025 | Diesel | Euro 1",
+        "01.01.2025 | Diesel | Euro 2",
+        "01.01.2025 | Diesel | Euro 3",
+        "01.01.2025 | Diesel | Euro 4",
+        "01.01.2025 | Diesel | Euro 5",
+        "01.01.2025 | Diesel | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Diesel | Euro 6d-temp",
+        "01.01.2025 | Diesel | Euro 6d",
+        "01.01.2025 | Diesel | Sonstige",
+        "01.01.2025 | Diesel | Insgesamt",
+        "01.01.2025 | Gas | Euro 1",
+        "01.01.2025 | Gas | Euro 2",
+        "01.01.2025 | Gas | Euro 3",
+        "01.01.2025 | Gas | Euro 4",
+        "01.01.2025 | Gas | Euro 5",
+        "01.01.2025 | Gas | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Gas | Euro 6d-temp",
+        "01.01.2025 | Gas | Euro 6d",
+        "01.01.2025 | Gas | Sonstige",
+        "01.01.2025 | Gas | Insgesamt",
+        "01.01.2025 | Elektro | Euro 1",
+        "01.01.2025 | Elektro | Euro 2",
+        "01.01.2025 | Elektro | Euro 3",
+        "01.01.2025 | Elektro | Euro 4",
+        "01.01.2025 | Elektro | Euro 5",
+        "01.01.2025 | Elektro | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Elektro | Euro 6d-temp",
+        "01.01.2025 | Elektro | Euro 6d",
+        "01.01.2025 | Elektro | Sonstige",
+        "01.01.2025 | Elektro | Insgesamt",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 1",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 2",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 3",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 4",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 5",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6 (ohne 6d und 6d-temp)",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6d-temp",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Euro 6d",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Sonstige",
+        "01.01.2025 | Hybrid (ohne Plug-in) | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2025 | Benzin | Euro 1']['Bundesländer']['Baden-Württemberg']",
+      "data['01.01.2025 | Hybrid (ohne Plug-in) | Euro 1']['Bundesländer']['Niedersachsen']",
+      "data['01.01.2025 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

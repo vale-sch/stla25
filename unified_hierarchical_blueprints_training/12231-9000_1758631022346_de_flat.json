@@ -1,0 +1,155 @@
+{
+  "file_name": "12231-9000_1758631022346_de_flat.csv",
+  "sheet_name": "12231-9000_1758631022346_de_flat",
+  "title": [
+    "IKT-Nutzung in privaten Haushalten",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Deutschland": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 92.1
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 7.7
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 95.6
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 2.0
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": 0.7
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 76.3
+        }
+      }
+    },
+    "Früheres Bundesgebiet": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 92.5
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 7.2
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 95.9
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 2.0
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": 0.7
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 76.5
+        }
+      }
+    },
+    "Neue Länder": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 90.6
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 9.3
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 94.0
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "/"
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": "/"
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 75.6
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Deutschland",
+        "Früheres Bundesgebiet",
+        "Neue Länder"
+      ]
+    },
+    "example_access_paths": [
+      "data['Deutschland']['Haushalte mit Internetzugang']['Privathaushalte']['Prozent']",
+      "data['Früheres Bundesgebiet']['Internetzugang: Handy mit Schmalbandverbindungen']['Privathaushalte']['Prozent']",
+      "data['Neue Länder']['Internetzugang: andere Breitbandverbindungen']['Privathaushalte']['Prozent']"
+    ]
+  }
+}

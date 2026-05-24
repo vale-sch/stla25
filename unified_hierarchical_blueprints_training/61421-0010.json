@@ -1,0 +1,178 @@
+{
+  "file_name": "61421-0010.xlsx",
+  "sheet_name": "61421-0010",
+  "title": [
+    "Index der Ausfuhrpreise: Deutschland, Monate, Euro-Länder und Nicht-Euro-Länder",
+    "Index der Ausfuhrpreise",
+    "Deutschland",
+    "Index der Ausfuhrpreise (2021=100)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:52:59"
+  ],
+  "data": {
+    "2024 | Januar": {
+      "Euro-Länder": 114.1,
+      "Nicht-Euro-Länder": 113.3,
+      "Insgesamt": 113.6
+    },
+    "2024 | Februar": {
+      "Euro-Länder": 114.1,
+      "Nicht-Euro-Länder": 113.6,
+      "Insgesamt": 113.8
+    },
+    "2024 | März": {
+      "Euro-Länder": 114.2,
+      "Nicht-Euro-Länder": 113.6,
+      "Insgesamt": 113.9
+    },
+    "2024 | April": {
+      "Euro-Länder": 114.5,
+      "Nicht-Euro-Länder": 114.2,
+      "Insgesamt": 114.4
+    },
+    "2024 | Mai": {
+      "Euro-Länder": 114.9,
+      "Nicht-Euro-Länder": 114.2,
+      "Insgesamt": 114.4
+    },
+    "2024 | Juni": {
+      "Euro-Länder": 115.1,
+      "Nicht-Euro-Länder": 114.4,
+      "Insgesamt": 114.7
+    },
+    "2024 | Juli": {
+      "Euro-Länder": 114.8,
+      "Nicht-Euro-Länder": 114.5,
+      "Insgesamt": 114.6
+    },
+    "2024 | August": {
+      "Euro-Länder": 114.7,
+      "Nicht-Euro-Länder": 114.5,
+      "Insgesamt": 114.6
+    },
+    "2024 | September": {
+      "Euro-Länder": 114.8,
+      "Nicht-Euro-Länder": 114.3,
+      "Insgesamt": 114.5
+    },
+    "2024 | Oktober": {
+      "Euro-Länder": 114.9,
+      "Nicht-Euro-Länder": 114.7,
+      "Insgesamt": 114.8
+    },
+    "2024 | November": {
+      "Euro-Länder": 115.5,
+      "Nicht-Euro-Länder": 115.1,
+      "Insgesamt": 115.2
+    },
+    "2024 | Dezember": {
+      "Euro-Länder": 115.7,
+      "Nicht-Euro-Länder": 115.4,
+      "Insgesamt": 115.5
+    },
+    "2025 | Januar": {
+      "Euro-Länder": 116.3,
+      "Nicht-Euro-Länder": 116.3,
+      "Insgesamt": 116.3
+    },
+    "2025 | Februar": {
+      "Euro-Länder": 116.9,
+      "Nicht-Euro-Länder": 116.5,
+      "Insgesamt": 116.7
+    },
+    "2025 | März": {
+      "Euro-Länder": 116.7,
+      "Nicht-Euro-Länder": 116.0,
+      "Insgesamt": 116.2
+    },
+    "2025 | April": {
+      "Euro-Länder": 115.9,
+      "Nicht-Euro-Länder": 115.5,
+      "Insgesamt": 115.6
+    },
+    "2025 | Mai": {
+      "Euro-Länder": 115.7,
+      "Nicht-Euro-Länder": 115.5,
+      "Insgesamt": 115.6
+    },
+    "2025 | Juni": {
+      "Euro-Länder": 115.7,
+      "Nicht-Euro-Länder": 115.4,
+      "Insgesamt": 115.5
+    },
+    "2025 | Juli": {
+      "Euro-Länder": 115.6,
+      "Nicht-Euro-Länder": 115.2,
+      "Insgesamt": 115.3
+    },
+    "2025 | August": {
+      "Euro-Länder": "...",
+      "Nicht-Euro-Länder": "...",
+      "Insgesamt": "..."
+    },
+    "2025 | September": {
+      "Euro-Länder": "...",
+      "Nicht-Euro-Länder": "...",
+      "Insgesamt": "..."
+    },
+    "2025 | Oktober": {
+      "Euro-Länder": "...",
+      "Nicht-Euro-Länder": "...",
+      "Insgesamt": "..."
+    },
+    "2025 | November": {
+      "Euro-Länder": "...",
+      "Nicht-Euro-Länder": "...",
+      "Insgesamt": "..."
+    },
+    "2025 | Dezember": {
+      "Euro-Länder": "...",
+      "Nicht-Euro-Länder": "...",
+      "Insgesamt": "..."
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Euro-Länder": "<value>",
+      "Nicht-Euro-Länder": "<value>",
+      "Insgesamt": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 24,
+      "total_count": 24,
+      "sampled_headers": [
+        "2024 | Januar",
+        "2024 | Februar",
+        "2024 | März",
+        "2024 | April",
+        "2024 | Mai",
+        "2024 | Juni",
+        "2024 | Juli",
+        "2024 | August",
+        "2024 | September",
+        "2024 | Oktober",
+        "2024 | November",
+        "2024 | Dezember",
+        "2025 | Januar",
+        "2025 | Februar",
+        "2025 | März",
+        "2025 | April",
+        "2025 | Mai",
+        "2025 | Juni",
+        "2025 | Juli",
+        "2025 | August",
+        "2025 | September",
+        "2025 | Oktober",
+        "2025 | November",
+        "2025 | Dezember"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | Januar']['Euro-Länder']",
+      "data['2025 | Januar']['Nicht-Euro-Länder']",
+      "data['2025 | Dezember']['Insgesamt']"
+    ]
+  }
+}

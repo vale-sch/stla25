@@ -1,0 +1,90 @@
+{
+  "file_name": "41313-0003.xlsx",
+  "sheet_name": "41313-0003",
+  "title": [
+    "Betriebe mit Zuchtsauen: Deutschland, Stichmonat, Bestandsgrößenklassen",
+    "Viehbestandserhebung Schweine",
+    "Deutschland",
+    "Betriebe mit Zuchtsauen Stichmonat Bestandsgrößenklassen Zuchtsauen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:07:00"
+  ],
+  "data": {
+    "05/2025 | 1 bis 49 Tiere": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 870.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 19500.0
+      }
+    },
+    "05/2025 | 50 bis 99 Tiere": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 730.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 55200.0
+      }
+    },
+    "05/2025 | 100 bis 249 Tiere": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 1730.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 291200.0
+      }
+    },
+    "05/2025 | 250 bis 499 Tiere": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 960.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 324100.0
+      }
+    },
+    "05/2025 | 500 und mehr Tiere": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 610.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 705600.0
+      }
+    },
+    "05/2025 | Insgesamt": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": 4890.0
+      },
+      "Zuchtsauen": {
+        "Anzahl": 1395700.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Zuchtsauen": {
+        "Anzahl": "<value>"
+      },
+      "Zuchtsauen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "05/2025 | 1 bis 49 Tiere",
+        "05/2025 | 50 bis 99 Tiere",
+        "05/2025 | 100 bis 249 Tiere",
+        "05/2025 | 250 bis 499 Tiere",
+        "05/2025 | 500 und mehr Tiere",
+        "05/2025 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['05/2025 | 1 bis 49 Tiere']['Betriebe mit Zuchtsauen']['Anzahl']",
+      "data['05/2025 | 250 bis 499 Tiere']['Zuchtsauen']['Anzahl']"
+    ]
+  }
+}

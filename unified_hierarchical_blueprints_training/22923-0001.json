@@ -1,0 +1,165 @@
+{
+  "file_name": "22923-0001.xlsx",
+  "sheet_name": "22923-0001",
+  "title": [
+    "Betreuungsgeldempfänger: Deutschland, Quartale (bis 4.Q. 2017), Nationalität",
+    "Statistik zum Betreuungsgeld",
+    "Deutschland",
+    "Betreuungsgeldempfänger (Anzahl)",
+    "Jahr Quartale Nationalität"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:29:42"
+  ],
+  "data": {
+    "2014 | 1. Quartal": {
+      "Nationalität": {
+        "Deutsche": 125110.0,
+        "Ausländer": 20659.0,
+        "Insgesamt": 145769.0
+      }
+    },
+    "2014 | 2. Quartal": {
+      "Nationalität": {
+        "Deutsche": 190575.0,
+        "Ausländer": 33778.0,
+        "Insgesamt": 224353.0
+      }
+    },
+    "2014 | 3. Quartal": {
+      "Nationalität": {
+        "Deutsche": 268480.0,
+        "Ausländer": 48739.0,
+        "Insgesamt": 317219.0
+      }
+    },
+    "2014 | 4. Quartal": {
+      "Nationalität": {
+        "Deutsche": 322282.0,
+        "Ausländer": 64201.0,
+        "Insgesamt": 386483.0
+      }
+    },
+    "2015 | 1. Quartal": {
+      "Nationalität": {
+        "Deutsche": 375801.0,
+        "Ausländer": 79520.0,
+        "Insgesamt": 455321.0
+      }
+    },
+    "2015 | 2. Quartal": {
+      "Nationalität": {
+        "Deutsche": 435301.0,
+        "Ausländer": 95991.0,
+        "Insgesamt": 531292.0
+      }
+    },
+    "2015 | 3. Quartal": {
+      "Nationalität": {
+        "Deutsche": 467336.0,
+        "Ausländer": 103263.0,
+        "Insgesamt": 570599.0
+      }
+    },
+    "2015 | 4. Quartal": {
+      "Nationalität": {
+        "Deutsche": 356709.0,
+        "Ausländer": 83937.0,
+        "Insgesamt": 440646.0
+      }
+    },
+    "2016 | 1. Quartal": {
+      "Nationalität": {
+        "Deutsche": 292510.0,
+        "Ausländer": 67249.0,
+        "Insgesamt": 359759.0
+      }
+    },
+    "2016 | 2. Quartal": {
+      "Nationalität": {
+        "Deutsche": 235639.0,
+        "Ausländer": 53302.0,
+        "Insgesamt": 288941.0
+      }
+    },
+    "2016 | 3. Quartal": {
+      "Nationalität": {
+        "Deutsche": 182125.0,
+        "Ausländer": 40057.0,
+        "Insgesamt": 222182.0
+      }
+    },
+    "2016 | 4. Quartal": {
+      "Nationalität": {
+        "Deutsche": 106369.0,
+        "Ausländer": 25017.0,
+        "Insgesamt": 131386.0
+      }
+    },
+    "2017 | 1. Quartal": {
+      "Nationalität": {
+        "Deutsche": 66086.0,
+        "Ausländer": 14795.0,
+        "Insgesamt": 80881.0
+      }
+    },
+    "2017 | 2. Quartal": {
+      "Nationalität": {
+        "Deutsche": 30002.0,
+        "Ausländer": 6179.0,
+        "Insgesamt": 36181.0
+      }
+    },
+    "2017 | 3. Quartal": {
+      "Nationalität": {
+        "Deutsche": 4966.0,
+        "Ausländer": 897.0,
+        "Insgesamt": 5863.0
+      }
+    },
+    "2017 | 4. Quartal": {
+      "Nationalität": {
+        "Deutsche": 845.0,
+        "Ausländer": 233.0,
+        "Insgesamt": 1078.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Nationalität": {
+        "Deutsche": "<value>",
+        "Ausländer": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "2014 | 1. Quartal",
+        "2014 | 2. Quartal",
+        "2014 | 3. Quartal",
+        "2014 | 4. Quartal",
+        "2015 | 1. Quartal",
+        "2015 | 2. Quartal",
+        "2015 | 3. Quartal",
+        "2015 | 4. Quartal",
+        "2016 | 1. Quartal",
+        "2016 | 2. Quartal",
+        "2016 | 3. Quartal",
+        "2016 | 4. Quartal",
+        "2017 | 1. Quartal",
+        "2017 | 2. Quartal",
+        "2017 | 3. Quartal",
+        "2017 | 4. Quartal"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014 | 1. Quartal']['Nationalität']['Deutsche']",
+      "data['2016 | 1. Quartal']['Nationalität']['Ausländer']",
+      "data['2017 | 4. Quartal']['Nationalität']['Insgesamt']"
+    ]
+  }
+}

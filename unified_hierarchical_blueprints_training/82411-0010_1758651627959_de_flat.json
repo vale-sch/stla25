@@ -1,0 +1,175 @@
+{
+  "file_name": "82411-0010_1758651627959_de_flat.csv",
+  "sheet_name": "82411-0010_1758651627959_de_flat",
+  "title": [
+    "VGR der Länder: Umverteilungsrechnung",
+    "Jahr: 2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 30242
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 342028
+      }
+    },
+    "Bayern": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 31525
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 422502
+      }
+    },
+    "Berlin": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 26209
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 98774
+      }
+    },
+    "Brandenburg": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 26440
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 68146
+      }
+    },
+    "Bremen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 26048
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 17928
+      }
+    },
+    "Hamburg": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 29620
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 56312
+      }
+    },
+    "Hessen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 28826
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 184661
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 25321
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 41245
+      }
+    },
+    "Niedersachsen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 27536
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 224450
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 27754
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 504154
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 28005
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 116689
+      }
+    },
+    "Saarland": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 26168
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 25999
+      }
+    },
+    "Sachsen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 25746
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 105245
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 25094
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 54795
+      }
+    },
+    "Schleswig-Holstein": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 29395
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 86994
+      }
+    },
+    "Thüringen": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": 25736
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": 54678
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verfügb. Einkommen d. priv. Haushalte je Einwohner": {
+        "EUR": "<value>"
+      },
+      "Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)": {
+        "Mill. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Verfügb. Einkommen d. priv. Haushalte je Einwohner']['EUR']",
+      "data['Niedersachsen']['Verfügb.Einkommen d.priv.Haushalte (Ausgabenkzpt)']['Mill. EUR']"
+    ]
+  }
+}

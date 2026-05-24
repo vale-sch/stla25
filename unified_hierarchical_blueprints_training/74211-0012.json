@@ -1,0 +1,175 @@
+{
+  "file_name": "74211-0012.xlsx",
+  "sheet_name": "74211-0012",
+  "title": [
+    "Versorgungszugänge der Empfänger von Ruhegehalt: Deutschland, Jahre (bis 2007), Beschäftigungsbereich",
+    "Versorgungsempfängerstatistik",
+    "Deutschland",
+    "Versorgungszugänge der Empfänger von Ruhegehalt (Anzahl)",
+    "Beschäftigungsbereich Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "Gemeinden / Gemeindeverbände:",
+    "Einschließlich Zweckverbände.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 17:20:21"
+  ],
+  "data": {
+    "Bund, Beamte und Richter": {
+      "Jahr": {
+        "1997": 4004.0,
+        "1998": 3716.0,
+        "1999": 2659.0,
+        "2000": 2822.0,
+        "2001": 2469.0,
+        "2002": 2196.0,
+        "2003": 2279.0,
+        "2004": 2503.0,
+        "2005": 2621.0,
+        "2006": 2858.0,
+        "2007": 2793.0
+      }
+    },
+    "Bund, Berufssoldaten": {
+      "Jahr": {
+        "1997": 2017.0,
+        "1998": 1578.0,
+        "1999": 953.0,
+        "2000": 1639.0,
+        "2001": 2084.0,
+        "2002": 1922.0,
+        "2003": 2391.0,
+        "2004": 2437.0,
+        "2005": 2508.0,
+        "2006": 2644.0,
+        "2007": 2327.0
+      }
+    },
+    "Länder, Schuldienst": {
+      "Jahr": {
+        "1997": 10891.0,
+        "1998": 10107.0,
+        "1999": 13514.0,
+        "2000": 18600.0,
+        "2001": 15913.0,
+        "2002": 14125.0,
+        "2003": 14379.0,
+        "2004": 15362.0,
+        "2005": 15980.0,
+        "2006": 18073.0,
+        "2007": 19639.0
+      }
+    },
+    "Länder, Vollzugsdienst und Feuerwehr": {
+      "Jahr": {
+        "1997": 4744.0,
+        "1998": 5243.0,
+        "1999": 5950.0,
+        "2000": 6047.0,
+        "2001": 5777.0,
+        "2002": 4978.0,
+        "2003": 5164.0,
+        "2004": 5128.0,
+        "2005": 4070.0,
+        "2006": 4282.0,
+        "2007": 5127.0
+      }
+    },
+    "Länder, übrige Bereiche": {
+      "Jahr": {
+        "1997": 6650.0,
+        "1998": 6318.0,
+        "1999": 6758.0,
+        "2000": 8461.0,
+        "2001": 8141.0,
+        "2002": 7304.0,
+        "2003": 7421.0,
+        "2004": 8102.0,
+        "2005": 8745.0,
+        "2006": 8481.0,
+        "2007": 8251.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände": {
+      "Jahr": {
+        "1997": 3535.0,
+        "1998": 3325.0,
+        "1999": 3714.0,
+        "2000": 4427.0,
+        "2001": 3984.0,
+        "2002": 3525.0,
+        "2003": 2813.0,
+        "2004": 3225.0,
+        "2005": 3034.0,
+        "2006": 3578.0,
+        "2007": 3486.0
+      }
+    },
+    "Bundeseisenbahnvermögen": {
+      "Jahr": {
+        "1997": 9292.0,
+        "1998": 8929.0,
+        "1999": 7810.0,
+        "2000": 6998.0,
+        "2001": 3787.0,
+        "2002": 2781.0,
+        "2003": 2923.0,
+        "2004": 2980.0,
+        "2005": 3086.0,
+        "2006": 1092.0,
+        "2007": 1124.0
+      }
+    },
+    "Postnachfolgeunternehmen": {
+      "Jahr": {
+        "1997": 18400.0,
+        "1998": 13080.0,
+        "1999": 18058.0,
+        "2000": 16271.0,
+        "2001": 9320.0,
+        "2002": 5576.0,
+        "2003": 4468.0,
+        "2004": 4203.0,
+        "2005": 4191.0,
+        "2006": 5939.0,
+        "2007": 6861.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Jahr": {
+        "1997": "<value>",
+        "1998": "<value>",
+        "1999": "<value>",
+        "2000": "<value>",
+        "2001": "<value>",
+        "2002": "<value>",
+        "2003": "<value>",
+        "2004": "<value>",
+        "2005": "<value>",
+        "2006": "<value>",
+        "2007": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "Bund, Beamte und Richter",
+        "Bund, Berufssoldaten",
+        "Länder, Schuldienst",
+        "Länder, Vollzugsdienst und Feuerwehr",
+        "Länder, übrige Bereiche",
+        "Gemeinden / Gemeindeverbände",
+        "Bundeseisenbahnvermögen",
+        "Postnachfolgeunternehmen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bund, Beamte und Richter']['Jahr']['1997']",
+      "data['Länder, übrige Bereiche']['Jahr']['2002']",
+      "data['Postnachfolgeunternehmen']['Jahr']['2007']"
+    ]
+  }
+}

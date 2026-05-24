@@ -1,0 +1,981 @@
+{
+  "file_name": "61511-0107.xlsx",
+  "sheet_name": "61511-0107",
+  "title": [
+    "Kauffälle, Veräußerte Fläche, Durchschnittlicher Kaufwert für Bauland: Deutschland, Jahre (bis 2020), Baulandarten, Kaufwertegruppen",
+    "Statistik der Kaufwerte für Bauland",
+    "Deutschland",
+    "Durchschnittlicher Kaufwert Jahr Baulandarten Kaufwertegruppen Kauffälle Veräußerte Fläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:55:39"
+  ],
+  "data": {
+    "2020 | 2020": {
+      "Kauffälle": {
+        "Anzahl": 2020
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2020
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 2020
+      }
+    },
+    "2020 | Baureifes Land | unter 1 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 25.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 115.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 0.61
+      }
+    },
+    "2020 | Baureifes Land | 1 bis unter 2 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 110.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 281.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1.41
+      }
+    },
+    "2020 | Baureifes Land | 2 bis unter 5 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 371.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1277.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 3.76
+      }
+    },
+    "2020 | Baureifes Land | 5 bis unter 10 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 1243.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2716.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 7.51
+      }
+    },
+    "2020 | Baureifes Land | 10 bis unter 15 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 1808.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3463.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 12.18
+      }
+    },
+    "2020 | Baureifes Land | 15 bis unter 20 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 1804.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2762.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 17.06
+      }
+    },
+    "2020 | Baureifes Land | 20 bis unter 25 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 1977.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3204.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 22.13
+      }
+    },
+    "2020 | Baureifes Land | 25 bis unter 30 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2162.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3138.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 27.26
+      }
+    },
+    "2020 | Baureifes Land | 30 bis unter 35 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2090.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2685.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 31.98
+      }
+    },
+    "2020 | Baureifes Land | 35 bis unter 40 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2342.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2649.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 37.09
+      }
+    },
+    "2020 | Baureifes Land | 40 bis unter 45 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2091.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2457.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 41.92
+      }
+    },
+    "2020 | Baureifes Land | 45 bis unter 50 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2058.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2224.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 47.14
+      }
+    },
+    "2020 | Baureifes Land | 50 bis unter 75 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 9720.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 9970.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 61.73
+      }
+    },
+    "2020 | Baureifes Land | 75 bis unter 100 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 8589.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 7899.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 86.58
+      }
+    },
+    "2020 | Baureifes Land | 100 bis unter 150 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 11647.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 10277.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 121.96
+      }
+    },
+    "2020 | Baureifes Land | 150 bis unter 200 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 7449.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6145.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 172.24
+      }
+    },
+    "2020 | Baureifes Land | 200 bis unter 300 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 7888.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6963.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 240.66
+      }
+    },
+    "2020 | Baureifes Land | 300 bis unter 400 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 3856.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3276.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 342.5
+      }
+    },
+    "2020 | Baureifes Land | 400 bis unter 500 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2003.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1705.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 445.7
+      }
+    },
+    "2020 | Baureifes Land | 500 EUR/qm und mehr": {
+      "Kauffälle": {
+        "Anzahl": 6732.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6257.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1275.1
+      }
+    },
+    "2020 | Rohbauland | unter 1 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 4.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 17.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 0.71
+      }
+    },
+    "2020 | Rohbauland | 1 bis unter 2 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 41.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 78.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1.31
+      }
+    },
+    "2020 | Rohbauland | 2 bis unter 5 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 114.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 522.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 3.74
+      }
+    },
+    "2020 | Rohbauland | 5 bis unter 10 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 358.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1812.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 7.08
+      }
+    },
+    "2020 | Rohbauland | 10 bis unter 15 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 263.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1291.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 11.71
+      }
+    },
+    "2020 | Rohbauland | 15 bis unter 20 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 220.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1214.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 16.31
+      }
+    },
+    "2020 | Rohbauland | 20 bis unter 25 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 143.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1137.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 22.5
+      }
+    },
+    "2020 | Rohbauland | 25 bis unter 30 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 146.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 768.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 25.95
+      }
+    },
+    "2020 | Rohbauland | 30 bis unter 35 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 91.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 603.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 32.08
+      }
+    },
+    "2020 | Rohbauland | 35 bis unter 40 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 70.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 498.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 37.33
+      }
+    },
+    "2020 | Rohbauland | 40 bis unter 45 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 52.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 483.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 41.32
+      }
+    },
+    "2020 | Rohbauland | 45 bis unter 50 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 52.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 384.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 47.43
+      }
+    },
+    "2020 | Rohbauland | 50 bis unter 75 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 195.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2477.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 60.9
+      }
+    },
+    "2020 | Rohbauland | 75 bis unter 100 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 95.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 200.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 87.67
+      }
+    },
+    "2020 | Rohbauland | 100 bis unter 150 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 145.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 956.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 116.56
+      }
+    },
+    "2020 | Rohbauland | 150 bis unter 200 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 44.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 324.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 166.21
+      }
+    },
+    "2020 | Rohbauland | 200 bis unter 300 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 89.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 307.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 262.31
+      }
+    },
+    "2020 | Rohbauland | 300 bis unter 400 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 17.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 123.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 318.31
+      }
+    },
+    "2020 | Rohbauland | 400 bis unter 500 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 3.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 47.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 441.66
+      }
+    },
+    "2020 | Rohbauland | 500 EUR/qm und mehr": {
+      "Kauffälle": {
+        "Anzahl": 11.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 34.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 615.51
+      }
+    },
+    "2020 | Sonstiges Bauland | unter 1 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 42.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 122.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 0.52
+      }
+    },
+    "2020 | Sonstiges Bauland | 1 bis unter 2 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 121.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 677.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1.48
+      }
+    },
+    "2020 | Sonstiges Bauland | 2 bis unter 5 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 516.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1879.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 3.5
+      }
+    },
+    "2020 | Sonstiges Bauland | 5 bis unter 10 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 586.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2716.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 7.42
+      }
+    },
+    "2020 | Sonstiges Bauland | 10 bis unter 15 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 593.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6195.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 13.03
+      }
+    },
+    "2020 | Sonstiges Bauland | 15 bis unter 20 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 477.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3541.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 16.71
+      }
+    },
+    "2020 | Sonstiges Bauland | 20 bis unter 25 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 362.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1657.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 21.98
+      }
+    },
+    "2020 | Sonstiges Bauland | 25 bis unter 30 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 360.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2144.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 26.68
+      }
+    },
+    "2020 | Sonstiges Bauland | 30 bis unter 35 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 304.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1245.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 31.45
+      }
+    },
+    "2020 | Sonstiges Bauland | 35 bis unter 40 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 291.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1734.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 36.7
+      }
+    },
+    "2020 | Sonstiges Bauland | 40 bis unter 45 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 220.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 978.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 41.8
+      }
+    },
+    "2020 | Sonstiges Bauland | 45 bis unter 50 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 182.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1136.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 46.42
+      }
+    },
+    "2020 | Sonstiges Bauland | 50 bis unter 75 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 756.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3741.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 60.32
+      }
+    },
+    "2020 | Sonstiges Bauland | 75 bis unter 100 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 492.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3122.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 86.59
+      }
+    },
+    "2020 | Sonstiges Bauland | 100 bis unter 150 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 434.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2564.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 121.44
+      }
+    },
+    "2020 | Sonstiges Bauland | 150 bis unter 200 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 194.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 855.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 164.54
+      }
+    },
+    "2020 | Sonstiges Bauland | 200 bis unter 300 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 151.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 647.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 239.29
+      }
+    },
+    "2020 | Sonstiges Bauland | 300 bis unter 400 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 63.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 227.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 336.2
+      }
+    },
+    "2020 | Sonstiges Bauland | 400 bis unter 500 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 29.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 180.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 436.33
+      }
+    },
+    "2020 | Sonstiges Bauland | 500 EUR/qm und mehr": {
+      "Kauffälle": {
+        "Anzahl": 77.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 508.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1206.7
+      }
+    },
+    "2020 | Insgesamt | unter 1 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 71.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 254.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 0.57
+      }
+    },
+    "2020 | Insgesamt | 1 bis unter 2 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 272.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1036.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1.45
+      }
+    },
+    "2020 | Insgesamt | 2 bis unter 5 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 1001.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3678.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 3.63
+      }
+    },
+    "2020 | Insgesamt | 5 bis unter 10 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2187.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 7245.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 7.37
+      }
+    },
+    "2020 | Insgesamt | 10 bis unter 15 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2664.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 10949.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 12.6
+      }
+    },
+    "2020 | Insgesamt | 15 bis unter 20 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2501.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 7517.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 16.77
+      }
+    },
+    "2020 | Insgesamt | 20 bis unter 25 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2482.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5998.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 22.16
+      }
+    },
+    "2020 | Insgesamt | 25 bis unter 30 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2668.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6050.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 26.89
+      }
+    },
+    "2020 | Insgesamt | 30 bis unter 35 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2485.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4533.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 31.85
+      }
+    },
+    "2020 | Insgesamt | 35 bis unter 40 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2703.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4881.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 36.98
+      }
+    },
+    "2020 | Insgesamt | 40 bis unter 45 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2363.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3919.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 41.82
+      }
+    },
+    "2020 | Insgesamt | 45 bis unter 50 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2292.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3744.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 46.95
+      }
+    },
+    "2020 | Insgesamt | 50 bis unter 75 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 10671.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 16188.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 61.28
+      }
+    },
+    "2020 | Insgesamt | 75 bis unter 100 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 9176.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 11221.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 86.6
+      }
+    },
+    "2020 | Insgesamt | 100 bis unter 150 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 12226.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 13798.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 121.49
+      }
+    },
+    "2020 | Insgesamt | 150 bis unter 200 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 7687.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 7323.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 171.08
+      }
+    },
+    "2020 | Insgesamt | 200 bis unter 300 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 8128.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 7917.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 241.39
+      }
+    },
+    "2020 | Insgesamt | 300 bis unter 400 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 3936.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3625.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 341.29
+      }
+    },
+    "2020 | Insgesamt | 400 bis unter 500 EUR/qm": {
+      "Kauffälle": {
+        "Anzahl": 2035.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1931.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 444.73
+      }
+    },
+    "2020 | Insgesamt | 500 EUR/qm und mehr": {
+      "Kauffälle": {
+        "Anzahl": 6820.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6798.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1266.73
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Kauffälle": {
+        "Anzahl": "<value>"
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": "<value>"
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 81,
+      "sampled_headers": [
+        "2020 | 2020",
+        "2020 | Baureifes Land | unter 1 EUR/qm",
+        "2020 | Baureifes Land | 1 bis unter 2 EUR/qm",
+        "2020 | Baureifes Land | 2 bis unter 5 EUR/qm",
+        "2020 | Baureifes Land | 5 bis unter 10 EUR/qm",
+        "2020 | Baureifes Land | 10 bis unter 15 EUR/qm",
+        "2020 | Baureifes Land | 15 bis unter 20 EUR/qm",
+        "2020 | Baureifes Land | 20 bis unter 25 EUR/qm",
+        "2020 | Baureifes Land | 25 bis unter 30 EUR/qm",
+        "2020 | Baureifes Land | 30 bis unter 35 EUR/qm",
+        "2020 | Baureifes Land | 35 bis unter 40 EUR/qm",
+        "2020 | Baureifes Land | 40 bis unter 45 EUR/qm",
+        "2020 | Baureifes Land | 45 bis unter 50 EUR/qm",
+        "2020 | Baureifes Land | 50 bis unter 75 EUR/qm",
+        "2020 | Baureifes Land | 75 bis unter 100 EUR/qm",
+        "2020 | Baureifes Land | 100 bis unter 150 EUR/qm",
+        "2020 | Baureifes Land | 150 bis unter 200 EUR/qm",
+        "2020 | Baureifes Land | 200 bis unter 300 EUR/qm",
+        "2020 | Baureifes Land | 300 bis unter 400 EUR/qm",
+        "2020 | Baureifes Land | 400 bis unter 500 EUR/qm",
+        "2020 | Baureifes Land | 500 EUR/qm und mehr",
+        "2020 | Rohbauland | unter 1 EUR/qm",
+        "2020 | Rohbauland | 1 bis unter 2 EUR/qm",
+        "2020 | Rohbauland | 2 bis unter 5 EUR/qm",
+        "2020 | Rohbauland | 5 bis unter 10 EUR/qm",
+        "2020 | Rohbauland | 10 bis unter 15 EUR/qm",
+        "2020 | Rohbauland | 15 bis unter 20 EUR/qm",
+        "2020 | Rohbauland | 20 bis unter 25 EUR/qm",
+        "2020 | Rohbauland | 25 bis unter 30 EUR/qm",
+        "2020 | Rohbauland | 30 bis unter 35 EUR/qm",
+        "2020 | Rohbauland | 35 bis unter 40 EUR/qm",
+        "2020 | Rohbauland | 40 bis unter 45 EUR/qm",
+        "2020 | Rohbauland | 45 bis unter 50 EUR/qm",
+        "2020 | Rohbauland | 50 bis unter 75 EUR/qm",
+        "2020 | Rohbauland | 75 bis unter 100 EUR/qm",
+        "2020 | Rohbauland | 100 bis unter 150 EUR/qm",
+        "2020 | Rohbauland | 150 bis unter 200 EUR/qm",
+        "2020 | Rohbauland | 200 bis unter 300 EUR/qm",
+        "2020 | Rohbauland | 300 bis unter 400 EUR/qm",
+        "2020 | Rohbauland | 400 bis unter 500 EUR/qm",
+        "2020 | Rohbauland | 500 EUR/qm und mehr",
+        "2020 | Sonstiges Bauland | unter 1 EUR/qm",
+        "2020 | Sonstiges Bauland | 1 bis unter 2 EUR/qm",
+        "2020 | Sonstiges Bauland | 2 bis unter 5 EUR/qm",
+        "2020 | Sonstiges Bauland | 5 bis unter 10 EUR/qm",
+        "2020 | Sonstiges Bauland | 10 bis unter 15 EUR/qm",
+        "2020 | Sonstiges Bauland | 15 bis unter 20 EUR/qm",
+        "2020 | Sonstiges Bauland | 20 bis unter 25 EUR/qm",
+        "2020 | Sonstiges Bauland | 25 bis unter 30 EUR/qm",
+        "2020 | Sonstiges Bauland | 30 bis unter 35 EUR/qm"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020 | 2020']['Kauffälle']['Anzahl']",
+      "data['2020 | Rohbauland | 500 EUR/qm und mehr']['Veräußerte Fläche']['1000 qm']",
+      "data['2020 | Insgesamt | 500 EUR/qm und mehr']['Durchschnittlicher Kaufwert']['EUR/qm']"
+    ]
+  }
+}

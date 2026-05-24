@@ -1,0 +1,129 @@
+{
+  "file_name": "11111-0001_1758630479154_de_flat.csv",
+  "sheet_name": "11111-0001_1758630479154_de_flat",
+  "title": [
+    "Feststellung des Gebietsstands",
+    "Stichtag: 31.12.2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Gebietsfläche": {
+        "qkm": 35747.85
+      }
+    },
+    "Bayern": {
+      "Gebietsfläche": {
+        "qkm": 70541.77
+      }
+    },
+    "Berlin": {
+      "Gebietsfläche": {
+        "qkm": 891.12
+      }
+    },
+    "Brandenburg": {
+      "Gebietsfläche": {
+        "qkm": 29654.36
+      }
+    },
+    "Bremen": {
+      "Gebietsfläche": {
+        "qkm": 419.61
+      }
+    },
+    "Hamburg": {
+      "Gebietsfläche": {
+        "qkm": 755.09
+      }
+    },
+    "Hessen": {
+      "Gebietsfläche": {
+        "qkm": 21115.64
+      }
+    },
+    "Insgesamt": {
+      "Gebietsfläche": {
+        "qkm": 357684.19
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Gebietsfläche": {
+        "qkm": 23294.83
+      }
+    },
+    "Niedersachsen": {
+      "Gebietsfläche": {
+        "qkm": 47709.9
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Gebietsfläche": {
+        "qkm": 34112.65
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Gebietsfläche": {
+        "qkm": 19857.96
+      }
+    },
+    "Saarland": {
+      "Gebietsfläche": {
+        "qkm": 2572.01
+      }
+    },
+    "Sachsen": {
+      "Gebietsfläche": {
+        "qkm": 18449.86
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Gebietsfläche": {
+        "qkm": 20554.84
+      }
+    },
+    "Schleswig-Holstein": {
+      "Gebietsfläche": {
+        "qkm": 15804.31
+      }
+    },
+    "Thüringen": {
+      "Gebietsfläche": {
+        "qkm": 16202.39
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gebietsfläche": {
+        "qkm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Insgesamt",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Gebietsfläche']['qkm']"
+    ]
+  }
+}

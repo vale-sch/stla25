@@ -1,0 +1,113 @@
+{
+  "file_name": "22542-0002.xlsx",
+  "sheet_name": "22542-0002",
+  "title": [
+    "Einrichtungen der Kinder- und Jugendhilfe: Deutschland, Stichtag (bis 31.12.2020), Art der Einrichtung",
+    "Statistik der Einricht. der Kinder- u. Jugendhilfe",
+    "Deutschland",
+    "Einrichtungen der Kinder- und Jugendhilfe Stichtag",
+    "Einrichtungen freier Träger Einrichtungen öffentlicher Träger Insgesamt Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:34:33"
+  ],
+  "data": {
+    "31.12.2010": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": 7768.0
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": 24908.0
+        },
+        "Insgesamt": {
+          "Anzahl": 32676.0
+        }
+      }
+    },
+    "31.12.2014": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": 7372.0
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": 25521.0
+        },
+        "Insgesamt": {
+          "Anzahl": 32893.0
+        }
+      }
+    },
+    "31.12.2016": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": 8207.0
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": 28547.0
+        },
+        "Insgesamt": {
+          "Anzahl": 36754.0
+        }
+      }
+    },
+    "31.12.2018": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": 7961.0
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": 29189.0
+        },
+        "Insgesamt": {
+          "Anzahl": 37150.0
+        }
+      }
+    },
+    "31.12.2020": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": 7598.0
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": 31187.0
+        },
+        "Insgesamt": {
+          "Anzahl": 38785.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Einrichtungen der Kinder- und Jugendhilfe": {
+        "Einrichtungen öffentlicher Träger": {
+          "Anzahl": "<value>"
+        },
+        "Einrichtungen freier Träger": {
+          "Anzahl": "<value>"
+        },
+        "Insgesamt": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2010",
+        "31.12.2014",
+        "31.12.2016",
+        "31.12.2018",
+        "31.12.2020"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2010']['Einrichtungen der Kinder- und Jugendhilfe']['Einrichtungen öffentlicher Träger']['Anzahl']",
+      "data['31.12.2016']['Einrichtungen der Kinder- und Jugendhilfe']['Einrichtungen freier Träger']['Anzahl']",
+      "data['31.12.2020']['Einrichtungen der Kinder- und Jugendhilfe']['Insgesamt']['Anzahl']"
+    ]
+  }
+}

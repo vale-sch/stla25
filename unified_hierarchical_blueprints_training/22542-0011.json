@@ -1,0 +1,80 @@
+{
+  "file_name": "22542-0011.xlsx",
+  "sheet_name": "22542-0011",
+  "title": [
+    "Träger der Jugendhilfe: Deutschland, Stichtag, Verbandszugehörigkeit",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Stichtag Verbandszugehörigkeit Träger der Jugendhilfe"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:18"
+  ],
+  "data": {
+    "15.12.2022 | Arbeiterwohlfahrt": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 471.0
+      }
+    },
+    "15.12.2022 | Deutscher Paritätischer Wohlfahrtsverband": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 3935.0
+      }
+    },
+    "15.12.2022 | Deutsches Rotes Kreuz": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 376.0
+      }
+    },
+    "15.12.2022 | Diakonie Deutschland": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 2938.0
+      }
+    },
+    "15.12.2022 | Deutscher Caritasverband": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 3359.0
+      }
+    },
+    "15.12.2022 | Zentralwohlfahrtsstelle der Juden in Deutschland": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 22.0
+      }
+    },
+    "15.12.2022 | Keine Zugehörigkeit zu einem Spitzenverband": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 18460.0
+      }
+    },
+    "15.12.2022 | Insgesamt": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": 29561.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Träger der Jugendhilfe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "15.12.2022 | Arbeiterwohlfahrt",
+        "15.12.2022 | Deutscher Paritätischer Wohlfahrtsverband",
+        "15.12.2022 | Deutsches Rotes Kreuz",
+        "15.12.2022 | Diakonie Deutschland",
+        "15.12.2022 | Deutscher Caritasverband",
+        "15.12.2022 | Zentralwohlfahrtsstelle der Juden in Deutschland",
+        "15.12.2022 | Keine Zugehörigkeit zu einem Spitzenverband",
+        "15.12.2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Arbeiterwohlfahrt']['Träger der Jugendhilfe']['Anzahl']"
+    ]
+  }
+}

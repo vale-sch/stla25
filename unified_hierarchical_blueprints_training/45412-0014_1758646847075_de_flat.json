@@ -1,0 +1,279 @@
+{
+  "file_name": "45412-0014_1758646847075_de_flat.csv",
+  "sheet_name": "45412-0014_1758646847075_de_flat",
+  "title": [
+    "Monatserhebung im Tourismus",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2024": {
+      "April": {
+        "Ankünfte": {
+          "Anzahl": 14712786.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 36936873.0
+        }
+      },
+      "August": {
+        "Ankünfte": {
+          "Anzahl": 20510001.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 59025431.0
+        }
+      },
+      "Dezember": {
+        "Ankünfte": {
+          "Anzahl": 12838075.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 30931027.0
+        }
+      },
+      "Februar": {
+        "Ankünfte": {
+          "Anzahl": 11068869.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 28143445.0
+        }
+      },
+      "Januar": {
+        "Ankünfte": {
+          "Anzahl": 9704393.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 25096444.0
+        }
+      },
+      "Juli": {
+        "Ankünfte": {
+          "Anzahl": 20474197.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 57348161.0
+        }
+      },
+      "Juni": {
+        "Ankünfte": {
+          "Anzahl": 18737692.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 48627339.0
+        }
+      },
+      "Mai": {
+        "Ankünfte": {
+          "Anzahl": 18532610.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 48792011.0
+        }
+      },
+      "März": {
+        "Ankünfte": {
+          "Anzahl": 13829757.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 35463503.0
+        }
+      },
+      "November": {
+        "Ankünfte": {
+          "Anzahl": 13619715.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 32165031.0
+        }
+      },
+      "Oktober": {
+        "Ankünfte": {
+          "Anzahl": 17246419.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 45384966.0
+        }
+      },
+      "September": {
+        "Ankünfte": {
+          "Anzahl": 18487373.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 48117544.0
+        }
+      }
+    },
+    "2025": {
+      "April": {
+        "Ankünfte": {
+          "Anzahl": 15531077.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 40793789.0
+        }
+      },
+      "Februar": {
+        "Ankünfte": {
+          "Anzahl": 10906768.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 26812016.0
+        }
+      },
+      "Januar": {
+        "Ankünfte": {
+          "Anzahl": 10049833.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 25208448.0
+        }
+      },
+      "Juli": {
+        "Ankünfte": {
+          "Anzahl": 20312025.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 56649416.0
+        }
+      },
+      "Juni": {
+        "Ankünfte": {
+          "Anzahl": 19264807.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 50382033.0
+        }
+      },
+      "Mai": {
+        "Ankünfte": {
+          "Anzahl": 18604561.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 47404100.0
+        }
+      },
+      "März": {
+        "Ankünfte": {
+          "Anzahl": 13174562.0
+        },
+        "Übernachtungen": {
+          "Anzahl": 32552998.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "August": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Dezember": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Februar": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Januar": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juli": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juni": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Mai": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "März": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "November": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Oktober": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "September": {
+        "Ankünfte": {
+          "Anzahl": "<value>"
+        },
+        "Übernachtungen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['April']['Ankünfte']['Anzahl']",
+      "data['2025']['Juni']['Ankünfte']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "file_name": "41362-0001.xlsx",
+  "sheet_name": "41362-0001",
+  "title": [
+    "Betriebe mit Erzeugung in Aquakultur, Erzeugte Menge: Deutschland, Jahre, Aquakulturerzeugnisse",
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland",
+    "Aquakulturerzeugnisse Betriebe mit Erzeugung in Aquakultur Erzeugte Menge"
+  ],
+  "footnotes": [
+    "______________",
+    "Betriebe mit Erzeugung in Aquakultur, Erzeugte Menge:",
+    "Ohne Aquarien- und Zierarten, ohne Brut- und",
+    "Aufzuchtanlagen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:35:36"
+  ],
+  "data": {
+    "2024": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 2024
+      },
+      "Erzeugte Menge": {
+        "kg": 2024
+      }
+    },
+    "2024 | Fische": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1948.0
+      },
+      "Erzeugte Menge": {
+        "kg": 16746578.0
+      }
+    },
+    "2024 | Krebstiere": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 22.0
+      },
+      "Erzeugte Menge": {
+        "kg": 35042.0
+      }
+    },
+    "2024 | Weichtiere": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 10.0
+      },
+      "Erzeugte Menge": {
+        "kg": 15879811.0
+      }
+    },
+    "2024 | Rogen/Kaviar": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 33.0
+      },
+      "Erzeugte Menge": {
+        "kg": 97449.0
+      }
+    },
+    "2024 | Algen und sonstige aquatische Organismen": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 10.0
+      },
+      "Erzeugte Menge": {
+        "kg": 26669.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1978.0
+      },
+      "Erzeugte Menge": {
+        "kg": 32785549.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": "<value>"
+      },
+      "Erzeugte Menge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2024",
+        "2024 | Fische",
+        "2024 | Krebstiere",
+        "2024 | Weichtiere",
+        "2024 | Rogen/Kaviar",
+        "2024 | Algen und sonstige aquatische Organismen",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Betriebe mit Erzeugung in Aquakultur']['Anzahl']",
+      "data['2024 | Weichtiere']['Erzeugte Menge']['kg']"
+    ]
+  }
+}

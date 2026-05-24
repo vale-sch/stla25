@@ -1,0 +1,187 @@
+{
+  "file_name": "41322-0001.xlsx",
+  "sheet_name": "41322-0001",
+  "title": [
+    "Geflügelschlachtereien, Geschlachtete Tiere, Schlachtmenge: Deutschland, Jahre, Geflügelart",
+    "Geflügelstatistik: Erh. in Geflügelschlachtereien",
+    "Deutschland",
+    "Geflügelart Geflügelschlachtereien Geschlachtete Tiere Schlachtmenge"
+  ],
+  "footnotes": [
+    "______________",
+    "Schlachtmenge:",
+    "Die angegebene Schlachtmenge bei Strauße bezieht sich auf",
+    "das Karkassengewicht.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:49:01"
+  ],
+  "data": {
+    "2024": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 2024
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 2024
+      },
+      "Schlachtmenge": {
+        "kg": 2024
+      }
+    },
+    "2024 | Jungmasthühner": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 88.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 626898320.0
+      },
+      "Schlachtmenge": {
+        "kg": 1106660407.0
+      }
+    },
+    "2024 | Suppenhühner": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 63.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 27055493.0
+      },
+      "Schlachtmenge": {
+        "kg": 32881540.0
+      }
+    },
+    "2024 | Enten": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 79.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 9266181.0
+      },
+      "Schlachtmenge": {
+        "kg": 19976773.0
+      }
+    },
+    "2024 | Gänse": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 91.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 452200.0
+      },
+      "Schlachtmenge": {
+        "kg": 2084057.0
+      }
+    },
+    "2024 | Truthühner": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 66.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 30232071.0
+      },
+      "Schlachtmenge": {
+        "kg": 408108352.0
+      }
+    },
+    "2024 | Perlhühner": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 6.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 379.0
+      },
+      "Schlachtmenge": {
+        "kg": 676.0
+      }
+    },
+    "2024 | Strauße": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 17.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 1048.0
+      },
+      "Schlachtmenge": {
+        "kg": 61721.0
+      }
+    },
+    "2024 | Fasane": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "-"
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "-"
+      },
+      "Schlachtmenge": {
+        "kg": "-"
+      }
+    },
+    "2024 | Wachteln": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 6.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 376.0
+      },
+      "Schlachtmenge": {
+        "kg": 66.0
+      }
+    },
+    "2024 | Tauben": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 9.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 1601.0
+      },
+      "Schlachtmenge": {
+        "kg": 392.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 164.0
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 693907669.0
+      },
+      "Schlachtmenge": {
+        "kg": 1569773984.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "<value>"
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "<value>"
+      },
+      "Schlachtmenge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "2024",
+        "2024 | Jungmasthühner",
+        "2024 | Suppenhühner",
+        "2024 | Enten",
+        "2024 | Gänse",
+        "2024 | Truthühner",
+        "2024 | Perlhühner",
+        "2024 | Strauße",
+        "2024 | Fasane",
+        "2024 | Wachteln",
+        "2024 | Tauben",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geflügelschlachtereien']['Anzahl']",
+      "data['2024 | Perlhühner']['Geschlachtete Tiere']['Anzahl']",
+      "data['2024 | Insgesamt']['Schlachtmenge']['kg']"
+    ]
+  }
+}

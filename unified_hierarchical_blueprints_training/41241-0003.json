@@ -1,0 +1,434 @@
+{
+  "file_name": "41241-0003.xlsx",
+  "sheet_name": "41241-0003",
+  "title": [
+    "Ertrag je Hektar (Feldfrüchte und Grünland): Deutschland, Jahre (bis 2009), Fruchtarten",
+    "Ernte-u.Betriebsbericht: Feldfrüchte und Grünland",
+    "Deutschland",
+    "Ertrag je Hektar (dt/ha)",
+    "Fruchtarten Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "Körnermais: ab 1987 einschließlich Corn-Cob-Mix.",
+    "Bei der Berechnung der Erntemengen wurden in verschiedenen",
+    "Ländern in verschiedenen Jahren vom Körnermais Anbauflächen",
+    "abgezogen und dem Silomais zugeschlagen. Beim Ergebnis für",
+    "Deutschland wurde das berücksichtigt.",
+    "Zuckerrüben: ab 1978 Bundes- und Länderergebnisse aus",
+    "unterschiedlichen Quellen.",
+    "Klee, Kleegras und Klee-Luzerne-Gemisch; Luzerne;",
+    "Feldgras/Grasanbau auf dem Ackerland; Wiesen; Mähweiden;",
+    "Wiesen und Mähweiden zusammen:",
+    "Ertrag in Heu berechnet (einschl. Grünfutter- und",
+    "Weidenutzung).",
+    "Silomais: Ertrag in Grünmasse.",
+    "Ab 2005 werden Erntemengen, die auf einer repräsentativen",
+    "Bodennutzungshaupterhebung beruhen, auf 1000 gerundet.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:13"
+  ],
+  "data": {
+    "Getreide (einschl. Körnermais und CCM)": {
+      "Jahr": {
+        "2005": 67.3,
+        "2006": 64.9,
+        "2007": 61.8,
+        "2008": 71.2,
+        "2009": 72.1
+      }
+    },
+    "Getreide (ohne Körnermais und CCM)": {
+      "Jahr": {
+        "2005": 65.5,
+        "2006": 63.9,
+        "2007": 59.7,
+        "2008": 69.0,
+        "2009": 70.2
+      }
+    },
+    "Brotgetreide": {
+      "Jahr": {
+        "2005": 71.1,
+        "2006": 68.6,
+        "2007": 64.2,
+        "2008": 75.2,
+        "2009": 74.1
+      }
+    },
+    "Weizen": {
+      "Jahr": {
+        "2005": 74.7,
+        "2006": 72.0,
+        "2007": 69.6,
+        "2008": 80.9,
+        "2009": 78.1
+      }
+    },
+    "Weichweizen": {
+      "Jahr": {
+        "2005": 74.7,
+        "2006": 72.1,
+        "2007": 69.7,
+        "2008": 80.9,
+        "2009": 78.2
+      }
+    },
+    "Winterweizen": {
+      "Jahr": {
+        "2005": 75.1,
+        "2006": 72.4,
+        "2007": 69.9,
+        "2008": 81.3,
+        "2009": 78.4
+      }
+    },
+    "Sommerweizen": {
+      "Jahr": {
+        "2005": 54.9,
+        "2006": 53.3,
+        "2007": 50.8,
+        "2008": 55.6,
+        "2009": 57.3
+      }
+    },
+    "Hartweizen (Durum)": {
+      "Jahr": {
+        "2005": 49.3,
+        "2006": 52.9,
+        "2007": 50.1,
+        "2008": 59.8,
+        "2009": 58.0
+      }
+    },
+    "Roggen": {
+      "Jahr": {
+        "2005": 50.9,
+        "2006": 49.1,
+        "2007": 40.2,
+        "2008": 50.8,
+        "2009": 57.0
+      }
+    },
+    "Wintermenggetreide": {
+      "Jahr": {
+        "2005": 51.8,
+        "2006": 51.1,
+        "2007": 47.5,
+        "2008": 54.8,
+        "2009": 55.1
+      }
+    },
+    "Futter- und Industriegetreide": {
+      "Jahr": {
+        "2005": 57.7,
+        "2006": 57.4,
+        "2007": 53.1,
+        "2008": 59.5,
+        "2009": 63.9
+      }
+    },
+    "Gerste": {
+      "Jahr": {
+        "2005": 59.7,
+        "2006": 59.1,
+        "2007": 54.2,
+        "2008": 61.0,
+        "2009": 65.4
+      }
+    },
+    "Wintergerste": {
+      "Jahr": {
+        "2005": 65.6,
+        "2006": 63.7,
+        "2007": 58.1,
+        "2008": 66.1,
+        "2009": 69.5
+      }
+    },
+    "Sommergerste": {
+      "Jahr": {
+        "2005": 46.4,
+        "2006": 46.4,
+        "2007": 42.7,
+        "2008": 47.8,
+        "2009": 51.7
+      }
+    },
+    "Hafer": {
+      "Jahr": {
+        "2005": 45.9,
+        "2006": 45.2,
+        "2007": 40.9,
+        "2008": 44.2,
+        "2009": 50.8
+      }
+    },
+    "Sommermenggetreide": {
+      "Jahr": {
+        "2005": 41.8,
+        "2006": 41.3,
+        "2007": 38.3,
+        "2008": 39.9,
+        "2009": 45.3
+      }
+    },
+    "Triticale": {
+      "Jahr": {
+        "2005": 55.7,
+        "2006": 55.3,
+        "2007": 54.1,
+        "2008": 59.7,
+        "2009": 62.7
+      }
+    },
+    "Körnermais (einschl. CCM)": {
+      "Jahr": {
+        "2005": 92.7,
+        "2006": 80.7,
+        "2007": 94.9,
+        "2008": 99.1,
+        "2009": 98.6
+      }
+    },
+    "Futtererbsen": {
+      "Jahr": {
+        "2005": 31.4,
+        "2006": 31.3,
+        "2007": 26.2,
+        "2008": 29.3,
+        "2009": 34.3
+      }
+    },
+    "Ackerbohnen": {
+      "Jahr": {
+        "2005": 38.0,
+        "2006": 32.6,
+        "2007": 35.3,
+        "2008": 34.5,
+        "2009": 39.5
+      }
+    },
+    "Lupinen": {
+      "Jahr": {
+        "2005": ".",
+        "2006": ".",
+        "2007": ".",
+        "2008": ".",
+        "2009": "."
+      }
+    },
+    "Kartoffeln": {
+      "Jahr": {
+        "2005": 419.8,
+        "2006": 365.7,
+        "2007": 423.5,
+        "2008": 437.6,
+        "2009": 443.0
+      }
+    },
+    "Frühe Speisekartoffeln": {
+      "Jahr": {
+        "2005": 311.5,
+        "2006": 297.8,
+        "2007": 324.0,
+        "2008": 316.0,
+        "2009": 348.7
+      }
+    },
+    "Mittelfrühe und späte Kartoffeln": {
+      "Jahr": {
+        "2005": 426.1,
+        "2006": 369.6,
+        "2007": 429.6,
+        "2008": 444.8,
+        "2009": 448.4
+      }
+    },
+    "Zuckerrüben": {
+      "Jahr": {
+        "2005": 601.8,
+        "2006": 577.3,
+        "2007": 624.3,
+        "2008": 622.9,
+        "2009": 675.6
+      }
+    },
+    "Runkelrüben": {
+      "Jahr": {
+        "2005": ".",
+        "2006": ".",
+        "2007": ".",
+        "2008": ".",
+        "2009": "."
+      }
+    },
+    "Raps und Rübsen": {
+      "Jahr": {
+        "2005": 37.6,
+        "2006": 37.3,
+        "2007": 34.4,
+        "2008": 37.6,
+        "2009": 42.9
+      }
+    },
+    "Winterraps": {
+      "Jahr": {
+        "2005": 37.8,
+        "2006": 37.6,
+        "2007": 34.5,
+        "2008": 37.7,
+        "2009": 42.9
+      }
+    },
+    "Sommerraps, Winter- und Sommerrübsen": {
+      "Jahr": {
+        "2005": 22.4,
+        "2006": 20.8,
+        "2007": 20.3,
+        "2008": 22.8,
+        "2009": 26.2
+      }
+    },
+    "Körnersonnenblumen": {
+      "Jahr": {
+        "2005": 24.7,
+        "2006": 19.3,
+        "2007": 26.5,
+        "2008": 19.6,
+        "2009": 24.1
+      }
+    },
+    "Raufutter": {
+      "Jahr": {
+        "2005": 84.5,
+        "2006": 77.8,
+        "2007": 83.6,
+        "2008": 79.4,
+        "2009": 80.7
+      }
+    },
+    "Klee, Kleegras und Klee-Luzerne-Gemisch": {
+      "Jahr": {
+        "2005": 89.8,
+        "2006": 83.6,
+        "2007": 89.8,
+        "2008": 82.9,
+        "2009": 84.7
+      }
+    },
+    "Luzerne": {
+      "Jahr": {
+        "2005": 83.0,
+        "2006": 71.5,
+        "2007": 81.9,
+        "2008": 74.2,
+        "2009": 77.4
+      }
+    },
+    "Feldgras/Grasanbau auf dem Ackerland": {
+      "Jahr": {
+        "2005": 86.1,
+        "2006": 72.2,
+        "2007": 85.4,
+        "2008": 80.7,
+        "2009": 77.4
+      }
+    },
+    "Silomais (einschl. Lieschkolbenschrot)": {
+      "Jahr": {
+        "2005": 454.3,
+        "2006": 394.0,
+        "2007": 469.8,
+        "2008": 451.4,
+        "2009": 445.0
+      }
+    },
+    "Wiesen und Mähweiden": {
+      "Jahr": {
+        "2005": 84.1,
+        "2006": 77.9,
+        "2007": 83.1,
+        "2008": 79.2,
+        "2009": 80.8
+      }
+    },
+    "Wiesen": {
+      "Jahr": {
+        "2005": 82.9,
+        "2006": 78.9,
+        "2007": 82.2,
+        "2008": 78.6,
+        "2009": 80.6
+      }
+    },
+    "Mähweiden": {
+      "Jahr": {
+        "2005": 85.1,
+        "2006": 77.1,
+        "2007": 83.9,
+        "2008": 79.6,
+        "2009": 81.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Jahr": {
+        "2005": "<value>",
+        "2006": "<value>",
+        "2007": "<value>",
+        "2008": "<value>",
+        "2009": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 38,
+      "total_count": 38,
+      "sampled_headers": [
+        "Getreide (einschl. Körnermais und CCM)",
+        "Getreide (ohne Körnermais und CCM)",
+        "Brotgetreide",
+        "Weizen",
+        "Weichweizen",
+        "Winterweizen",
+        "Sommerweizen",
+        "Hartweizen (Durum)",
+        "Roggen",
+        "Wintermenggetreide",
+        "Futter- und Industriegetreide",
+        "Gerste",
+        "Wintergerste",
+        "Sommergerste",
+        "Hafer",
+        "Sommermenggetreide",
+        "Triticale",
+        "Körnermais (einschl. CCM)",
+        "Futtererbsen",
+        "Ackerbohnen",
+        "Lupinen",
+        "Kartoffeln",
+        "Frühe Speisekartoffeln",
+        "Mittelfrühe und späte Kartoffeln",
+        "Zuckerrüben",
+        "Runkelrüben",
+        "Raps und Rübsen",
+        "Winterraps",
+        "Sommerraps, Winter- und Sommerrübsen",
+        "Körnersonnenblumen",
+        "Raufutter",
+        "Klee, Kleegras und Klee-Luzerne-Gemisch",
+        "Luzerne",
+        "Feldgras/Grasanbau auf dem Ackerland",
+        "Silomais (einschl. Lieschkolbenschrot)",
+        "Wiesen und Mähweiden",
+        "Wiesen",
+        "Mähweiden"
+      ]
+    },
+    "example_access_paths": [
+      "data['Getreide (einschl. Körnermais und CCM)']['Jahr']['2005']",
+      "data['Ackerbohnen']['Jahr']['2007']",
+      "data['Mähweiden']['Jahr']['2009']"
+    ]
+  }
+}

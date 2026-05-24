@@ -1,0 +1,110 @@
+{
+  "file_name": "52411-0067.xlsx",
+  "sheet_name": "52411-0067",
+  "title": [
+    "Insolvenzverfahren (Unternehmen): Deutschland, Jahre, Beantragte Verfahren, Unternehmensgrößenklassen",
+    "Statistik über beantragte Insolvenzverfahren",
+    "Deutschland",
+    "Insolvenzverfahren (Unternehmen) (Anzahl)",
+    "Beantragte Verfahren Jahr Unternehmensgrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:46:12"
+  ],
+  "data": {
+    "2024": {
+      "Beantragte Verfahren": {
+        "eröffnet": 2024,
+        "mangels Masse abgewiesen": 2024,
+        "Schuldenbereinigungsplan angenommen": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | 1 Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 1070.0,
+        "mangels Masse abgewiesen": 502.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 1572.0
+      }
+    },
+    "2024 | 2 bis 5 Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 2078.0,
+        "mangels Masse abgewiesen": 406.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 2484.0
+      }
+    },
+    "2024 | 6 bis 10 Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 1212.0,
+        "mangels Masse abgewiesen": 92.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 1304.0
+      }
+    },
+    "2024 | 11 bis 100 Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 2186.0,
+        "mangels Masse abgewiesen": 47.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 2233.0
+      }
+    },
+    "2024 | Über 100 Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 257.0,
+        "mangels Masse abgewiesen": 2.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 259.0
+      }
+    },
+    "2024 | Unbekannt oder kein Arbeitnehmer": {
+      "Beantragte Verfahren": {
+        "eröffnet": 8846.0,
+        "mangels Masse abgewiesen": 5114.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 13960.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Beantragte Verfahren": {
+        "eröffnet": 15649.0,
+        "mangels Masse abgewiesen": 6163.0,
+        "Schuldenbereinigungsplan angenommen": "x",
+        "Insgesamt": 21812.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beantragte Verfahren": {
+        "eröffnet": "<value>",
+        "mangels Masse abgewiesen": "<value>",
+        "Schuldenbereinigungsplan angenommen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2024",
+        "2024 | 1 Arbeitnehmer",
+        "2024 | 2 bis 5 Arbeitnehmer",
+        "2024 | 6 bis 10 Arbeitnehmer",
+        "2024 | 11 bis 100 Arbeitnehmer",
+        "2024 | Über 100 Arbeitnehmer",
+        "2024 | Unbekannt oder kein Arbeitnehmer",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Beantragte Verfahren']['eröffnet']",
+      "data['2024 | 11 bis 100 Arbeitnehmer']['Beantragte Verfahren']['Schuldenbereinigungsplan angenommen']",
+      "data['2024 | Insgesamt']['Beantragte Verfahren']['Insgesamt']"
+    ]
+  }
+}

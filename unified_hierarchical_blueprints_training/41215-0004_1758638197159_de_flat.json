@@ -1,0 +1,58 @@
+{
+  "file_name": "41215-0004_1758638197159_de_flat.csv",
+  "sheet_name": "41215-0004_1758638197159_de_flat",
+  "title": [
+    "Gemüseerhebung",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2023": {
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": 18431.1
+      },
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": "."
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": 479947.4
+      }
+    },
+    "2024": {
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": 19349.4
+      },
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": 1340
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": 529835.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": "<value>"
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Anbaufläche Gemüse (vollständig ökologisch)']['ha']",
+      "data['2024']['Betriebe mit Gemüseanbau (vollständig ökologisch)']['Anzahl']"
+    ]
+  }
+}

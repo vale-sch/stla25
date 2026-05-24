@@ -1,0 +1,198 @@
+{
+  "file_name": "22711-0001.xlsx",
+  "sheet_name": "22711-0001",
+  "title": [
+    "Schwerbehinderte: Deutschland, Stichtag, Geschlecht",
+    "Statistik der schwerbehinderten Menschen",
+    "Deutschland",
+    "Schwerbehinderte (Anzahl)",
+    "Geschlecht Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "Bis 1991: Früheres Bundesgebiet.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:29:31"
+  ],
+  "data": {
+    "31.12.1985": {
+      "Geschlecht": {
+        "männlich": 2840853.0,
+        "weiblich": 2530781.0,
+        "Insgesamt": 5371634.0
+      }
+    },
+    "31.12.1987": {
+      "Geschlecht": {
+        "männlich": 2762712.0,
+        "weiblich": 2364582.0,
+        "Insgesamt": 5127294.0
+      }
+    },
+    "31.12.1989": {
+      "Geschlecht": {
+        "männlich": 2862878.0,
+        "weiblich": 2446656.0,
+        "Insgesamt": 5309534.0
+      }
+    },
+    "31.12.1991": {
+      "Geschlecht": {
+        "männlich": 2901872.0,
+        "weiblich": 2470088.0,
+        "Insgesamt": 5371960.0
+      }
+    },
+    "31.12.1993": {
+      "Geschlecht": {
+        "männlich": 3407782.0,
+        "weiblich": 2976566.0,
+        "Insgesamt": 6384348.0
+      }
+    },
+    "31.12.1995": {
+      "Geschlecht": {
+        "männlich": 3453906.0,
+        "weiblich": 3042627.0,
+        "Insgesamt": 6496533.0
+      }
+    },
+    "31.12.1997": {
+      "Geschlecht": {
+        "männlich": 3501132.0,
+        "weiblich": 3120025.0,
+        "Insgesamt": 6621157.0
+      }
+    },
+    "31.12.1999": {
+      "Geschlecht": {
+        "männlich": 3497458.0,
+        "weiblich": 3136008.0,
+        "Insgesamt": 6633466.0
+      }
+    },
+    "31.12.2001": {
+      "Geschlecht": {
+        "männlich": 3530018.0,
+        "weiblich": 3181779.0,
+        "Insgesamt": 6711797.0
+      }
+    },
+    "31.12.2003": {
+      "Geschlecht": {
+        "männlich": 3485341.0,
+        "weiblich": 3153551.0,
+        "Insgesamt": 6638892.0
+      }
+    },
+    "31.12.2005": {
+      "Geschlecht": {
+        "männlich": 3527983.0,
+        "weiblich": 3237372.0,
+        "Insgesamt": 6765355.0
+      }
+    },
+    "31.12.2007": {
+      "Geschlecht": {
+        "männlich": 3587250.0,
+        "weiblich": 3330922.0,
+        "Insgesamt": 6918172.0
+      }
+    },
+    "31.12.2009": {
+      "Geschlecht": {
+        "männlich": 3658107.0,
+        "weiblich": 3443575.0,
+        "Insgesamt": 7101682.0
+      }
+    },
+    "31.12.2011": {
+      "Geschlecht": {
+        "männlich": 3733913.0,
+        "weiblich": 3555260.0,
+        "Insgesamt": 7289173.0
+      }
+    },
+    "31.12.2013": {
+      "Geschlecht": {
+        "männlich": 3851568.0,
+        "weiblich": 3697397.0,
+        "Insgesamt": 7548965.0
+      }
+    },
+    "31.12.2015": {
+      "Geschlecht": {
+        "männlich": 3866994.0,
+        "weiblich": 3748566.0,
+        "Insgesamt": 7615560.0
+      }
+    },
+    "31.12.2017": {
+      "Geschlecht": {
+        "männlich": 3928519.0,
+        "weiblich": 3838054.0,
+        "Insgesamt": 7766573.0
+      }
+    },
+    "31.12.2019": {
+      "Geschlecht": {
+        "männlich": 3983749.0,
+        "weiblich": 3919211.0,
+        "Insgesamt": 7902960.0
+      }
+    },
+    "31.12.2021": {
+      "Geschlecht": {
+        "männlich": 3917310.0,
+        "weiblich": 3878025.0,
+        "Insgesamt": 7795340.0
+      }
+    },
+    "31.12.2023": {
+      "Geschlecht": {
+        "männlich": 3937005.0,
+        "weiblich": 3925320.0,
+        "Insgesamt": 7862325.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "31.12.1985",
+        "31.12.1987",
+        "31.12.1989",
+        "31.12.1991",
+        "31.12.1993",
+        "31.12.1995",
+        "31.12.1997",
+        "31.12.1999",
+        "31.12.2001",
+        "31.12.2003",
+        "31.12.2005",
+        "31.12.2007",
+        "31.12.2009",
+        "31.12.2011",
+        "31.12.2013",
+        "31.12.2015",
+        "31.12.2017",
+        "31.12.2019",
+        "31.12.2021",
+        "31.12.2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.1985']['Geschlecht']['männlich']",
+      "data['31.12.2005']['Geschlecht']['weiblich']",
+      "data['31.12.2023']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

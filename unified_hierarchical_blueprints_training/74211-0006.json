@@ -1,0 +1,128 @@
+{
+  "file_name": "74211-0006.xlsx",
+  "sheet_name": "74211-0006",
+  "title": [
+    "Durchschnittliche Ruhegehaltssätze der Empfänger von Ruhegehalt: Deutschland, Stichtag, Körperschaftsebenen, Besoldungsgruppe",
+    "Versorgungsempfängerstatistik",
+    "Deutschland",
+    "Durchschn. Ruhegehaltssätze der Empf. v.Ruhegehalt (Prozent)",
+    "Besoldungsgruppe Stichtag Körperschaftsebenen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 17:20:07"
+  ],
+  "data": {
+    "01.01.2024 | Bundesbereich": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 68.6,
+        "A 10 - A 13": 67.6,
+        "A 1 - A 9": 66.0,
+        "Insgesamt": 66.6
+      }
+    },
+    "01.01.2024 | Bundesbeamte und -richter": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.6,
+        "A 10 - A 13": 67.6,
+        "A 1 - A 9": 65.6,
+        "Insgesamt": 66.8
+      }
+    },
+    "01.01.2024 | Berufssoldaten": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 69.5,
+        "A 10 - A 13": 68.8,
+        "A 1 - A 9": 70.2,
+        "Insgesamt": 69.7
+      }
+    },
+    "01.01.2024 | Bundeseisenbahnvermögen": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 70.7,
+        "A 10 - A 13": 70.3,
+        "A 1 - A 9": 68.6,
+        "Insgesamt": 68.9
+      }
+    },
+    "01.01.2024 | Postnachfolgeunternehmen": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.3,
+        "A 10 - A 13": 66.0,
+        "A 1 - A 9": 64.1,
+        "Insgesamt": 64.5
+      }
+    },
+    "01.01.2024 | Rechtlich selbständige Einrichtungen des Bundes": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.8,
+        "A 10 - A 13": 66.4,
+        "A 1 - A 9": 66.1,
+        "Insgesamt": 66.6
+      }
+    },
+    "01.01.2024 | Landesbereich": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.4,
+        "A 10 - A 13": 63.8,
+        "A 1 - A 9": 61.8,
+        "Insgesamt": 64.6
+      }
+    },
+    "01.01.2024 | Kommunaler Bereich": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 65.4,
+        "A 10 - A 13": 66.7,
+        "A 1 - A 9": 65.3,
+        "Insgesamt": 66.0
+      }
+    },
+    "01.01.2024 | Sozialversicherung": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.6,
+        "A 10 - A 13": 65.1,
+        "A 1 - A 9": 64.0,
+        "Insgesamt": 65.4
+      }
+    },
+    "01.01.2024 | Insgesamt": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": 67.4,
+        "A 10 - A 13": 64.6,
+        "A 1 - A 9": 64.9,
+        "Insgesamt": 65.3
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Besoldungsgruppe": {
+        "A 14 - B 11, R, W, C": "<value>",
+        "A 10 - A 13": "<value>",
+        "A 1 - A 9": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "01.01.2024 | Bundesbereich",
+        "01.01.2024 | Bundesbeamte und -richter",
+        "01.01.2024 | Berufssoldaten",
+        "01.01.2024 | Bundeseisenbahnvermögen",
+        "01.01.2024 | Postnachfolgeunternehmen",
+        "01.01.2024 | Rechtlich selbständige Einrichtungen des Bundes",
+        "01.01.2024 | Landesbereich",
+        "01.01.2024 | Kommunaler Bereich",
+        "01.01.2024 | Sozialversicherung",
+        "01.01.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2024 | Bundesbereich']['Besoldungsgruppe']['A 14 - B 11, R, W, C']",
+      "data['01.01.2024 | Rechtlich selbständige Einrichtungen des Bundes']['Besoldungsgruppe']['A 1 - A 9']",
+      "data['01.01.2024 | Insgesamt']['Besoldungsgruppe']['Insgesamt']"
+    ]
+  }
+}

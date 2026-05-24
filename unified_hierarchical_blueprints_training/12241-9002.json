@@ -1,0 +1,148 @@
+{
+  "file_name": "12241-9002.xlsx",
+  "sheet_name": "12241-9002",
+  "title": [
+    "EU-SILC - Erfasste und hochgerechnete Personen ab 16 Jahren, Nettoäquivalenzeinkommen, Armutsgefährdungsquote: Deutschland, Jahre (bis 2019), Erwerbsstatus",
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland",
+    "Armutsgefährdungsquote von Personen ab 16 Jahren Erfasste Personen ab 16 Jahren Hochgerechnete Personen ab 16 Jahren Jahr Überwiegender Erwerbsstatus Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J."
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:26:50"
+  ],
+  "data": {
+    "2019": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 2019
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 2019
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 2019
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 2019
+      }
+    },
+    "2019 | Erwerbstätige": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 10617.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 38868.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 25937.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 8.1
+      }
+    },
+    "2019 | Nichterwerbstätige": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 10199.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 30320.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 19317.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 24.5
+      }
+    },
+    "2019 | Arbeitslose": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 491.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 2113.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 10703.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 73.8
+      }
+    },
+    "2019 | Rentner und Pensionäre": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 6854.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 17042.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 20017.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 18.4
+      }
+    },
+    "2019 | Sonstige Nichterwerbstätige": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 2854.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 11164.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 19622.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 24.5
+      }
+    },
+    "2019 | Insgesamt": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 20899.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 69509.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 22913.0
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 15.3
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": "<value>"
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": "<value>"
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": "<value>"
+      },
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2019",
+        "2019 | Erwerbstätige",
+        "2019 | Nichterwerbstätige",
+        "2019 | Arbeitslose",
+        "2019 | Rentner und Pensionäre",
+        "2019 | Sonstige Nichterwerbstätige",
+        "2019 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Erfasste Personen ab 16 Jahren']['Anzahl']",
+      "data['2019 | Arbeitslose']['Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.']['EUR/Jahr']",
+      "data['2019 | Insgesamt']['Armutsgefährdungsquote von Personen ab 16 Jahren']['Prozent']"
+    ]
+  }
+}

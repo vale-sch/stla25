@@ -1,0 +1,77 @@
+{
+  "file_name": "22221-0014.xlsx",
+  "sheet_name": "22221-0014",
+  "title": [
+    "Empfänger von Grundleistungen bzw. Hilfe zum Lebensunterhalt (AsylbLG): Deutschland, Stichtag, Geschlecht, Leistungsart",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh. (Anzahl)",
+    "Geschlecht Stichtag Leistungsart"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:47:57"
+  ],
+  "data": {
+    "31.12.2024 | Grundleistungen: Sachleistung": {
+      "Geschlecht": {
+        "männlich": 151855.0,
+        "weiblich": 73725.0,
+        "Insgesamt": 225580.0
+      }
+    },
+    "31.12.2024 | Grundleistungen: Wertgutschein": {
+      "Geschlecht": {
+        "männlich": 1400.0,
+        "weiblich": 1145.0,
+        "Insgesamt": 2545.0
+      }
+    },
+    "31.12.2024 | Grundleistungen: Geldleistung": {
+      "Geschlecht": {
+        "männlich": 192380.0,
+        "weiblich": 108425.0,
+        "Insgesamt": 300805.0
+      }
+    },
+    "31.12.2024 | Hilfe zum Lebensunterhalt": {
+      "Geschlecht": {
+        "männlich": 48755.0,
+        "weiblich": 38535.0,
+        "Insgesamt": 87290.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 293045.0,
+        "weiblich": 167920.0,
+        "Insgesamt": 460970.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2024 | Grundleistungen: Sachleistung",
+        "31.12.2024 | Grundleistungen: Wertgutschein",
+        "31.12.2024 | Grundleistungen: Geldleistung",
+        "31.12.2024 | Hilfe zum Lebensunterhalt",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Grundleistungen: Sachleistung']['Geschlecht']['männlich']",
+      "data['31.12.2024 | Grundleistungen: Geldleistung']['Geschlecht']['weiblich']",
+      "data['31.12.2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

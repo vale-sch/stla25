@@ -1,0 +1,188 @@
+{
+  "file_name": "32161-0004.xlsx",
+  "sheet_name": "32161-0004",
+  "title": [
+    "Betriebe, erzeugte Abfallmenge: Bundesländer, Jahre",
+    "Erhebung über die Abfallerzeugung",
+    "Betriebe Erzeugte Abfallmenge Jahr Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:27:31"
+  ],
+  "data": {
+    "2022": {
+      "Betriebe": {
+        "Anzahl": 2022
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 2022
+      }
+    },
+    "2022 | Baden-Württemberg": {
+      "Betriebe": {
+        "Anzahl": 3464.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 5617.3
+      }
+    },
+    "2022 | Bayern": {
+      "Betriebe": {
+        "Anzahl": 3494.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 7108.1
+      }
+    },
+    "2022 | Berlin": {
+      "Betriebe": {
+        "Anzahl": 452.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 456.9
+      }
+    },
+    "2022 | Brandenburg": {
+      "Betriebe": {
+        "Anzahl": 461.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 4675.8
+      }
+    },
+    "2022 | Bremen": {
+      "Betriebe": {
+        "Anzahl": 148.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 448.8
+      }
+    },
+    "2022 | Hamburg": {
+      "Betriebe": {
+        "Anzahl": 358.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 502.9
+      }
+    },
+    "2022 | Hessen": {
+      "Betriebe": {
+        "Anzahl": 1370.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 3209.1
+      }
+    },
+    "2022 | Mecklenburg-Vorpommern": {
+      "Betriebe": {
+        "Anzahl": 291.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 486.7
+      }
+    },
+    "2022 | Niedersachsen": {
+      "Betriebe": {
+        "Anzahl": 1790.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 6874.8
+      }
+    },
+    "2022 | Nordrhein-Westfalen": {
+      "Betriebe": {
+        "Anzahl": 4331.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 16187.0
+      }
+    },
+    "2022 | Rheinland-Pfalz": {
+      "Betriebe": {
+        "Anzahl": 922.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 3291.9
+      }
+    },
+    "2022 | Saarland": {
+      "Betriebe": {
+        "Anzahl": 206.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 1152.1
+      }
+    },
+    "2022 | Sachsen": {
+      "Betriebe": {
+        "Anzahl": 1163.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 3923.5
+      }
+    },
+    "2022 | Sachsen-Anhalt": {
+      "Betriebe": {
+        "Anzahl": 585.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 2652.9
+      }
+    },
+    "2022 | Schleswig-Holstein": {
+      "Betriebe": {
+        "Anzahl": 545.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 638.2
+      }
+    },
+    "2022 | Thüringen": {
+      "Betriebe": {
+        "Anzahl": 713.0
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": 1954.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe": {
+        "Anzahl": "<value>"
+      },
+      "Erzeugte Abfallmenge": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2022",
+        "2022 | Baden-Württemberg",
+        "2022 | Bayern",
+        "2022 | Berlin",
+        "2022 | Brandenburg",
+        "2022 | Bremen",
+        "2022 | Hamburg",
+        "2022 | Hessen",
+        "2022 | Mecklenburg-Vorpommern",
+        "2022 | Niedersachsen",
+        "2022 | Nordrhein-Westfalen",
+        "2022 | Rheinland-Pfalz",
+        "2022 | Saarland",
+        "2022 | Sachsen",
+        "2022 | Sachsen-Anhalt",
+        "2022 | Schleswig-Holstein",
+        "2022 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Betriebe']['Anzahl']",
+      "data['2022 | Mecklenburg-Vorpommern']['Erzeugte Abfallmenge']['1000 t']"
+    ]
+  }
+}

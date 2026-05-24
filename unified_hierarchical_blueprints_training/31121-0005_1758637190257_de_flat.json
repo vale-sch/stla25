@@ -1,0 +1,4232 @@
+{
+  "file_name": "31121-0005_1758637190257_de_flat.csv",
+  "sheet_name": "31121-0005_1758637190257_de_flat",
+  "title": [
+    "Statistik der Baufertigstellungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Anstaltsgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 85.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 97.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 34.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 178.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 344.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 82.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 97.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 53.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 166.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 343.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 31.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        }
+      }
+    },
+    "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude)": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 576.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 525.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 165.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 150.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 524.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 254.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 906.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 30.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 113.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 66.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2457.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 172.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 33.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 271.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 52.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 502.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 460.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 125.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 116.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 565.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 49.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 575.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 736.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 93.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2475.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 210.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 27.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 304.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 48.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        }
+      }
+    },
+    "Büro- und Verwaltungsgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 294.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 285.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 116.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 126.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 602.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 48.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1066.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 138.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 183.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 27.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 256.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 247.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 96.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 34.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 298.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 513.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1062.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 160.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 208.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          }
+        }
+      }
+    },
+    "Fabrik- und Werkstattgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 183.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 517.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 75.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 168.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 674.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 150.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 606.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 38.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 46.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 82.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1950.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 176.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 165.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 28.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 158.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 418.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 65.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 138.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 777.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 38.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 301.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 510.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 30.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 40.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2032.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 193.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 155.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        }
+      }
+    },
+    "Handelsgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 70.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 155.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 61.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 36.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 46.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 325.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 504.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 68.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 24.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 111.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 70.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 125.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 58.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 163.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 264.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 543.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 74.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 100.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        }
+      }
+    },
+    "Hotels und Gaststätten": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 127.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 145.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 51.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 48.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 150.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 38.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 370.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 39.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 94.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 125.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 113.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 45.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 28.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 113.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 109.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 393.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 74.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        }
+      }
+    },
+    "Landwirtschaftliche Betriebsgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 42.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 62.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 116.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3783.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 45.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 45.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4008.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 24.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 28.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 38.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 54.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 94.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3789.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 60.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4053.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 27.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      }
+    },
+    "Nichtlandwirtschaftliche Betriebsgebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 584.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1487.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 221.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 430.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7545.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 51.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 84.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 439.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1854.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 98.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 132.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 210.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 11240.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 484.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 64.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 595.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 89.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 516.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1199.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 194.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 344.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7715.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 136.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 55.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1047.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1523.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 137.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 11413.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 551.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 34.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 578.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 73.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        }
+      }
+    },
+    "Nichtwohngebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 64.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1475.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 2309.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 495.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 723.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 11629.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 87.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 117.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 814.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3304.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 145.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 282.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 355.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 18367.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 813.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 107.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1054.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 159.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 58.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1291.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1916.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 412.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 566.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 11805.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 232.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 86.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1961.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2732.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 110.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 253.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 57.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 18588.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 947.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 67.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1092.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 143.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        }
+      }
+    },
+    "Sonstige Nichtwohngebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 470.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 378.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 128.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 112.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 296.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 192.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 625.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 79.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 49.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1709.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 142.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 219.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 399.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 319.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 94.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 72.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 298.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 48.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 503.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 493.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 60.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1717.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 178.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 252.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 30.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        }
+      }
+    },
+    "Warenlagergebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 139.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 519.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 73.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 140.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3345.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 140.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 579.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 30.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 33.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 63.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4557.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 169.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 149.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 106.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 402.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 66.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 113.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3407.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 351.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 483.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 28.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4588.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 188.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 170.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        }
+      }
+    },
+    "Wohngebäude": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 172.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 6435.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 11406.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5979.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 2723.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 71.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 401.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 141.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 218.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1516.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 46778.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 233.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 188.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 900.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 128.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 8305.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 45843.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 7143.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 55.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 298.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 12527.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 646.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 174.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 6394.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 10122.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5817.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 2515.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 87.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2376.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 130.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 195.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 2241.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 45820.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 202.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 52.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1811.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 153.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 905.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 47872.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 10290.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 50.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 247.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 13708.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 939.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        }
+      }
+    },
+    "Wohngebäude mit 1 Wohnung": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 75.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 3158.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 7378.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4321.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 1652.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 58.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 283.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 80.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 112.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1178.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 36012.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 158.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 159.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 330.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 96.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 6473.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 32195.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4620.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 47.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 133.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 9969.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 420.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 76.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 3135.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 6389.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4227.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 1463.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 63.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1770.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 100.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1650.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 35384.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 139.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 31.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1049.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 116.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 635.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 33918.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 7009.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 43.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 106.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 10880.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 643.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        }
+      }
+    },
+    "Wohngebäude mit 2 Wohnungen": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 469.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1095.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 723.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 357.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 56.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 158.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5836.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 66.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 1272.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 5159.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 898.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1295.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 63.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 461.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 953.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 705.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 342.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 284.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 233.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 5719.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 167.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 141.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 5624.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1301.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1416.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 101.0
+          }
+        }
+      }
+    },
+    "Wohngebäude mit 3 oder mehr Wohnungen": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 84.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2771.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 2893.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 926.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 710.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 61.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 40.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 86.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 165.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4882.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 39.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 27.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 497.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 555.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 8375.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1606.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 147.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1257.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 160.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 85.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2761.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 2739.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 877.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 706.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 319.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 41.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 75.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 343.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 4671.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 590.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 126.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 8219.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1960.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 124.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 1402.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 189.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      }
+    },
+    "Wohngebäude mit Eigentumswohnungen": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 38.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1164.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1371.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 362.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 395.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 78.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 2077.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 214.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 257.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3709.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 734.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 50.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 484.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 79.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1155.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 1304.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 354.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 395.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 132.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 143.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1987.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 259.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 3742.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 840.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 43.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 516.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 97.0
+          }
+        }
+      }
+    },
+    "Wohnheime": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 40.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 48.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 114.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 19.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 37.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 41.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 46.0
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 111.0
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Zur Heizung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Zur Heizung verwendete sekundäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete primäre Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Zur Warmwasserbereitung verwendete sekund. Energie": {
+        "Biogas/Biomethan": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Fernwärme/Fernkälte": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gas": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Geothermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Holz": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Keine Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Solarthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Biomasse": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstige Energie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Strom": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Umweltthermie": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Öl": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Anstaltsgebäude",
+        "Ausgewählte Infrastrukturgebäude(Nichtwohngebäude)",
+        "Büro- und Verwaltungsgebäude",
+        "Fabrik- und Werkstattgebäude",
+        "Handelsgebäude",
+        "Hotels und Gaststätten",
+        "Landwirtschaftliche Betriebsgebäude",
+        "Nichtlandwirtschaftliche Betriebsgebäude",
+        "Nichtwohngebäude",
+        "Sonstige Nichtwohngebäude",
+        "Warenlagergebäude",
+        "Wohngebäude",
+        "Wohngebäude mit 1 Wohnung",
+        "Wohngebäude mit 2 Wohnungen",
+        "Wohngebäude mit 3 oder mehr Wohnungen",
+        "Wohngebäude mit Eigentumswohnungen",
+        "Wohnheime"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anstaltsgebäude']['Zur Heizung verwendete primäre Energie']['Biogas/Biomethan']['Neue Gebäude']['Anzahl']",
+      "data['Nichtwohngebäude']['Zur Warmwasserbereitung verwendete primäre Energie']['Biogas/Biomethan']['Neue Gebäude']['Anzahl']",
+      "data['Wohnheime']['Zur Warmwasserbereitung verwendete sekund. Energie']['Öl']['Neue Gebäude']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "file_name": "22541-0113.xlsx",
+  "sheet_name": "22541-0113",
+  "title": [
+    "Kinder in Tageseinrichtungen: Bundesländer, Stichtag, Herkunft der Eltern",
+    "Kinder und tätige Personen in Tageseinrichtungen",
+    "Kinder in Tageseinrichtungen (Anzahl)",
+    "Herkunft der Eltern Stichtag Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:10"
+  ],
+  "data": {
+    "01.03.2024 | Baden-Württemberg": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 183229.0,
+        "Beide Elternteile sind Deutsche": 305616.0,
+        "Insgesamt": 488845.0
+      }
+    },
+    "01.03.2024 | Bayern": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 210255.0,
+        "Beide Elternteile sind Deutsche": 444428.0,
+        "Insgesamt": 654683.0
+      }
+    },
+    "01.03.2024 | Berlin": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 66580.0,
+        "Beide Elternteile sind Deutsche": 102869.0,
+        "Insgesamt": 169449.0
+      }
+    },
+    "01.03.2024 | Brandenburg": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 27475.0,
+        "Beide Elternteile sind Deutsche": 172607.0,
+        "Insgesamt": 200082.0
+      }
+    },
+    "01.03.2024 | Bremen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 14948.0,
+        "Beide Elternteile sind Deutsche": 15378.0,
+        "Insgesamt": 30326.0
+      }
+    },
+    "01.03.2024 | Hamburg": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 38200.0,
+        "Beide Elternteile sind Deutsche": 47489.0,
+        "Insgesamt": 85689.0
+      }
+    },
+    "01.03.2024 | Hessen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 128910.0,
+        "Beide Elternteile sind Deutsche": 151072.0,
+        "Insgesamt": 279982.0
+      }
+    },
+    "01.03.2024 | Mecklenburg-Vorpommern": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 13225.0,
+        "Beide Elternteile sind Deutsche": 101304.0,
+        "Insgesamt": 114529.0
+      }
+    },
+    "01.03.2024 | Niedersachsen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 96329.0,
+        "Beide Elternteile sind Deutsche": 261467.0,
+        "Insgesamt": 357796.0
+      }
+    },
+    "01.03.2024 | Nordrhein-Westfalen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 192960.0,
+        "Beide Elternteile sind Deutsche": 470861.0,
+        "Insgesamt": 663821.0
+      }
+    },
+    "01.03.2024 | Rheinland-Pfalz": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 49557.0,
+        "Beide Elternteile sind Deutsche": 122364.0,
+        "Insgesamt": 171921.0
+      }
+    },
+    "01.03.2024 | Saarland": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 10295.0,
+        "Beide Elternteile sind Deutsche": 28114.0,
+        "Insgesamt": 38409.0
+      }
+    },
+    "01.03.2024 | Sachsen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 45420.0,
+        "Beide Elternteile sind Deutsche": 273998.0,
+        "Insgesamt": 319418.0
+      }
+    },
+    "01.03.2024 | Sachsen-Anhalt": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 21108.0,
+        "Beide Elternteile sind Deutsche": 133112.0,
+        "Insgesamt": 154220.0
+      }
+    },
+    "01.03.2024 | Schleswig-Holstein": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 22819.0,
+        "Beide Elternteile sind Deutsche": 98610.0,
+        "Insgesamt": 121429.0
+      }
+    },
+    "01.03.2024 | Thüringen": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": 13632.0,
+        "Beide Elternteile sind Deutsche": 72906.0,
+        "Insgesamt": 86538.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Herkunft der Eltern": {
+        "Ausländische Herkunft mindestens eines Elternteils": "<value>",
+        "Beide Elternteile sind Deutsche": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "01.03.2024 | Baden-Württemberg",
+        "01.03.2024 | Bayern",
+        "01.03.2024 | Berlin",
+        "01.03.2024 | Brandenburg",
+        "01.03.2024 | Bremen",
+        "01.03.2024 | Hamburg",
+        "01.03.2024 | Hessen",
+        "01.03.2024 | Mecklenburg-Vorpommern",
+        "01.03.2024 | Niedersachsen",
+        "01.03.2024 | Nordrhein-Westfalen",
+        "01.03.2024 | Rheinland-Pfalz",
+        "01.03.2024 | Saarland",
+        "01.03.2024 | Sachsen",
+        "01.03.2024 | Sachsen-Anhalt",
+        "01.03.2024 | Schleswig-Holstein",
+        "01.03.2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.03.2024 | Baden-Württemberg']['Herkunft der Eltern']['Ausländische Herkunft mindestens eines Elternteils']",
+      "data['01.03.2024 | Niedersachsen']['Herkunft der Eltern']['Beide Elternteile sind Deutsche']",
+      "data['01.03.2024 | Thüringen']['Herkunft der Eltern']['Insgesamt']"
+    ]
+  }
+}

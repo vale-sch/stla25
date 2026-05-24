@@ -1,0 +1,69 @@
+{
+  "file_name": "22542-0017.xlsx",
+  "sheet_name": "22542-0017",
+  "title": [
+    "Gruppen in Einrichtungen der Jugendhilfe: Deutschland, Stichtag, Art des Trägers, Art der Unterbringung",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Gruppen in Einrichtungen der Jugendhilfe (Anzahl)",
+    "Art des Trägers Stichtag Art der Unterbringung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:34"
+  ],
+  "data": {
+    "15.12.2022 | Betreuung 24 Std./7 Tage, mit innewohn. Personal": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 34.0,
+        "Freie Träger": 2759.0,
+        "Insgesamt": 2793.0
+      }
+    },
+    "15.12.2022 | Betreuung 24 Std./7 Tage, kein innewohn. Personal": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 399.0,
+        "Freie Träger": 7476.0,
+        "Insgesamt": 7875.0
+      }
+    },
+    "15.12.2022 | Betreuung unter 24 Std./7 Tage oder flexibel": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 208.0,
+        "Freie Träger": 4321.0,
+        "Insgesamt": 4529.0
+      }
+    },
+    "15.12.2022 | Insgesamt": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 641.0,
+        "Freie Träger": 14556.0,
+        "Insgesamt": 15197.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art des Trägers": {
+        "Öffentliche Träger": "<value>",
+        "Freie Träger": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "15.12.2022 | Betreuung 24 Std./7 Tage, mit innewohn. Personal",
+        "15.12.2022 | Betreuung 24 Std./7 Tage, kein innewohn. Personal",
+        "15.12.2022 | Betreuung unter 24 Std./7 Tage oder flexibel",
+        "15.12.2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Betreuung 24 Std./7 Tage, mit innewohn. Personal']['Art des Trägers']['Öffentliche Träger']",
+      "data['15.12.2022 | Betreuung unter 24 Std./7 Tage oder flexibel']['Art des Trägers']['Freie Träger']",
+      "data['15.12.2022 | Insgesamt']['Art des Trägers']['Insgesamt']"
+    ]
+  }
+}

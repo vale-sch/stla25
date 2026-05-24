@@ -1,0 +1,119 @@
+{
+  "file_name": "12231-0001.xlsx",
+  "sheet_name": "12231-0001",
+  "title": [
+    "Bevölkerung von 16 bis unter 75 Jahren in Hauptwohnsitzhaushalten: Deutschland, Jahre, Altersgruppen, Private Internetaktivitäten in den letzten drei Monaten",
+    "IKT-Nutzung in privaten Haushalten",
+    "Deutschland",
+    "Bevölkerung von 16-u75 J. in Hauptwohnsitzhaush. (1000)",
+    "Altersgruppen Jahr Priv. Internetaktivitäten i.d.letzten drei Monaten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:25:04"
+  ],
+  "data": {
+    "2024": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 2024,
+        "25 bis unter 45 Jahre": 2024,
+        "45 bis unter 65 Jahre": 2024,
+        "65 bis unter 75 Jahre": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Senden oder Empfangen von E-Mails": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 6835.0,
+        "25 bis unter 45 Jahre": 19376.0,
+        "45 bis unter 65 Jahre": 20534.0,
+        "65 bis unter 75 Jahre": 6588.0,
+        "Insgesamt": 53332.0
+      }
+    },
+    "2024 | Telefonieren/Videotelefonate (mit Webcam)": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 6782.0,
+        "25 bis unter 45 Jahre": 18075.0,
+        "45 bis unter 65 Jahre": 17377.0,
+        "65 bis unter 75 Jahre": 5192.0,
+        "Insgesamt": 47427.0
+      }
+    },
+    "2024 | Teilnahme an sozialen Netzwerken im Internet": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 6388.0,
+        "25 bis unter 45 Jahre": 15888.0,
+        "45 bis unter 65 Jahre": 11714.0,
+        "65 bis unter 75 Jahre": 2169.0,
+        "Insgesamt": 36159.0
+      }
+    },
+    "2024 | Suche nach Informationen über Waren u.Dienstleist.": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 6010.0,
+        "25 bis unter 45 Jahre": 17762.0,
+        "45 bis unter 65 Jahre": 18857.0,
+        "65 bis unter 75 Jahre": 5831.0,
+        "Insgesamt": 48462.0
+      }
+    },
+    "2024 | Internet-Banking (einschließlich mobiles Banking)": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 4849.0,
+        "25 bis unter 45 Jahre": 16916.0,
+        "45 bis unter 65 Jahre": 15705.0,
+        "65 bis unter 75 Jahre": 4236.0,
+        "Insgesamt": 41706.0
+      }
+    },
+    "2024 | Verkauf v. Waren o. DL (z.B. durch Versteigerung)": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 1876.0,
+        "25 bis unter 45 Jahre": 7532.0,
+        "45 bis unter 65 Jahre": 5736.0,
+        "65 bis unter 75 Jahre": 1432.0,
+        "Insgesamt": 16576.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": 7605.0,
+        "25 bis unter 45 Jahre": 21009.0,
+        "45 bis unter 65 Jahre": 24147.0,
+        "65 bis unter 75 Jahre": 9557.0,
+        "Insgesamt": 62318.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Altersgruppen": {
+        "16 bis unter 25 Jahre": "<value>",
+        "25 bis unter 45 Jahre": "<value>",
+        "45 bis unter 65 Jahre": "<value>",
+        "65 bis unter 75 Jahre": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2024",
+        "2024 | Senden oder Empfangen von E-Mails",
+        "2024 | Telefonieren/Videotelefonate (mit Webcam)",
+        "2024 | Teilnahme an sozialen Netzwerken im Internet",
+        "2024 | Suche nach Informationen über Waren u.Dienstleist.",
+        "2024 | Internet-Banking (einschließlich mobiles Banking)",
+        "2024 | Verkauf v. Waren o. DL (z.B. durch Versteigerung)",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Altersgruppen']['16 bis unter 25 Jahre']",
+      "data['2024 | Suche nach Informationen über Waren u.Dienstleist.']['Altersgruppen']['45 bis unter 65 Jahre']",
+      "data['2024 | Insgesamt']['Altersgruppen']['Insgesamt']"
+    ]
+  }
+}

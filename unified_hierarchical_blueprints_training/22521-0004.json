@@ -1,0 +1,128 @@
+{
+  "file_name": "22521-0004.xlsx",
+  "sheet_name": "22521-0004",
+  "title": [
+    "Adoptierte Kinder und Jugendliche: Deutschland, Jahre, Geschlecht, Nationalität, Merkmale der Eltern",
+    "Statistik der Adoptionen",
+    "Deutschland",
+    "Adoptierte Kinder und Jugendliche (Anzahl)",
+    "Jahr Geschlecht Nationalität Verwandtschaftsverhältnis zu den Adoptiveltern"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:24:06"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 2024,
+        "Stiefvater / Stiefmutter": 2024,
+        "nicht verwandt": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | männlich | Deutsche": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 30.0,
+        "Stiefvater / Stiefmutter": 1296.0,
+        "nicht verwandt": 428.0,
+        "Insgesamt": 1754.0
+      }
+    },
+    "2024 | männlich | Ausländer": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 9.0,
+        "Stiefvater / Stiefmutter": 54.0,
+        "nicht verwandt": 55.0,
+        "Insgesamt": 118.0
+      }
+    },
+    "2024 | männlich | Insgesamt": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 39.0,
+        "Stiefvater / Stiefmutter": 1350.0,
+        "nicht verwandt": 483.0,
+        "Insgesamt": 1872.0
+      }
+    },
+    "2024 | weiblich | Deutsche": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 17.0,
+        "Stiefvater / Stiefmutter": 1273.0,
+        "nicht verwandt": 348.0,
+        "Insgesamt": 1638.0
+      }
+    },
+    "2024 | weiblich | Ausländer": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 18.0,
+        "Stiefvater / Stiefmutter": 74.0,
+        "nicht verwandt": 60.0,
+        "Insgesamt": 152.0
+      }
+    },
+    "2024 | weiblich | Insgesamt": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 35.0,
+        "Stiefvater / Stiefmutter": 1347.0,
+        "nicht verwandt": 408.0,
+        "Insgesamt": 1790.0
+      }
+    },
+    "2024 | Insgesamt | Deutsche": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 47.0,
+        "Stiefvater / Stiefmutter": 2569.0,
+        "nicht verwandt": 776.0,
+        "Insgesamt": 3392.0
+      }
+    },
+    "2024 | Insgesamt | Ausländer": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 27.0,
+        "Stiefvater / Stiefmutter": 128.0,
+        "nicht verwandt": 115.0,
+        "Insgesamt": 270.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": 74.0,
+        "Stiefvater / Stiefmutter": 2697.0,
+        "nicht verwandt": 891.0,
+        "Insgesamt": 3662.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verwandtschaftsverhältnis zu den Adoptiveltern": {
+        "verwandt": "<value>",
+        "Stiefvater / Stiefmutter": "<value>",
+        "nicht verwandt": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | männlich | Deutsche",
+        "2024 | männlich | Ausländer",
+        "2024 | männlich | Insgesamt",
+        "2024 | weiblich | Deutsche",
+        "2024 | weiblich | Ausländer",
+        "2024 | weiblich | Insgesamt",
+        "2024 | Insgesamt | Deutsche",
+        "2024 | Insgesamt | Ausländer",
+        "2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Verwandtschaftsverhältnis zu den Adoptiveltern']['verwandt']",
+      "data['2024 | weiblich | Ausländer']['Verwandtschaftsverhältnis zu den Adoptiveltern']['nicht verwandt']",
+      "data['2024 | Insgesamt | Insgesamt']['Verwandtschaftsverhältnis zu den Adoptiveltern']['Insgesamt']"
+    ]
+  }
+}

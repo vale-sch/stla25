@@ -1,0 +1,191 @@
+{
+  "file_name": "41255-0004.xlsx",
+  "sheet_name": "41255-0004",
+  "title": [
+    "Weinbestand beim Handel: Deutschland, Jahre, Rebsorte, Herkunft des Weins, Kategorien des Bezeichnungsschutzes",
+    "Erhebung der Weinbestände",
+    "Deutschland",
+    "Weinbestand (hl)",
+    "Bestandsort: Bestand beim Handel",
+    "Jahr Herkunft des Weins Kategorien des Bezeichnungsschutzes Rebsorte"
+  ],
+  "footnotes": [
+    "______________",
+    "Rotwein: Einschließlich Rotling und Roséwein.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:37:16"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Rebsorte": {
+        "Weißwein": 2024,
+        "Rotwein": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Europäische Union | Wein mit g.U.": {
+      "Rebsorte": {
+        "Weißwein": 1295040.0,
+        "Rotwein": 742743.0,
+        "Insgesamt": 2037783.0
+      }
+    },
+    "2024 | Europäische Union | Wein mit g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 191120.0,
+        "Rotwein": 156753.0,
+        "Insgesamt": 347874.0
+      }
+    },
+    "2024 | Europäische Union | Rebsortenwein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 215602.0,
+        "Rotwein": 123983.0,
+        "Insgesamt": 339586.0
+      }
+    },
+    "2024 | Europäische Union | Wein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 1599375.0,
+        "Rotwein": 382293.0,
+        "Insgesamt": 1981669.0
+      }
+    },
+    "2024 | Europäische Union | Sonstiger Wein": {
+      "Rebsorte": {
+        "Weißwein": 701940.0,
+        "Rotwein": 139656.0,
+        "Insgesamt": 841597.0
+      }
+    },
+    "2024 | Europäische Union | Insgesamt": {
+      "Rebsorte": {
+        "Weißwein": 4003079.0,
+        "Rotwein": 1545431.0,
+        "Insgesamt": 5548511.0
+      }
+    },
+    "2024 | Drittländer | Wein mit g.U.": {
+      "Rebsorte": {
+        "Weißwein": "-",
+        "Rotwein": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2024 | Drittländer | Wein mit g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": "-",
+        "Rotwein": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2024 | Drittländer | Rebsortenwein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": "-",
+        "Rotwein": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2024 | Drittländer | Wein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": "-",
+        "Rotwein": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2024 | Drittländer | Sonstiger Wein": {
+      "Rebsorte": {
+        "Weißwein": 142798.0,
+        "Rotwein": 190157.0,
+        "Insgesamt": 332956.0
+      }
+    },
+    "2024 | Drittländer | Insgesamt": {
+      "Rebsorte": {
+        "Weißwein": 142798.0,
+        "Rotwein": 190157.0,
+        "Insgesamt": 332956.0
+      }
+    },
+    "2024 | Insgesamt | Wein mit g.U.": {
+      "Rebsorte": {
+        "Weißwein": 1295040.0,
+        "Rotwein": 742743.0,
+        "Insgesamt": 2037783.0
+      }
+    },
+    "2024 | Insgesamt | Wein mit g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 191120.0,
+        "Rotwein": 156753.0,
+        "Insgesamt": 347874.0
+      }
+    },
+    "2024 | Insgesamt | Rebsortenwein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 215602.0,
+        "Rotwein": 123983.0,
+        "Insgesamt": 339586.0
+      }
+    },
+    "2024 | Insgesamt | Wein ohne g.U./g.g.A.": {
+      "Rebsorte": {
+        "Weißwein": 1599375.0,
+        "Rotwein": 382293.0,
+        "Insgesamt": 1981669.0
+      }
+    },
+    "2024 | Insgesamt | Sonstiger Wein": {
+      "Rebsorte": {
+        "Weißwein": 844738.0,
+        "Rotwein": 329814.0,
+        "Insgesamt": 1174553.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Rebsorte": {
+        "Weißwein": 4145877.0,
+        "Rotwein": 1735589.0,
+        "Insgesamt": 5881467.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rebsorte": {
+        "Weißwein": "<value>",
+        "Rotwein": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 19,
+      "total_count": 19,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Europäische Union | Wein mit g.U.",
+        "2024 | Europäische Union | Wein mit g.g.A.",
+        "2024 | Europäische Union | Rebsortenwein ohne g.U./g.g.A.",
+        "2024 | Europäische Union | Wein ohne g.U./g.g.A.",
+        "2024 | Europäische Union | Sonstiger Wein",
+        "2024 | Europäische Union | Insgesamt",
+        "2024 | Drittländer | Wein mit g.U.",
+        "2024 | Drittländer | Wein mit g.g.A.",
+        "2024 | Drittländer | Rebsortenwein ohne g.U./g.g.A.",
+        "2024 | Drittländer | Wein ohne g.U./g.g.A.",
+        "2024 | Drittländer | Sonstiger Wein",
+        "2024 | Drittländer | Insgesamt",
+        "2024 | Insgesamt | Wein mit g.U.",
+        "2024 | Insgesamt | Wein mit g.g.A.",
+        "2024 | Insgesamt | Rebsortenwein ohne g.U./g.g.A.",
+        "2024 | Insgesamt | Wein ohne g.U./g.g.A.",
+        "2024 | Insgesamt | Sonstiger Wein",
+        "2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Rebsorte']['Weißwein']",
+      "data['2024 | Drittländer | Rebsortenwein ohne g.U./g.g.A.']['Rebsorte']['Rotwein']",
+      "data['2024 | Insgesamt | Insgesamt']['Rebsorte']['Insgesamt']"
+    ]
+  }
+}

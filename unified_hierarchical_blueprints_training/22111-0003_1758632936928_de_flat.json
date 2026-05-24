@@ -1,0 +1,96 @@
+{
+  "file_name": "22111-0003_1758632936928_de_flat.csv",
+  "sheet_name": "22111-0003_1758632936928_de_flat",
+  "title": [
+    "Statistik d. Ausgaben u. Einnahmen der Sozialhilfe",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 752098
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 40239
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 711859
+      }
+    },
+    "Hilfe zum Lebensunterhalt": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 1748584
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 99531
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 1649053
+      }
+    },
+    "Hilfe zur Pflege": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 5922383
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 646087
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 5276296
+      }
+    },
+    "Hilfen zur Gesundheit": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 1181389
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 11919
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 1169470
+      }
+    },
+    "Insgesamt": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 9604454
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 797776
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 8806678
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": "<value>"
+      },
+      "Einnahmen": {
+        "Tsd. EUR": "<value>"
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen",
+        "Hilfe zum Lebensunterhalt",
+        "Hilfe zur Pflege",
+        "Hilfen zur Gesundheit",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen']['Bruttoausgaben']['Tsd. EUR']",
+      "data['Hilfe zur Pflege']['Einnahmen']['Tsd. EUR']",
+      "data['Insgesamt']['Nettoausgaben']['Tsd. EUR']"
+    ]
+  }
+}

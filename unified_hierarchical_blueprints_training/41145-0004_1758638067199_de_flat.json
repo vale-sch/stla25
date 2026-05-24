@@ -1,0 +1,224 @@
+{
+  "file_name": "41145-0004_1758638067199_de_flat.csv",
+  "sheet_name": "41145-0004_1758638067199_de_flat",
+  "title": [
+    "Landwirtschaftszählung: Gartenbau",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2005"
+  ],
+  "footnotes": [],
+  "data": {
+    "Friedhofsgärtnerei": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 20.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 9.0
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 3.0
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 1.0
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 119.0
+        }
+      }
+    },
+    "Garten- und Landschaftsbau": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 103.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 117.0
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": 6.0
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 52.0
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": 4.0
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 46.0
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": 28.0
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 108.0
+        }
+      }
+    },
+    "Handel": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 106.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 76.0
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": 7.0
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 33.0
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": 7.0
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 31.0
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": 21.0
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 360.0
+        }
+      }
+    },
+    "Sonstige Dienstleistungen": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 163.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 108.0
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": 11.0
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 31.0
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": 11.0
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 30.0
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": 11.0
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 783.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Friedhofsgärtnerei",
+        "Garten- und Landschaftsbau",
+        "Handel",
+        "Sonstige Dienstleistungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Friedhofsgärtnerei']['0,5 bis unter 1 ha']['Betriebe']['Anzahl']",
+      "data['Handel']['20 und mehr ha']['Betriebe']['Anzahl']",
+      "data['Sonstige Dienstleistungen']['unter 0,5 ha']['Betriebe']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "file_name": "22541-0105.xlsx",
+  "sheet_name": "22541-0105",
+  "title": [
+    "Pädagogisches, Leitungs- und Verwaltungspersonal: Bundesländer, Stichtag, Geschlecht",
+    "Kinder und tätige Personen in Tageseinrichtungen",
+    "Pädagogisches, Leitungs- und Verwaltungspersonal (Anzahl)",
+    "Geschlecht Stichtag Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:53:48"
+  ],
+  "data": {
+    "01.03.2024 | Baden-Württemberg": {
+      "Geschlecht": {
+        "männlich": 8209.0,
+        "weiblich": 108113.0,
+        "Insgesamt": 116322.0
+      }
+    },
+    "01.03.2024 | Bayern": {
+      "Geschlecht": {
+        "männlich": 7788.0,
+        "weiblich": 120383.0,
+        "Insgesamt": 128171.0
+      }
+    },
+    "01.03.2024 | Berlin": {
+      "Geschlecht": {
+        "männlich": 4960.0,
+        "weiblich": 32307.0,
+        "Insgesamt": 37267.0
+      }
+    },
+    "01.03.2024 | Brandenburg": {
+      "Geschlecht": {
+        "männlich": 2806.0,
+        "weiblich": 22976.0,
+        "Insgesamt": 25782.0
+      }
+    },
+    "01.03.2024 | Bremen": {
+      "Geschlecht": {
+        "männlich": 818.0,
+        "weiblich": 5829.0,
+        "Insgesamt": 6647.0
+      }
+    },
+    "01.03.2024 | Hamburg": {
+      "Geschlecht": {
+        "männlich": 2573.0,
+        "weiblich": 17032.0,
+        "Insgesamt": 19605.0
+      }
+    },
+    "01.03.2024 | Hessen": {
+      "Geschlecht": {
+        "männlich": 6219.0,
+        "weiblich": 56279.0,
+        "Insgesamt": 62498.0
+      }
+    },
+    "01.03.2024 | Mecklenburg-Vorpommern": {
+      "Geschlecht": {
+        "männlich": 1405.0,
+        "weiblich": 13132.0,
+        "Insgesamt": 14537.0
+      }
+    },
+    "01.03.2024 | Niedersachsen": {
+      "Geschlecht": {
+        "männlich": 5900.0,
+        "weiblich": 67940.0,
+        "Insgesamt": 73840.0
+      }
+    },
+    "01.03.2024 | Nordrhein-Westfalen": {
+      "Geschlecht": {
+        "männlich": 10741.0,
+        "weiblich": 133869.0,
+        "Insgesamt": 144610.0
+      }
+    },
+    "01.03.2024 | Rheinland-Pfalz": {
+      "Geschlecht": {
+        "männlich": 2687.0,
+        "weiblich": 36100.0,
+        "Insgesamt": 38787.0
+      }
+    },
+    "01.03.2024 | Saarland": {
+      "Geschlecht": {
+        "männlich": 625.0,
+        "weiblich": 7604.0,
+        "Insgesamt": 8229.0
+      }
+    },
+    "01.03.2024 | Sachsen": {
+      "Geschlecht": {
+        "männlich": 4404.0,
+        "weiblich": 35609.0,
+        "Insgesamt": 40013.0
+      }
+    },
+    "01.03.2024 | Sachsen-Anhalt": {
+      "Geschlecht": {
+        "männlich": 1665.0,
+        "weiblich": 18270.0,
+        "Insgesamt": 19935.0
+      }
+    },
+    "01.03.2024 | Schleswig-Holstein": {
+      "Geschlecht": {
+        "männlich": 2879.0,
+        "weiblich": 23199.0,
+        "Insgesamt": 26078.0
+      }
+    },
+    "01.03.2024 | Thüringen": {
+      "Geschlecht": {
+        "männlich": 1100.0,
+        "weiblich": 14820.0,
+        "Insgesamt": 15920.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "01.03.2024 | Baden-Württemberg",
+        "01.03.2024 | Bayern",
+        "01.03.2024 | Berlin",
+        "01.03.2024 | Brandenburg",
+        "01.03.2024 | Bremen",
+        "01.03.2024 | Hamburg",
+        "01.03.2024 | Hessen",
+        "01.03.2024 | Mecklenburg-Vorpommern",
+        "01.03.2024 | Niedersachsen",
+        "01.03.2024 | Nordrhein-Westfalen",
+        "01.03.2024 | Rheinland-Pfalz",
+        "01.03.2024 | Saarland",
+        "01.03.2024 | Sachsen",
+        "01.03.2024 | Sachsen-Anhalt",
+        "01.03.2024 | Schleswig-Holstein",
+        "01.03.2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.03.2024 | Baden-Württemberg']['Geschlecht']['männlich']",
+      "data['01.03.2024 | Niedersachsen']['Geschlecht']['weiblich']",
+      "data['01.03.2024 | Thüringen']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

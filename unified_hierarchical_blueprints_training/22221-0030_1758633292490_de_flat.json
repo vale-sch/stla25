@@ -1,0 +1,52 @@
+{
+  "file_name": "22221-0030_1758633292490_de_flat.csv",
+  "sheet_name": "22221-0030_1758633292490_de_flat",
+  "title": [
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Aufnahmeeinrichtung": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 50650
+      }
+    },
+    "Dezentrale Unterbringung": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 164710
+      }
+    },
+    "Gemeinschaftsunterkunft": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 199005
+      }
+    },
+    "Insgesamt": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 414365
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Aufnahmeeinrichtung",
+        "Dezentrale Unterbringung",
+        "Gemeinschaftsunterkunft",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Aufnahmeeinrichtung']['Empfänger von anderen Asylbewerberleistungen']['Anzahl']"
+    ]
+  }
+}

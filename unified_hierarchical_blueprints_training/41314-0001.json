@@ -1,0 +1,99 @@
+{
+  "file_name": "41314-0001.xlsx",
+  "sheet_name": "41314-0001",
+  "title": [
+    "Betriebe mit Schafhaltung: Deutschland, Stichmonat, Schafkategorien",
+    "Viehbestandserhebung Schafe",
+    "Deutschland",
+    "Betriebe mit Schafhaltung Schafe Stichmonat Schafkategorien"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:35:32"
+  ],
+  "data": {
+    "11/2024 | 11/2024 | Schafe unter 1 Jahr": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 8310.0
+      },
+      "Schafe": {
+        "Anzahl": 379900.0
+      }
+    },
+    "11/2024 | 11/2024 | Weibliche Schafe zur Zucht": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9560.0
+      },
+      "Schafe": {
+        "Anzahl": 1085800.0
+      }
+    },
+    "11/2024 | 11/2024 | Weibliche Schafe zur Zucht: Milchschafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 170.0
+      },
+      "Schafe": {
+        "Anzahl": 12700.0
+      }
+    },
+    "11/2024 | 11/2024 | Weibliche Schafe zur Zucht: Andere Mutterschafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9490.0
+      },
+      "Schafe": {
+        "Anzahl": 1073100.0
+      }
+    },
+    "11/2024 | 11/2024 | Schafböcke zur Zucht": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 7930.0
+      },
+      "Schafe": {
+        "Anzahl": 25600.0
+      }
+    },
+    "11/2024 | SCA-S | Andere Schafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 1790.0
+      },
+      "Schafe": {
+        "Anzahl": 19500.0
+      }
+    },
+    "11/2024 | SCA-S | Insgesamt": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9670.0
+      },
+      "Schafe": {
+        "Anzahl": 1510900.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": "<value>"
+      },
+      "Schafe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "11/2024 | 11/2024 | Schafe unter 1 Jahr",
+        "11/2024 | 11/2024 | Weibliche Schafe zur Zucht",
+        "11/2024 | 11/2024 | Weibliche Schafe zur Zucht: Milchschafe",
+        "11/2024 | 11/2024 | Weibliche Schafe zur Zucht: Andere Mutterschafe",
+        "11/2024 | 11/2024 | Schafböcke zur Zucht",
+        "11/2024 | SCA-S | Andere Schafe",
+        "11/2024 | SCA-S | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['11/2024 | 11/2024 | Schafe unter 1 Jahr']['Betriebe mit Schafhaltung']['Anzahl']",
+      "data['11/2024 | 11/2024 | Weibliche Schafe zur Zucht: Andere Mutterschafe']['Schafe']['Anzahl']"
+    ]
+  }
+}

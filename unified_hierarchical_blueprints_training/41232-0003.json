@@ -1,0 +1,77 @@
+{
+  "file_name": "41232-0003.xlsx",
+  "sheet_name": "41232-0003",
+  "title": [
+    "Erntemenge (Strauchbeeren): Deutschland, Jahre, Art der Verwendung",
+    "Erhebung über Strauchbeeren",
+    "Deutschland",
+    "Erntemenge (t)",
+    "Art der Verwendung Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:09"
+  ],
+  "data": {
+    "2012": {
+      "Art der Verwendung": {
+        "Tafelobst": 18161.9,
+        "Verwertungs-/Industrieobst": 9327.7,
+        "Nicht vermarktet": 468.6
+      }
+    },
+    "2015": {
+      "Art der Verwendung": {
+        "Tafelobst": 22804.1,
+        "Verwertungs-/Industrieobst": 13657.4,
+        "Nicht vermarktet": 992.6
+      }
+    },
+    "2018": {
+      "Art der Verwendung": {
+        "Tafelobst": 25852.1,
+        "Verwertungs-/Industrieobst": 15736.4,
+        "Nicht vermarktet": 1431.4
+      }
+    },
+    "2021": {
+      "Art der Verwendung": {
+        "Tafelobst": 28372.4,
+        "Verwertungs-/Industrieobst": 16185.8,
+        "Nicht vermarktet": 1003.1
+      }
+    },
+    "2024": {
+      "Art der Verwendung": {
+        "Tafelobst": 26489.2,
+        "Verwertungs-/Industrieobst": 9833.5,
+        "Nicht vermarktet": 717.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Verwendung": {
+        "Tafelobst": "<value>",
+        "Verwertungs-/Industrieobst": "<value>",
+        "Nicht vermarktet": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2012",
+        "2015",
+        "2018",
+        "2021",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Art der Verwendung']['Tafelobst']",
+      "data['2018']['Art der Verwendung']['Verwertungs-/Industrieobst']",
+      "data['2024']['Art der Verwendung']['Nicht vermarktet']"
+    ]
+  }
+}

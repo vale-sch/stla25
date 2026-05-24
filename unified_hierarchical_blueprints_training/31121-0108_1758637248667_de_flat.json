@@ -1,0 +1,5960 @@
+{
+  "file_name": "31121-0108_1758637248667_de_flat.csv",
+  "sheet_name": "31121-0108_1758637248667_de_flat",
+  "title": [
+    "Statistik der Baufertigstellungen",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1360.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 69.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1275.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 541259.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 244.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1939.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 8447.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 950.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 14556.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 6052953.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2609.0
+          },
+          "Wohnungen": {
+            "Anzahl": 25987.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 979.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 60.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1169.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 436056.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 232.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2224.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 34.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 19.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 235.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 73763.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 37.0
+          },
+          "Wohnungen": {
+            "Anzahl": 477.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1119.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 49.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 868.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 372237.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 169.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1119.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 4842.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 299.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4480.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2046703.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 802.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4842.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 785.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 528.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 191457.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 113.0
+          },
+          "Wohnungen": {
+            "Anzahl": 785.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 177.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 10.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 194.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 84667.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 39.0
+          },
+          "Wohnungen": {
+            "Anzahl": 354.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1586.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 127.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1991.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 862577.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 370.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3172.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 47.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 54.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22097.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 10.0
+          },
+          "Wohnungen": {
+            "Anzahl": 94.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 63.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 10.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 210.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 83595.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 36.0
+          },
+          "Wohnungen": {
+            "Anzahl": 446.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1998.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 519.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 7980.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3090816.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1419.0
+          },
+          "Wohnungen": {
+            "Anzahl": 17447.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 147.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 32.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 587.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 222502.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 109.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1345.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 34.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 19.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 235.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 73763.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 37.0
+          },
+          "Wohnungen": {
+            "Anzahl": 477.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 760.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 20.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 105.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 52857.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 19.0
+          },
+          "Wohnungen": {
+            "Anzahl": 526.0
+          }
+        }
+      }
+    },
+    "Bayern": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2652.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 127.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2530.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1163122.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 462.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3836.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 14262.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1239.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 22128.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 9749132.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3816.0
+          },
+          "Wohnungen": {
+            "Anzahl": 36344.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1583.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 79.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2099.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 956375.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 401.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4813.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 75.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 46.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 735.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 299945.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 122.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1924.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2399.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 104.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1934.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 900992.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 349.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2399.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 9693.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 572.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 9868.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4355499.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1668.0
+          },
+          "Wohnungen": {
+            "Anzahl": 9693.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1298.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 46.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 937.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 422255.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 175.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1298.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 663.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 141.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 156.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 71597.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 29.0
+          },
+          "Wohnungen": {
+            "Anzahl": 282.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2159.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 167.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2873.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1235112.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 495.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4318.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 53.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 54.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22226.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 10.0
+          },
+          "Wohnungen": {
+            "Anzahl": 106.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 112.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 15.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 441.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 190533.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 85.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1155.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2381.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 487.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 9146.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4032086.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1614.0
+          },
+          "Wohnungen": {
+            "Anzahl": 21158.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 227.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 30.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1071.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 476650.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 210.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3131.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 43.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 618.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 251990.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 103.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1347.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 13.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 241.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 126435.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 39.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1175.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 38.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 35244.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 278.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 116.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 47292.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 19.0
+          },
+          "Wohnungen": {
+            "Anzahl": 574.0
+          }
+        }
+      }
+    },
+    "Berlin": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 234.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 12.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 362.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 137411.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 71.0
+          },
+          "Wohnungen": {
+            "Anzahl": 805.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 765.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 79.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2128.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 846672.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 409.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5687.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 278.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 29.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1084.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 420602.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 218.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3410.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 278.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 32.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1376.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 544969.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 283.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4713.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 196.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 135.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 52091.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 24.0
+          },
+          "Wohnungen": {
+            "Anzahl": 196.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 470.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 15.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 369.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 169918.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 71.0
+          },
+          "Wohnungen": {
+            "Anzahl": 470.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 143.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 95.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 36397.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 21.0
+          },
+          "Wohnungen": {
+            "Anzahl": 143.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 27.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3329.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 27.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1305.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 39.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 61.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 28519.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 78.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 385.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 12.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4578.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 52.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 33.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 196.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 73209.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 39.0
+          },
+          "Wohnungen": {
+            "Anzahl": 540.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 250.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 60.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1654.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 622730.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 317.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4779.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 132.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 944.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 365483.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 189.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3135.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 224.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 32.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1343.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 530636.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 276.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4601.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 28.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 10806.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 8.0
+          },
+          "Wohnungen": {
+            "Anzahl": 61.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 44.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 25505.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 10.0
+          },
+          "Wohnungen": {
+            "Anzahl": 360.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 44.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 18337.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 9.0
+          },
+          "Wohnungen": {
+            "Anzahl": 128.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 13.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 6426.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 33.0
+          }
+        }
+      }
+    },
+    "Brandenburg": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 449.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 11.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 339.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 125665.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 68.0
+          },
+          "Wohnungen": {
+            "Anzahl": 646.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3576.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 149.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3978.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1562591.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 772.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7528.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 314.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 11.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 396.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 152323.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 84.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1003.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 46.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 19601.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 156.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 413.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 237.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 87177.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 49.0
+          },
+          "Wohnungen": {
+            "Anzahl": 413.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3008.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 60.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2161.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 846283.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 417.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3008.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 256.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 142.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 41677.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 33.0
+          },
+          "Wohnungen": {
+            "Anzahl": 256.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 601.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1472.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 208.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 8.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 215.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 79670.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 41.0
+          },
+          "Wohnungen": {
+            "Anzahl": 416.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1160.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 98.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 37016.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 18.0
+          },
+          "Wohnungen": {
+            "Anzahl": 225.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 354.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 80.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1559.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 622369.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 306.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3922.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 53.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 249.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 109261.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 50.0
+          },
+          "Wohnungen": {
+            "Anzahl": 729.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 45.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 19000.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 153.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 44.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 14269.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 182.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 225.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10.0
+          }
+        }
+      }
+    },
+    "Bremen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 10.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3849.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 17.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 116.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 9.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 225.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 81826.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 45.0
+          },
+          "Wohnungen": {
+            "Anzahl": 486.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 88.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 73.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 24286.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 16.0
+          },
+          "Wohnungen": {
+            "Anzahl": 143.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 36.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 18.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 308.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 95796.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 61.0
+          },
+          "Wohnungen": {
+            "Anzahl": 677.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 7.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2826.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 11.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 73.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 26572.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 14.0
+          },
+          "Wohnungen": {
+            "Anzahl": 69.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 79.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 41.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 14442.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 10.0
+          },
+          "Wohnungen": {
+            "Anzahl": 79.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1482.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1023.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 16.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 6052.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 32.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 362.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1397.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 31.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 135.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 49202.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 28.0
+          },
+          "Wohnungen": {
+            "Anzahl": 385.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 32.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 9482.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 5.0
+          },
+          "Wohnungen": {
+            "Anzahl": 62.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 18.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 300.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 92917.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 59.0
+          },
+          "Wohnungen": {
+            "Anzahl": 667.0
+          }
+        }
+      }
+    },
+    "Hamburg": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 108.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 84.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 37354.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 17.0
+          },
+          "Wohnungen": {
+            "Anzahl": 140.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 669.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 107.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2622.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1227336.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 461.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7189.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 189.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 255.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 107273.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 51.0
+          },
+          "Wohnungen": {
+            "Anzahl": 571.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 80.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 53.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 23871.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 80.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 254.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 10.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 236.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 125509.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 45.0
+          },
+          "Wohnungen": {
+            "Anzahl": 254.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 146.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 78.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 27129.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 18.0
+          },
+          "Wohnungen": {
+            "Anzahl": 146.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 25.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 25.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 10438.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 6.0
+          },
+          "Wohnungen": {
+            "Anzahl": 50.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 74.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 93.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 37846.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 18.0
+          },
+          "Wohnungen": {
+            "Anzahl": 148.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 6.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2203.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 26.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 6.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3045.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 337.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 86.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2141.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 984465.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 374.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5931.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 167.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 76741.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 31.0
+          },
+          "Wohnungen": {
+            "Anzahl": 393.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 150.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 79516.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 24.0
+          },
+          "Wohnungen": {
+            "Anzahl": 856.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1200.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        }
+      }
+    },
+    "Hessen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 447.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 24.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 459.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 179440.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 91.0
+          },
+          "Wohnungen": {
+            "Anzahl": 685.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3487.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 260.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4746.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1890753.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 898.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8752.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 356.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 20.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 450.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 173979.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 93.0
+          },
+          "Wohnungen": {
+            "Anzahl": 840.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 348.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 102.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1735.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 653753.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 312.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4028.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 327.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 13.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 262.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 102926.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 53.0
+          },
+          "Wohnungen": {
+            "Anzahl": 327.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2491.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 115.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2211.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 921867.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 418.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2491.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 289.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 9.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 192.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 70383.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 41.0
+          },
+          "Wohnungen": {
+            "Anzahl": 289.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 50.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 37.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 14620.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 50.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 85.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 108.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 41845.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 22.0
+          },
+          "Wohnungen": {
+            "Anzahl": 170.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 466.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 29.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 582.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 228806.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 112.0
+          },
+          "Wohnungen": {
+            "Anzahl": 932.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 23.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 9645.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 5.0
+          },
+          "Wohnungen": {
+            "Anzahl": 40.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 28.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 11581.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 6.0
+          },
+          "Wohnungen": {
+            "Anzahl": 46.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 88.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 34669.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 17.0
+          },
+          "Wohnungen": {
+            "Anzahl": 188.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 520.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 104.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1782.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 684752.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 339.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4110.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 47.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 10.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 235.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 93951.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 47.0
+          },
+          "Wohnungen": {
+            "Anzahl": 511.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 271.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 96.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1655.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 620524.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 297.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3904.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 10.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 12.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 171.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 55328.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 29.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1219.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 15.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 7028.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 28.0
+          }
+        }
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 95.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 60.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22882.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 103.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1752.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 67.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1878.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 714320.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 357.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3483.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 94.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 144.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 53362.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 25.0
+          },
+          "Wohnungen": {
+            "Anzahl": 275.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 13.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 61.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22530.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 161.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 87.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 51.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 19227.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 87.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1503.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1052.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 402681.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 205.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1503.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 36.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 17149.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 8.0
+          },
+          "Wohnungen": {
+            "Anzahl": 69.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 0.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 126.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 9.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3655.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 16.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 108.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 108.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 37964.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 21.0
+          },
+          "Wohnungen": {
+            "Anzahl": 216.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1091.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 141.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 38.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 718.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 273675.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 131.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1764.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 21.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 104.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 35122.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 16.0
+          },
+          "Wohnungen": {
+            "Anzahl": 198.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 12.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 60.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22404.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 160.0
+          }
+        }
+      }
+    },
+    "Niedersachsen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 919.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 23.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 651.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 218737.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 135.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1117.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 6611.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 324.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 7382.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2572263.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1418.0
+          },
+          "Wohnungen": {
+            "Anzahl": 12461.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 615.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 12.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 537.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 182133.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 113.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1046.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 593.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 104.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1988.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 659507.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 374.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4728.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 777.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 16.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 487.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 164980.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 101.0
+          },
+          "Wohnungen": {
+            "Anzahl": 777.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 5093.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 183.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4260.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1522888.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 808.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5093.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 512.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 299.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 102272.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 66.0
+          },
+          "Wohnungen": {
+            "Anzahl": 512.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 74.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 55.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 16826.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 74.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 119.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 118.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 38280.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 25.0
+          },
+          "Wohnungen": {
+            "Anzahl": 238.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 755.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 32.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 832.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 282664.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 162.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1510.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 31.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 31.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 9139.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 6.0
+          },
+          "Wohnungen": {
+            "Anzahl": 62.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 122.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 134.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 43628.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 28.0
+          },
+          "Wohnungen": {
+            "Anzahl": 244.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 46.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 15477.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 9.0
+          },
+          "Wohnungen": {
+            "Anzahl": 102.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 762.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 108.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2281.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 762191.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 447.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5811.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 72.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 207.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 70722.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 40.0
+          },
+          "Wohnungen": {
+            "Anzahl": 472.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 393.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 97.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1788.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 594444.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 333.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4378.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4520.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 47.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 11.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4609.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 32.0
+          }
+        }
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1964.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 36.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1688.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 607092.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 337.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2744.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 7782.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 657.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 14165.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5198071.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2554.0
+          },
+          "Wohnungen": {
+            "Anzahl": 27602.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1106.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 29.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1640.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 586716.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 310.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3426.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 49.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 19.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 309.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 97347.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 59.0
+          },
+          "Wohnungen": {
+            "Anzahl": 695.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1621.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 22.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1177.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 424179.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 238.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1621.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 4959.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 187.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4588.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1754117.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 825.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4959.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 789.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 499.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 169093.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 107.0
+          },
+          "Wohnungen": {
+            "Anzahl": 789.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 957.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 245.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 253.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 90412.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 50.0
+          },
+          "Wohnungen": {
+            "Anzahl": 490.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 988.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 46.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1226.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 451074.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 228.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1976.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 57.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 60.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 21538.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 114.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 750.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 98.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 258.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 92501.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 50.0
+          },
+          "Wohnungen": {
+            "Anzahl": 633.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1794.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 400.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8049.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2874568.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1449.0
+          },
+          "Wohnungen": {
+            "Anzahl": 18633.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 259.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1080.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 395185.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 191.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2518.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 44.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 18.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 304.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 95640.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 58.0
+          },
+          "Wohnungen": {
+            "Anzahl": 688.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 41.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 24.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 302.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 118312.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 51.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2034.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 900.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5.0
+          }
+        }
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 308.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 11.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 306.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 119878.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 61.0
+          },
+          "Wohnungen": {
+            "Anzahl": 478.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3304.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 199.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3930.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1599288.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 731.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5942.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 216.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 10.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 236.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 95764.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 48.0
+          },
+          "Wohnungen": {
+            "Anzahl": 452.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 159.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 55.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1035.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 402324.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 183.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2210.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 214.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 161.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 63088.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 32.0
+          },
+          "Wohnungen": {
+            "Anzahl": 214.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2569.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 112.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2326.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 967649.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 423.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2569.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 166.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 105.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 40028.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 24.0
+          },
+          "Wohnungen": {
+            "Anzahl": 166.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 14.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4892.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 16.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 76.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 94.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 36167.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 19.0
+          },
+          "Wohnungen": {
+            "Anzahl": 152.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 408.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 526.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 209515.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 98.0
+          },
+          "Wohnungen": {
+            "Anzahl": 816.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 14.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 14.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5425.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 28.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 20.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 31.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 12005.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 6.0
+          },
+          "Wohnungen": {
+            "Anzahl": 40.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 18.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 51.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 20623.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 9.0
+          },
+          "Wohnungen": {
+            "Anzahl": 112.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 326.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 63.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1068.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 417124.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 208.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2530.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 36.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 117.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 50311.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 22.0
+          },
+          "Wohnungen": {
+            "Anzahl": 258.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 121.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 50.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 928.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 359590.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 164.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1973.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 10.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5000.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 27.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 62.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 25837.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 11.0
+          },
+          "Wohnungen": {
+            "Anzahl": 181.0
+          }
+        }
+      }
+    },
+    "Saarland": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 34.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 12876.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 59.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 454.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 25.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 576.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 226045.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 105.0
+          },
+          "Wohnungen": {
+            "Anzahl": 868.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 31.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 10431.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 5.0
+          },
+          "Wohnungen": {
+            "Anzahl": 50.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 62.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 24786.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 175.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 22.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 20.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 7503.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 22.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 339.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 13.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 326.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 132388.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 59.0
+          },
+          "Wohnungen": {
+            "Anzahl": 339.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 12.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3611.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 11.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 450.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1263.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 63.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 78.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 31058.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 15.0
+          },
+          "Wohnungen": {
+            "Anzahl": 126.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1115.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 11.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4110.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 31.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 52.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 8.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 172.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 62599.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 32.0
+          },
+          "Wohnungen": {
+            "Anzahl": 403.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 9.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 17.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5705.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 33.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 59.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 23819.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 160.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 517.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 14.0
+          }
+        }
+      }
+    },
+    "Sachsen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 106.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 94.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 36073.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 19.0
+          },
+          "Wohnungen": {
+            "Anzahl": 169.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2341.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 97.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2522.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 934465.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 486.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4250.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 171.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 22.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 532.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 185262.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 100.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1195.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 104.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 26.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 662.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 236904.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 127.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1899.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 95.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 62.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 22989.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 95.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2101.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 60.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1633.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 621440.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 312.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2101.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 96.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 64.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 21109.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 96.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 12.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3967.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 17.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 8.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3186.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 16.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 102.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 124.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 49571.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 24.0
+          },
+          "Wohnungen": {
+            "Anzahl": 204.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2730.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 12.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 5.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1687.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 24.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 9898.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 58.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 138.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 32.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 765.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 263454.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 150.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1945.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 69.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 19.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 460.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 161423.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 86.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1087.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 80.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 23.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 575.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 199128.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 111.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1354.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 3.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 70.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 32122.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 518.0
+          }
+        }
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 83.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 59.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 21705.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 97.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1145.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 23.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1080.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 362250.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 205.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1809.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 86.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 136.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 51861.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 25.0
+          },
+          "Wohnungen": {
+            "Anzahl": 364.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 54.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 230.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 71652.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 40.0
+          },
+          "Wohnungen": {
+            "Anzahl": 607.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 78.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 46.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 15062.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 10.0
+          },
+          "Wohnungen": {
+            "Anzahl": 78.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1061.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 14.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 812.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 283387.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 156.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1061.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 56.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 31.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 10386.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 56.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 15.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2468.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 15.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1080.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 33.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 36.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 11343.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 66.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 829.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 7.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 8.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2483.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 14.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 10.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5563.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 13.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 51.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 8.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 231.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 67520.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 42.0
+          },
+          "Wohnungen": {
+            "Anzahl": 682.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 26.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 101.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 40646.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 17.0
+          },
+          "Wohnungen": {
+            "Anzahl": 300.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 32.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 6.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 215.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 66701.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 37.0
+          },
+          "Wohnungen": {
+            "Anzahl": 578.0
+          }
+        }
+      }
+    },
+    "Schleswig-Holstein": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 465.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 8.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 276.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 105071.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 57.0
+          },
+          "Wohnungen": {
+            "Anzahl": 506.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 2681.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 163.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 3885.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1537402.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 748.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8901.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 389.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 207.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 80786.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 46.0
+          },
+          "Wohnungen": {
+            "Anzahl": 396.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1410.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 442.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 245.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 93665.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 50.0
+          },
+          "Wohnungen": {
+            "Anzahl": 442.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1839.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 44.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1340.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 570787.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 260.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1839.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 385.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 203.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 78452.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 45.0
+          },
+          "Wohnungen": {
+            "Anzahl": 385.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 150.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 17.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 19.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 6648.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 34.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 310.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 11.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 325.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 138417.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 64.0
+          },
+          "Wohnungen": {
+            "Anzahl": 620.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 400.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 6.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 13.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 4758.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 30.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 521.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 106.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2190.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 807634.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 418.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6269.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1934.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 2.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 2.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1260.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 11.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 2.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 30.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 20564.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 6.0
+          },
+          "Wohnungen": {
+            "Anzahl": 173.0
+          }
+        }
+      }
+    },
+    "Thüringen": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 29.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 21.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 7063.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 30.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1058.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 61.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1118.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 390599.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 210.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1823.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 52.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 5.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 132.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 58916.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 28.0
+          },
+          "Wohnungen": {
+            "Anzahl": 292.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 54.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 8.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 194.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 65070.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 36.0
+          },
+          "Wohnungen": {
+            "Anzahl": 450.0
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 28.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 20.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 6793.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 28.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 931.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 37.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 722.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 277967.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 138.0
+          },
+          "Wohnungen": {
+            "Anzahl": 931.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 23.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 16.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 5841.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 16.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 9.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 2954.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 16.0
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 1.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 270.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 0.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2.0
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 75.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 85.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 32059.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 16.0
+          },
+          "Wohnungen": {
+            "Anzahl": 150.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 5.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 1.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 9.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3420.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 3.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 4.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 1075.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 51.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 20.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 301.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 77273.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 54.0
+          },
+          "Wohnungen": {
+            "Anzahl": 690.0
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": 24.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 4.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 108.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 49655.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 23.0
+          },
+          "Wohnungen": {
+            "Anzahl": 259.0
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": 35.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 7.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 181.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 61041.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 34.0
+          },
+          "Wohnungen": {
+            "Anzahl": 428.0
+          }
+        }
+      },
+      "Wohnheime": {
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": 1.0
+          },
+          "Nutzfläche": {
+            "1000 qm": 0.0
+          },
+          "Rauminhalt": {
+            "1000 cbm": 10.0
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": 3300.0
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 52.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Wohngebäude": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Wohngebäude mit 1 Wohnung": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Wohngebäude mit 2 Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Wohngebäude mit 3 oder mehr Wohnungen": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Wohnheime": {
+        "Doppelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Einzelhaus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Gereihtes Haus": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sonstiger Haustyp": {
+          "Neue Gebäude": {
+            "Anzahl": "<value>"
+          },
+          "Nutzfläche": {
+            "1000 qm": "<value>"
+          },
+          "Rauminhalt": {
+            "1000 cbm": "<value>"
+          },
+          "Veranschlagte Kosten des Bauwerks": {
+            "Tsd. EUR": "<value>"
+          },
+          "Wohnfläche der Wohnungen": {
+            "1000 qm": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Wohngebäude']['Doppelhaus']['Neue Gebäude']['Anzahl']",
+      "data['Niedersachsen']['Wohngebäude mit 2 Wohnungen']['Gereihtes Haus']['Neue Gebäude']['Anzahl']",
+      "data['Thüringen']['Wohnheime']['Sonstiger Haustyp']['Wohnungen']['Anzahl']"
+    ]
+  }
+}

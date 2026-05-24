@@ -1,0 +1,867 @@
+{
+  "file_name": "22517-0004.xlsx",
+  "sheet_name": "22517-0004",
+  "title": [
+    "Erzieherische Hilfen/Beratungen: Früheres Bundesgebiet/ Neue Länder, Jahre, Geschlecht, Migrationshintergrund, Art der Hilfe",
+    "Statistik der erzieherischen Hilfen",
+    "Begonnene erzieherische Hilfen/Beratungen (Anzahl)",
+    "Art der Hilfe Insgesamt männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "Früheres Bundesgebiet / Neue Länder: ohne Berlin.",
+    "Hilfe zur Erziehung § 27 SGB VIII:",
+    "Ohne Verbindung zu Hilfen gem. §§ 28 - 35 SGB VIII.",
+    "SGB-8-27-01-01, SGB-8-27-03-01, SGB-8-31:",
+    "Zahl der jungen Menschen in den entsprechenden Hilfearten.",
+    "Erziehungsberatung § 28 SGB VIII:",
+    "Der Anstieg der Erziehungsberatungen im Jahr 2022 ist unter",
+    "anderem auf eine Ausweitung der Erhebung um rein",
+    "telefonische Beratungsfälle zurückzuführen. Aufgrund der",
+    "Umstellung sollten die Angaben in 2022 dazu noch als",
+    "Untergrenze betrachtet werden.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:23:57"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2023,
+        "Ohne Migrationshintergrund": 2023,
+        "Insgesamt": 2023
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 2023,
+        "Ohne Migrationshintergrund": 2023,
+        "Insgesamt": 2023
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2023,
+        "Ohne Migrationshintergrund": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung § 27 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 7559.0,
+        "Ohne Migrationshintergrund": 9180.0,
+        "Insgesamt": 16739.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 5697.0,
+        "Ohne Migrationshintergrund": 8101.0,
+        "Insgesamt": 13798.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 13256.0,
+        "Ohne Migrationshintergrund": 17281.0,
+        "Insgesamt": 30537.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe z.Erziehung, vorrang. ambulant/teilstationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 4915.0,
+        "Ohne Migrationshintergrund": 5918.0,
+        "Insgesamt": 10833.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 3876.0,
+        "Ohne Migrationshintergrund": 5322.0,
+        "Insgesamt": 9198.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 8791.0,
+        "Ohne Migrationshintergrund": 11240.0,
+        "Insgesamt": 20031.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, familienorientiert": {
+      "männlich": {
+        "Mit Migrationshintergrund": 1379.0,
+        "Ohne Migrationshintergrund": 1978.0,
+        "Insgesamt": 3357.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 1117.0,
+        "Ohne Migrationshintergrund": 1860.0,
+        "Insgesamt": 2977.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2496.0,
+        "Ohne Migrationshintergrund": 3838.0,
+        "Insgesamt": 6334.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, orientiert am jungen Menschen": {
+      "männlich": {
+        "Mit Migrationshintergrund": 733.0,
+        "Ohne Migrationshintergrund": 691.0,
+        "Insgesamt": 1424.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 406.0,
+        "Ohne Migrationshintergrund": 498.0,
+        "Insgesamt": 904.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 1139.0,
+        "Ohne Migrationshintergrund": 1189.0,
+        "Insgesamt": 2328.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, vorrangig stationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 532.0,
+        "Ohne Migrationshintergrund": 593.0,
+        "Insgesamt": 1125.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 298.0,
+        "Ohne Migrationshintergrund": 421.0,
+        "Insgesamt": 719.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 830.0,
+        "Ohne Migrationshintergrund": 1014.0,
+        "Insgesamt": 1844.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe z.Erziehung, ergänzende bzw. sonstige Hilfe": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2112.0,
+        "Ohne Migrationshintergrund": 2669.0,
+        "Insgesamt": 4781.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 1523.0,
+        "Ohne Migrationshintergrund": 2358.0,
+        "Insgesamt": 3881.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 3635.0,
+        "Ohne Migrationshintergrund": 5027.0,
+        "Insgesamt": 8662.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Erziehungsberatung § 28 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 37511.0,
+        "Ohne Migrationshintergrund": 103265.0,
+        "Insgesamt": 140776.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 33513.0,
+        "Ohne Migrationshintergrund": 97836.0,
+        "Insgesamt": 131349.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 71024.0,
+        "Ohne Migrationshintergrund": 201101.0,
+        "Insgesamt": 272125.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Soziale Gruppenarbeit § 29 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2140.0,
+        "Ohne Migrationshintergrund": 2194.0,
+        "Insgesamt": 4334.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 867.0,
+        "Ohne Migrationshintergrund": 1197.0,
+        "Insgesamt": 2064.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 3007.0,
+        "Ohne Migrationshintergrund": 3391.0,
+        "Insgesamt": 6398.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung § 30 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 6780.0,
+        "Ohne Migrationshintergrund": 7889.0,
+        "Insgesamt": 14669.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 4526.0,
+        "Ohne Migrationshintergrund": 7849.0,
+        "Insgesamt": 12375.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 11306.0,
+        "Ohne Migrationshintergrund": 15738.0,
+        "Insgesamt": 27044.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung, Erziehungsbeistand": {
+      "männlich": {
+        "Mit Migrationshintergrund": 5695.0,
+        "Ohne Migrationshintergrund": 6904.0,
+        "Insgesamt": 12599.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 4079.0,
+        "Ohne Migrationshintergrund": 7156.0,
+        "Insgesamt": 11235.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 9774.0,
+        "Ohne Migrationshintergrund": 14060.0,
+        "Insgesamt": 23834.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung, Betreuungshelfer": {
+      "männlich": {
+        "Mit Migrationshintergrund": 1085.0,
+        "Ohne Migrationshintergrund": 985.0,
+        "Insgesamt": 2070.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 447.0,
+        "Ohne Migrationshintergrund": 693.0,
+        "Insgesamt": 1140.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 1532.0,
+        "Ohne Migrationshintergrund": 1678.0,
+        "Insgesamt": 3210.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Sozialpädagogische Familienhilfe, § 31 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 21050.0,
+        "Ohne Migrationshintergrund": 23057.0,
+        "Insgesamt": 44107.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 18043.0,
+        "Ohne Migrationshintergrund": 20911.0,
+        "Insgesamt": 38954.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 39093.0,
+        "Ohne Migrationshintergrund": 43968.0,
+        "Insgesamt": 83061.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Erziehung in einer Tagesgruppe § 32 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 1647.0,
+        "Ohne Migrationshintergrund": 2380.0,
+        "Insgesamt": 4027.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 548.0,
+        "Ohne Migrationshintergrund": 1023.0,
+        "Insgesamt": 1571.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2195.0,
+        "Ohne Migrationshintergrund": 3403.0,
+        "Insgesamt": 5598.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Vollzeitpflege § 33 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2590.0,
+        "Ohne Migrationshintergrund": 3788.0,
+        "Insgesamt": 6378.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 2073.0,
+        "Ohne Migrationshintergrund": 3770.0,
+        "Insgesamt": 5843.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 4663.0,
+        "Ohne Migrationshintergrund": 7558.0,
+        "Insgesamt": 12221.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 14277.0,
+        "Ohne Migrationshintergrund": 6637.0,
+        "Insgesamt": 20914.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 5654.0,
+        "Ohne Migrationshintergrund": 7282.0,
+        "Insgesamt": 12936.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 19931.0,
+        "Ohne Migrationshintergrund": 13919.0,
+        "Insgesamt": 33850.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung, in einer Einrichtung": {
+      "männlich": {
+        "Mit Migrationshintergrund": 13661.0,
+        "Ohne Migrationshintergrund": 6335.0,
+        "Insgesamt": 19996.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 5346.0,
+        "Ohne Migrationshintergrund": 6915.0,
+        "Insgesamt": 12261.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 19007.0,
+        "Ohne Migrationshintergrund": 13250.0,
+        "Insgesamt": 32257.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung, in einer sonst. betreuten Wohnform": {
+      "männlich": {
+        "Mit Migrationshintergrund": 616.0,
+        "Ohne Migrationshintergrund": 302.0,
+        "Insgesamt": 918.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 308.0,
+        "Ohne Migrationshintergrund": 367.0,
+        "Insgesamt": 675.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 924.0,
+        "Ohne Migrationshintergrund": 669.0,
+        "Insgesamt": 1593.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 1612.0,
+        "Ohne Migrationshintergrund": 625.0,
+        "Insgesamt": 2237.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 584.0,
+        "Ohne Migrationshintergrund": 676.0,
+        "Insgesamt": 1260.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2196.0,
+        "Ohne Migrationshintergrund": 1301.0,
+        "Insgesamt": 3497.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 8434.0,
+        "Ohne Migrationshintergrund": 20259.0,
+        "Insgesamt": 28693.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 3480.0,
+        "Ohne Migrationshintergrund": 10048.0,
+        "Insgesamt": 13528.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 11914.0,
+        "Ohne Migrationshintergrund": 30307.0,
+        "Insgesamt": 42221.0
+      }
+    },
+    "Früheres Bundesgebiet | Früheres Bundesgebiet | Eingliederungshilfe, ambulant/teilstationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 7706.0,
+        "Ohne Migrationshintergrund": 18117.0,
+        "Insgesamt": 25823.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 2861.0,
+        "Ohne Migrationshintergrund": 8118.0,
+        "Insgesamt": 10979.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 10567.0,
+        "Ohne Migrationshintergrund": 26235.0,
+        "Insgesamt": 36802.0
+      }
+    },
+    "Früheres Bundesgebiet | SGB-8-35A-02 | Eingliederungshilfe, stationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 728.0,
+        "Ohne Migrationshintergrund": 2142.0,
+        "Insgesamt": 2870.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 619.0,
+        "Ohne Migrationshintergrund": 1930.0,
+        "Insgesamt": 2549.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 1347.0,
+        "Ohne Migrationshintergrund": 4072.0,
+        "Insgesamt": 5419.0
+      }
+    },
+    "Früheres Bundesgebiet | SGB-8-35A-02 | Insgesamt": {
+      "männlich": {
+        "Mit Migrationshintergrund": 103600.0,
+        "Ohne Migrationshintergrund": 179274.0,
+        "Insgesamt": 282874.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 74985.0,
+        "Ohne Migrationshintergrund": 158693.0,
+        "Insgesamt": 233678.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 178585.0,
+        "Ohne Migrationshintergrund": 337967.0,
+        "Insgesamt": 516552.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe zur Erziehung § 27 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 432.0,
+        "Ohne Migrationshintergrund": 2330.0,
+        "Insgesamt": 2762.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 366.0,
+        "Ohne Migrationshintergrund": 2086.0,
+        "Insgesamt": 2452.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 798.0,
+        "Ohne Migrationshintergrund": 4416.0,
+        "Insgesamt": 5214.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe z.Erziehung, vorrang. ambulant/teilstationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 278.0,
+        "Ohne Migrationshintergrund": 1470.0,
+        "Insgesamt": 1748.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 228.0,
+        "Ohne Migrationshintergrund": 1301.0,
+        "Insgesamt": 1529.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 506.0,
+        "Ohne Migrationshintergrund": 2771.0,
+        "Insgesamt": 3277.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe zur Erziehung, familienorientiert": {
+      "männlich": {
+        "Mit Migrationshintergrund": 90.0,
+        "Ohne Migrationshintergrund": 555.0,
+        "Insgesamt": 645.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 108.0,
+        "Ohne Migrationshintergrund": 519.0,
+        "Insgesamt": 627.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 198.0,
+        "Ohne Migrationshintergrund": 1074.0,
+        "Insgesamt": 1272.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe zur Erziehung, orientiert am jungen Menschen": {
+      "männlich": {
+        "Mit Migrationshintergrund": 19.0,
+        "Ohne Migrationshintergrund": 114.0,
+        "Insgesamt": 133.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 12.0,
+        "Ohne Migrationshintergrund": 111.0,
+        "Insgesamt": 123.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 31.0,
+        "Ohne Migrationshintergrund": 225.0,
+        "Insgesamt": 256.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe zur Erziehung, vorrangig stationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 45.0,
+        "Ohne Migrationshintergrund": 191.0,
+        "Insgesamt": 236.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 18.0,
+        "Ohne Migrationshintergrund": 155.0,
+        "Insgesamt": 173.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 63.0,
+        "Ohne Migrationshintergrund": 346.0,
+        "Insgesamt": 409.0
+      }
+    },
+    "Neue Länder | Neue Länder | Hilfe z.Erziehung, ergänzende bzw. sonstige Hilfe": {
+      "männlich": {
+        "Mit Migrationshintergrund": 109.0,
+        "Ohne Migrationshintergrund": 669.0,
+        "Insgesamt": 778.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 120.0,
+        "Ohne Migrationshintergrund": 630.0,
+        "Insgesamt": 750.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 229.0,
+        "Ohne Migrationshintergrund": 1299.0,
+        "Insgesamt": 1528.0
+      }
+    },
+    "Neue Länder | Neue Länder | Erziehungsberatung § 28 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2150.0,
+        "Ohne Migrationshintergrund": 22767.0,
+        "Insgesamt": 24917.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 1811.0,
+        "Ohne Migrationshintergrund": 21903.0,
+        "Insgesamt": 23714.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 3961.0,
+        "Ohne Migrationshintergrund": 44670.0,
+        "Insgesamt": 48631.0
+      }
+    },
+    "Neue Länder | Neue Länder | Soziale Gruppenarbeit § 29 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 49.0,
+        "Ohne Migrationshintergrund": 318.0,
+        "Insgesamt": 367.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 21.0,
+        "Ohne Migrationshintergrund": 134.0,
+        "Insgesamt": 155.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 70.0,
+        "Ohne Migrationshintergrund": 452.0,
+        "Insgesamt": 522.0
+      }
+    },
+    "Neue Länder | Neue Länder | Einzelbetreuung § 30 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 636.0,
+        "Ohne Migrationshintergrund": 2285.0,
+        "Insgesamt": 2921.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 340.0,
+        "Ohne Migrationshintergrund": 2188.0,
+        "Insgesamt": 2528.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 976.0,
+        "Ohne Migrationshintergrund": 4473.0,
+        "Insgesamt": 5449.0
+      }
+    },
+    "Neue Länder | Neue Länder | Einzelbetreuung, Erziehungsbeistand": {
+      "männlich": {
+        "Mit Migrationshintergrund": 541.0,
+        "Ohne Migrationshintergrund": 2015.0,
+        "Insgesamt": 2556.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 281.0,
+        "Ohne Migrationshintergrund": 1967.0,
+        "Insgesamt": 2248.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 822.0,
+        "Ohne Migrationshintergrund": 3982.0,
+        "Insgesamt": 4804.0
+      }
+    },
+    "Neue Länder | Neue Länder | Einzelbetreuung, Betreuungshelfer": {
+      "männlich": {
+        "Mit Migrationshintergrund": 95.0,
+        "Ohne Migrationshintergrund": 270.0,
+        "Insgesamt": 365.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 59.0,
+        "Ohne Migrationshintergrund": 221.0,
+        "Insgesamt": 280.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 154.0,
+        "Ohne Migrationshintergrund": 491.0,
+        "Insgesamt": 645.0
+      }
+    },
+    "Neue Länder | Neue Länder | Sozialpädagogische Familienhilfe, § 31 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 1615.0,
+        "Ohne Migrationshintergrund": 6863.0,
+        "Insgesamt": 8478.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 1418.0,
+        "Ohne Migrationshintergrund": 6312.0,
+        "Insgesamt": 7730.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 3033.0,
+        "Ohne Migrationshintergrund": 13175.0,
+        "Insgesamt": 16208.0
+      }
+    },
+    "Neue Länder | Neue Länder | Erziehung in einer Tagesgruppe § 32 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 108.0,
+        "Ohne Migrationshintergrund": 798.0,
+        "Insgesamt": 906.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 45.0,
+        "Ohne Migrationshintergrund": 432.0,
+        "Insgesamt": 477.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 153.0,
+        "Ohne Migrationshintergrund": 1230.0,
+        "Insgesamt": 1383.0
+      }
+    },
+    "Neue Länder | Neue Länder | Vollzeitpflege § 33 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 154.0,
+        "Ohne Migrationshintergrund": 806.0,
+        "Insgesamt": 960.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 108.0,
+        "Ohne Migrationshintergrund": 766.0,
+        "Insgesamt": 874.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 262.0,
+        "Ohne Migrationshintergrund": 1572.0,
+        "Insgesamt": 1834.0
+      }
+    },
+    "Neue Länder | Neue Länder | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2200.0,
+        "Ohne Migrationshintergrund": 2529.0,
+        "Insgesamt": 4729.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 522.0,
+        "Ohne Migrationshintergrund": 2506.0,
+        "Insgesamt": 3028.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2722.0,
+        "Ohne Migrationshintergrund": 5035.0,
+        "Insgesamt": 7757.0
+      }
+    },
+    "Neue Länder | Neue Länder | Heimerziehung, in einer Einrichtung": {
+      "männlich": {
+        "Mit Migrationshintergrund": 2184.0,
+        "Ohne Migrationshintergrund": 2493.0,
+        "Insgesamt": 4677.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 513.0,
+        "Ohne Migrationshintergrund": 2473.0,
+        "Insgesamt": 2986.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 2697.0,
+        "Ohne Migrationshintergrund": 4966.0,
+        "Insgesamt": 7663.0
+      }
+    },
+    "Neue Länder | Neue Länder | Heimerziehung, in einer sonst. betreuten Wohnform": {
+      "männlich": {
+        "Mit Migrationshintergrund": 16.0,
+        "Ohne Migrationshintergrund": 36.0,
+        "Insgesamt": 52.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 9.0,
+        "Ohne Migrationshintergrund": 33.0,
+        "Insgesamt": 42.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 25.0,
+        "Ohne Migrationshintergrund": 69.0,
+        "Insgesamt": 94.0
+      }
+    },
+    "Neue Länder | Neue Länder | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 65.0,
+        "Ohne Migrationshintergrund": 106.0,
+        "Insgesamt": 171.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 15.0,
+        "Ohne Migrationshintergrund": 64.0,
+        "Insgesamt": 79.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 80.0,
+        "Ohne Migrationshintergrund": 170.0,
+        "Insgesamt": 250.0
+      }
+    },
+    "Neue Länder | Neue Länder | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII": {
+      "männlich": {
+        "Mit Migrationshintergrund": 413.0,
+        "Ohne Migrationshintergrund": 3568.0,
+        "Insgesamt": 3981.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 178.0,
+        "Ohne Migrationshintergrund": 1535.0,
+        "Insgesamt": 1713.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 591.0,
+        "Ohne Migrationshintergrund": 5103.0,
+        "Insgesamt": 5694.0
+      }
+    },
+    "Neue Länder | Neue Länder | Eingliederungshilfe, ambulant/teilstationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 366.0,
+        "Ohne Migrationshintergrund": 3122.0,
+        "Insgesamt": 3488.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 149.0,
+        "Ohne Migrationshintergrund": 1214.0,
+        "Insgesamt": 1363.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 515.0,
+        "Ohne Migrationshintergrund": 4336.0,
+        "Insgesamt": 4851.0
+      }
+    },
+    "Neue Länder | SGB-8-35A-02 | Eingliederungshilfe, stationär": {
+      "männlich": {
+        "Mit Migrationshintergrund": 47.0,
+        "Ohne Migrationshintergrund": 446.0,
+        "Insgesamt": 493.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 29.0,
+        "Ohne Migrationshintergrund": 321.0,
+        "Insgesamt": 350.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 76.0,
+        "Ohne Migrationshintergrund": 767.0,
+        "Insgesamt": 843.0
+      }
+    },
+    "Neue Länder | SGB-8-35A-02 | Insgesamt": {
+      "männlich": {
+        "Mit Migrationshintergrund": 7822.0,
+        "Ohne Migrationshintergrund": 42370.0,
+        "Insgesamt": 50192.0
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": 4824.0,
+        "Ohne Migrationshintergrund": 37926.0,
+        "Insgesamt": 42750.0
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": 12646.0,
+        "Ohne Migrationshintergrund": 80296.0,
+        "Insgesamt": 92942.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": {
+        "Mit Migrationshintergrund": "<value>",
+        "Ohne Migrationshintergrund": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "weiblich": {
+        "Mit Migrationshintergrund": "<value>",
+        "Ohne Migrationshintergrund": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Insgesamt": {
+        "Mit Migrationshintergrund": "<value>",
+        "Ohne Migrationshintergrund": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 45,
+      "total_count": 45,
+      "sampled_headers": [
+        "2023 | 2023",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung § 27 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe z.Erziehung, vorrang. ambulant/teilstationär",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, familienorientiert",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, orientiert am jungen Menschen",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe zur Erziehung, vorrangig stationär",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Hilfe z.Erziehung, ergänzende bzw. sonstige Hilfe",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Erziehungsberatung § 28 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Soziale Gruppenarbeit § 29 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung § 30 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung, Erziehungsbeistand",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Einzelbetreuung, Betreuungshelfer",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Sozialpädagogische Familienhilfe, § 31 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Erziehung in einer Tagesgruppe § 32 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Vollzeitpflege § 33 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung, in einer Einrichtung",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Heimerziehung, in einer sonst. betreuten Wohnform",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII",
+        "Früheres Bundesgebiet | Früheres Bundesgebiet | Eingliederungshilfe, ambulant/teilstationär",
+        "Früheres Bundesgebiet | SGB-8-35A-02 | Eingliederungshilfe, stationär",
+        "Früheres Bundesgebiet | SGB-8-35A-02 | Insgesamt",
+        "Neue Länder | Neue Länder | Hilfe zur Erziehung § 27 SGB VIII",
+        "Neue Länder | Neue Länder | Hilfe z.Erziehung, vorrang. ambulant/teilstationär",
+        "Neue Länder | Neue Länder | Hilfe zur Erziehung, familienorientiert",
+        "Neue Länder | Neue Länder | Hilfe zur Erziehung, orientiert am jungen Menschen",
+        "Neue Länder | Neue Länder | Hilfe zur Erziehung, vorrangig stationär",
+        "Neue Länder | Neue Länder | Hilfe z.Erziehung, ergänzende bzw. sonstige Hilfe",
+        "Neue Länder | Neue Länder | Erziehungsberatung § 28 SGB VIII",
+        "Neue Länder | Neue Länder | Soziale Gruppenarbeit § 29 SGB VIII",
+        "Neue Länder | Neue Länder | Einzelbetreuung § 30 SGB VIII",
+        "Neue Länder | Neue Länder | Einzelbetreuung, Erziehungsbeistand",
+        "Neue Länder | Neue Länder | Einzelbetreuung, Betreuungshelfer",
+        "Neue Länder | Neue Länder | Sozialpädagogische Familienhilfe, § 31 SGB VIII",
+        "Neue Länder | Neue Länder | Erziehung in einer Tagesgruppe § 32 SGB VIII",
+        "Neue Länder | Neue Länder | Vollzeitpflege § 33 SGB VIII",
+        "Neue Länder | Neue Länder | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII",
+        "Neue Länder | Neue Länder | Heimerziehung, in einer Einrichtung",
+        "Neue Länder | Neue Länder | Heimerziehung, in einer sonst. betreuten Wohnform",
+        "Neue Länder | Neue Länder | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII",
+        "Neue Länder | Neue Länder | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII",
+        "Neue Länder | Neue Länder | Eingliederungshilfe, ambulant/teilstationär",
+        "Neue Länder | SGB-8-35A-02 | Eingliederungshilfe, stationär",
+        "Neue Länder | SGB-8-35A-02 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['männlich']['Mit Migrationshintergrund']",
+      "data['Früheres Bundesgebiet | SGB-8-35A-02 | Insgesamt']['weiblich']['Ohne Migrationshintergrund']",
+      "data['Neue Länder | SGB-8-35A-02 | Insgesamt']['Insgesamt']['Insgesamt']"
+    ]
+  }
+}

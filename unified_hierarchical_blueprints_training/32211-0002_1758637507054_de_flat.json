@@ -1,0 +1,367 @@
+{
+  "file_name": "32211-0002_1758637507054_de_flat.csv",
+  "sheet_name": "32211-0002_1758637507054_de_flat",
+  "title": [
+    "Erhebung der öffentlichen Wasserversorgung",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 198631.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 370118.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 119955.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 10545.0
+        }
+      }
+    },
+    "Bayern": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 26268.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 627215.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 181220.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 75885.0
+        }
+      }
+    },
+    "Berlin": {
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 66248.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 162982.0
+        }
+      }
+    },
+    "Brandenburg": {
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 130492.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 9059.0
+        }
+      }
+    },
+    "Bremen": {
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 13401.0
+        }
+      }
+    },
+    "Hamburg": {
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 115871.0
+        }
+      }
+    },
+    "Hessen": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 37.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 275995.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 38480.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 44722.0
+        }
+      }
+    },
+    "Insgesamt": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 723116.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 3327212.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 429063.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 842299.0
+        }
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 12809.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 82002.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 2970.0
+        }
+      }
+    },
+    "Niedersachsen": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 71955.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 486436.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 8323.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 2039.0
+        }
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 207896.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 570198.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 22333.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 407464.0
+        }
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 5390.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 182902.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 28173.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 42306.0
+        }
+      }
+    },
+    "Saarland": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 4240.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 58866.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 2166.0
+        }
+      }
+    },
+    "Sachsen": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 141149.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 63242.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 12252.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 66468.0
+        }
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 902.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 52844.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 543.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 17571.0
+        }
+      }
+    },
+    "Schleswig-Holstein": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 160.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 183150.0
+        }
+      }
+    },
+    "Thüringen": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 53679.0
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 48232.0
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 15618.0
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": 288.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Fluss-, Seen- und Talsperrenwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Quellwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Uferfiltrat, angereichertes Grundwasser": {
+        "Wassergewinnung": {
+          "1000 cbm": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Insgesamt",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Fluss-, Seen- und Talsperrenwasser']['Wassergewinnung']['1000 cbm']",
+      "data['Mecklenburg-Vorpommern']['Quellwasser']['Wassergewinnung']['1000 cbm']",
+      "data['Thüringen']['Uferfiltrat, angereichertes Grundwasser']['Wassergewinnung']['1000 cbm']"
+    ]
+  }
+}

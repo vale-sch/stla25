@@ -1,0 +1,255 @@
+{
+  "file_name": "22221-0029_1758633289660_de_flat.csv",
+  "sheet_name": "22221-0029_1758633289660_de_flat",
+  "title": [
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "18 bis unter 25 Jahre": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 11115
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 1510
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 46060
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 21785
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 82135
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 1665
+        }
+      }
+    },
+    "25 bis unter 50 Jahre": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 31865
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 5945
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 93085
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 62675
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 197085
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 3515
+        }
+      }
+    },
+    "50 bis unter 65 Jahre": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 1375
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 760
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 9500
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 11095
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 23120
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 395
+        }
+      }
+    },
+    "65 Jahre und mehr": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 200
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 230
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 2410
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 5400
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 8345
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 105
+        }
+      }
+    },
+    "Insgesamt": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 52970
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 11400
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 192405
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 150465
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 414365
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 7130
+        }
+      }
+    },
+    "unter 18 Jahre": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 8415
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 2950
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 41350
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 49510
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 103680
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": 1450
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Afrika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Amerika": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Asien": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Europa": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige": {
+        "Empfänger von anderen Asylbewerberleistungen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "18 bis unter 25 Jahre",
+        "25 bis unter 50 Jahre",
+        "50 bis unter 65 Jahre",
+        "65 Jahre und mehr",
+        "Insgesamt",
+        "unter 18 Jahre"
+      ]
+    },
+    "example_access_paths": [
+      "data['18 bis unter 25 Jahre']['Afrika']['Empfänger von anderen Asylbewerberleistungen']['Anzahl']",
+      "data['65 Jahre und mehr']['Europa']['Empfänger von anderen Asylbewerberleistungen']['Anzahl']",
+      "data['unter 18 Jahre']['Sonstige']['Empfänger von anderen Asylbewerberleistungen']['Anzahl']"
+    ]
+  }
+}

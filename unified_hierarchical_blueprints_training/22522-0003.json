@@ -1,0 +1,88 @@
+{
+  "file_name": "22522-0003.xlsx",
+  "sheet_name": "22522-0003",
+  "title": [
+    "Sorgeerklärungen: Deutschland, Jahre, Art der Sorgeerklärung",
+    "Statistik der Pflegeerlaubnis, Vormundschaften etc",
+    "Deutschland",
+    "Sorgeerklärungen (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:01:04"
+  ],
+  "data": {
+    "Von beiden Elternteilen abgegeb. Sorgeerklärungen": {
+      "2013": 160644.0,
+      "2014": 172531.0,
+      "2015": 178689.0,
+      "2016": 190784.0,
+      "2017": 194597.0,
+      "2018": 197808.0,
+      "2019": 192193.0,
+      "2020": 181693.0,
+      "2021": 194826.0,
+      "2022": 189142.0,
+      "2023": 176820.0,
+      "2024": 167225.0
+    },
+    "Durch Entscheidung des Familiengerichts": {
+      "2013": 732.0,
+      "2014": 1455.0,
+      "2015": 1317.0,
+      "2016": 1228.0,
+      "2017": 1276.0,
+      "2018": 1109.0,
+      "2019": 1063.0,
+      "2020": 964.0,
+      "2021": 1146.0,
+      "2022": 1512.0,
+      "2023": 1237.0,
+      "2024": 1329.0
+    },
+    "Insgesamt": {
+      "2013": 161376.0,
+      "2014": 173986.0,
+      "2015": 180006.0,
+      "2016": 192012.0,
+      "2017": 195873.0,
+      "2018": 198917.0,
+      "2019": 193256.0,
+      "2020": 182657.0,
+      "2021": 195972.0,
+      "2022": 190654.0,
+      "2023": 178057.0,
+      "2024": 168554.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2013": "<value>",
+      "2014": "<value>",
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Von beiden Elternteilen abgegeb. Sorgeerklärungen",
+        "Durch Entscheidung des Familiengerichts",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Von beiden Elternteilen abgegeb. Sorgeerklärungen']['2013']",
+      "data['Durch Entscheidung des Familiengerichts']['2019']",
+      "data['Insgesamt']['2024']"
+    ]
+  }
+}

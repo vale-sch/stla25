@@ -1,0 +1,248 @@
+{
+  "file_name": "41312-0002_1758638569331_de_flat.csv",
+  "sheet_name": "41312-0002_1758638569331_de_flat",
+  "title": [
+    "Viehbestandserhebung Rinder",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "Angler": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 1508
+      },
+      "Rinder": {
+        "Anzahl": 21850
+      }
+    },
+    "Angus": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 9086
+      },
+      "Rinder": {
+        "Anzahl": 117694
+      }
+    },
+    "Braunvieh": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 14209
+      },
+      "Rinder": {
+        "Anzahl": 265172
+      }
+    },
+    "Büffel, Bison/Wisent": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 788
+      },
+      "Rinder": {
+        "Anzahl": 11735
+      }
+    },
+    "Charolais": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 7984
+      },
+      "Rinder": {
+        "Anzahl": 97561
+      }
+    },
+    "Dexter": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 2298
+      },
+      "Rinder": {
+        "Anzahl": 13641
+      }
+    },
+    "Doppelnutzung Rotbunt": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 2703
+      },
+      "Rinder": {
+        "Anzahl": 57457
+      }
+    },
+    "Doppelnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 72459
+      },
+      "Rinder": {
+        "Anzahl": 3507505
+      }
+    },
+    "Fleckvieh": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 55311
+      },
+      "Rinder": {
+        "Anzahl": 2951860
+      }
+    },
+    "Fleckvieh-Simmental": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 10080
+      },
+      "Rinder": {
+        "Anzahl": 116556
+      }
+    },
+    "Fleischnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 90768
+      },
+      "Rinder": {
+        "Anzahl": 2267473
+      }
+    },
+    "Holstein-Rotbunt": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 24257
+      },
+      "Rinder": {
+        "Anzahl": 436310
+      }
+    },
+    "Holstein-Schwarzbunt": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 35599
+      },
+      "Rinder": {
+        "Anzahl": 3850843
+      }
+    },
+    "Insgesamt": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 122567
+      },
+      "Rinder": {
+        "Anzahl": 10335327
+      }
+    },
+    "Jersey": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 3891
+      },
+      "Rinder": {
+        "Anzahl": 33575
+      }
+    },
+    "Kreuzung Fleischrind mit Fleischrind": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 37058
+      },
+      "Rinder": {
+        "Anzahl": 523534
+      }
+    },
+    "Kreuzung Fleischrind mit Milchrind": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 53478
+      },
+      "Rinder": {
+        "Anzahl": 855583
+      }
+    },
+    "Kreuzung Milchrind mit Milchrind": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 19146
+      },
+      "Rinder": {
+        "Anzahl": 197531
+      }
+    },
+    "Limousin": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 13211
+      },
+      "Rinder": {
+        "Anzahl": 192946
+      }
+    },
+    "Milchnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 43272
+      },
+      "Rinder": {
+        "Anzahl": 4560349
+      }
+    },
+    "Sonstige Doppelnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 28066
+      },
+      "Rinder": {
+        "Anzahl": 200908
+      }
+    },
+    "Sonstige Fleischnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 33407
+      },
+      "Rinder": {
+        "Anzahl": 351864
+      }
+    },
+    "Sonstige Milchnutzungsrassen": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 1791
+      },
+      "Rinder": {
+        "Anzahl": 20240
+      }
+    },
+    "Vorderwälder": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 1913
+      },
+      "Rinder": {
+        "Anzahl": 18467
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haltungen mit Rindern": {
+        "Anzahl": "<value>"
+      },
+      "Rinder": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 24,
+      "total_count": 24,
+      "sampled_headers": [
+        "Angler",
+        "Angus",
+        "Braunvieh",
+        "Büffel, Bison/Wisent",
+        "Charolais",
+        "Dexter",
+        "Doppelnutzung Rotbunt",
+        "Doppelnutzungsrassen",
+        "Fleckvieh",
+        "Fleckvieh-Simmental",
+        "Fleischnutzungsrassen",
+        "Holstein-Rotbunt",
+        "Holstein-Schwarzbunt",
+        "Insgesamt",
+        "Jersey",
+        "Kreuzung Fleischrind mit Fleischrind",
+        "Kreuzung Fleischrind mit Milchrind",
+        "Kreuzung Milchrind mit Milchrind",
+        "Limousin",
+        "Milchnutzungsrassen",
+        "Sonstige Doppelnutzungsrassen",
+        "Sonstige Fleischnutzungsrassen",
+        "Sonstige Milchnutzungsrassen",
+        "Vorderwälder"
+      ]
+    },
+    "example_access_paths": [
+      "data['Angler']['Haltungen mit Rindern']['Anzahl']",
+      "data['Holstein-Schwarzbunt']['Rinder']['Anzahl']"
+    ]
+  }
+}

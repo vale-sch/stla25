@@ -1,0 +1,101 @@
+{
+  "file_name": "52311-0053.xlsx",
+  "sheet_name": "52311-0053",
+  "title": [
+    "Gewerbeanmeldungen: Deutschland, Jahre, Grund der Gewerbeanmeldung, Art der Niederlassung",
+    "Gewerbeanzeigenstatistik",
+    "Deutschland",
+    "Gewerbeanmeldungen (Anzahl)",
+    "Grund der Gewerbeanmeldung Jahr Art der Niederlassung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:41:31"
+  ],
+  "data": {
+    "2024": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": 2024,
+        "Umwandlung": 2024,
+        "Zuzug": 2024,
+        "Rechtsformwechsel": 2024,
+        "Gesellschaftereintritt": 2024,
+        "Erbfolge/Kauf/Pacht": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Hauptniederlassung": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": 562933.0,
+        "Umwandlung": 1038.0,
+        "Zuzug": 71833.0,
+        "Rechtsformwechsel": 7736.0,
+        "Gesellschaftereintritt": 2497.0,
+        "Erbfolge/Kauf/Pacht": 27049.0,
+        "Insgesamt": 673086.0
+      }
+    },
+    "2024 | Zweigniederlassung": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": 7161.0,
+        "Umwandlung": 260.0,
+        "Zuzug": 401.0,
+        "Rechtsformwechsel": 338.0,
+        "Gesellschaftereintritt": 52.0,
+        "Erbfolge/Kauf/Pacht": 1516.0,
+        "Insgesamt": 9728.0
+      }
+    },
+    "2024 | Unselbständige Zweigstelle": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": 24421.0,
+        "Umwandlung": 1976.0,
+        "Zuzug": 899.0,
+        "Rechtsformwechsel": 1838.0,
+        "Gesellschaftereintritt": 265.0,
+        "Erbfolge/Kauf/Pacht": 4201.0,
+        "Insgesamt": 33600.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": 594515.0,
+        "Umwandlung": 3274.0,
+        "Zuzug": 73133.0,
+        "Rechtsformwechsel": 9912.0,
+        "Gesellschaftereintritt": 2814.0,
+        "Erbfolge/Kauf/Pacht": 32766.0,
+        "Insgesamt": 716414.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Grund der Gewerbeanmeldung": {
+        "Neugründung": "<value>",
+        "Umwandlung": "<value>",
+        "Zuzug": "<value>",
+        "Rechtsformwechsel": "<value>",
+        "Gesellschaftereintritt": "<value>",
+        "Erbfolge/Kauf/Pacht": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2024",
+        "2024 | Hauptniederlassung",
+        "2024 | Zweigniederlassung",
+        "2024 | Unselbständige Zweigstelle",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Grund der Gewerbeanmeldung']['Neugründung']",
+      "data['2024 | Zweigniederlassung']['Grund der Gewerbeanmeldung']['Rechtsformwechsel']",
+      "data['2024 | Insgesamt']['Grund der Gewerbeanmeldung']['Insgesamt']"
+    ]
+  }
+}

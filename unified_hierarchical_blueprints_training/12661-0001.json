@@ -1,0 +1,100 @@
+{
+  "file_name": "12661-0001.xlsx",
+  "sheet_name": "12661-0001",
+  "title": [
+    "Aufhebungen von Lebenspartnerschaften: Deutschland, Jahre, Geschlecht",
+    "Aufhebung von Lebenspartnerschaften",
+    "Deutschland",
+    "Aufhebungen von Lebenspartnerschaften (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:47:07"
+  ],
+  "data": {
+    "2014": {
+      "männlich": 526.0,
+      "weiblich": 594.0,
+      "Insgesamt": 1120.0
+    },
+    "2015": {
+      "männlich": 526.0,
+      "weiblich": 610.0,
+      "Insgesamt": 1136.0
+    },
+    "2016": {
+      "männlich": 540.0,
+      "weiblich": 698.0,
+      "Insgesamt": 1238.0
+    },
+    "2017": {
+      "männlich": 515.0,
+      "weiblich": 728.0,
+      "Insgesamt": 1243.0
+    },
+    "2018": {
+      "männlich": 512.0,
+      "weiblich": 777.0,
+      "Insgesamt": 1289.0
+    },
+    "2019": {
+      "männlich": 557.0,
+      "weiblich": 769.0,
+      "Insgesamt": 1326.0
+    },
+    "2020": {
+      "männlich": 494.0,
+      "weiblich": 647.0,
+      "Insgesamt": 1141.0
+    },
+    "2021": {
+      "männlich": 478.0,
+      "weiblich": 559.0,
+      "Insgesamt": 1037.0
+    },
+    "2022": {
+      "männlich": 361.0,
+      "weiblich": 448.0,
+      "Insgesamt": 809.0
+    },
+    "2023": {
+      "männlich": 303.0,
+      "weiblich": 349.0,
+      "Insgesamt": 652.0
+    },
+    "2024": {
+      "männlich": 231.0,
+      "weiblich": 293.0,
+      "Insgesamt": 524.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": "<value>",
+      "weiblich": "<value>",
+      "Insgesamt": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014']['männlich']",
+      "data['2019']['weiblich']",
+      "data['2024']['Insgesamt']"
+    ]
+  }
+}

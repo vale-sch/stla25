@@ -1,0 +1,142 @@
+{
+  "file_name": "11111-0001.xlsx",
+  "sheet_name": "11111-0001",
+  "title": [
+    "Gebietsfläche: Bundesländer, Stichtag",
+    "Feststellung des Gebietsstands",
+    "Gebietsfläche (qkm)",
+    "Bundesländer Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "Gebietsfläche:",
+    "Berlin (1995-2000):",
+    "bezogen auf den Gebietsstand 01.01.2001.",
+    "Rheinland-Pfalz:",
+    "Landessumme ab 2004 einschließlich des Gebietes \"gemeinsames",
+    "deutsch-luxemburgisches Hoheitsgebiet\" von 6,20 qkm.",
+    "Sachsen (1995):",
+    "bezogen auf den Gebietsstand 01.01.1996.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:24:54"
+  ],
+  "data": {
+    "Baden-Württemberg": {
+      "Stichtag": {
+        "31.12.2023": 35747.85
+      }
+    },
+    "Bayern": {
+      "Stichtag": {
+        "31.12.2023": 70541.77
+      }
+    },
+    "Berlin": {
+      "Stichtag": {
+        "31.12.2023": 891.12
+      }
+    },
+    "Brandenburg": {
+      "Stichtag": {
+        "31.12.2023": 29654.36
+      }
+    },
+    "Bremen": {
+      "Stichtag": {
+        "31.12.2023": 419.61
+      }
+    },
+    "Hamburg": {
+      "Stichtag": {
+        "31.12.2023": 755.09
+      }
+    },
+    "Hessen": {
+      "Stichtag": {
+        "31.12.2023": 21115.64
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Stichtag": {
+        "31.12.2023": 23294.83
+      }
+    },
+    "Niedersachsen": {
+      "Stichtag": {
+        "31.12.2023": 47709.9
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Stichtag": {
+        "31.12.2023": 34112.65
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Stichtag": {
+        "31.12.2023": 19857.96
+      }
+    },
+    "Saarland": {
+      "Stichtag": {
+        "31.12.2023": 2572.01
+      }
+    },
+    "Sachsen": {
+      "Stichtag": {
+        "31.12.2023": 18449.86
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Stichtag": {
+        "31.12.2023": 20554.84
+      }
+    },
+    "Schleswig-Holstein": {
+      "Stichtag": {
+        "31.12.2023": 15804.31
+      }
+    },
+    "Thüringen": {
+      "Stichtag": {
+        "31.12.2023": 16202.39
+      }
+    },
+    "Insgesamt": {
+      "Stichtag": {
+        "31.12.2023": 357684.19
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag": {
+        "31.12.2023": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Stichtag']['31.12.2023']"
+    ]
+  }
+}

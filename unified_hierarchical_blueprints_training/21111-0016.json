@@ -1,0 +1,2502 @@
+{
+  "file_name": "21111-0016.xlsx",
+  "sheet_name": "21111-0016",
+  "title": [
+    "Schüler mit sonderpädagogischer Förderung: Bundesländer, Schuljahr, Schulart, Förderschwerpunkte",
+    "Statistik der allgemeinbildenden Schulen",
+    "Schüler mit sonderpädagogischer Förderung (Anzahl)",
+    "Bundesländer Schuljahr Schulart Förderschwerpunkte"
+  ],
+  "footnotes": [
+    "______________",
+    "Gymnasien (G9):",
+    "Bis Berichtsjahr 2007/2008 werden alle Gymnasien unter",
+    "\"Gymnasien (G9)\" ausgewiesen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:37:54"
+  ],
+  "data": {
+    "2023/24 | Grundschulen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7320.0,
+        "Bayern": 8257.0,
+        "Berlin": 1515.0,
+        "Brandenburg": 920.0,
+        "Bremen": 434.0,
+        "Hamburg": 1329.0,
+        "Hessen": 1285.0,
+        "Mecklenburg-Vorpommern": 576.0,
+        "Niedersachsen": 4236.0,
+        "Nordrhein-Westfalen": 8720.0,
+        "Rheinland-Pfalz": 1625.0,
+        "Saarland": "-",
+        "Sachsen": 857.0,
+        "Sachsen-Anhalt": 774.0,
+        "Schleswig-Holstein": 1482.0,
+        "Thüringen": 469.0
+      }
+    },
+    "2023/24 | Grundschulen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 280.0,
+        "Bayern": 187.0,
+        "Berlin": 84.0,
+        "Brandenburg": 74.0,
+        "Bremen": 6.0,
+        "Hamburg": 29.0,
+        "Hessen": 14.0,
+        "Mecklenburg-Vorpommern": 33.0,
+        "Niedersachsen": 197.0,
+        "Nordrhein-Westfalen": 360.0,
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": "-",
+        "Sachsen": 45.0,
+        "Sachsen-Anhalt": 30.0,
+        "Schleswig-Holstein": 84.0,
+        "Thüringen": 78.0
+      }
+    },
+    "2023/24 | Grundschulen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 610.0,
+        "Bayern": 513.0,
+        "Berlin": 159.0,
+        "Brandenburg": 123.0,
+        "Bremen": 23.0,
+        "Hamburg": 37.0,
+        "Hessen": 24.0,
+        "Mecklenburg-Vorpommern": 82.0,
+        "Niedersachsen": 491.0,
+        "Nordrhein-Westfalen": 705.0,
+        "Rheinland-Pfalz": 6.0,
+        "Saarland": "-",
+        "Sachsen": 172.0,
+        "Sachsen-Anhalt": 78.0,
+        "Schleswig-Holstein": 113.0,
+        "Thüringen": 117.0
+      }
+    },
+    "2023/24 | Grundschulen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1898.0,
+        "Bayern": 1831.0,
+        "Berlin": 1015.0,
+        "Brandenburg": 305.0,
+        "Bremen": 28.0,
+        "Hamburg": 359.0,
+        "Hessen": 252.0,
+        "Mecklenburg-Vorpommern": 562.0,
+        "Niedersachsen": 2243.0,
+        "Nordrhein-Westfalen": 4900.0,
+        "Rheinland-Pfalz": 265.0,
+        "Saarland": "-",
+        "Sachsen": 1938.0,
+        "Sachsen-Anhalt": 237.0,
+        "Schleswig-Holstein": 465.0,
+        "Thüringen": 291.0
+      }
+    },
+    "2023/24 | Grundschulen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 526.0,
+        "Bayern": 537.0,
+        "Berlin": 600.0,
+        "Brandenburg": 313.0,
+        "Bremen": 24.0,
+        "Hamburg": 200.0,
+        "Hessen": 236.0,
+        "Mecklenburg-Vorpommern": 75.0,
+        "Niedersachsen": 882.0,
+        "Nordrhein-Westfalen": 1210.0,
+        "Rheinland-Pfalz": 54.0,
+        "Saarland": "-",
+        "Sachsen": 513.0,
+        "Sachsen-Anhalt": 123.0,
+        "Schleswig-Holstein": 191.0,
+        "Thüringen": 187.0
+      }
+    },
+    "2023/24 | Grundschulen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 407.0,
+        "Bayern": 667.0,
+        "Berlin": 612.0,
+        "Brandenburg": 127.0,
+        "Bremen": 512.0,
+        "Hamburg": 198.0,
+        "Hessen": 674.0,
+        "Mecklenburg-Vorpommern": 44.0,
+        "Niedersachsen": 1342.0,
+        "Nordrhein-Westfalen": 1855.0,
+        "Rheinland-Pfalz": 277.0,
+        "Saarland": "-",
+        "Sachsen": 94.0,
+        "Sachsen-Anhalt": 99.0,
+        "Schleswig-Holstein": 274.0,
+        "Thüringen": 135.0
+      }
+    },
+    "2023/24 | Grundschulen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3850.0,
+        "Bayern": 3595.0,
+        "Berlin": 631.0,
+        "Brandenburg": 709.0,
+        "Bremen": 71.0,
+        "Hamburg": 910.0,
+        "Hessen": 340.0,
+        "Mecklenburg-Vorpommern": 752.0,
+        "Niedersachsen": 2102.0,
+        "Nordrhein-Westfalen": 4400.0,
+        "Rheinland-Pfalz": 21.0,
+        "Saarland": "-",
+        "Sachsen": 2211.0,
+        "Sachsen-Anhalt": 738.0,
+        "Schleswig-Holstein": 242.0,
+        "Thüringen": 485.0
+      }
+    },
+    "2023/24 | Grundschulen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 9.0,
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Grundschulen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 167.0,
+        "Bayern": "-",
+        "Berlin": 399.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 187.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 35.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 48.0,
+        "Schleswig-Holstein": 129.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Grundschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 15058.0,
+        "Bayern": 15587.0,
+        "Berlin": 5015.0,
+        "Brandenburg": 2571.0,
+        "Bremen": 1107.0,
+        "Hamburg": 3250.0,
+        "Hessen": 2825.0,
+        "Mecklenburg-Vorpommern": 2124.0,
+        "Niedersachsen": 11493.0,
+        "Nordrhein-Westfalen": 22155.0,
+        "Rheinland-Pfalz": 2288.0,
+        "Saarland": "-",
+        "Sachsen": 5830.0,
+        "Sachsen-Anhalt": 2124.0,
+        "Schleswig-Holstein": 2980.0,
+        "Thüringen": 1762.0
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 1997.0,
+        "Brandenburg": 1117.0,
+        "Bremen": "-",
+        "Hamburg": 27.0,
+        "Hessen": 494.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 32.0,
+        "Brandenburg": 49.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 94.0,
+        "Brandenburg": 90.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 351.0,
+        "Brandenburg": 174.0,
+        "Bremen": "-",
+        "Hamburg": 5.0,
+        "Hessen": 41.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 348.0,
+        "Brandenburg": 168.0,
+        "Bremen": "-",
+        "Hamburg": 9.0,
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 318.0,
+        "Brandenburg": 71.0,
+        "Bremen": "-",
+        "Hamburg": 16.0,
+        "Hessen": 47.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 823.0,
+        "Brandenburg": 648.0,
+        "Bremen": "-",
+        "Hamburg": 18.0,
+        "Hessen": 69.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 201.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 6.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schulartunabhängige Orientierungsstufen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 4164.0,
+        "Brandenburg": 2317.0,
+        "Bremen": "-",
+        "Hamburg": 81.0,
+        "Hessen": 673.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1625.0,
+        "Bayern": 5204.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1891.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 3196.0,
+        "Nordrhein-Westfalen": 3485.0,
+        "Rheinland-Pfalz": 20.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 38.0,
+        "Bayern": 70.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 16.0,
+        "Nordrhein-Westfalen": 20.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 39.0,
+        "Bayern": 213.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 44.0,
+        "Nordrhein-Westfalen": 35.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 94.0,
+        "Bayern": 453.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 94.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 300.0,
+        "Nordrhein-Westfalen": 645.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 73.0,
+        "Bayern": 222.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 27.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 100.0,
+        "Nordrhein-Westfalen": 70.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 120.0,
+        "Bayern": 417.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 136.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 296.0,
+        "Nordrhein-Westfalen": 225.0,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 937.0,
+        "Bayern": 2231.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 221.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 876.0,
+        "Nordrhein-Westfalen": 1295.0,
+        "Rheinland-Pfalz": 13.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 21.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Hauptschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2947.0,
+        "Bayern": 8810.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2373.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 4828.0,
+        "Nordrhein-Westfalen": 5780.0,
+        "Rheinland-Pfalz": 34.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 1570.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 327.0,
+        "Mecklenburg-Vorpommern": 664.0,
+        "Niedersachsen": 6358.0,
+        "Nordrhein-Westfalen": 2530.0,
+        "Rheinland-Pfalz": 2202.0,
+        "Saarland": "-",
+        "Sachsen": 622.0,
+        "Sachsen-Anhalt": 771.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1184.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 43.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 31.0,
+        "Niedersachsen": 90.0,
+        "Nordrhein-Westfalen": 25.0,
+        "Rheinland-Pfalz": 6.0,
+        "Saarland": "-",
+        "Sachsen": 48.0,
+        "Sachsen-Anhalt": 24.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 39.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 89.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 133.0,
+        "Niedersachsen": 256.0,
+        "Nordrhein-Westfalen": 75.0,
+        "Rheinland-Pfalz": 7.0,
+        "Saarland": "-",
+        "Sachsen": 185.0,
+        "Sachsen-Anhalt": 69.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 81.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 106.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 19.0,
+        "Mecklenburg-Vorpommern": 24.0,
+        "Niedersachsen": 900.0,
+        "Nordrhein-Westfalen": 745.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 1076.0,
+        "Sachsen-Anhalt": 123.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 192.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 171.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 10.0,
+        "Mecklenburg-Vorpommern": 74.0,
+        "Niedersachsen": 439.0,
+        "Nordrhein-Westfalen": 135.0,
+        "Rheinland-Pfalz": 11.0,
+        "Saarland": "-",
+        "Sachsen": 470.0,
+        "Sachsen-Anhalt": 78.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 110.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 49.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": 13.0,
+        "Niedersachsen": 557.0,
+        "Nordrhein-Westfalen": 115.0,
+        "Rheinland-Pfalz": 82.0,
+        "Saarland": "-",
+        "Sachsen": 59.0,
+        "Sachsen-Anhalt": 9.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 32.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 1250.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 52.0,
+        "Mecklenburg-Vorpommern": 1184.0,
+        "Niedersachsen": 2424.0,
+        "Nordrhein-Westfalen": 1255.0,
+        "Rheinland-Pfalz": 14.0,
+        "Saarland": "-",
+        "Sachsen": 2809.0,
+        "Sachsen-Anhalt": 741.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 582.0
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 7.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 45.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schularten mit zwei Bildungsgängen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 3278.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 427.0,
+        "Mecklenburg-Vorpommern": 2123.0,
+        "Niedersachsen": 11024.0,
+        "Nordrhein-Westfalen": 4880.0,
+        "Rheinland-Pfalz": 2329.0,
+        "Saarland": "-",
+        "Sachsen": 5269.0,
+        "Sachsen-Anhalt": 1860.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 2220.0
+      }
+    },
+    "2023/24 | Realschulen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 544.0,
+        "Bayern": 10.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 99.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 779.0,
+        "Nordrhein-Westfalen": 5215.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 103.0,
+        "Bayern": 76.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 44.0,
+        "Nordrhein-Westfalen": 95.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 268.0,
+        "Bayern": 375.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 19.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 140.0,
+        "Nordrhein-Westfalen": 215.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 72.0,
+        "Bayern": 26.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 87.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 312.0,
+        "Nordrhein-Westfalen": 1110.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 103.0,
+        "Bayern": 303.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 50.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 146.0,
+        "Nordrhein-Westfalen": 215.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 55.0,
+        "Bayern": 32.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 21.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 49.0,
+        "Nordrhein-Westfalen": 370.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 651.0,
+        "Bayern": 436.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 217.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 665.0,
+        "Nordrhein-Westfalen": 2245.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 38.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Realschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1834.0,
+        "Bayern": 1258.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 500.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 2135.0,
+        "Nordrhein-Westfalen": 9460.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 29.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 57.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 107.0,
+        "Nordrhein-Westfalen": 580.0,
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 113.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 9.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 129.0,
+        "Nordrhein-Westfalen": 100.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 44.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 324.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": 21.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 411.0,
+        "Nordrhein-Westfalen": 265.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 65.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 28.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 16.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 161.0,
+        "Nordrhein-Westfalen": 95.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 231.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 79.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 279.0,
+        "Nordrhein-Westfalen": 150.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 44.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 40.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 24.0,
+        "Hamburg": "-",
+        "Hessen": 9.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 108.0,
+        "Nordrhein-Westfalen": 35.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 576.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 94.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 588.0,
+        "Nordrhein-Westfalen": 585.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 33.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 62.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 171.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G9) | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 1341.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 25.0,
+        "Hamburg": "-",
+        "Hessen": 285.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1783.0,
+        "Nordrhein-Westfalen": 1815.0,
+        "Rheinland-Pfalz": 67.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 358.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9.0,
+        "Bayern": 9.0,
+        "Berlin": 14.0,
+        "Brandenburg": 1.0,
+        "Bremen": "-",
+        "Hamburg": 2.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 5.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 148.0,
+        "Bayern": 18.0,
+        "Berlin": 32.0,
+        "Brandenburg": 38.0,
+        "Bremen": 5.0,
+        "Hamburg": 15.0,
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 12.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 20.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 49.0,
+        "Sachsen-Anhalt": 21.0,
+        "Schleswig-Holstein": 8.0,
+        "Thüringen": 24.0
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 388.0,
+        "Bayern": 52.0,
+        "Berlin": 88.0,
+        "Brandenburg": 79.0,
+        "Bremen": 1.0,
+        "Hamburg": 30.0,
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": 30.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 60.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 118.0,
+        "Sachsen-Anhalt": 39.0,
+        "Schleswig-Holstein": 16.0,
+        "Thüringen": 41.0
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 48.0,
+        "Bayern": 3.0,
+        "Berlin": 27.0,
+        "Brandenburg": 17.0,
+        "Bremen": "-",
+        "Hamburg": 17.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 5.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 108.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 36.0
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 95.0,
+        "Bayern": 44.0,
+        "Berlin": 227.0,
+        "Brandenburg": 145.0,
+        "Bremen": "-",
+        "Hamburg": 27.0,
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": 19.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 30.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 302.0,
+        "Sachsen-Anhalt": 57.0,
+        "Schleswig-Holstein": 12.0,
+        "Thüringen": 44.0
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.0,
+        "Bayern": 5.0,
+        "Berlin": 10.0,
+        "Brandenburg": 4.0,
+        "Bremen": 80.0,
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 13.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 107.0,
+        "Bayern": 72.0,
+        "Berlin": 150.0,
+        "Brandenburg": 187.0,
+        "Bremen": 3.0,
+        "Hamburg": 204.0,
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 61.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 80.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 422.0,
+        "Sachsen-Anhalt": 99.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 70.0
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 63.0,
+        "Bayern": "-",
+        "Berlin": 192.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 46.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 36.0,
+        "Schleswig-Holstein": 35.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Gymnasien (G8) | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 865.0,
+        "Bayern": 203.0,
+        "Berlin": 740.0,
+        "Brandenburg": 471.0,
+        "Bremen": 89.0,
+        "Hamburg": 342.0,
+        "Hessen": 6.0,
+        "Mecklenburg-Vorpommern": 122.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 200.0,
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": "-",
+        "Sachsen": 1017.0,
+        "Sachsen-Anhalt": 258.0,
+        "Schleswig-Holstein": 74.0,
+        "Thüringen": 215.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3820.0,
+        "Bayern": 3.0,
+        "Berlin": 4201.0,
+        "Brandenburg": 236.0,
+        "Bremen": 2878.0,
+        "Hamburg": 2460.0,
+        "Hessen": 2203.0,
+        "Mecklenburg-Vorpommern": 131.0,
+        "Niedersachsen": 4074.0,
+        "Nordrhein-Westfalen": 11720.0,
+        "Rheinland-Pfalz": 1243.0,
+        "Saarland": "-",
+        "Sachsen": 8.0,
+        "Sachsen-Anhalt": 435.0,
+        "Schleswig-Holstein": 6189.0,
+        "Thüringen": 585.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 139.0,
+        "Bayern": 1.0,
+        "Berlin": 96.0,
+        "Brandenburg": 26.0,
+        "Bremen": 22.0,
+        "Hamburg": 45.0,
+        "Hessen": 12.0,
+        "Mecklenburg-Vorpommern": 15.0,
+        "Niedersachsen": 83.0,
+        "Nordrhein-Westfalen": 250.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": "-",
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 15.0,
+        "Schleswig-Holstein": 81.0,
+        "Thüringen": 36.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 292.0,
+        "Bayern": 2.0,
+        "Berlin": 172.0,
+        "Brandenburg": 62.0,
+        "Bremen": 31.0,
+        "Hamburg": 59.0,
+        "Hessen": 30.0,
+        "Mecklenburg-Vorpommern": 58.0,
+        "Niedersachsen": 216.0,
+        "Nordrhein-Westfalen": 605.0,
+        "Rheinland-Pfalz": 2.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 36.0,
+        "Schleswig-Holstein": 124.0,
+        "Thüringen": 109.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 516.0,
+        "Bayern": "-",
+        "Berlin": 444.0,
+        "Brandenburg": 70.0,
+        "Bremen": 111.0,
+        "Hamburg": 628.0,
+        "Hessen": 281.0,
+        "Mecklenburg-Vorpommern": 9.0,
+        "Niedersachsen": 660.0,
+        "Nordrhein-Westfalen": 3810.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 7.0,
+        "Sachsen-Anhalt": 102.0,
+        "Schleswig-Holstein": 5.0,
+        "Thüringen": 116.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 289.0,
+        "Bayern": 1.0,
+        "Berlin": 729.0,
+        "Brandenburg": 160.0,
+        "Bremen": 39.0,
+        "Hamburg": 249.0,
+        "Hessen": 94.0,
+        "Mecklenburg-Vorpommern": 36.0,
+        "Niedersachsen": 322.0,
+        "Nordrhein-Westfalen": 930.0,
+        "Rheinland-Pfalz": 14.0,
+        "Saarland": "-",
+        "Sachsen": 5.0,
+        "Sachsen-Anhalt": 39.0,
+        "Schleswig-Holstein": 251.0,
+        "Thüringen": 159.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 297.0,
+        "Bayern": "-",
+        "Berlin": 458.0,
+        "Brandenburg": 16.0,
+        "Bremen": 549.0,
+        "Hamburg": 296.0,
+        "Hessen": 285.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 369.0,
+        "Nordrhein-Westfalen": 950.0,
+        "Rheinland-Pfalz": 117.0,
+        "Saarland": "-",
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 249.0,
+        "Thüringen": 94.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1490.0,
+        "Bayern": 2.0,
+        "Berlin": 2451.0,
+        "Brandenburg": 539.0,
+        "Bremen": 383.0,
+        "Hamburg": 1552.0,
+        "Hessen": 402.0,
+        "Mecklenburg-Vorpommern": 389.0,
+        "Niedersachsen": 1311.0,
+        "Nordrhein-Westfalen": 5765.0,
+        "Rheinland-Pfalz": 9.0,
+        "Saarland": "-",
+        "Sachsen": 15.0,
+        "Sachsen-Anhalt": 426.0,
+        "Schleswig-Holstein": 619.0,
+        "Thüringen": 448.0
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 98.0,
+        "Bayern": "-",
+        "Berlin": 445.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 163.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 15.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 42.0,
+        "Schleswig-Holstein": 454.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Schularten mit drei Bildungsgängen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6941.0,
+        "Bayern": 9.0,
+        "Berlin": 8996.0,
+        "Brandenburg": 1109.0,
+        "Bremen": 4014.0,
+        "Hamburg": 5452.0,
+        "Hessen": 3307.0,
+        "Mecklenburg-Vorpommern": 639.0,
+        "Niedersachsen": 7035.0,
+        "Nordrhein-Westfalen": 24030.0,
+        "Rheinland-Pfalz": 1403.0,
+        "Saarland": "-",
+        "Sachsen": 41.0,
+        "Sachsen-Anhalt": 1098.0,
+        "Schleswig-Holstein": 7972.0,
+        "Thüringen": 1547.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 54.0,
+        "Bayern": 46.0,
+        "Berlin": 11.0,
+        "Brandenburg": 10.0,
+        "Bremen": "-",
+        "Hamburg": 10.0,
+        "Hessen": 13.0,
+        "Mecklenburg-Vorpommern": 2.0,
+        "Niedersachsen": 86.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 17.0,
+        "Saarland": "-",
+        "Sachsen": 44.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 111.0,
+        "Thüringen": 27.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12.0,
+        "Bayern": "-",
+        "Berlin": 2.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 1.0,
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 2.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 23.0,
+        "Bayern": 2.0,
+        "Berlin": 2.0,
+        "Brandenburg": 1.0,
+        "Bremen": "-",
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 8.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 1.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.0,
+        "Bayern": 5.0,
+        "Berlin": 4.0,
+        "Brandenburg": 2.0,
+        "Bremen": "-",
+        "Hamburg": 1.0,
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 12.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 12.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 3.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27.0,
+        "Bayern": 3.0,
+        "Berlin": 11.0,
+        "Brandenburg": 12.0,
+        "Bremen": "-",
+        "Hamburg": 5.0,
+        "Hessen": 2.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 11.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": "-",
+        "Sachsen": 22.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 30.0,
+        "Bayern": "-",
+        "Berlin": 2.0,
+        "Brandenburg": 1.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 4.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": "-",
+        "Sachsen": 35.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 28.0,
+        "Thüringen": 3.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 44.0,
+        "Bayern": 6.0,
+        "Berlin": 10.0,
+        "Brandenburg": 27.0,
+        "Bremen": "-",
+        "Hamburg": 7.0,
+        "Hessen": 3.0,
+        "Mecklenburg-Vorpommern": 4.0,
+        "Niedersachsen": 28.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 41.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 37.0,
+        "Thüringen": 13.0
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5.0,
+        "Bayern": "-",
+        "Berlin": 7.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 2.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Freie Waldorfschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 201.0,
+        "Bayern": 62.0,
+        "Berlin": 49.0,
+        "Brandenburg": 53.0,
+        "Bremen": "-",
+        "Hamburg": 27.0,
+        "Hessen": 21.0,
+        "Mecklenburg-Vorpommern": 8.0,
+        "Niedersachsen": 144.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 19.0,
+        "Saarland": "-",
+        "Sachsen": 164.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 192.0,
+        "Thüringen": 47.0
+      }
+    },
+    "2023/24 | Förderschulen | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18341.0,
+        "Bayern": 25798.0,
+        "Berlin": 490.0,
+        "Brandenburg": 4278.0,
+        "Bremen": 114.0,
+        "Hamburg": 983.0,
+        "Hessen": 6696.0,
+        "Mecklenburg-Vorpommern": 3601.0,
+        "Niedersachsen": 3975.0,
+        "Nordrhein-Westfalen": 18370.0,
+        "Rheinland-Pfalz": 8467.0,
+        "Saarland": 1461.0,
+        "Sachsen": 11306.0,
+        "Sachsen-Anhalt": 4989.0,
+        "Schleswig-Holstein": 1164.0,
+        "Thüringen": 2539.0
+      }
+    },
+    "2023/24 | Förderschulen | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 932.0,
+        "Bayern": 770.0,
+        "Berlin": 111.0,
+        "Brandenburg": 91.0,
+        "Bremen": 67.0,
+        "Hamburg": 96.0,
+        "Hessen": 312.0,
+        "Mecklenburg-Vorpommern": 93.0,
+        "Niedersachsen": 223.0,
+        "Nordrhein-Westfalen": 1450.0,
+        "Rheinland-Pfalz": 126.0,
+        "Saarland": 69.0,
+        "Sachsen": 128.0,
+        "Sachsen-Anhalt": 165.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 65.0
+      }
+    },
+    "2023/24 | Förderschulen | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1542.0,
+        "Bayern": 1870.0,
+        "Berlin": 438.0,
+        "Brandenburg": 200.0,
+        "Bremen": 88.0,
+        "Hamburg": 242.0,
+        "Hessen": 598.0,
+        "Mecklenburg-Vorpommern": 202.0,
+        "Niedersachsen": 642.0,
+        "Nordrhein-Westfalen": 2660.0,
+        "Rheinland-Pfalz": 473.0,
+        "Saarland": 96.0,
+        "Sachsen": 302.0,
+        "Sachsen-Anhalt": 342.0,
+        "Schleswig-Holstein": 116.0,
+        "Thüringen": 89.0
+      }
+    },
+    "2023/24 | Förderschulen | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6056.0,
+        "Bayern": 2061.0,
+        "Berlin": 728.0,
+        "Brandenburg": 145.0,
+        "Bremen": "-",
+        "Hamburg": 374.0,
+        "Hessen": 1904.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 4022.0,
+        "Nordrhein-Westfalen": 12430.0,
+        "Rheinland-Pfalz": 1106.0,
+        "Saarland": 213.0,
+        "Sachsen": 1141.0,
+        "Sachsen-Anhalt": 345.0,
+        "Schleswig-Holstein": 47.0,
+        "Thüringen": 301.0
+      }
+    },
+    "2023/24 | Förderschulen | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5485.0,
+        "Bayern": 2714.0,
+        "Berlin": 893.0,
+        "Brandenburg": 271.0,
+        "Bremen": 170.0,
+        "Hamburg": 641.0,
+        "Hessen": 1085.0,
+        "Mecklenburg-Vorpommern": 489.0,
+        "Niedersachsen": 2137.0,
+        "Nordrhein-Westfalen": 7875.0,
+        "Rheinland-Pfalz": 1785.0,
+        "Saarland": 311.0,
+        "Sachsen": 373.0,
+        "Sachsen-Anhalt": 741.0,
+        "Schleswig-Holstein": 437.0,
+        "Thüringen": 239.0
+      }
+    },
+    "2023/24 | Förderschulen | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11118.0,
+        "Bayern": 13442.0,
+        "Berlin": 3423.0,
+        "Brandenburg": 4047.0,
+        "Bremen": "-",
+        "Hamburg": 1090.0,
+        "Hessen": 6287.0,
+        "Mecklenburg-Vorpommern": 2785.0,
+        "Niedersachsen": 10018.0,
+        "Nordrhein-Westfalen": 23185.0,
+        "Rheinland-Pfalz": 3988.0,
+        "Saarland": 875.0,
+        "Sachsen": 5100.0,
+        "Sachsen-Anhalt": 4320.0,
+        "Schleswig-Holstein": 4346.0,
+        "Thüringen": 2992.0
+      }
+    },
+    "2023/24 | Förderschulen | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8491.0,
+        "Bayern": 3850.0,
+        "Berlin": 1705.0,
+        "Brandenburg": 434.0,
+        "Bremen": 19.0,
+        "Hamburg": 625.0,
+        "Hessen": 2449.0,
+        "Mecklenburg-Vorpommern": 449.0,
+        "Niedersachsen": 4406.0,
+        "Nordrhein-Westfalen": 18420.0,
+        "Rheinland-Pfalz": 824.0,
+        "Saarland": 133.0,
+        "Sachsen": 1518.0,
+        "Sachsen-Anhalt": 1458.0,
+        "Schleswig-Holstein": 231.0,
+        "Thüringen": 705.0
+      }
+    },
+    "2023/24 | Förderschulen | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 5642.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 291.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": 330.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Förderschulen | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 249.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 245.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 60.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 28.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 2.0
+      }
+    },
+    "2023/24 | Förderschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 51965.0,
+        "Bayern": 56147.0,
+        "Berlin": 8037.0,
+        "Brandenburg": 9466.0,
+        "Bremen": 458.0,
+        "Hamburg": 4587.0,
+        "Hessen": 19331.0,
+        "Mecklenburg-Vorpommern": 7619.0,
+        "Niedersachsen": 25423.0,
+        "Nordrhein-Westfalen": 84455.0,
+        "Rheinland-Pfalz": 16769.0,
+        "Saarland": 3488.0,
+        "Sachsen": 19896.0,
+        "Sachsen-Anhalt": 12357.0,
+        "Schleswig-Holstein": 6341.0,
+        "Thüringen": 6932.0
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Abendschulen und Kollegs | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Lernen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 31713.0,
+        "Bayern": 39356.0,
+        "Berlin": 8228.0,
+        "Brandenburg": 8132.0,
+        "Bremen": 3426.0,
+        "Hamburg": 4811.0,
+        "Hessen": 13065.0,
+        "Mecklenburg-Vorpommern": 4974.0,
+        "Niedersachsen": 22811.0,
+        "Nordrhein-Westfalen": 50625.0,
+        "Rheinland-Pfalz": 13579.0,
+        "Saarland": 1461.0,
+        "Sachsen": 12842.0,
+        "Sachsen-Anhalt": 6972.0,
+        "Schleswig-Holstein": 8946.0,
+        "Thüringen": 4804.0
+      }
+    },
+    "2023/24 | Insgesamt | Sehen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1652.0,
+        "Bayern": 1235.0,
+        "Berlin": 357.0,
+        "Brandenburg": 321.0,
+        "Bremen": 100.0,
+        "Hamburg": 186.0,
+        "Hessen": 361.0,
+        "Mecklenburg-Vorpommern": 184.0,
+        "Niedersachsen": 784.0,
+        "Nordrhein-Westfalen": 2315.0,
+        "Rheinland-Pfalz": 140.0,
+        "Saarland": 69.0,
+        "Sachsen": 275.0,
+        "Sachsen-Anhalt": 258.0,
+        "Schleswig-Holstein": 218.0,
+        "Thüringen": 242.0
+      }
+    },
+    "2023/24 | Insgesamt | Hören": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3162.0,
+        "Bayern": 3351.0,
+        "Berlin": 953.0,
+        "Brandenburg": 644.0,
+        "Bremen": 144.0,
+        "Hamburg": 369.0,
+        "Hessen": 698.0,
+        "Mecklenburg-Vorpommern": 505.0,
+        "Niedersachsen": 2201.0,
+        "Nordrhein-Westfalen": 4620.0,
+        "Rheinland-Pfalz": 488.0,
+        "Saarland": 96.0,
+        "Sachsen": 785.0,
+        "Sachsen-Anhalt": 561.0,
+        "Schleswig-Holstein": 440.0,
+        "Thüringen": 438.0
+      }
+    },
+    "2023/24 | Insgesamt | Sprache": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8690.0,
+        "Bayern": 4407.0,
+        "Berlin": 2569.0,
+        "Brandenburg": 819.0,
+        "Bremen": 139.0,
+        "Hamburg": 1384.0,
+        "Hessen": 2695.0,
+        "Mecklenburg-Vorpommern": 595.0,
+        "Niedersachsen": 8610.0,
+        "Nordrhein-Westfalen": 23740.0,
+        "Rheinland-Pfalz": 1371.0,
+        "Saarland": 213.0,
+        "Sachsen": 4282.0,
+        "Sachsen-Anhalt": 813.0,
+        "Schleswig-Holstein": 517.0,
+        "Thüringen": 939.0
+      }
+    },
+    "2023/24 | Insgesamt | Körperliche und motorische Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6598.0,
+        "Bayern": 4055.0,
+        "Berlin": 2808.0,
+        "Brandenburg": 1240.0,
+        "Bremen": 233.0,
+        "Hamburg": 1131.0,
+        "Hessen": 1603.0,
+        "Mecklenburg-Vorpommern": 694.0,
+        "Niedersachsen": 4316.0,
+        "Nordrhein-Westfalen": 10620.0,
+        "Rheinland-Pfalz": 1865.0,
+        "Saarland": 311.0,
+        "Sachsen": 1685.0,
+        "Sachsen-Anhalt": 1035.0,
+        "Schleswig-Holstein": 938.0,
+        "Thüringen": 739.0
+      }
+    },
+    "2023/24 | Insgesamt | Geistige Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12034.0,
+        "Bayern": 14603.0,
+        "Berlin": 4823.0,
+        "Brandenburg": 4315.0,
+        "Bremen": 1165.0,
+        "Hamburg": 1601.0,
+        "Hessen": 7478.0,
+        "Mecklenburg-Vorpommern": 2844.0,
+        "Niedersachsen": 12743.0,
+        "Nordrhein-Westfalen": 26740.0,
+        "Rheinland-Pfalz": 4466.0,
+        "Saarland": 875.0,
+        "Sachsen": 5304.0,
+        "Sachsen-Anhalt": 4434.0,
+        "Schleswig-Holstein": 4898.0,
+        "Thüringen": 3256.0
+      }
+    },
+    "2023/24 | Insgesamt | Emotionale und soziale Entwicklung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 15570.0,
+        "Bayern": 10768.0,
+        "Berlin": 5770.0,
+        "Brandenburg": 3794.0,
+        "Bremen": 476.0,
+        "Hamburg": 3316.0,
+        "Hessen": 3848.0,
+        "Mecklenburg-Vorpommern": 2839.0,
+        "Niedersachsen": 12400.0,
+        "Nordrhein-Westfalen": 34050.0,
+        "Rheinland-Pfalz": 881.0,
+        "Saarland": 133.0,
+        "Sachsen": 7016.0,
+        "Sachsen-Anhalt": 3459.0,
+        "Schleswig-Holstein": 1165.0,
+        "Thüringen": 2303.0
+      }
+    },
+    "2023/24 | Insgesamt | Förderschwerpunktübergreifend": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 5642.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 10.0,
+        "Hamburg": 292.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": 330.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Keinem Schwerpunkt zugeordnet": {
+      "Bundesländer": {
+        "Baden-Württemberg": 392.0,
+        "Bayern": "-",
+        "Berlin": 1493.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 649.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 60.0,
+        "Rheinland-Pfalz": 124.0,
+        "Saarland": "-",
+        "Sachsen": 28.0,
+        "Sachsen-Anhalt": 168.0,
+        "Schleswig-Holstein": 795.0,
+        "Thüringen": 2.0
+      }
+    },
+    "2023/24 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 79811.0,
+        "Bayern": 83417.0,
+        "Berlin": 27001.0,
+        "Brandenburg": 19265.0,
+        "Bremen": 5693.0,
+        "Hamburg": 13739.0,
+        "Hessen": 29748.0,
+        "Mecklenburg-Vorpommern": 12635.0,
+        "Niedersachsen": 63865.0,
+        "Nordrhein-Westfalen": 152775.0,
+        "Rheinland-Pfalz": 22914.0,
+        "Saarland": 3488.0,
+        "Sachsen": 32217.0,
+        "Sachsen-Anhalt": 17697.0,
+        "Schleswig-Holstein": 17917.0,
+        "Thüringen": 12723.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 120,
+      "sampled_headers": [
+        "2023/24 | Grundschulen | Lernen",
+        "2023/24 | Grundschulen | Sehen",
+        "2023/24 | Grundschulen | Körperliche und motorische Entwicklung",
+        "2023/24 | Grundschulen | Förderschwerpunktübergreifend",
+        "2023/24 | Schulartunabhängige Orientierungsstufen | Lernen",
+        "2023/24 | Schulartunabhängige Orientierungsstufen | Sprache",
+        "2023/24 | Schulartunabhängige Orientierungsstufen | Emotionale und soziale Entwicklung",
+        "2023/24 | Schulartunabhängige Orientierungsstufen | Insgesamt",
+        "2023/24 | Hauptschulen | Hören",
+        "2023/24 | Hauptschulen | Geistige Entwicklung",
+        "2023/24 | Hauptschulen | Keinem Schwerpunkt zugeordnet",
+        "2023/24 | Schularten mit zwei Bildungsgängen | Sehen",
+        "2023/24 | Schularten mit zwei Bildungsgängen | Körperliche und motorische Entwicklung",
+        "2023/24 | Schularten mit zwei Bildungsgängen | Förderschwerpunktübergreifend",
+        "2023/24 | Realschulen | Lernen",
+        "2023/24 | Realschulen | Sprache",
+        "2023/24 | Realschulen | Emotionale und soziale Entwicklung",
+        "2023/24 | Realschulen | Insgesamt",
+        "2023/24 | Gymnasien (G9) | Lernen",
+        "2023/24 | Gymnasien (G9) | Sehen",
+        "2023/24 | Gymnasien (G9) | Hören",
+        "2023/24 | Gymnasien (G9) | Sprache",
+        "2023/24 | Gymnasien (G9) | Körperliche und motorische Entwicklung",
+        "2023/24 | Gymnasien (G9) | Geistige Entwicklung",
+        "2023/24 | Gymnasien (G9) | Emotionale und soziale Entwicklung",
+        "2023/24 | Gymnasien (G9) | Förderschwerpunktübergreifend",
+        "2023/24 | Gymnasien (G9) | Keinem Schwerpunkt zugeordnet",
+        "2023/24 | Gymnasien (G9) | Insgesamt",
+        "2023/24 | Gymnasien (G8) | Lernen",
+        "2023/24 | Gymnasien (G8) | Sehen",
+        "2023/24 | Gymnasien (G8) | Hören",
+        "2023/24 | Gymnasien (G8) | Sprache",
+        "2023/24 | Gymnasien (G8) | Körperliche und motorische Entwicklung",
+        "2023/24 | Gymnasien (G8) | Geistige Entwicklung",
+        "2023/24 | Gymnasien (G8) | Emotionale und soziale Entwicklung",
+        "2023/24 | Gymnasien (G8) | Förderschwerpunktübergreifend",
+        "2023/24 | Gymnasien (G8) | Keinem Schwerpunkt zugeordnet",
+        "2023/24 | Gymnasien (G8) | Insgesamt",
+        "2023/24 | Schularten mit drei Bildungsgängen | Hören",
+        "2023/24 | Schularten mit drei Bildungsgängen | Geistige Entwicklung",
+        "2023/24 | Schularten mit drei Bildungsgängen | Keinem Schwerpunkt zugeordnet",
+        "2023/24 | Freie Waldorfschulen | Sehen",
+        "2023/24 | Freie Waldorfschulen | Körperliche und motorische Entwicklung",
+        "2023/24 | Freie Waldorfschulen | Förderschwerpunktübergreifend",
+        "2023/24 | Förderschulen | Lernen",
+        "2023/24 | Förderschulen | Sprache",
+        "2023/24 | Förderschulen | Emotionale und soziale Entwicklung",
+        "2023/24 | Förderschulen | Insgesamt",
+        "2023/24 | Abendschulen und Kollegs | Hören",
+        "2023/24 | Abendschulen und Kollegs | Geistige Entwicklung"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023/24 | Grundschulen | Lernen']['Bundesländer']['Baden-Württemberg']",
+      "data['2023/24 | Gymnasien (G8) | Lernen']['Bundesländer']['Niedersachsen']",
+      "data['2023/24 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

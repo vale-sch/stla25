@@ -1,0 +1,94 @@
+{
+  "file_name": "32521-0001_1758637714968_de_flat.csv",
+  "sheet_name": "32521-0001_1758637714968_de_flat",
+  "title": [
+    "Erh. der laufenden Aufwendungen f.d. Umweltschutz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Abfallwirtschaft": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 19278110
+      }
+    },
+    "Abwasserwirtschaft": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 9577528
+      }
+    },
+    "Arten- und Landschaftsschutz": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 160472
+      }
+    },
+    "Energieeffizienzsteigerung und Energieeinsparung": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 3935796
+      }
+    },
+    "Insgesamt": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 43825467
+      }
+    },
+    "Klimaschutz": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 10217529
+      }
+    },
+    "Luftreinhaltung": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 3556122
+      }
+    },
+    "Lärm- und Erschütterungsschutz": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 208042
+      }
+    },
+    "Nutzung erneuerbarer Energien": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 4910411
+      }
+    },
+    "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 827664
+      }
+    },
+    "Vermeid.u.Vermind.v.Kyoto-Treibhausgasemissionen": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": 1371322
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "Abfallwirtschaft",
+        "Abwasserwirtschaft",
+        "Arten- und Landschaftsschutz",
+        "Energieeffizienzsteigerung und Energieeinsparung",
+        "Insgesamt",
+        "Klimaschutz",
+        "Luftreinhaltung",
+        "Lärm- und Erschütterungsschutz",
+        "Nutzung erneuerbarer Energien",
+        "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser",
+        "Vermeid.u.Vermind.v.Kyoto-Treibhausgasemissionen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Abfallwirtschaft']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']"
+    ]
+  }
+}

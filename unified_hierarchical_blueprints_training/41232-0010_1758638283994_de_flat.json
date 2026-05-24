@@ -1,0 +1,203 @@
+{
+  "file_name": "41232-0010_1758638283994_de_flat.csv",
+  "sheet_name": "41232-0010_1758638283994_de_flat",
+  "title": [
+    "Erhebung über Strauchbeeren",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Anbaufläche": {
+        "ha": 1443.28
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 374
+      },
+      "Erntemenge": {
+        "t": 6875.7
+      }
+    },
+    "Bayern": {
+      "Anbaufläche": {
+        "ha": 1222.54
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 168
+      },
+      "Erntemenge": {
+        "t": 4198.9
+      }
+    },
+    "Brandenburg": {
+      "Anbaufläche": {
+        "ha": 1092.94
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 50
+      },
+      "Erntemenge": {
+        "t": 2409.6
+      }
+    },
+    "Hamburg": {
+      "Anbaufläche": {
+        "ha": "."
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1
+      },
+      "Erntemenge": {
+        "t": "."
+      }
+    },
+    "Hessen": {
+      "Anbaufläche": {
+        "ha": 185.32
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 43
+      },
+      "Erntemenge": {
+        "t": 476.1
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Anbaufläche": {
+        "ha": 189.9
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 26
+      },
+      "Erntemenge": {
+        "t": 155.3
+      }
+    },
+    "Niedersachsen": {
+      "Anbaufläche": {
+        "ha": 2638.32
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 223
+      },
+      "Erntemenge": {
+        "t": 11774.3
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Anbaufläche": {
+        "ha": 1076.34
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 149
+      },
+      "Erntemenge": {
+        "t": 7596.0
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Anbaufläche": {
+        "ha": 444.37
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 52
+      },
+      "Erntemenge": {
+        "t": 2271.3
+      }
+    },
+    "Saarland": {
+      "Anbaufläche": {
+        "ha": "."
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1
+      },
+      "Erntemenge": {
+        "t": "."
+      }
+    },
+    "Sachsen": {
+      "Anbaufläche": {
+        "ha": 365.77
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 36
+      },
+      "Erntemenge": {
+        "t": 193.2
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Anbaufläche": {
+        "ha": 306.55
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 20
+      },
+      "Erntemenge": {
+        "t": 264.8
+      }
+    },
+    "Schleswig-Holstein": {
+      "Anbaufläche": {
+        "ha": 179.97
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 45
+      },
+      "Erntemenge": {
+        "t": 708.3
+      }
+    },
+    "Thüringen": {
+      "Anbaufläche": {
+        "ha": 47.5
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 16
+      },
+      "Erntemenge": {
+        "t": 109.9
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anbaufläche": {
+        "ha": "<value>"
+      },
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": "<value>"
+      },
+      "Erntemenge": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Brandenburg",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Anbaufläche']['ha']",
+      "data['Nordrhein-Westfalen']['Betriebe mit Strauchbeerenanbau']['Anzahl']",
+      "data['Thüringen']['Erntemenge']['t']"
+    ]
+  }
+}

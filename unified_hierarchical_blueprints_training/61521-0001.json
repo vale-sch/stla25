@@ -1,0 +1,700 @@
+{
+  "file_name": "61521-0001.xlsx",
+  "sheet_name": "61521-0001",
+  "title": [
+    "Verkäufe von landwirtschaftlichen Grundstücken: Deutschland, Jahre, Bodenarten, Größenklassen der veräußerten Fläche",
+    "Kaufwerte für landwirtschaftliche Grundstücke",
+    "Deutschland",
+    "Durchschn.Ertragsmesszahl je ha veräußerter Fläche Durchschnittliche Fläche je Veräußerungsfall Durchschnittlicher Kaufwert Jahr Bodenarten Größenklassen der veräußerten Fläche Kaufsumme Veräußerte Fläche Veräußerungsfälle"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:17:11"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "Veräußerungsfälle": {
+        "Anzahl": 2023
+      },
+      "Veräußerte Fläche": {
+        "ha": 2023
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 2023
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 2023
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 2023
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": 2023
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | 0,1 bis unter 0,25 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 7050.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 1194.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 30301.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25382.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.17
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | 0,25 bis unter 1 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 13339.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 7138.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 218254.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 30578.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.54
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | 1 bis unter 2 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 5546.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 7841.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 286531.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 36542.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.41
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | 2 bis unter 5 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 4634.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 14360.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 545210.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 37969.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 3.1
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | 5 und mehr ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 2684.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 29841.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 946143.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 31706.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 11.12
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Landwirtschaftliche Fläche | Insgesamt": {
+      "Veräußerungsfälle": {
+        "Anzahl": 33253.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 60373.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 2026438.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 33565.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.82
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | 0,1 bis unter 0,25 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 3487.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 598.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 16717.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 27933.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.17
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | 0,25 bis unter 1 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 7668.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 4140.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 147841.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 35711.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.54
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | 1 bis unter 2 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 3382.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 4774.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 212382.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 44489.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.41
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | 2 bis unter 5 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 2894.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 9022.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 410834.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 45537.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 3.12
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | 5 und mehr ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 1665.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 18231.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 698752.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 38328.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 10.95
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Ackerland | Insgesamt": {
+      "Veräußerungsfälle": {
+        "Anzahl": 19096.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 36765.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1486526.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 40433.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.93
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | 0,1 bis unter 0,25 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 3108.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 518.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 11160.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 21537.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.17
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | 0,25 bis unter 1 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 4514.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 2349.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 55063.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 23445.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.52
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | 1 bis unter 2 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 1504.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 2106.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 53581.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25442.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.4
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | 2 bis unter 5 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 960.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 2894.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 78166.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 27009.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 3.01
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | 5 und mehr ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 344.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 3178.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 80316.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25271.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 9.24
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Grünland | Insgesamt": {
+      "Veräußerungsfälle": {
+        "Anzahl": 10430.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 11045.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 278286.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25196.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.06
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | 0,1 bis unter 0,25 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 296.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 48.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1894.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 39235.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.16
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | 0,25 bis unter 1 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 411.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 218.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 8710.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 39994.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.53
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | 1 bis unter 2 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 122.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 172.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 7677.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 44681.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.41
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | 2 bis unter 5 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 111.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 320.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 14838.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 46403.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 2.88
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | 5 und mehr ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 31.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 272.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 6921.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25401.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 8.79
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Sonstige landwirtschaftliche Fläche | Insgesamt": {
+      "Veräußerungsfälle": {
+        "Anzahl": 971.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 1030.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 40039.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 38870.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.06
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | 0,1 bis unter 0,25 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 7645.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 1291.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 33464.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 25915.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.17
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | 0,25 bis unter 1 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 14013.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 7471.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 226799.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 30358.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 0.53
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | 1 bis unter 2 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 5719.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 8083.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 294591.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 36446.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.41
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | 2 bis unter 5 ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 4716.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 14605.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 551119.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 37736.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 3.1
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | 5 und mehr ha": {
+      "Veräußerungsfälle": {
+        "Anzahl": 2730.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 30437.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 965624.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 31725.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 11.15
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    },
+    "2023 | Insgesamt | Insgesamt": {
+      "Veräußerungsfälle": {
+        "Anzahl": 34823.0
+      },
+      "Veräußerte Fläche": {
+        "ha": 61887.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 2071596.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": 33474.0
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": 1.78
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "x"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Veräußerungsfälle": {
+        "Anzahl": "<value>"
+      },
+      "Veräußerte Fläche": {
+        "ha": "<value>"
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": "<value>"
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/ha": "<value>"
+      },
+      "Durchschnittliche Fläche je Veräußerungsfall": {
+        "ha": "<value>"
+      },
+      "Durchschn.Ertragsmesszahl je ha veräußerter Fläche": {
+        "100": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 31,
+      "total_count": 31,
+      "sampled_headers": [
+        "2023 | 2023",
+        "2023 | Landwirtschaftliche Fläche | 0,1 bis unter 0,25 ha",
+        "2023 | Landwirtschaftliche Fläche | 0,25 bis unter 1 ha",
+        "2023 | Landwirtschaftliche Fläche | 1 bis unter 2 ha",
+        "2023 | Landwirtschaftliche Fläche | 2 bis unter 5 ha",
+        "2023 | Landwirtschaftliche Fläche | 5 und mehr ha",
+        "2023 | Landwirtschaftliche Fläche | Insgesamt",
+        "2023 | Ackerland | 0,1 bis unter 0,25 ha",
+        "2023 | Ackerland | 0,25 bis unter 1 ha",
+        "2023 | Ackerland | 1 bis unter 2 ha",
+        "2023 | Ackerland | 2 bis unter 5 ha",
+        "2023 | Ackerland | 5 und mehr ha",
+        "2023 | Ackerland | Insgesamt",
+        "2023 | Grünland | 0,1 bis unter 0,25 ha",
+        "2023 | Grünland | 0,25 bis unter 1 ha",
+        "2023 | Grünland | 1 bis unter 2 ha",
+        "2023 | Grünland | 2 bis unter 5 ha",
+        "2023 | Grünland | 5 und mehr ha",
+        "2023 | Grünland | Insgesamt",
+        "2023 | Sonstige landwirtschaftliche Fläche | 0,1 bis unter 0,25 ha",
+        "2023 | Sonstige landwirtschaftliche Fläche | 0,25 bis unter 1 ha",
+        "2023 | Sonstige landwirtschaftliche Fläche | 1 bis unter 2 ha",
+        "2023 | Sonstige landwirtschaftliche Fläche | 2 bis unter 5 ha",
+        "2023 | Sonstige landwirtschaftliche Fläche | 5 und mehr ha",
+        "2023 | Sonstige landwirtschaftliche Fläche | Insgesamt",
+        "2023 | Insgesamt | 0,1 bis unter 0,25 ha",
+        "2023 | Insgesamt | 0,25 bis unter 1 ha",
+        "2023 | Insgesamt | 1 bis unter 2 ha",
+        "2023 | Insgesamt | 2 bis unter 5 ha",
+        "2023 | Insgesamt | 5 und mehr ha",
+        "2023 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['Veräußerungsfälle']['Anzahl']",
+      "data['2023 | Grünland | 1 bis unter 2 ha']['Durchschnittlicher Kaufwert']['EUR/ha']",
+      "data['2023 | Insgesamt | Insgesamt']['Durchschn.Ertragsmesszahl je ha veräußerter Fläche']['100']"
+    ]
+  }
+}

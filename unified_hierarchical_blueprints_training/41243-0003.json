@@ -1,0 +1,242 @@
+{
+  "file_name": "41243-0003.xlsx",
+  "sheet_name": "41243-0003",
+  "title": [
+    "Ökologische Anbaufläche, Ökologisch erzeugte Erntemenge (Baumobst): Deutschland, Jahre, Baumobstarten",
+    "Ernte- und Betriebsbericht: Baumobst",
+    "Deutschland",
+    "Baumobstarten Jahr",
+    "Birnen Jahr Mirabellen/Renekloden Pflaumen/Zwetschen Sauerkirschen Süßkirschen Äpfel",
+    "Jahr Ökologisch erzeugte Erntemenge Ökologische Anbaufläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:17"
+  ],
+  "data": {
+    "2022": {
+      "Baumobstarten": {
+        "Äpfel": {
+          "Ökologische Anbaufläche": {
+            "ha": 7951.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 1868799.0
+          }
+        },
+        "Birnen": {
+          "Ökologische Anbaufläche": {
+            "ha": 459.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 38856.0
+          }
+        },
+        "Süßkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 314.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 8531.0
+          }
+        },
+        "Sauerkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 162.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 2505.0
+          }
+        },
+        "Pflaumen/Zwetschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 314.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 20688.0
+          }
+        },
+        "Mirabellen/Renekloden": {
+          "Ökologische Anbaufläche": {
+            "ha": 38.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 723.0
+          }
+        }
+      }
+    },
+    "2023": {
+      "Baumobstarten": {
+        "Äpfel": {
+          "Ökologische Anbaufläche": {
+            "ha": 7950.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 1516591.0
+          }
+        },
+        "Birnen": {
+          "Ökologische Anbaufläche": {
+            "ha": 458.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 39399.0
+          }
+        },
+        "Süßkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 301.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 5880.0
+          }
+        },
+        "Sauerkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 162.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 4176.0
+          }
+        },
+        "Pflaumen/Zwetschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 309.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 21002.0
+          }
+        },
+        "Mirabellen/Renekloden": {
+          "Ökologische Anbaufläche": {
+            "ha": 38.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 799.0
+          }
+        }
+      }
+    },
+    "2024": {
+      "Baumobstarten": {
+        "Äpfel": {
+          "Ökologische Anbaufläche": {
+            "ha": 7950.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 1475086.0
+          }
+        },
+        "Birnen": {
+          "Ökologische Anbaufläche": {
+            "ha": 458.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 60423.0
+          }
+        },
+        "Süßkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 301.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 7459.0
+          }
+        },
+        "Sauerkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 162.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 253.0
+          }
+        },
+        "Pflaumen/Zwetschen": {
+          "Ökologische Anbaufläche": {
+            "ha": 309.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 23378.0
+          }
+        },
+        "Mirabellen/Renekloden": {
+          "Ökologische Anbaufläche": {
+            "ha": 39.0
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": 1928.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baumobstarten": {
+        "Äpfel": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        },
+        "Birnen": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        },
+        "Süßkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        },
+        "Sauerkirschen": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        },
+        "Pflaumen/Zwetschen": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        },
+        "Mirabellen/Renekloden": {
+          "Ökologische Anbaufläche": {
+            "ha": "<value>"
+          },
+          "Ökologisch erzeugte Erntemenge": {
+            "dt": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Baumobstarten']['Äpfel']['Ökologische Anbaufläche']['ha']",
+      "data['2023']['Baumobstarten']['Sauerkirschen']['Ökologische Anbaufläche']['ha']",
+      "data['2024']['Baumobstarten']['Mirabellen/Renekloden']['Ökologisch erzeugte Erntemenge']['dt']"
+    ]
+  }
+}

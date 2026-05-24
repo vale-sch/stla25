@@ -1,0 +1,668 @@
+{
+  "file_name": "42341-0001.xlsx",
+  "sheet_name": "42341-0001",
+  "title": [
+    "Rohholz, Holzhalbwaren: Deutschland, Jahre, Rohholzart, Holzerzeugnisse, Bestandsveränderungen",
+    "Holzbearbeitungsstatistik",
+    "Deutschland",
+    "Jahr Holzerzeugnisse Bestandsveränderungen Rohholzart",
+    "Insgesamt Jahr Holzerzeugnisse Bestandsveränderungen Laubholz Nadelholz",
+    "Holzhalbwaren Jahr Holzerzeugnisse Bestandsveränderungen Rohholz"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:36:20"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 2024
+          },
+          "Holzhalbwaren": {
+            "cbm": 2024
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 2024
+          },
+          "Holzhalbwaren": {
+            "cbm": 2024
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 2024
+          },
+          "Holzhalbwaren": {
+            "cbm": 2024
+          }
+        }
+      }
+    },
+    "2024 | Schnittholz und Schwellen | Anfangsbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 2683531.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 2109097.0
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 535301.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 415887.0
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 3218832.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 2524974.0
+          }
+        }
+      }
+    },
+    "2024 | Schnittholz und Schwellen | Zugang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 29666080.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 18002881.0
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 1235108.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 620649.0
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 30902188.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 18623530.0
+          }
+        }
+      }
+    },
+    "2024 | Schnittholz und Schwellen | Abgang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 29851447.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 17970017.0
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 1288053.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 659105.0
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 31139500.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 18629122.0
+          }
+        }
+      }
+    },
+    "2024 | Schnittholz und Schwellen | Endbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 2498164.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 2141961.0
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 482356.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 377421.0
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 2980520.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 2519382.0
+          }
+        }
+      }
+    },
+    "2024 | Furniere | Anfangsbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 150928.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 9605.0
+          }
+        }
+      }
+    },
+    "2024 | Furniere | Zugang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 157199.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 119075.0
+          }
+        }
+      }
+    },
+    "2024 | Furniere | Abgang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 177034.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 109314.0
+          }
+        }
+      }
+    },
+    "2024 | Furniere | Endbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 131093.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 19366.0
+          }
+        }
+      }
+    },
+    "2024 | Sperrholz | Anfangsbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 15809.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 25933.0
+          }
+        }
+      }
+    },
+    "2024 | Sperrholz | Zugang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 72462.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 407793.0
+          }
+        }
+      }
+    },
+    "2024 | Sperrholz | Abgang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 72062.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 404064.0
+          }
+        }
+      }
+    },
+    "2024 | Sperrholz | Endbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "."
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 16209.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 29662.0
+          }
+        }
+      }
+    },
+    "2024 | Holzspanplatten und ähnliche Platten | Anfangsbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 400907.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 60141.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 461048.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 433007.0
+          }
+        }
+      }
+    },
+    "2024 | Holzspanplatten und ähnliche Platten | Zugang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 2753678.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 280641.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 3034319.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 7417117.0
+          }
+        }
+      }
+    },
+    "2024 | Holzspanplatten und ähnliche Platten | Abgang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 2845820.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 283309.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 3129129.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 7379199.0
+          }
+        }
+      }
+    },
+    "2024 | Holzspanplatten und ähnliche Platten | Endbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 308765.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 57473.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 366238.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 470925.0
+          }
+        }
+      }
+    },
+    "2024 | Holzfaserplatten | Anfangsbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 570884.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 59986.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 630870.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 354251.0
+          }
+        }
+      }
+    },
+    "2024 | Holzfaserplatten | Zugang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 3242123.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 452619.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 3694742.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 4007083.0
+          }
+        }
+      }
+    },
+    "2024 | Holzfaserplatten | Abgang": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 3322865.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 474078.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 3796943.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 4011189.0
+          }
+        }
+      }
+    },
+    "2024 | Holzfaserplatten | Endbestand": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": 490142.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": 38527.0
+          },
+          "Holzhalbwaren": {
+            "cbm": "-"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": 528669.0
+          },
+          "Holzhalbwaren": {
+            "cbm": 350145.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rohholzart": {
+        "Nadelholz": {
+          "Rohholz": {
+            "cbm": "<value>"
+          },
+          "Holzhalbwaren": {
+            "cbm": "<value>"
+          }
+        },
+        "Laubholz": {
+          "Rohholz": {
+            "cbm": "<value>"
+          },
+          "Holzhalbwaren": {
+            "cbm": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Rohholz": {
+            "cbm": "<value>"
+          },
+          "Holzhalbwaren": {
+            "cbm": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 21,
+      "total_count": 21,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Schnittholz und Schwellen | Anfangsbestand",
+        "2024 | Schnittholz und Schwellen | Zugang",
+        "2024 | Schnittholz und Schwellen | Abgang",
+        "2024 | Schnittholz und Schwellen | Endbestand",
+        "2024 | Furniere | Anfangsbestand",
+        "2024 | Furniere | Zugang",
+        "2024 | Furniere | Abgang",
+        "2024 | Furniere | Endbestand",
+        "2024 | Sperrholz | Anfangsbestand",
+        "2024 | Sperrholz | Zugang",
+        "2024 | Sperrholz | Abgang",
+        "2024 | Sperrholz | Endbestand",
+        "2024 | Holzspanplatten und ähnliche Platten | Anfangsbestand",
+        "2024 | Holzspanplatten und ähnliche Platten | Zugang",
+        "2024 | Holzspanplatten und ähnliche Platten | Abgang",
+        "2024 | Holzspanplatten und ähnliche Platten | Endbestand",
+        "2024 | Holzfaserplatten | Anfangsbestand",
+        "2024 | Holzfaserplatten | Zugang",
+        "2024 | Holzfaserplatten | Abgang",
+        "2024 | Holzfaserplatten | Endbestand"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Rohholzart']['Nadelholz']['Rohholz']['cbm']",
+      "data['2024 | Sperrholz | Zugang']['Rohholzart']['Laubholz']['Holzhalbwaren']['cbm']",
+      "data['2024 | Holzfaserplatten | Endbestand']['Rohholzart']['Insgesamt']['Holzhalbwaren']['cbm']"
+    ]
+  }
+}

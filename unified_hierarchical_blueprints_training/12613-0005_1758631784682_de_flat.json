@@ -1,0 +1,287 @@
+{
+  "file_name": "12613-0005_1758631784682_de_flat.csv",
+  "sheet_name": "12613-0005_1758631784682_de_flat",
+  "title": [
+    "Statistik der Sterbefälle",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2024": {
+      "April": {
+        "Gestorbene": {
+          "Anzahl": 79856.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.7
+        }
+      },
+      "August": {
+        "Gestorbene": {
+          "Anzahl": 78743.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.1
+        }
+      },
+      "Dezember": {
+        "Gestorbene": {
+          "Anzahl": 91617.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 12.9
+        }
+      },
+      "Februar": {
+        "Gestorbene": {
+          "Anzahl": 87716.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 13.3
+        }
+      },
+      "Januar": {
+        "Gestorbene": {
+          "Anzahl": 96569.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 13.7
+        }
+      },
+      "Juli": {
+        "Gestorbene": {
+          "Anzahl": 78154.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.0
+        }
+      },
+      "Juni": {
+        "Gestorbene": {
+          "Anzahl": 77520.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.3
+        }
+      },
+      "Mai": {
+        "Gestorbene": {
+          "Anzahl": 80703.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.4
+        }
+      },
+      "März": {
+        "Gestorbene": {
+          "Anzahl": 84829.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 12.0
+        }
+      },
+      "November": {
+        "Gestorbene": {
+          "Anzahl": 86259.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 12.6
+        }
+      },
+      "Oktober": {
+        "Gestorbene": {
+          "Anzahl": 86885.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 12.3
+        }
+      },
+      "September": {
+        "Gestorbene": {
+          "Anzahl": 78907.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.5
+        }
+      }
+    },
+    "2025": {
+      "April": {
+        "Gestorbene": {
+          "Anzahl": 82125.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 12.0
+        }
+      },
+      "August": {
+        "Gestorbene": {
+          "Anzahl": 78607.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.1
+        }
+      },
+      "Februar": {
+        "Gestorbene": {
+          "Anzahl": 91401.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 14.3
+        }
+      },
+      "Januar": {
+        "Gestorbene": {
+          "Anzahl": 98400.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 13.9
+        }
+      },
+      "Juli": {
+        "Gestorbene": {
+          "Anzahl": 76399.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 10.8
+        }
+      },
+      "Juni": {
+        "Gestorbene": {
+          "Anzahl": 75006.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 10.9
+        }
+      },
+      "Mai": {
+        "Gestorbene": {
+          "Anzahl": 79315.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 11.2
+        }
+      },
+      "März": {
+        "Gestorbene": {
+          "Anzahl": 94326.0
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": 13.3
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "August": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Dezember": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Februar": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Januar": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juli": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juni": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Mai": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "März": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "November": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Oktober": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      },
+      "September": {
+        "Gestorbene": {
+          "Anzahl": "<value>"
+        },
+        "Sterbefälle je 1000 Einwohner": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['April']['Gestorbene']['Anzahl']",
+      "data['2025']['Juni']['Gestorbene']['Anzahl']"
+    ]
+  }
+}

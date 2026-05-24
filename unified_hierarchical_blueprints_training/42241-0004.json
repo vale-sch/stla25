@@ -1,0 +1,182 @@
+{
+  "file_name": "42241-0004.xlsx",
+  "sheet_name": "42241-0004",
+  "title": [
+    "Anteil des Material- und Wareneingangs am Umsatz im Verarbeitenden Gewerbe: Deutschland, Jahre, Wirtschaftszweige (2-/3-/4-Steller)",
+    "Material- und Wareneingang im Verarb. Gewerbe",
+    "Deutschland",
+    "Anteil des Material- und Wareneingangs am Umsatz (Prozent)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:39:15"
+  ],
+  "data": {
+    "Kohlenbergbau": {
+      "2010": 31.2,
+      "2014": "."
+    },
+    "Kohlenbergbau | Gewinnung von Erdöl und Erdgas": {
+      "2010": 31.5,
+      "2014": 47.8
+    },
+    "Kohlenbergbau | Erzbergbau": {
+      "2010": "-",
+      "2014": "-"
+    },
+    "Kohlenbergbau | Gewinnung von Steinen und Erden, sonstiger Bergbau": {
+      "2010": 36.4,
+      "2014": 36.8
+    },
+    "Kohlenbergbau | Dienstleistungen f.d.Bergbau u.Gewinnung v.Steinen": {
+      "2010": 24.1,
+      "2014": 21.9
+    },
+    "Kohlenbergbau | Herstellung von Nahrungs- und Futtermitteln": {
+      "2010": 66.2,
+      "2014": 68.2
+    },
+    "Kohlenbergbau | Getränkeherstellung": {
+      "2010": 41.5,
+      "2014": 40.2
+    },
+    "Kohlenbergbau | Tabakverarbeitung": {
+      "2010": 20.2,
+      "2014": 27.8
+    },
+    "Kohlenbergbau | Herstellung von Textilien": {
+      "2010": 54.6,
+      "2014": 52.3
+    },
+    "Kohlenbergbau | Herstellung von Bekleidung": {
+      "2010": 46.6,
+      "2014": 47.1
+    },
+    "Kohlenbergbau | Herstellung von Leder, Lederwaren und Schuhen": {
+      "2010": 58.5,
+      "2014": 62.5
+    },
+    "Kohlenbergbau | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)": {
+      "2010": 60.7,
+      "2014": 61.2
+    },
+    "Kohlenbergbau | Herstellung von Papier, Pappe und Waren daraus": {
+      "2010": 61.7,
+      "2014": 58.4
+    },
+    "Kohlenbergbau | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern": {
+      "2010": 40.9,
+      "2014": 42.2
+    },
+    "Kohlenbergbau | Kokerei und Mineralölverarbeitung": {
+      "2010": 63.2,
+      "2014": 67.8
+    },
+    "Kohlenbergbau | Herstellung von chemischen Erzeugnissen": {
+      "2010": 60.0,
+      "2014": 59.3
+    },
+    "Kohlenbergbau | Herstellung von pharmazeutischen Erzeugnissen": {
+      "2010": 35.3,
+      "2014": 35.8
+    },
+    "Kohlenbergbau | Herstellung von Gummi- und Kunststoffwaren": {
+      "2010": 54.5,
+      "2014": 54.3
+    },
+    "Kohlenbergbau | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden": {
+      "2010": 47.7,
+      "2014": 46.6
+    },
+    "Kohlenbergbau | Metallerzeugung und -bearbeitung": {
+      "2010": 71.6,
+      "2014": 68.6
+    },
+    "Kohlenbergbau | Herstellung von Metallerzeugnissen": {
+      "2010": 46.5,
+      "2014": 43.7
+    },
+    "Kohlenbergbau | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen": {
+      "2010": 49.9,
+      "2014": "."
+    },
+    "Kohlenbergbau | Herstellung von elektrischen Ausrüstungen": {
+      "2010": 49.8,
+      "2014": 51.5
+    },
+    "Kohlenbergbau | Maschinenbau": {
+      "2010": 51.5,
+      "2014": 51.1
+    },
+    "Kohlenbergbau | Herstellung von Kraftwagen und Kraftwagenteilen": {
+      "2010": 68.4,
+      "2014": 67.5
+    },
+    "Kohlenbergbau | Sonstiger Fahrzeugbau": {
+      "2010": 47.8,
+      "2014": 50.1
+    },
+    "Kohlenbergbau | Herstellung von Möbeln": {
+      "2010": 49.6,
+      "2014": 49.1
+    },
+    "Kohlenbergbau | Herstellung von sonstigen Waren": {
+      "2010": 42.2,
+      "2014": 41.2
+    },
+    "WZ08-33 | Reparatur u.Installation von Masch.u.Ausrüstungen": {
+      "2010": 38.4,
+      "2014": 37.0
+    },
+    "WZ08-33 | Insgesamt": {
+      "2010": 57.1,
+      "2014": 57.2
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2010": "<value>",
+      "2014": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 30,
+      "total_count": 30,
+      "sampled_headers": [
+        "Kohlenbergbau",
+        "Kohlenbergbau | Gewinnung von Erdöl und Erdgas",
+        "Kohlenbergbau | Erzbergbau",
+        "Kohlenbergbau | Gewinnung von Steinen und Erden, sonstiger Bergbau",
+        "Kohlenbergbau | Dienstleistungen f.d.Bergbau u.Gewinnung v.Steinen",
+        "Kohlenbergbau | Herstellung von Nahrungs- und Futtermitteln",
+        "Kohlenbergbau | Getränkeherstellung",
+        "Kohlenbergbau | Tabakverarbeitung",
+        "Kohlenbergbau | Herstellung von Textilien",
+        "Kohlenbergbau | Herstellung von Bekleidung",
+        "Kohlenbergbau | Herstellung von Leder, Lederwaren und Schuhen",
+        "Kohlenbergbau | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)",
+        "Kohlenbergbau | Herstellung von Papier, Pappe und Waren daraus",
+        "Kohlenbergbau | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern",
+        "Kohlenbergbau | Kokerei und Mineralölverarbeitung",
+        "Kohlenbergbau | Herstellung von chemischen Erzeugnissen",
+        "Kohlenbergbau | Herstellung von pharmazeutischen Erzeugnissen",
+        "Kohlenbergbau | Herstellung von Gummi- und Kunststoffwaren",
+        "Kohlenbergbau | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden",
+        "Kohlenbergbau | Metallerzeugung und -bearbeitung",
+        "Kohlenbergbau | Herstellung von Metallerzeugnissen",
+        "Kohlenbergbau | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen",
+        "Kohlenbergbau | Herstellung von elektrischen Ausrüstungen",
+        "Kohlenbergbau | Maschinenbau",
+        "Kohlenbergbau | Herstellung von Kraftwagen und Kraftwagenteilen",
+        "Kohlenbergbau | Sonstiger Fahrzeugbau",
+        "Kohlenbergbau | Herstellung von Möbeln",
+        "Kohlenbergbau | Herstellung von sonstigen Waren",
+        "WZ08-33 | Reparatur u.Installation von Masch.u.Ausrüstungen",
+        "WZ08-33 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Kohlenbergbau']['2010']",
+      "data['Kohlenbergbau | Herstellung von chemischen Erzeugnissen']['2014']"
+    ]
+  }
+}

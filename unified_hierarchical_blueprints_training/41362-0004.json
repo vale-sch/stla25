@@ -1,0 +1,83 @@
+{
+  "file_name": "41362-0004.xlsx",
+  "sheet_name": "41362-0004",
+  "title": [
+    "Aquakulturbetriebe, Anlagengröße: Deutschland, Jahre, Anlagenarten",
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland",
+    "Anlagenarten Anlagengröße Aquakulturbetriebe"
+  ],
+  "footnotes": [
+    "______________",
+    "Aquakulturbetriebe:",
+    "Einschließlich Betriebe ohne Erzeugung in Aquakultur.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:38:05"
+  ],
+  "data": {
+    "2023": {
+      "Aquakulturbetriebe": {
+        "Anzahl": 2023
+      },
+      "Anlagengröße": {
+        "jew. ME": 2023
+      }
+    },
+    "2023 | Teiche (ha)": {
+      "Aquakulturbetriebe": {
+        "Anzahl": 1726.0
+      },
+      "Anlagengröße": {
+        "jew. ME": 20735.0
+      }
+    },
+    "2023 | Becken/Fließkanäle/Forellenteiche (m3)": {
+      "Aquakulturbetriebe": {
+        "Anzahl": 934.0
+      },
+      "Anlagengröße": {
+        "jew. ME": 2746458.0
+      }
+    },
+    "2023 | Kreislaufanlagen (m2)": {
+      "Aquakulturbetriebe": {
+        "Anzahl": 72.0
+      },
+      "Anlagengröße": {
+        "jew. ME": 65653.0
+      }
+    },
+    "2023 | Netzgehege (m3)": {
+      "Aquakulturbetriebe": {
+        "Anzahl": 16.0
+      },
+      "Anlagengröße": {
+        "jew. ME": 25343.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aquakulturbetriebe": {
+        "Anzahl": "<value>"
+      },
+      "Anlagengröße": {
+        "jew. ME": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2023",
+        "2023 | Teiche (ha)",
+        "2023 | Becken/Fließkanäle/Forellenteiche (m3)",
+        "2023 | Kreislaufanlagen (m2)",
+        "2023 | Netzgehege (m3)"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Aquakulturbetriebe']['Anzahl']",
+      "data['2023 | Becken/Fließkanäle/Forellenteiche (m3)']['Anlagengröße']['jew. ME']"
+    ]
+  }
+}

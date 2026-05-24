@@ -1,0 +1,256 @@
+{
+  "file_name": "52411-0065_1758648850775_de_flat.csv",
+  "sheet_name": "52411-0065_1758648850775_de_flat",
+  "title": [
+    "Statistik über beantragte Insolvenzverfahren",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "AG bzw. KGaA": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 122
+        }
+      },
+      "Einzelunternehmen, Freie Berufe, Kleingewerbe u.Ä.": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 5908
+        }
+      },
+      "GbR": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 212
+        }
+      },
+      "GmbH": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 13756
+        }
+      },
+      "GmbH ohne Unternehmergesellsch. (haftungsbeschr.)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 11416
+        }
+      },
+      "GmbH und Co. KG": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 1440
+        }
+      },
+      "Insgesamt": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 21812
+        }
+      },
+      "Personengesellschaften (OHG, KG, GbR)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 1770
+        }
+      },
+      "Private Company Limited by Shares (Ltd)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 15
+        }
+      },
+      "Sonstige Rechtsformen": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 241
+        }
+      },
+      "Unternehmergesellschaft (haftungsbeschränkt)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 2340
+        }
+      }
+    },
+    "eröffnet": {
+      "AG bzw. KGaA": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 102
+        }
+      },
+      "Einzelunternehmen, Freie Berufe, Kleingewerbe u.Ä.": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 4982
+        }
+      },
+      "GbR": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 135
+        }
+      },
+      "GmbH": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 9039
+        }
+      },
+      "GmbH ohne Unternehmergesellsch. (haftungsbeschr.)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 8097
+        }
+      },
+      "GmbH und Co. KG": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 1134
+        }
+      },
+      "Insgesamt": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 15649
+        }
+      },
+      "Personengesellschaften (OHG, KG, GbR)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 1363
+        }
+      },
+      "Private Company Limited by Shares (Ltd)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 7
+        }
+      },
+      "Sonstige Rechtsformen": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 156
+        }
+      },
+      "Unternehmergesellschaft (haftungsbeschränkt)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 942
+        }
+      }
+    },
+    "mangels Masse abgewiesen": {
+      "AG bzw. KGaA": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 20
+        }
+      },
+      "Einzelunternehmen, Freie Berufe, Kleingewerbe u.Ä.": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 926
+        }
+      },
+      "GbR": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 77
+        }
+      },
+      "GmbH": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 4717
+        }
+      },
+      "GmbH ohne Unternehmergesellsch. (haftungsbeschr.)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 3319
+        }
+      },
+      "GmbH und Co. KG": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 306
+        }
+      },
+      "Insgesamt": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 6163
+        }
+      },
+      "Personengesellschaften (OHG, KG, GbR)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 407
+        }
+      },
+      "Private Company Limited by Shares (Ltd)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 8
+        }
+      },
+      "Sonstige Rechtsformen": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 85
+        }
+      },
+      "Unternehmergesellschaft (haftungsbeschränkt)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": 1398
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "AG bzw. KGaA": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Einzelunternehmen, Freie Berufe, Kleingewerbe u.Ä.": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "GbR": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "GmbH": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "GmbH ohne Unternehmergesellsch. (haftungsbeschr.)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "GmbH und Co. KG": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personengesellschaften (OHG, KG, GbR)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Private Company Limited by Shares (Ltd)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige Rechtsformen": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Unternehmergesellschaft (haftungsbeschränkt)": {
+        "Insolvenzverfahren (Unternehmen)": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "eröffnet",
+        "mangels Masse abgewiesen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['AG bzw. KGaA']['Insolvenzverfahren (Unternehmen)']['Anzahl']",
+      "data['eröffnet']['GmbH und Co. KG']['Insolvenzverfahren (Unternehmen)']['Anzahl']",
+      "data['mangels Masse abgewiesen']['Unternehmergesellschaft (haftungsbeschränkt)']['Insolvenzverfahren (Unternehmen)']['Anzahl']"
+    ]
+  }
+}

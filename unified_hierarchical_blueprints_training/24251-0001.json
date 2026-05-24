@@ -1,0 +1,127 @@
+{
+  "file_name": "24251-0001.xlsx",
+  "sheet_name": "24251-0001",
+  "title": [
+    "Vor dem Verwaltungsgericht erledigte Hauptverfahren: Deutschland, Jahre, Art der Erledigung",
+    "Statistik in der Verwaltungsgerichtsbarkeit",
+    "Deutschland",
+    "Vor dem Verwaltungsgericht erled. Hauptverfahren (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:31:42"
+  ],
+  "data": {
+    "Urteil, Berufung zulässig": {
+      "2018": 1711.0,
+      "2019": 1389.0,
+      "2020": 983.0,
+      "2021": 854.0,
+      "2022": 883.0,
+      "2023": 809.0
+    },
+    "Urteil, Berufung ausgeschlossen n. §78 Abs.1 AsylG": {
+      "2018": 2613.0,
+      "2019": 2342.0,
+      "2020": 1775.0,
+      "2021": 1360.0,
+      "2022": 1365.0,
+      "2023": 913.0
+    },
+    "Urteil, Berufung ausgeschlossen n. §78 Abs.2 AsylG": {
+      "2018": 35435.0,
+      "2019": 36007.0,
+      "2020": 32870.0,
+      "2021": 26496.0,
+      "2022": 22643.0,
+      "2023": 16611.0
+    },
+    "Urteil n. §124 Abs.1 VwGO (Berufung nicht zugel.)": {
+      "2018": 46654.0,
+      "2019": 47446.0,
+      "2020": 45051.0,
+      "2021": 42113.0,
+      "2022": 37051.0,
+      "2023": 34585.0
+    },
+    "Gerichtsbescheid": {
+      "2018": 10163.0,
+      "2019": 8196.0,
+      "2020": 9233.0,
+      "2021": 8967.0,
+      "2022": 8112.0,
+      "2023": 7417.0
+    },
+    "Beschluss (ohne Ruhen des Verfahrens)": {
+      "2018": 110195.0,
+      "2019": 98553.0,
+      "2020": 84253.0,
+      "2021": 80947.0,
+      "2022": 81951.0,
+      "2023": 87733.0
+    },
+    "Gerichtlicher Vergleich": {
+      "2018": 3940.0,
+      "2019": 4259.0,
+      "2020": 4201.0,
+      "2021": 4047.0,
+      "2022": 3842.0,
+      "2023": 4755.0
+    },
+    "Ruhen des Verfahrens": {
+      "2018": 7800.0,
+      "2019": 8268.0,
+      "2020": 6048.0,
+      "2021": 5455.0,
+      "2022": 10276.0,
+      "2023": 8794.0
+    },
+    "Sonstige Erledigungsart": {
+      "2018": 2291.0,
+      "2019": 1695.0,
+      "2020": 1606.0,
+      "2021": 1538.0,
+      "2022": 1477.0,
+      "2023": 1881.0
+    },
+    "Insgesamt": {
+      "2018": 220802.0,
+      "2019": 208155.0,
+      "2020": 186020.0,
+      "2021": 171777.0,
+      "2022": 167600.0,
+      "2023": 163498.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "Urteil, Berufung zulässig",
+        "Urteil, Berufung ausgeschlossen n. §78 Abs.1 AsylG",
+        "Urteil, Berufung ausgeschlossen n. §78 Abs.2 AsylG",
+        "Urteil n. §124 Abs.1 VwGO (Berufung nicht zugel.)",
+        "Gerichtsbescheid",
+        "Beschluss (ohne Ruhen des Verfahrens)",
+        "Gerichtlicher Vergleich",
+        "Ruhen des Verfahrens",
+        "Sonstige Erledigungsart",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Urteil, Berufung zulässig']['2018']",
+      "data['Beschluss (ohne Ruhen des Verfahrens)']['2021']",
+      "data['Insgesamt']['2023']"
+    ]
+  }
+}

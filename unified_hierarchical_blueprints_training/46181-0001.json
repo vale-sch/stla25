@@ -1,0 +1,126 @@
+{
+  "file_name": "46181-0001.xlsx",
+  "sheet_name": "46181-0001",
+  "title": [
+    "Beförderte Personen, Beförderungsleistung (Personenfernverkehr mit Bussen): Deutschland, Jahre, Verkehrsart, Hauptverkehrsverbindung",
+    "Personenverkehr mit Bussen und Bahnen",
+    "Deutschland",
+    "Beförderte Personen Beförderungsleistung Jahr Verkehrsart Hauptverkehrsverbindung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:51:57"
+  ],
+  "data": {
+    "2022 | 2022": {
+      "Beförderte Personen": {
+        "Anzahl": 2022
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2022
+      }
+    },
+    "2022 | Linienfernverkehr mit Omnibussen | Inlandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 5114000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1453772000.0
+      }
+    },
+    "2022 | Linienfernverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 2573000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1030157000.0
+      }
+    },
+    "2022 | Gelegenheitsverkehr mit Omnibussen | Inlandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 33066000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5696513000.0
+      }
+    },
+    "2022 | Gelegenheitsverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 3633000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2061728000.0
+      }
+    },
+    "2023 | 2023": {
+      "Beförderte Personen": {
+        "Anzahl": 2023
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2023
+      }
+    },
+    "2023 | Linienfernverkehr mit Omnibussen | Inlandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 6614000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1981445000.0
+      }
+    },
+    "2023 | Linienfernverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 4078000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1562070000.0
+      }
+    },
+    "2023 | Gelegenheitsverkehr mit Omnibussen | Inlandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 31545000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 6522779000.0
+      }
+    },
+    "2023 | Gelegenheitsverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr": {
+      "Beförderte Personen": {
+        "Anzahl": 5052000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2937326000.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beförderte Personen": {
+        "Anzahl": "<value>"
+      },
+      "Beförderungsleistung": {
+        "Person-km": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2022 | 2022",
+        "2022 | Linienfernverkehr mit Omnibussen | Inlandsverkehr",
+        "2022 | Linienfernverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr",
+        "2022 | Gelegenheitsverkehr mit Omnibussen | Inlandsverkehr",
+        "2022 | Gelegenheitsverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr",
+        "2023 | 2023",
+        "2023 | Linienfernverkehr mit Omnibussen | Inlandsverkehr",
+        "2023 | Linienfernverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr",
+        "2023 | Gelegenheitsverkehr mit Omnibussen | Inlandsverkehr",
+        "2023 | Gelegenheitsverkehr mit Omnibussen | Grenzüberschreitender-,Transit- u. Auslandsverkehr"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022 | 2022']['Beförderte Personen']['Anzahl']",
+      "data['2023 | 2023']['Beförderungsleistung']['Person-km']"
+    ]
+  }
+}

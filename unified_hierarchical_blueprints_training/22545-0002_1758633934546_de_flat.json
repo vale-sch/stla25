@@ -1,0 +1,64 @@
+{
+  "file_name": "22545-0002_1758633934546_de_flat.csv",
+  "sheet_name": "22545-0002_1758633934546_de_flat",
+  "title": [
+    "Pers. in Großtagespflegestellen u. betreute Kinder",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 01.03.2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "1 Tagespflegeperson": {
+      "Tagespflegepersonen": {
+        "Anzahl": 144
+      }
+    },
+    "2 Tagespflegepersonen": {
+      "Tagespflegepersonen": {
+        "Anzahl": 7706
+      }
+    },
+    "3 Tagespflegepersonen": {
+      "Tagespflegepersonen": {
+        "Anzahl": 2715
+      }
+    },
+    "4 Tagespflegepersonen": {
+      "Tagespflegepersonen": {
+        "Anzahl": 652
+      }
+    },
+    "5 und mehr Tagespflegepersonen": {
+      "Tagespflegepersonen": {
+        "Anzahl": 436
+      }
+    },
+    "Insgesamt": {
+      "Tagespflegepersonen": {
+        "Anzahl": 11653
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Tagespflegepersonen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "1 Tagespflegeperson",
+        "2 Tagespflegepersonen",
+        "3 Tagespflegepersonen",
+        "4 Tagespflegepersonen",
+        "5 und mehr Tagespflegepersonen",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['1 Tagespflegeperson']['Tagespflegepersonen']['Anzahl']"
+    ]
+  }
+}

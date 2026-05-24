@@ -1,0 +1,763 @@
+{
+  "file_name": "24211-0010.xlsx",
+  "sheet_name": "24211-0010",
+  "title": [
+    "Von der Staats- und Amtsanwaltschaft erledigte Ermittlungsverfahren: Bundesländer, Jahre, Sachgebiete",
+    "Statistik bei den Staats- und Amtsanwaltschaften",
+    "V. Staats- u. Amtsanwaltsch. erl.Ermittlungsverf. (Anzahl)",
+    "Bundesländer Jahr Sachgebiete"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:29:50"
+  ],
+  "data": {
+    "2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | Staatsschutzsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 307.0,
+        "Bayern": 96.0,
+        "Berlin": 5.0,
+        "Brandenburg": 11.0,
+        "Bremen": 17.0,
+        "Hamburg": 15.0,
+        "Hessen": 197.0,
+        "Mecklenburg-Vorpommern": 110.0,
+        "Niedersachsen": 159.0,
+        "Nordrhein-Westfalen": 214.0,
+        "Rheinland-Pfalz": 75.0,
+        "Saarland": 2.0,
+        "Sachsen": 31.0,
+        "Sachsen-Anhalt": 12.0,
+        "Schleswig-Holstein": 173.0,
+        "Thüringen": 54.0
+      }
+    },
+    "2024 | Politische Strafsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6762.0,
+        "Bayern": 6832.0,
+        "Berlin": 10393.0,
+        "Brandenburg": 3240.0,
+        "Bremen": 467.0,
+        "Hamburg": 1933.0,
+        "Hessen": 4184.0,
+        "Mecklenburg-Vorpommern": 1732.0,
+        "Niedersachsen": 10110.0,
+        "Nordrhein-Westfalen": 16221.0,
+        "Rheinland-Pfalz": 1980.0,
+        "Saarland": 524.0,
+        "Sachsen": 4405.0,
+        "Sachsen-Anhalt": 2822.0,
+        "Schleswig-Holstein": 2361.0,
+        "Thüringen": 2758.0
+      }
+    },
+    "2024 | Vergehen nach § 131 StGB": {
+      "Bundesländer": {
+        "Baden-Württemberg": 23.0,
+        "Bayern": 60.0,
+        "Berlin": 20.0,
+        "Brandenburg": 7.0,
+        "Bremen": 4.0,
+        "Hamburg": 12.0,
+        "Hessen": 27.0,
+        "Mecklenburg-Vorpommern": 9.0,
+        "Niedersachsen": 43.0,
+        "Nordrhein-Westfalen": 88.0,
+        "Rheinland-Pfalz": 31.0,
+        "Saarland": 3.0,
+        "Sachsen": 9.0,
+        "Sachsen-Anhalt": 13.0,
+        "Schleswig-Holstein": 12.0,
+        "Thüringen": 5.0
+      }
+    },
+    "2024 | Sonstige Ermittlungsverfahren bei der GStA": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 1.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Straftaten gegen die sexuelle Selbstbestimmung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7719.0,
+        "Bayern": 7803.0,
+        "Berlin": 4398.0,
+        "Brandenburg": 2253.0,
+        "Bremen": 845.0,
+        "Hamburg": 1899.0,
+        "Hessen": 4279.0,
+        "Mecklenburg-Vorpommern": 2232.0,
+        "Niedersachsen": 7179.0,
+        "Nordrhein-Westfalen": 19430.0,
+        "Rheinland-Pfalz": 3571.0,
+        "Saarland": 683.0,
+        "Sachsen": 2907.0,
+        "Sachsen-Anhalt": 1775.0,
+        "Schleswig-Holstein": 3240.0,
+        "Thüringen": 1592.0
+      }
+    },
+    "2024 | Verbreitung pornografischer Schriften": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9195.0,
+        "Bayern": 8383.0,
+        "Berlin": 2059.0,
+        "Brandenburg": 1912.0,
+        "Bremen": 693.0,
+        "Hamburg": 1721.0,
+        "Hessen": 5483.0,
+        "Mecklenburg-Vorpommern": 1235.0,
+        "Niedersachsen": 9151.0,
+        "Nordrhein-Westfalen": 19778.0,
+        "Rheinland-Pfalz": 4451.0,
+        "Saarland": 664.0,
+        "Sachsen": 3399.0,
+        "Sachsen-Anhalt": 2492.0,
+        "Schleswig-Holstein": 3345.0,
+        "Thüringen": 1951.0
+      }
+    },
+    "2024 | Kapitalverbrechen im Sinne von § 74 Absatz 2 GVG": {
+      "Bundesländer": {
+        "Baden-Württemberg": 565.0,
+        "Bayern": 541.0,
+        "Berlin": 222.0,
+        "Brandenburg": 126.0,
+        "Bremen": 55.0,
+        "Hamburg": 120.0,
+        "Hessen": 458.0,
+        "Mecklenburg-Vorpommern": 71.0,
+        "Niedersachsen": 469.0,
+        "Nordrhein-Westfalen": 1105.0,
+        "Rheinland-Pfalz": 176.0,
+        "Saarland": 53.0,
+        "Sachsen": 147.0,
+        "Sachsen-Anhalt": 122.0,
+        "Schleswig-Holstein": 146.0,
+        "Thüringen": 77.0
+      }
+    },
+    "2024 | Vorsätzliche Körperverletzungen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 58031.0,
+        "Bayern": 53697.0,
+        "Berlin": 40086.0,
+        "Brandenburg": 14641.0,
+        "Bremen": 8295.0,
+        "Hamburg": 16707.0,
+        "Hessen": 34096.0,
+        "Mecklenburg-Vorpommern": 10224.0,
+        "Niedersachsen": 56030.0,
+        "Nordrhein-Westfalen": 126320.0,
+        "Rheinland-Pfalz": 26383.0,
+        "Saarland": 7025.0,
+        "Sachsen": 21266.0,
+        "Sachsen-Anhalt": 16049.0,
+        "Schleswig-Holstein": 16322.0,
+        "Thüringen": 14369.0
+      }
+    },
+    "2024 | Diebstahl und Unterschlagung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 69743.0,
+        "Bayern": 65200.0,
+        "Berlin": 57298.0,
+        "Brandenburg": 18034.0,
+        "Bremen": 17734.0,
+        "Hamburg": 27066.0,
+        "Hessen": 47292.0,
+        "Mecklenburg-Vorpommern": 12359.0,
+        "Niedersachsen": 68437.0,
+        "Nordrhein-Westfalen": 170881.0,
+        "Rheinland-Pfalz": 25608.0,
+        "Saarland": 7291.0,
+        "Sachsen": 35375.0,
+        "Sachsen-Anhalt": 18034.0,
+        "Schleswig-Holstein": 28396.0,
+        "Thüringen": 19213.0
+      }
+    },
+    "2024 | Betrug und Untreue": {
+      "Bundesländer": {
+        "Baden-Württemberg": 98894.0,
+        "Bayern": 92389.0,
+        "Berlin": 51429.0,
+        "Brandenburg": 19992.0,
+        "Bremen": 10391.0,
+        "Hamburg": 24140.0,
+        "Hessen": 68796.0,
+        "Mecklenburg-Vorpommern": 18980.0,
+        "Niedersachsen": 93635.0,
+        "Nordrhein-Westfalen": 220891.0,
+        "Rheinland-Pfalz": 38693.0,
+        "Saarland": 8661.0,
+        "Sachsen": 43297.0,
+        "Sachsen-Anhalt": 22791.0,
+        "Schleswig-Holstein": 27353.0,
+        "Thüringen": 18308.0
+      }
+    },
+    "2024 | Verkehrsstraft. m.fahrl. Tötung u.§§ 315-315d StGB": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4872.0,
+        "Bayern": 5045.0,
+        "Berlin": 1571.0,
+        "Brandenburg": 1485.0,
+        "Bremen": 354.0,
+        "Hamburg": 403.0,
+        "Hessen": 1567.0,
+        "Mecklenburg-Vorpommern": 1110.0,
+        "Niedersachsen": 5812.0,
+        "Nordrhein-Westfalen": 8756.0,
+        "Rheinland-Pfalz": 3702.0,
+        "Saarland": 491.0,
+        "Sachsen": 2440.0,
+        "Sachsen-Anhalt": 1102.0,
+        "Schleswig-Holstein": 1343.0,
+        "Thüringen": 936.0
+      }
+    },
+    "2024 | Sonstige Verkehrsstraftaten": {
+      "Bundesländer": {
+        "Baden-Württemberg": 100201.0,
+        "Bayern": 138391.0,
+        "Berlin": 47025.0,
+        "Brandenburg": 31453.0,
+        "Bremen": 8964.0,
+        "Hamburg": 18674.0,
+        "Hessen": 80402.0,
+        "Mecklenburg-Vorpommern": 17436.0,
+        "Niedersachsen": 90698.0,
+        "Nordrhein-Westfalen": 185601.0,
+        "Rheinland-Pfalz": 48822.0,
+        "Saarland": 10628.0,
+        "Sachsen": 35791.0,
+        "Sachsen-Anhalt": 22567.0,
+        "Schleswig-Holstein": 24494.0,
+        "Thüringen": 20472.0
+      }
+    },
+    "2024 | Wirtschaftsstrafsachen im Sinne des § 74c GVG": {
+      "Bundesländer": {
+        "Baden-Württemberg": 346.0,
+        "Bayern": 858.0,
+        "Berlin": 288.0,
+        "Brandenburg": 53.0,
+        "Bremen": 55.0,
+        "Hamburg": 38.0,
+        "Hessen": 510.0,
+        "Mecklenburg-Vorpommern": 107.0,
+        "Niedersachsen": 313.0,
+        "Nordrhein-Westfalen": 839.0,
+        "Rheinland-Pfalz": 196.0,
+        "Saarland": 39.0,
+        "Sachsen": 236.0,
+        "Sachsen-Anhalt": 81.0,
+        "Schleswig-Holstein": 188.0,
+        "Thüringen": 96.0
+      }
+    },
+    "2024 | Sonstige Wirtschaftsstrafsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5725.0,
+        "Bayern": 6511.0,
+        "Berlin": 5250.0,
+        "Brandenburg": 4397.0,
+        "Bremen": 483.0,
+        "Hamburg": 1449.0,
+        "Hessen": 9692.0,
+        "Mecklenburg-Vorpommern": 1161.0,
+        "Niedersachsen": 5469.0,
+        "Nordrhein-Westfalen": 16558.0,
+        "Rheinland-Pfalz": 2207.0,
+        "Saarland": 456.0,
+        "Sachsen": 2435.0,
+        "Sachsen-Anhalt": 863.0,
+        "Schleswig-Holstein": 2612.0,
+        "Thüringen": 1037.0
+      }
+    },
+    "2024 | Steuerstrafsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 943.0,
+        "Bayern": 1645.0,
+        "Berlin": 845.0,
+        "Brandenburg": 596.0,
+        "Bremen": 195.0,
+        "Hamburg": 278.0,
+        "Hessen": 1364.0,
+        "Mecklenburg-Vorpommern": 247.0,
+        "Niedersachsen": 1072.0,
+        "Nordrhein-Westfalen": 4977.0,
+        "Rheinland-Pfalz": 1307.0,
+        "Saarland": 146.0,
+        "Sachsen": 610.0,
+        "Sachsen-Anhalt": 207.0,
+        "Schleswig-Holstein": 192.0,
+        "Thüringen": 626.0
+      }
+    },
+    "2024 | Geldwäschedelikte nach § 261 StGB": {
+      "Bundesländer": {
+        "Baden-Württemberg": 17030.0,
+        "Bayern": 23258.0,
+        "Berlin": 7442.0,
+        "Brandenburg": 4828.0,
+        "Bremen": 2095.0,
+        "Hamburg": 3376.0,
+        "Hessen": 10674.0,
+        "Mecklenburg-Vorpommern": 2031.0,
+        "Niedersachsen": 14106.0,
+        "Nordrhein-Westfalen": 34684.0,
+        "Rheinland-Pfalz": 5959.0,
+        "Saarland": 1141.0,
+        "Sachsen": 6565.0,
+        "Sachsen-Anhalt": 3081.0,
+        "Schleswig-Holstein": 4892.0,
+        "Thüringen": 3191.0
+      }
+    },
+    "2024 | Straftaten im Sinne des § 74c Absatz 1 GVG": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1185.0,
+        "Bayern": 192.0,
+        "Berlin": 104.0,
+        "Brandenburg": 223.0,
+        "Bremen": 18.0,
+        "Hamburg": 70.0,
+        "Hessen": 266.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 131.0,
+        "Nordrhein-Westfalen": 320.0,
+        "Rheinland-Pfalz": 70.0,
+        "Saarland": 8.0,
+        "Sachsen": 112.0,
+        "Sachsen-Anhalt": 29.0,
+        "Schleswig-Holstein": 73.0,
+        "Thüringen": 59.0
+      }
+    },
+    "2024 | Umweltschutzstrafsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1879.0,
+        "Bayern": 1215.0,
+        "Berlin": 685.0,
+        "Brandenburg": 285.0,
+        "Bremen": 125.0,
+        "Hamburg": 581.0,
+        "Hessen": 695.0,
+        "Mecklenburg-Vorpommern": 207.0,
+        "Niedersachsen": 2541.0,
+        "Nordrhein-Westfalen": 2436.0,
+        "Rheinland-Pfalz": 784.0,
+        "Saarland": 68.0,
+        "Sachsen": 284.0,
+        "Sachsen-Anhalt": 612.0,
+        "Schleswig-Holstein": 1242.0,
+        "Thüringen": 232.0
+      }
+    },
+    "2024 | Korruptionsdelikte": {
+      "Bundesländer": {
+        "Baden-Württemberg": 94.0,
+        "Bayern": 89.0,
+        "Berlin": 51.0,
+        "Brandenburg": 110.0,
+        "Bremen": 9.0,
+        "Hamburg": 43.0,
+        "Hessen": 85.0,
+        "Mecklenburg-Vorpommern": 14.0,
+        "Niedersachsen": 292.0,
+        "Nordrhein-Westfalen": 233.0,
+        "Rheinland-Pfalz": 39.0,
+        "Saarland": 9.0,
+        "Sachsen": 22.0,
+        "Sachsen-Anhalt": 25.0,
+        "Schleswig-Holstein": 107.0,
+        "Thüringen": 89.0
+      }
+    },
+    "2024 | Verfahren gegen Justizbedienstete, Richter, etc.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3401.0,
+        "Bayern": 3381.0,
+        "Berlin": 1490.0,
+        "Brandenburg": 707.0,
+        "Bremen": 211.0,
+        "Hamburg": 275.0,
+        "Hessen": 1434.0,
+        "Mecklenburg-Vorpommern": 591.0,
+        "Niedersachsen": 2908.0,
+        "Nordrhein-Westfalen": 5548.0,
+        "Rheinland-Pfalz": 987.0,
+        "Saarland": 113.0,
+        "Sachsen": 1724.0,
+        "Sachsen-Anhalt": 719.0,
+        "Schleswig-Holstein": 798.0,
+        "Thüringen": 554.0
+      }
+    },
+    "2024 | Vorsätzliche Tötungsdelikte durch Polizeibedienst.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.0,
+        "Bayern": 3.0,
+        "Berlin": 2.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 2.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Gewaltausüb. u. Aussetzung durch Polizeibedienst.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 334.0,
+        "Bayern": 335.0,
+        "Berlin": 85.0,
+        "Brandenburg": 30.0,
+        "Bremen": 36.0,
+        "Hamburg": 250.0,
+        "Hessen": 189.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 228.0,
+        "Nordrhein-Westfalen": 676.0,
+        "Rheinland-Pfalz": 84.0,
+        "Saarland": 17.0,
+        "Sachsen": 112.0,
+        "Sachsen-Anhalt": 39.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 28.0
+      }
+    },
+    "2024 | Zwang u.Missbrauch d.Amtes durch Polizeibedienst.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 204.0,
+        "Bayern": 170.0,
+        "Berlin": 29.0,
+        "Brandenburg": 18.0,
+        "Bremen": 10.0,
+        "Hamburg": 85.0,
+        "Hessen": 9.0,
+        "Mecklenburg-Vorpommern": 25.0,
+        "Niedersachsen": 399.0,
+        "Nordrhein-Westfalen": 712.0,
+        "Rheinland-Pfalz": 88.0,
+        "Saarland": 0.0,
+        "Sachsen": 59.0,
+        "Sachsen-Anhalt": 80.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 48.0
+      }
+    },
+    "2024 | Einschleusung von Ausländern": {
+      "Bundesländer": {
+        "Baden-Württemberg": 524.0,
+        "Bayern": 2108.0,
+        "Berlin": 137.0,
+        "Brandenburg": 328.0,
+        "Bremen": 42.0,
+        "Hamburg": 30.0,
+        "Hessen": 372.0,
+        "Mecklenburg-Vorpommern": 134.0,
+        "Niedersachsen": 194.0,
+        "Nordrhein-Westfalen": 553.0,
+        "Rheinland-Pfalz": 127.0,
+        "Saarland": 106.0,
+        "Sachsen": 2202.0,
+        "Sachsen-Anhalt": 66.0,
+        "Schleswig-Holstein": 288.0,
+        "Thüringen": 37.0
+      }
+    },
+    "2024 | Sonst. Straftaten n. AufenthG, AsylG u.FreizügG/EU": {
+      "Bundesländer": {
+        "Baden-Württemberg": 37925.0,
+        "Bayern": 62249.0,
+        "Berlin": 28637.0,
+        "Brandenburg": 25154.0,
+        "Bremen": 2220.0,
+        "Hamburg": 8803.0,
+        "Hessen": 28748.0,
+        "Mecklenburg-Vorpommern": 7903.0,
+        "Niedersachsen": 10533.0,
+        "Nordrhein-Westfalen": 32868.0,
+        "Rheinland-Pfalz": 15206.0,
+        "Saarland": 4567.0,
+        "Sachsen": 31853.0,
+        "Sachsen-Anhalt": 8015.0,
+        "Schleswig-Holstein": 9883.0,
+        "Thüringen": 3559.0
+      }
+    },
+    "2024 | Straftaten n. BtMG mit Freiheitsstrafe >= 1 Jahr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4352.0,
+        "Bayern": 4461.0,
+        "Berlin": 2131.0,
+        "Brandenburg": 727.0,
+        "Bremen": 328.0,
+        "Hamburg": 1531.0,
+        "Hessen": 3390.0,
+        "Mecklenburg-Vorpommern": 944.0,
+        "Niedersachsen": 2632.0,
+        "Nordrhein-Westfalen": 6621.0,
+        "Rheinland-Pfalz": 2292.0,
+        "Saarland": 256.0,
+        "Sachsen": 1670.0,
+        "Sachsen-Anhalt": 1056.0,
+        "Schleswig-Holstein": 1079.0,
+        "Thüringen": 1011.0
+      }
+    },
+    "2024 | Sonst. Straftaten nach dem Betäubungsmittelgesetz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27315.0,
+        "Bayern": 34349.0,
+        "Berlin": 12883.0,
+        "Brandenburg": 9753.0,
+        "Bremen": 4385.0,
+        "Hamburg": 12685.0,
+        "Hessen": 27867.0,
+        "Mecklenburg-Vorpommern": 5982.0,
+        "Niedersachsen": 25580.0,
+        "Nordrhein-Westfalen": 62095.0,
+        "Rheinland-Pfalz": 16379.0,
+        "Saarland": 2755.0,
+        "Sachsen": 13852.0,
+        "Sachsen-Anhalt": 6158.0,
+        "Schleswig-Holstein": 8235.0,
+        "Thüringen": 9888.0
+      }
+    },
+    "2024 | Ärztesachen u. Straftaten n. d.Heilpraktikergesetz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 398.0,
+        "Bayern": 498.0,
+        "Berlin": 178.0,
+        "Brandenburg": 91.0,
+        "Bremen": 14.0,
+        "Hamburg": 113.0,
+        "Hessen": 149.0,
+        "Mecklenburg-Vorpommern": 51.0,
+        "Niedersachsen": 478.0,
+        "Nordrhein-Westfalen": 1681.0,
+        "Rheinland-Pfalz": 100.0,
+        "Saarland": 17.0,
+        "Sachsen": 213.0,
+        "Sachsen-Anhalt": 144.0,
+        "Schleswig-Holstein": 75.0,
+        "Thüringen": 102.0
+      }
+    },
+    "2024 | Pressestrafsachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20.0,
+        "Bayern": 49.0,
+        "Berlin": 119.0,
+        "Brandenburg": 2.0,
+        "Bremen": 0.0,
+        "Hamburg": 11.0,
+        "Hessen": 10.0,
+        "Mecklenburg-Vorpommern": 4.0,
+        "Niedersachsen": 12.0,
+        "Nordrhein-Westfalen": 17.0,
+        "Rheinland-Pfalz": 86.0,
+        "Saarland": 0.0,
+        "Sachsen": 1.0,
+        "Sachsen-Anhalt": 5.0,
+        "Schleswig-Holstein": 5.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Sonst. allg. Straftaten m.Freiheitsstrafe >=1 Jahr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7714.0,
+        "Bayern": 5866.0,
+        "Berlin": 6642.0,
+        "Brandenburg": 2352.0,
+        "Bremen": 1354.0,
+        "Hamburg": 2379.0,
+        "Hessen": 5163.0,
+        "Mecklenburg-Vorpommern": 2292.0,
+        "Niedersachsen": 8452.0,
+        "Nordrhein-Westfalen": 17957.0,
+        "Rheinland-Pfalz": 2779.0,
+        "Saarland": 563.0,
+        "Sachsen": 3001.0,
+        "Sachsen-Anhalt": 1846.0,
+        "Schleswig-Holstein": 3051.0,
+        "Thüringen": 1836.0
+      }
+    },
+    "2024 | Verfahren gegen Strafunmündige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 10359.0,
+        "Bayern": 12946.0,
+        "Berlin": 6184.0,
+        "Brandenburg": 3962.0,
+        "Bremen": 989.0,
+        "Hamburg": 2934.0,
+        "Hessen": 5148.0,
+        "Mecklenburg-Vorpommern": 2690.0,
+        "Niedersachsen": 8595.0,
+        "Nordrhein-Westfalen": 22844.0,
+        "Rheinland-Pfalz": 3840.0,
+        "Saarland": 1232.0,
+        "Sachsen": 4588.0,
+        "Sachsen-Anhalt": 3198.0,
+        "Schleswig-Holstein": 3634.0,
+        "Thüringen": 2310.0
+      }
+    },
+    "2024 | Sonstige allgemeine Straftaten": {
+      "Bundesländer": {
+        "Baden-Württemberg": 122567.0,
+        "Bayern": 120819.0,
+        "Berlin": 78554.0,
+        "Brandenburg": 40708.0,
+        "Bremen": 16402.0,
+        "Hamburg": 30833.0,
+        "Hessen": 75675.0,
+        "Mecklenburg-Vorpommern": 27145.0,
+        "Niedersachsen": 122789.0,
+        "Nordrhein-Westfalen": 277506.0,
+        "Rheinland-Pfalz": 59984.0,
+        "Saarland": 15510.0,
+        "Sachsen": 48354.0,
+        "Sachsen-Anhalt": 35013.0,
+        "Schleswig-Holstein": 47560.0,
+        "Thüringen": 34577.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 598634.0,
+        "Bayern": 659439.0,
+        "Berlin": 366242.0,
+        "Brandenburg": 187478.0,
+        "Bremen": 76790.0,
+        "Hamburg": 158454.0,
+        "Hessen": 418221.0,
+        "Mecklenburg-Vorpommern": 117032.0,
+        "Niedersachsen": 548449.0,
+        "Nordrhein-Westfalen": 1258413.0,
+        "Rheinland-Pfalz": 266006.0,
+        "Saarland": 63028.0,
+        "Sachsen": 266960.0,
+        "Sachsen-Anhalt": 149018.0,
+        "Schleswig-Holstein": 191099.0,
+        "Thüringen": 139015.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 34,
+      "total_count": 34,
+      "sampled_headers": [
+        "2024",
+        "2024 | Staatsschutzsachen",
+        "2024 | Politische Strafsachen",
+        "2024 | Vergehen nach § 131 StGB",
+        "2024 | Sonstige Ermittlungsverfahren bei der GStA",
+        "2024 | Straftaten gegen die sexuelle Selbstbestimmung",
+        "2024 | Verbreitung pornografischer Schriften",
+        "2024 | Kapitalverbrechen im Sinne von § 74 Absatz 2 GVG",
+        "2024 | Vorsätzliche Körperverletzungen",
+        "2024 | Diebstahl und Unterschlagung",
+        "2024 | Betrug und Untreue",
+        "2024 | Verkehrsstraft. m.fahrl. Tötung u.§§ 315-315d StGB",
+        "2024 | Sonstige Verkehrsstraftaten",
+        "2024 | Wirtschaftsstrafsachen im Sinne des § 74c GVG",
+        "2024 | Sonstige Wirtschaftsstrafsachen",
+        "2024 | Steuerstrafsachen",
+        "2024 | Geldwäschedelikte nach § 261 StGB",
+        "2024 | Straftaten im Sinne des § 74c Absatz 1 GVG",
+        "2024 | Umweltschutzstrafsachen",
+        "2024 | Korruptionsdelikte",
+        "2024 | Verfahren gegen Justizbedienstete, Richter, etc.",
+        "2024 | Vorsätzliche Tötungsdelikte durch Polizeibedienst.",
+        "2024 | Gewaltausüb. u. Aussetzung durch Polizeibedienst.",
+        "2024 | Zwang u.Missbrauch d.Amtes durch Polizeibedienst.",
+        "2024 | Einschleusung von Ausländern",
+        "2024 | Sonst. Straftaten n. AufenthG, AsylG u.FreizügG/EU",
+        "2024 | Straftaten n. BtMG mit Freiheitsstrafe >= 1 Jahr",
+        "2024 | Sonst. Straftaten nach dem Betäubungsmittelgesetz",
+        "2024 | Ärztesachen u. Straftaten n. d.Heilpraktikergesetz",
+        "2024 | Pressestrafsachen",
+        "2024 | Sonst. allg. Straftaten m.Freiheitsstrafe >=1 Jahr",
+        "2024 | Verfahren gegen Strafunmündige",
+        "2024 | Sonstige allgemeine Straftaten",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | Straftaten im Sinne des § 74c Absatz 1 GVG']['Bundesländer']['Niedersachsen']",
+      "data['2024 | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

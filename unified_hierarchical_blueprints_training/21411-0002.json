@@ -1,0 +1,511 @@
+{
+  "file_name": "21411-0002.xlsx",
+  "sheet_name": "21411-0002",
+  "title": [
+    "BAföG - Geförderte Personen und finanzieller Aufwand: Deutschland, Jahre, Ausbildungsstätte",
+    "Statistik der Bundesausbildungsförderung (BAföG)",
+    "Deutschland",
+    "Durchschnittl. monatl. Förderungsbetrag pro Person Finanzieller Aufwand Geförderte Personen Geförderte Personen (durchschnittl. Monatsbestand) Jahr Ausbildungsstätte Personen mit Teilförderung Personen mit Vollförderung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:32:16"
+  ],
+  "data": {
+    "2024": {
+      "Geförderte Personen": {
+        "Anzahl": 2024
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 2024
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 2024
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 2024
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 2024
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 2024
+      }
+    },
+    "2024 | Hauptschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 599.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 483.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 116.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 292.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 2813.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 802.0
+      }
+    },
+    "2024 | Realschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 1374.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1059.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 315.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 650.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 5582.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 716.0
+      }
+    },
+    "2024 | Integrierte Gesamtschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 921.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 666.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 255.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 543.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 4014.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 616.0
+      }
+    },
+    "2024 | Gymnasien": {
+      "Geförderte Personen": {
+        "Anzahl": 6976.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 4109.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 2867.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 4057.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 35640.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 732.0
+      }
+    },
+    "2024 | Berufsfachschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 88483.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 66321.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 22162.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 53778.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 313806.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 486.0
+      }
+    },
+    "2024 | Fachschulklassen, abg. Berufsausb.nicht vorausges.": {
+      "Geförderte Personen": {
+        "Anzahl": 3556.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 2699.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 857.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 2192.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 16753.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 637.0
+      }
+    },
+    "2024 | Fachoberschulklassen,abg.Berufsausb.nicht vorausg.": {
+      "Geförderte Personen": {
+        "Anzahl": 2770.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1821.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 949.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 1607.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 12892.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 669.0
+      }
+    },
+    "2024 | Abendhauptschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 217.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 188.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 29.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 95.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 808.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 707.0
+      }
+    },
+    "2024 | Abendrealschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 1828.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1540.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 288.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 825.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 6049.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 611.0
+      }
+    },
+    "2024 | Berufsaufbauschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 967.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 710.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 257.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 457.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 3116.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 569.0
+      }
+    },
+    "2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.": {
+      "Geförderte Personen": {
+        "Anzahl": 2688.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1874.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 814.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 1375.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 8671.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 525.0
+      }
+    },
+    "2024 | Abendgymnasien": {
+      "Geförderte Personen": {
+        "Anzahl": 1218.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1056.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 162.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 741.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 6238.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 702.0
+      }
+    },
+    "2024 | Kollegs": {
+      "Geförderte Personen": {
+        "Anzahl": 14859.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 13908.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 951.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 9023.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 69965.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 646.0
+      }
+    },
+    "2024 | Fachschulklassen, abgeschl. Berufsausb. vorausges.": {
+      "Geförderte Personen": {
+        "Anzahl": 2513.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1778.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 735.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 1702.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 13709.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 671.0
+      }
+    },
+    "2024 | Höhere Fachschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 120.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 70.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 50.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 82.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 756.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 771.0
+      }
+    },
+    "2024 | Akademien (Hochschulabschl. n. gleichgest.Abschl.)": {
+      "Geförderte Personen": {
+        "Anzahl": 238.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 104.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 134.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 165.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 1286.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 651.0
+      }
+    },
+    "2024 | Akademien (Hochschulabschl. gleichgest.Abschlüsse)": {
+      "Geförderte Personen": {
+        "Anzahl": 1074.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 181.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 893.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 724.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 4122.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 475.0
+      }
+    },
+    "2024 | Fachhochschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 157921.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 83880.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 74041.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 105255.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 831772.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 659.0
+      }
+    },
+    "2024 | Kunsthochschulen": {
+      "Geförderte Personen": {
+        "Anzahl": 3617.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 1789.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 1828.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 2559.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 22176.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 722.0
+      }
+    },
+    "2024 | Universitäten": {
+      "Geförderte Personen": {
+        "Anzahl": 320844.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 151011.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 169833.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 217477.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 1713398.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 657.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geförderte Personen": {
+        "Anzahl": 612783.0
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": 335247.0
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": 277536.0
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": 403596.0
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": 3073564.0
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": 635.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geförderte Personen": {
+        "Anzahl": "<value>"
+      },
+      "Personen mit Vollförderung": {
+        "Anzahl": "<value>"
+      },
+      "Personen mit Teilförderung": {
+        "Anzahl": "<value>"
+      },
+      "Geförderte Personen (durchschnittl. Monatsbestand)": {
+        "Anzahl": "<value>"
+      },
+      "Finanzieller Aufwand": {
+        "Tsd. EUR": "<value>"
+      },
+      "Durchschnittl. monatl. Förderungsbetrag pro Person": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2024",
+        "2024 | Hauptschulen",
+        "2024 | Realschulen",
+        "2024 | Integrierte Gesamtschulen",
+        "2024 | Gymnasien",
+        "2024 | Berufsfachschulen",
+        "2024 | Fachschulklassen, abg. Berufsausb.nicht vorausges.",
+        "2024 | Fachoberschulklassen,abg.Berufsausb.nicht vorausg.",
+        "2024 | Abendhauptschulen",
+        "2024 | Abendrealschulen",
+        "2024 | Berufsaufbauschulen",
+        "2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.",
+        "2024 | Abendgymnasien",
+        "2024 | Kollegs",
+        "2024 | Fachschulklassen, abgeschl. Berufsausb. vorausges.",
+        "2024 | Höhere Fachschulen",
+        "2024 | Akademien (Hochschulabschl. n. gleichgest.Abschl.)",
+        "2024 | Akademien (Hochschulabschl. gleichgest.Abschlüsse)",
+        "2024 | Fachhochschulen",
+        "2024 | Kunsthochschulen",
+        "2024 | Universitäten",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geförderte Personen']['Anzahl']",
+      "data['2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.']['Geförderte Personen (durchschnittl. Monatsbestand)']['Anzahl']",
+      "data['2024 | Insgesamt']['Durchschnittl. monatl. Förderungsbetrag pro Person']['EUR']"
+    ]
+  }
+}

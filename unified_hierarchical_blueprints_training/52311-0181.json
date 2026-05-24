@@ -1,0 +1,172 @@
+{
+  "file_name": "52311-0181.xlsx",
+  "sheet_name": "52311-0181",
+  "title": [
+    "Gewerbetreibende aus vollständigen Aufgaben: Bundesländer, Jahre, Geschlecht",
+    "Gewerbeanzeigenstatistik",
+    "Gewerbetreibende aus vollständigen Aufgaben (Anzahl)",
+    "Geschlecht Jahr Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:43:50"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": 2024,
+        "weiblich": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Baden-Württemberg": {
+      "Geschlecht": {
+        "männlich": 45450.0,
+        "weiblich": 22737.0,
+        "Insgesamt": 68187.0
+      }
+    },
+    "2024 | Bayern": {
+      "Geschlecht": {
+        "männlich": 57060.0,
+        "weiblich": 30145.0,
+        "Insgesamt": 87205.0
+      }
+    },
+    "2024 | Berlin": {
+      "Geschlecht": {
+        "männlich": 22018.0,
+        "weiblich": 8546.0,
+        "Insgesamt": 30564.0
+      }
+    },
+    "2024 | Brandenburg": {
+      "Geschlecht": {
+        "männlich": 8981.0,
+        "weiblich": 4419.0,
+        "Insgesamt": 13400.0
+      }
+    },
+    "2024 | Bremen": {
+      "Geschlecht": {
+        "männlich": 3348.0,
+        "weiblich": 1300.0,
+        "Insgesamt": 4648.0
+      }
+    },
+    "2024 | Hamburg": {
+      "Geschlecht": {
+        "männlich": 9782.0,
+        "weiblich": 4150.0,
+        "Insgesamt": 13932.0
+      }
+    },
+    "2024 | Hessen": {
+      "Geschlecht": {
+        "männlich": 33754.0,
+        "weiblich": 16390.0,
+        "Insgesamt": 50144.0
+      }
+    },
+    "2024 | Mecklenburg-Vorpommern": {
+      "Geschlecht": {
+        "männlich": 6020.0,
+        "weiblich": 2788.0,
+        "Insgesamt": 8808.0
+      }
+    },
+    "2024 | Niedersachsen": {
+      "Geschlecht": {
+        "männlich": 31443.0,
+        "weiblich": 15179.0,
+        "Insgesamt": 46622.0
+      }
+    },
+    "2024 | Nordrhein-Westfalen": {
+      "Geschlecht": {
+        "männlich": 83723.0,
+        "weiblich": 40197.0,
+        "Insgesamt": 123920.0
+      }
+    },
+    "2024 | Rheinland-Pfalz": {
+      "Geschlecht": {
+        "männlich": 18722.0,
+        "weiblich": 9339.0,
+        "Insgesamt": 28061.0
+      }
+    },
+    "2024 | Saarland": {
+      "Geschlecht": {
+        "männlich": 4176.0,
+        "weiblich": 2167.0,
+        "Insgesamt": 6343.0
+      }
+    },
+    "2024 | Sachsen": {
+      "Geschlecht": {
+        "männlich": 15161.0,
+        "weiblich": 6601.0,
+        "Insgesamt": 21762.0
+      }
+    },
+    "2024 | Sachsen-Anhalt": {
+      "Geschlecht": {
+        "männlich": 6230.0,
+        "weiblich": 2867.0,
+        "Insgesamt": 9097.0
+      }
+    },
+    "2024 | Schleswig-Holstein": {
+      "Geschlecht": {
+        "männlich": 13521.0,
+        "weiblich": 6981.0,
+        "Insgesamt": 20502.0
+      }
+    },
+    "2024 | Thüringen": {
+      "Geschlecht": {
+        "männlich": 7131.0,
+        "weiblich": 3296.0,
+        "Insgesamt": 10427.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2024",
+        "2024 | Baden-Württemberg",
+        "2024 | Bayern",
+        "2024 | Berlin",
+        "2024 | Brandenburg",
+        "2024 | Bremen",
+        "2024 | Hamburg",
+        "2024 | Hessen",
+        "2024 | Mecklenburg-Vorpommern",
+        "2024 | Niedersachsen",
+        "2024 | Nordrhein-Westfalen",
+        "2024 | Rheinland-Pfalz",
+        "2024 | Saarland",
+        "2024 | Sachsen",
+        "2024 | Sachsen-Anhalt",
+        "2024 | Schleswig-Holstein",
+        "2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']",
+      "data['2024 | Mecklenburg-Vorpommern']['Geschlecht']['weiblich']",
+      "data['2024 | Thüringen']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

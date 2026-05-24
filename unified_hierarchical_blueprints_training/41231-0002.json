@@ -1,0 +1,177 @@
+{
+  "file_name": "41231-0002.xlsx",
+  "sheet_name": "41231-0002",
+  "title": [
+    "Betriebe mit Baumobstflächen, Anbaufläche: Deutschland, Jahre, Tafel-Kernobstarten, Pflanzdichteklassen",
+    "Baumobstanbauerhebung",
+    "Deutschland",
+    "Jahr Pflanzdichteklassen Tafel-Kernobstarten",
+    "Jahr Pflanzdichteklassen Tafelbirnen Tafeläpfel",
+    "Anbaufläche Betriebe mit Baumobstflächen Jahr Pflanzdichteklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:39:56"
+  ],
+  "data": {
+    "2022": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 2022
+          },
+          "Anbaufläche": {
+            "ha": 2022
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 2022
+          },
+          "Anbaufläche": {
+            "ha": 2022
+          }
+        }
+      }
+    },
+    "2022 | unter 400 Bäume/ha": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 344.0
+          },
+          "Anbaufläche": {
+            "ha": 315.0
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 241.0
+          },
+          "Anbaufläche": {
+            "ha": 61.0
+          }
+        }
+      }
+    },
+    "2022 | 400 bis 1599 Bäume/ha": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 1262.0
+          },
+          "Anbaufläche": {
+            "ha": 2135.0
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 846.0
+          },
+          "Anbaufläche": {
+            "ha": 414.0
+          }
+        }
+      }
+    },
+    "2022 | 1600 bis 2399 Bäume/ha": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 1642.0
+          },
+          "Anbaufläche": {
+            "ha": 6535.0
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 602.0
+          },
+          "Anbaufläche": {
+            "ha": 506.0
+          }
+        }
+      }
+    },
+    "2022 | 2400 bis 3199 Bäume/ha": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 1791.0
+          },
+          "Anbaufläche": {
+            "ha": 14327.0
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 436.0
+          },
+          "Anbaufläche": {
+            "ha": 355.0
+          }
+        }
+      }
+    },
+    "2022 | 3200 und mehr Bäume/ha": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 841.0
+          },
+          "Anbaufläche": {
+            "ha": 4110.0
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 159.0
+          },
+          "Anbaufläche": {
+            "ha": 92.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Tafel-Kernobstarten": {
+        "Tafeläpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": "<value>"
+          },
+          "Anbaufläche": {
+            "ha": "<value>"
+          }
+        },
+        "Tafelbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": "<value>"
+          },
+          "Anbaufläche": {
+            "ha": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2022",
+        "2022 | unter 400 Bäume/ha",
+        "2022 | 400 bis 1599 Bäume/ha",
+        "2022 | 1600 bis 2399 Bäume/ha",
+        "2022 | 2400 bis 3199 Bäume/ha",
+        "2022 | 3200 und mehr Bäume/ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Tafel-Kernobstarten']['Tafeläpfel']['Betriebe mit Baumobstflächen']['Anzahl']",
+      "data['2022 | 1600 bis 2399 Bäume/ha']['Tafel-Kernobstarten']['Tafelbirnen']['Betriebe mit Baumobstflächen']['Anzahl']",
+      "data['2022 | 3200 und mehr Bäume/ha']['Tafel-Kernobstarten']['Tafelbirnen']['Anbaufläche']['ha']"
+    ]
+  }
+}

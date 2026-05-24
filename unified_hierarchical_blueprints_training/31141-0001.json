@@ -1,0 +1,193 @@
+{
+  "file_name": "31141-0001.xlsx",
+  "sheet_name": "31141-0001",
+  "title": [
+    "Abgang von Gebäuden/Gebäudeteilen im Hochbau: Deutschland, Jahre",
+    "Statistik des Bauabgangs",
+    "Deutschland",
+    "Gebäude/Gebäudeteile Jahr Nutzfläche Wohnfläche Wohnungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:32:22"
+  ],
+  "data": {
+    "2015": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 18701.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8319.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 2033.0
+      },
+      "Wohnungen": {
+        "Anzahl": 27630.0
+      }
+    },
+    "2016": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 19207.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8423.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1991.0
+      },
+      "Wohnungen": {
+        "Anzahl": 25810.0
+      }
+    },
+    "2017": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 17543.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7233.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1906.0
+      },
+      "Wohnungen": {
+        "Anzahl": 24867.0
+      }
+    },
+    "2018": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 17359.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7476.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1945.0
+      },
+      "Wohnungen": {
+        "Anzahl": 24234.0
+      }
+    },
+    "2019": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 15157.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6858.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1577.0
+      },
+      "Wohnungen": {
+        "Anzahl": 20969.0
+      }
+    },
+    "2020": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 14814.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6035.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1437.0
+      },
+      "Wohnungen": {
+        "Anzahl": 17954.0
+      }
+    },
+    "2021": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 15425.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6270.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1451.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18470.0
+      }
+    },
+    "2022": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 13618.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5752.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1297.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16495.0
+      }
+    },
+    "2023": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 12031.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5630.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1143.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14445.0
+      }
+    },
+    "2024": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": 11020.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4330.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 1073.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13178.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gebäude/Gebäudeteile": {
+        "Anzahl": "<value>"
+      },
+      "Nutzfläche": {
+        "1000 qm": "<value>"
+      },
+      "Wohnfläche": {
+        "1000 qm": "<value>"
+      },
+      "Wohnungen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2015']['Gebäude/Gebäudeteile']['Anzahl']",
+      "data['2020']['Wohnfläche']['1000 qm']",
+      "data['2024']['Wohnungen']['Anzahl']"
+    ]
+  }
+}

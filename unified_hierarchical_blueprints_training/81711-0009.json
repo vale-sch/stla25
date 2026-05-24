@@ -1,0 +1,118 @@
+{
+  "file_name": "81711-0009.xlsx",
+  "sheet_name": "81711-0009",
+  "title": [
+    "Tourismussatellitenkonto - Tourismusbezogene Einnahmen des Staates: Deutschland, Jahre, Einnahmearten",
+    "Satellitensysteme",
+    "Deutschland",
+    "Tourismusbezogene Einnahmen des Staates (Mrd. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:28"
+  ],
+  "data": {
+    "Gütersteuern (ohne Mehrwertsteuer)": {
+      "2015": 12.6,
+      "2016": 11.9,
+      "2017": 11.4,
+      "2018": 11.1,
+      "2019": 11.1,
+      "2020": 6.8,
+      "2021": 6.5
+    },
+    "Mehrwertsteuer": {
+      "2015": 24.8,
+      "2016": 24.1,
+      "2017": 24.9,
+      "2018": 25.5,
+      "2019": 25.8,
+      "2020": 14.0,
+      "2021": 15.6
+    },
+    "Sonstige Gütersteuer Staat": {
+      "2015": 0.9,
+      "2016": 0.9,
+      "2017": 0.8,
+      "2018": 0.9,
+      "2019": 1.0,
+      "2020": 0.7,
+      "2021": 0.9
+    },
+    "Veranl. Einkommensst. (inkl. Solidaritätszuschlag)": {
+      "2015": 0.0,
+      "2016": 0.0,
+      "2017": 0.0,
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0
+    },
+    "Lohnsteuer (inkl. Solidaritätszuschlag)": {
+      "2015": 9.3,
+      "2016": 9.7,
+      "2017": 10.1,
+      "2018": 10.5,
+      "2019": 10.8,
+      "2020": 7.5,
+      "2021": 6.9
+    },
+    "Körperschaftssteuer": {
+      "2015": 0.6,
+      "2016": 0.9,
+      "2017": 0.9,
+      "2018": 1.1,
+      "2019": 0.9,
+      "2020": 0.5,
+      "2021": 0.9
+    },
+    "Gewerbesteuer": {
+      "2015": 0.0,
+      "2016": 0.0,
+      "2017": 0.0,
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0
+    },
+    "Insgesamt": {
+      "2015": 48.9,
+      "2016": 47.5,
+      "2017": 48.0,
+      "2018": 49.5,
+      "2019": 49.7,
+      "2020": 29.5,
+      "2021": 30.7
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "Gütersteuern (ohne Mehrwertsteuer)",
+        "Mehrwertsteuer",
+        "Sonstige Gütersteuer Staat",
+        "Veranl. Einkommensst. (inkl. Solidaritätszuschlag)",
+        "Lohnsteuer (inkl. Solidaritätszuschlag)",
+        "Körperschaftssteuer",
+        "Gewerbesteuer",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Gütersteuern (ohne Mehrwertsteuer)']['2015']",
+      "data['Lohnsteuer (inkl. Solidaritätszuschlag)']['2018']",
+      "data['Insgesamt']['2021']"
+    ]
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "file_name": "43411-0001.xlsx",
+  "sheet_name": "43411-0001",
+  "title": [
+    "Nettowärmeerzeugung, Brennstoffeinsatz, -bezug, -bestand der Heizwerke: Deutschland, Jahre, Energieträger",
+    "Erhebung über Erzeugung und Verwendung von Wärme",
+    "Deutschland",
+    "Brennstoffbestand Brennstoffbezug Brennstoffeinsatz Energieträger Nettowärmeerzeugung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:36:57"
+  ],
+  "data": {
+    "2017": {
+      "Nettowärmeerzeugung": {
+        "MWh": 2017
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 2017
+      },
+      "Brennstoffbezug": {
+        "GJ": 2017
+      },
+      "Brennstoffbestand": {
+        "GJ": 2017
+      }
+    },
+    "2017 | Steinkohlen": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Steinkohlenkoks": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Steinkohlenbriketts": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Kohlenwertstoffe aus Steinkohle": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Sonstige Steinkohlen": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Rohbraunkohlen": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Hartbraunkohlen": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Braunkohlenbriketts": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Braunkohlenkoks": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Wirbelschichtkohle": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Staub- und Trockenkohle": {
+      "Nettowärmeerzeugung": {
+        "MWh": 319501.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 1313200.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 1310780.0
+      },
+      "Brennstoffbestand": {
+        "GJ": 12613.0
+      }
+    },
+    "2017 | Sonstige Braunkohlen": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Dieselkraftstoff": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Heizöl, leicht": {
+      "Nettowärmeerzeugung": {
+        "MWh": 576081.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 2426714.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 2504734.0
+      },
+      "Brennstoffbestand": {
+        "GJ": 4192138.0
+      }
+    },
+    "2017 | Heizöl, schwer": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Flüssiggas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Raffineriegas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Petrolkoks": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Sonstige Mineralölprodukte": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Erdgas, Erdölgas": {
+      "Nettowärmeerzeugung": {
+        "MWh": 13479938.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 58667617.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 58667664.0
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Grubengas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 315867.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 315867.0
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Kokereigas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Hochofengas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Sonstige hergestellte Gase": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Geothermie": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "x"
+      },
+      "Brennstoffbezug": {
+        "GJ": "x"
+      },
+      "Brennstoffbestand": {
+        "GJ": "x"
+      }
+    },
+    "2017 | Solarthermie": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "x"
+      },
+      "Brennstoffbezug": {
+        "GJ": "x"
+      },
+      "Brennstoffbestand": {
+        "GJ": "x"
+      }
+    },
+    "2017 | Feste biogene Stoffe": {
+      "Nettowärmeerzeugung": {
+        "MWh": 1623632.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 8048726.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 8079036.0
+      },
+      "Brennstoffbestand": {
+        "GJ": 631316.0
+      }
+    },
+    "2017 | Flüssige biogene Stoffe": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Biogas": {
+      "Nettowärmeerzeugung": {
+        "MWh": 612500.0
+      },
+      "Brennstoffeinsatz": {
+        "GJ": 3473978.0
+      },
+      "Brennstoffbezug": {
+        "GJ": 3473978.0
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Klärgas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Deponiegas": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Sonstige erneuerbare Energien": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Klärschlamm": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Abfall (Hausmüll, Industrie)": {
+      "Nettowärmeerzeugung": {
+        "MWh": "-"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "-"
+      },
+      "Brennstoffbezug": {
+        "GJ": "-"
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Abfall (Industrie)": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Abfall (Hausmüll, Siedlungsabfälle)": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "."
+      }
+    },
+    "2017 | Kernenergie": {
+      "Nettowärmeerzeugung": {
+        "MWh": "x"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "x"
+      },
+      "Brennstoffbezug": {
+        "GJ": "x"
+      },
+      "Brennstoffbestand": {
+        "GJ": "x"
+      }
+    },
+    "2017 | Wärme": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    },
+    "2017 | Sonstige Energieträger": {
+      "Nettowärmeerzeugung": {
+        "MWh": "."
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "."
+      },
+      "Brennstoffbezug": {
+        "GJ": "."
+      },
+      "Brennstoffbestand": {
+        "GJ": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Nettowärmeerzeugung": {
+        "MWh": "<value>"
+      },
+      "Brennstoffeinsatz": {
+        "GJ": "<value>"
+      },
+      "Brennstoffbezug": {
+        "GJ": "<value>"
+      },
+      "Brennstoffbestand": {
+        "GJ": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 40,
+      "total_count": 40,
+      "sampled_headers": [
+        "2017",
+        "2017 | Steinkohlen",
+        "2017 | Steinkohlenkoks",
+        "2017 | Steinkohlenbriketts",
+        "2017 | Kohlenwertstoffe aus Steinkohle",
+        "2017 | Sonstige Steinkohlen",
+        "2017 | Rohbraunkohlen",
+        "2017 | Hartbraunkohlen",
+        "2017 | Braunkohlenbriketts",
+        "2017 | Braunkohlenkoks",
+        "2017 | Wirbelschichtkohle",
+        "2017 | Staub- und Trockenkohle",
+        "2017 | Sonstige Braunkohlen",
+        "2017 | Dieselkraftstoff",
+        "2017 | Heizöl, leicht",
+        "2017 | Heizöl, schwer",
+        "2017 | Flüssiggas",
+        "2017 | Raffineriegas",
+        "2017 | Petrolkoks",
+        "2017 | Sonstige Mineralölprodukte",
+        "2017 | Erdgas, Erdölgas",
+        "2017 | Grubengas",
+        "2017 | Kokereigas",
+        "2017 | Hochofengas",
+        "2017 | Sonstige hergestellte Gase",
+        "2017 | Geothermie",
+        "2017 | Solarthermie",
+        "2017 | Feste biogene Stoffe",
+        "2017 | Flüssige biogene Stoffe",
+        "2017 | Biogas",
+        "2017 | Klärgas",
+        "2017 | Deponiegas",
+        "2017 | Sonstige erneuerbare Energien",
+        "2017 | Klärschlamm",
+        "2017 | Abfall (Hausmüll, Industrie)",
+        "2017 | Abfall (Industrie)",
+        "2017 | Abfall (Hausmüll, Siedlungsabfälle)",
+        "2017 | Kernenergie",
+        "2017 | Wärme",
+        "2017 | Sonstige Energieträger"
+      ]
+    },
+    "example_access_paths": [
+      "data['2017']['Nettowärmeerzeugung']['MWh']",
+      "data['2017 | Erdgas, Erdölgas']['Brennstoffbezug']['GJ']",
+      "data['2017 | Sonstige Energieträger']['Brennstoffbestand']['GJ']"
+    ]
+  }
+}

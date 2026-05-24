@@ -1,0 +1,2521 @@
+{
+  "file_name": "41261-0012.xlsx",
+  "sheet_name": "41261-0012",
+  "title": [
+    "Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten",
+    "Holzeinschlagsstatistik (forstl. Erzeugerbetriebe)",
+    "Schadholzeinschlag (1000 cbm)",
+    "Bundesländer Jahr Einschlagsursache Holzartengruppen Waldeigentumsarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Einschlagsursache \"Sonstiges\":",
+    "Bis 2019 einschließlich \"Trockenheit\".",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:45:53"
+  ],
+  "data": {
+    "2024 | 2024 | 2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | Wind/Sturm | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.5,
+        "Bayern": 1.0,
+        "Berlin": "-",
+        "Brandenburg": 0.9,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.1,
+        "Mecklenburg-Vorpommern": 1.2,
+        "Niedersachsen": 0.7,
+        "Nordrhein-Westfalen": 1.2,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": 0.3,
+        "Sachsen": 0.3,
+        "Sachsen-Anhalt": 0.5,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.4
+      }
+    },
+    "2024 | Wind/Sturm | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.2,
+        "Bayern": 0.7,
+        "Berlin": "-",
+        "Brandenburg": 0.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.7,
+        "Mecklenburg-Vorpommern": 0.1,
+        "Niedersachsen": 0.3,
+        "Nordrhein-Westfalen": 1.8,
+        "Rheinland-Pfalz": 1.2,
+        "Saarland": 0.5,
+        "Sachsen": 0.2,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.3
+      }
+    },
+    "2024 | Wind/Sturm | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4.4,
+        "Bayern": 13.1,
+        "Berlin": "-",
+        "Brandenburg": 0.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.1,
+        "Mecklenburg-Vorpommern": 0.4,
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 20.7,
+        "Rheinland-Pfalz": 2.6,
+        "Saarland": 0.1,
+        "Sachsen": 1.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.2,
+        "Thüringen": 0.3
+      }
+    },
+    "2024 | Wind/Sturm | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13.1,
+        "Bayern": 14.8,
+        "Berlin": "-",
+        "Brandenburg": 1.7,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.9,
+        "Mecklenburg-Vorpommern": 1.7,
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 23.7,
+        "Rheinland-Pfalz": 4.7,
+        "Saarland": 0.9,
+        "Sachsen": 1.5,
+        "Sachsen-Anhalt": 0.5,
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 1.0
+      }
+    },
+    "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 24.7,
+        "Bayern": 14.7,
+        "Berlin": "-",
+        "Brandenburg": 3.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 10.8,
+        "Mecklenburg-Vorpommern": 7.8,
+        "Niedersachsen": 3.8,
+        "Nordrhein-Westfalen": 3.4,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": 0.4,
+        "Sachsen": 3.1,
+        "Sachsen-Anhalt": 2.9,
+        "Schleswig-Holstein": 0.8,
+        "Thüringen": 13.6
+      }
+    },
+    "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 53.1,
+        "Bayern": 10.5,
+        "Berlin": "-",
+        "Brandenburg": 0.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 14.9,
+        "Mecklenburg-Vorpommern": 0.9,
+        "Niedersachsen": 0.8,
+        "Nordrhein-Westfalen": 9.5,
+        "Rheinland-Pfalz": 10.2,
+        "Saarland": 1.2,
+        "Sachsen": 0.9,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 5.2
+      }
+    },
+    "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 49.3,
+        "Bayern": 149.7,
+        "Berlin": "-",
+        "Brandenburg": 3.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 9.2,
+        "Mecklenburg-Vorpommern": 5.2,
+        "Niedersachsen": 3.4,
+        "Nordrhein-Westfalen": 24.8,
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": 0.1,
+        "Sachsen": 3.9,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": 15.1
+      }
+    },
+    "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 127.0,
+        "Bayern": 174.9,
+        "Berlin": "-",
+        "Brandenburg": 7.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 35.0,
+        "Mecklenburg-Vorpommern": 13.9,
+        "Niedersachsen": 8.0,
+        "Nordrhein-Westfalen": 37.8,
+        "Rheinland-Pfalz": 18.1,
+        "Saarland": 1.7,
+        "Sachsen": 7.8,
+        "Sachsen-Anhalt": 2.9,
+        "Schleswig-Holstein": 1.8,
+        "Thüringen": 33.9
+      }
+    },
+    "2024 | Wind/Sturm | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.1,
+        "Bayern": 15.7,
+        "Berlin": "-",
+        "Brandenburg": 6.3,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": 9.3,
+        "Mecklenburg-Vorpommern": 6.4,
+        "Niedersachsen": 4.6,
+        "Nordrhein-Westfalen": 1.4,
+        "Rheinland-Pfalz": 0.6,
+        "Saarland": 0.0,
+        "Sachsen": 2.4,
+        "Sachsen-Anhalt": 9.7,
+        "Schleswig-Holstein": 0.4,
+        "Thüringen": 8.9
+      }
+    },
+    "2024 | Wind/Sturm | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.7,
+        "Bayern": 2.8,
+        "Berlin": "-",
+        "Brandenburg": 1.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 10.0,
+        "Mecklenburg-Vorpommern": 4.9,
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 1.9,
+        "Rheinland-Pfalz": 0.5,
+        "Saarland": 0.1,
+        "Sachsen": 0.5,
+        "Sachsen-Anhalt": 0.6,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 5.1
+      }
+    },
+    "2024 | Wind/Sturm | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.7,
+        "Bayern": 77.6,
+        "Berlin": "-",
+        "Brandenburg": 48.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.9,
+        "Mecklenburg-Vorpommern": 7.6,
+        "Niedersachsen": 11.5,
+        "Nordrhein-Westfalen": 14.3,
+        "Rheinland-Pfalz": 0.4,
+        "Saarland": "-",
+        "Sachsen": 14.1,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.6,
+        "Thüringen": 9.1
+      }
+    },
+    "2024 | Wind/Sturm | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20.5,
+        "Bayern": 96.1,
+        "Berlin": "-",
+        "Brandenburg": 56.6,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": 22.3,
+        "Mecklenburg-Vorpommern": 19.0,
+        "Niedersachsen": 17.1,
+        "Nordrhein-Westfalen": 17.5,
+        "Rheinland-Pfalz": 1.5,
+        "Saarland": 0.1,
+        "Sachsen": 16.9,
+        "Sachsen-Anhalt": 10.3,
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": 23.2
+      }
+    },
+    "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 142.8,
+        "Bayern": 418.1,
+        "Berlin": "-",
+        "Brandenburg": 0.6,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 36.3,
+        "Mecklenburg-Vorpommern": 22.4,
+        "Niedersachsen": 43.5,
+        "Nordrhein-Westfalen": 11.7,
+        "Rheinland-Pfalz": 26.0,
+        "Saarland": 0.4,
+        "Sachsen": 33.1,
+        "Sachsen-Anhalt": 22.3,
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 105.2
+      }
+    },
+    "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 231.2,
+        "Bayern": 58.3,
+        "Berlin": "-",
+        "Brandenburg": 0.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 50.5,
+        "Mecklenburg-Vorpommern": 7.6,
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 21.1,
+        "Rheinland-Pfalz": 65.6,
+        "Saarland": 0.8,
+        "Sachsen": 8.9,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.7,
+        "Thüringen": 16.6
+      }
+    },
+    "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 320.4,
+        "Bayern": 703.7,
+        "Berlin": "-",
+        "Brandenburg": 6.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 38.1,
+        "Mecklenburg-Vorpommern": 9.8,
+        "Niedersachsen": 15.3,
+        "Nordrhein-Westfalen": 98.1,
+        "Rheinland-Pfalz": 9.8,
+        "Saarland": 0.4,
+        "Sachsen": 28.2,
+        "Sachsen-Anhalt": 3.5,
+        "Schleswig-Holstein": 5.2,
+        "Thüringen": 47.3
+      }
+    },
+    "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 694.5,
+        "Bayern": 1180.1,
+        "Berlin": "-",
+        "Brandenburg": 6.8,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 124.9,
+        "Mecklenburg-Vorpommern": 39.8,
+        "Niedersachsen": 60.8,
+        "Nordrhein-Westfalen": 131.0,
+        "Rheinland-Pfalz": 101.5,
+        "Saarland": 1.5,
+        "Sachsen": 70.1,
+        "Sachsen-Anhalt": 25.8,
+        "Schleswig-Holstein": 11.9,
+        "Thüringen": 169.2
+      }
+    },
+    "2024 | Wind/Sturm | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 176.1,
+        "Bayern": 449.5,
+        "Berlin": "-",
+        "Brandenburg": 10.9,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 59.5,
+        "Mecklenburg-Vorpommern": 37.8,
+        "Niedersachsen": 52.7,
+        "Nordrhein-Westfalen": 17.8,
+        "Rheinland-Pfalz": 30.5,
+        "Saarland": 1.1,
+        "Sachsen": 38.8,
+        "Sachsen-Anhalt": 35.4,
+        "Schleswig-Holstein": 7.3,
+        "Thüringen": 128.1
+      }
+    },
+    "2024 | Wind/Sturm | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 298.2,
+        "Bayern": 72.3,
+        "Berlin": "-",
+        "Brandenburg": 3.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 79.2,
+        "Mecklenburg-Vorpommern": 13.6,
+        "Niedersachsen": 4.1,
+        "Nordrhein-Westfalen": 34.3,
+        "Rheinland-Pfalz": 77.5,
+        "Saarland": 2.5,
+        "Sachsen": 10.4,
+        "Sachsen-Anhalt": 0.7,
+        "Schleswig-Holstein": 0.8,
+        "Thüringen": 27.2
+      }
+    },
+    "2024 | Wind/Sturm | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 380.8,
+        "Bayern": 944.1,
+        "Berlin": "-",
+        "Brandenburg": 58.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 51.3,
+        "Mecklenburg-Vorpommern": 23.0,
+        "Niedersachsen": 31.3,
+        "Nordrhein-Westfalen": 157.9,
+        "Rheinland-Pfalz": 17.8,
+        "Saarland": 0.5,
+        "Sachsen": 47.1,
+        "Sachsen-Anhalt": 3.5,
+        "Schleswig-Holstein": 6.9,
+        "Thüringen": 71.8
+      }
+    },
+    "2024 | Wind/Sturm | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 855.2,
+        "Bayern": 1465.9,
+        "Berlin": "-",
+        "Brandenburg": 72.7,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 190.0,
+        "Mecklenburg-Vorpommern": 74.4,
+        "Niedersachsen": 88.0,
+        "Nordrhein-Westfalen": 209.9,
+        "Rheinland-Pfalz": 125.8,
+        "Saarland": 4.2,
+        "Sachsen": 96.3,
+        "Sachsen-Anhalt": 39.5,
+        "Schleswig-Holstein": 15.0,
+        "Thüringen": 227.1
+      }
+    },
+    "2024 | Schnee/Duft | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 0.2,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.1,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": "-",
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.3,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Schnee/Duft | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.8,
+        "Bayern": 0.2,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.1,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Schnee/Duft | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.7,
+        "Bayern": 11.5,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 0.1,
+        "Rheinland-Pfalz": 0.1,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Schnee/Duft | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1.5,
+        "Bayern": 11.9,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.2,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.1,
+        "Rheinland-Pfalz": 0.1,
+        "Saarland": "-",
+        "Sachsen": 0.1,
+        "Sachsen-Anhalt": 0.3,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 10.3,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.1,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.1,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.1,
+        "Saarland": "-",
+        "Sachsen": 0.4,
+        "Sachsen-Anhalt": 0.2,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.6
+      }
+    },
+    "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14.5,
+        "Bayern": 5.2,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.5,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.2,
+        "Saarland": "-",
+        "Sachsen": 0.4,
+        "Sachsen-Anhalt": 0.5,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.2
+      }
+    },
+    "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13.0,
+        "Bayern": 54.7,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.1,
+        "Nordrhein-Westfalen": 0.4,
+        "Rheinland-Pfalz": 0.1,
+        "Saarland": 0.0,
+        "Sachsen": 0.2,
+        "Sachsen-Anhalt": 3.5,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.4
+      }
+    },
+    "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27.5,
+        "Bayern": 70.2,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.6,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.3,
+        "Nordrhein-Westfalen": 0.4,
+        "Rheinland-Pfalz": 0.4,
+        "Saarland": 0.0,
+        "Sachsen": 0.9,
+        "Sachsen-Anhalt": 4.3,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1.2
+      }
+    },
+    "2024 | Schnee/Duft | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 33.1,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.2,
+        "Mecklenburg-Vorpommern": 0.1,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.2,
+        "Saarland": "-",
+        "Sachsen": 2.3,
+        "Sachsen-Anhalt": 0.1,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1.2
+      }
+    },
+    "2024 | Schnee/Duft | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.8,
+        "Bayern": 47.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.9,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.6,
+        "Saarland": "-",
+        "Sachsen": 0.2,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.4
+      }
+    },
+    "2024 | Schnee/Duft | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1.6,
+        "Bayern": 189.2,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.2,
+        "Mecklenburg-Vorpommern": 0.2,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.1,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 0.1,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.6
+      }
+    },
+    "2024 | Schnee/Duft | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4.4,
+        "Bayern": 269.3,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.3,
+        "Mecklenburg-Vorpommern": 0.2,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.2,
+        "Rheinland-Pfalz": 0.7,
+        "Saarland": "-",
+        "Sachsen": 2.6,
+        "Sachsen-Anhalt": 0.1,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 2.1
+      }
+    },
+    "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.0,
+        "Bayern": 384.8,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.7,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.4,
+        "Saarland": "-",
+        "Sachsen": 23.4,
+        "Sachsen-Anhalt": 0.1,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 6.6
+      }
+    },
+    "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 89.2,
+        "Bayern": 10.5,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.5,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.2,
+        "Saarland": 0.1,
+        "Sachsen": 5.6,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.7
+      }
+    },
+    "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 122.6,
+        "Bayern": 1480.7,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 1.9,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 11.2,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 2.0
+      }
+    },
+    "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 229.7,
+        "Bayern": 1875.9,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.2,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 1.9,
+        "Rheinland-Pfalz": 0.6,
+        "Saarland": 0.1,
+        "Sachsen": 40.2,
+        "Sachsen-Anhalt": 0.1,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 9.3
+      }
+    },
+    "2024 | Schnee/Duft | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.0,
+        "Bayern": 428.4,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.1,
+        "Mecklenburg-Vorpommern": 0.1,
+        "Niedersachsen": 0.2,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 0.6,
+        "Saarland": "-",
+        "Sachsen": 26.2,
+        "Sachsen-Anhalt": 0.7,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 8.4
+      }
+    },
+    "2024 | Schnee/Duft | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 107.3,
+        "Bayern": 62.9,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": 0.1,
+        "Sachsen": 6.2,
+        "Sachsen-Anhalt": 0.5,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1.2
+      }
+    },
+    "2024 | Schnee/Duft | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 137.9,
+        "Bayern": 1736.1,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.2,
+        "Mecklenburg-Vorpommern": 0.2,
+        "Niedersachsen": 0.2,
+        "Nordrhein-Westfalen": 2.5,
+        "Rheinland-Pfalz": 0.2,
+        "Saarland": 0.0,
+        "Sachsen": 11.4,
+        "Sachsen-Anhalt": 3.5,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 3.1
+      }
+    },
+    "2024 | Schnee/Duft | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 263.2,
+        "Bayern": 2227.3,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 6.3,
+        "Mecklenburg-Vorpommern": 0.3,
+        "Niedersachsen": 0.4,
+        "Nordrhein-Westfalen": 2.6,
+        "Rheinland-Pfalz": 1.8,
+        "Saarland": 0.1,
+        "Sachsen": 43.8,
+        "Sachsen-Anhalt": 4.7,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 12.7
+      }
+    },
+    "2024 | Insekten | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.8,
+        "Bayern": 15.8,
+        "Berlin": 0.0,
+        "Brandenburg": 0.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 17.1,
+        "Mecklenburg-Vorpommern": 0.2,
+        "Niedersachsen": 9.2,
+        "Nordrhein-Westfalen": 1.1,
+        "Rheinland-Pfalz": 4.0,
+        "Saarland": 1.1,
+        "Sachsen": 0.8,
+        "Sachsen-Anhalt": 33.2,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 2.4
+      }
+    },
+    "2024 | Insekten | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.5,
+        "Bayern": 21.5,
+        "Berlin": "-",
+        "Brandenburg": 0.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 57.3,
+        "Mecklenburg-Vorpommern": 0.1,
+        "Niedersachsen": 1.5,
+        "Nordrhein-Westfalen": 0.9,
+        "Rheinland-Pfalz": 7.3,
+        "Saarland": 2.0,
+        "Sachsen": 0.1,
+        "Sachsen-Anhalt": 6.2,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 2.1
+      }
+    },
+    "2024 | Insekten | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4.5,
+        "Bayern": 11.2,
+        "Berlin": "-",
+        "Brandenburg": 3.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 4.6,
+        "Mecklenburg-Vorpommern": 0.8,
+        "Niedersachsen": 3.1,
+        "Nordrhein-Westfalen": 10.3,
+        "Rheinland-Pfalz": 3.7,
+        "Saarland": 0.1,
+        "Sachsen": 2.8,
+        "Sachsen-Anhalt": 9.8,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 2.3
+      }
+    },
+    "2024 | Insekten | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14.8,
+        "Bayern": 48.5,
+        "Berlin": 0.0,
+        "Brandenburg": 4.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 79.0,
+        "Mecklenburg-Vorpommern": 1.1,
+        "Niedersachsen": 13.8,
+        "Nordrhein-Westfalen": 12.2,
+        "Rheinland-Pfalz": 14.9,
+        "Saarland": 3.1,
+        "Sachsen": 3.7,
+        "Sachsen-Anhalt": 49.2,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 6.8
+      }
+    },
+    "2024 | Insekten | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.0,
+        "Bayern": 0.3,
+        "Berlin": "-",
+        "Brandenburg": 0.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.7,
+        "Mecklenburg-Vorpommern": 0.3,
+        "Niedersachsen": 1.5,
+        "Nordrhein-Westfalen": 0.3,
+        "Rheinland-Pfalz": 0.2,
+        "Saarland": 0.5,
+        "Sachsen": 0.9,
+        "Sachsen-Anhalt": 10.2,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 1.2
+      }
+    },
+    "2024 | Insekten | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 31.1,
+        "Bayern": 3.6,
+        "Berlin": "-",
+        "Brandenburg": 0.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.2,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.4,
+        "Nordrhein-Westfalen": 2.3,
+        "Rheinland-Pfalz": 1.2,
+        "Saarland": 1.6,
+        "Sachsen": 0.2,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.5
+      }
+    },
+    "2024 | Insekten | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 62.3,
+        "Bayern": 30.6,
+        "Berlin": "-",
+        "Brandenburg": 2.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.3,
+        "Mecklenburg-Vorpommern": 0.7,
+        "Niedersachsen": 2.2,
+        "Nordrhein-Westfalen": 8.4,
+        "Rheinland-Pfalz": 1.5,
+        "Saarland": 0.1,
+        "Sachsen": 1.7,
+        "Sachsen-Anhalt": 0.7,
+        "Schleswig-Holstein": 0.8,
+        "Thüringen": 1.3
+      }
+    },
+    "2024 | Insekten | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 111.4,
+        "Bayern": 34.5,
+        "Berlin": "-",
+        "Brandenburg": 2.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.2,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 4.2,
+        "Nordrhein-Westfalen": 11.1,
+        "Rheinland-Pfalz": 2.9,
+        "Saarland": 2.3,
+        "Sachsen": 2.7,
+        "Sachsen-Anhalt": 10.9,
+        "Schleswig-Holstein": 0.9,
+        "Thüringen": 2.9
+      }
+    },
+    "2024 | Insekten | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.5,
+        "Bayern": 23.3,
+        "Berlin": 0.2,
+        "Brandenburg": 24.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 17.7,
+        "Mecklenburg-Vorpommern": 3.3,
+        "Niedersachsen": 9.8,
+        "Nordrhein-Westfalen": 5.2,
+        "Rheinland-Pfalz": 3.8,
+        "Saarland": 1.2,
+        "Sachsen": 32.9,
+        "Sachsen-Anhalt": 59.0,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 6.5
+      }
+    },
+    "2024 | Insekten | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14.9,
+        "Bayern": 19.0,
+        "Berlin": "-",
+        "Brandenburg": 10.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 30.2,
+        "Mecklenburg-Vorpommern": 1.8,
+        "Niedersachsen": 3.1,
+        "Nordrhein-Westfalen": 6.5,
+        "Rheinland-Pfalz": 10.3,
+        "Saarland": 1.9,
+        "Sachsen": 4.1,
+        "Sachsen-Anhalt": 0.8,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 4.4
+      }
+    },
+    "2024 | Insekten | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9.7,
+        "Bayern": 136.0,
+        "Berlin": "-",
+        "Brandenburg": 99.7,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.3,
+        "Mecklenburg-Vorpommern": 5.7,
+        "Niedersachsen": 20.9,
+        "Nordrhein-Westfalen": 69.2,
+        "Rheinland-Pfalz": 8.3,
+        "Saarland": 0.7,
+        "Sachsen": 58.7,
+        "Sachsen-Anhalt": 32.5,
+        "Schleswig-Holstein": 0.2,
+        "Thüringen": 7.8
+      }
+    },
+    "2024 | Insekten | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 43.1,
+        "Bayern": 178.3,
+        "Berlin": 0.2,
+        "Brandenburg": 134.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 55.2,
+        "Mecklenburg-Vorpommern": 10.8,
+        "Niedersachsen": 33.8,
+        "Nordrhein-Westfalen": 80.9,
+        "Rheinland-Pfalz": 22.5,
+        "Saarland": 3.8,
+        "Sachsen": 95.7,
+        "Sachsen-Anhalt": 92.3,
+        "Schleswig-Holstein": 0.4,
+        "Thüringen": 18.7
+      }
+    },
+    "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 299.1,
+        "Bayern": 1249.0,
+        "Berlin": "-",
+        "Brandenburg": 19.1,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 311.5,
+        "Mecklenburg-Vorpommern": 196.2,
+        "Niedersachsen": 176.5,
+        "Nordrhein-Westfalen": 87.5,
+        "Rheinland-Pfalz": 199.9,
+        "Saarland": 110.4,
+        "Sachsen": 84.1,
+        "Sachsen-Anhalt": 49.0,
+        "Schleswig-Holstein": 13.4,
+        "Thüringen": 2560.5
+      }
+    },
+    "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 677.4,
+        "Bayern": 484.2,
+        "Berlin": "-",
+        "Brandenburg": 8.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 261.8,
+        "Mecklenburg-Vorpommern": 20.3,
+        "Niedersachsen": 37.1,
+        "Nordrhein-Westfalen": 167.8,
+        "Rheinland-Pfalz": 557.4,
+        "Saarland": 123.5,
+        "Sachsen": 74.4,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": 9.1,
+        "Thüringen": 432.0
+      }
+    },
+    "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 749.3,
+        "Bayern": 3333.4,
+        "Berlin": "-",
+        "Brandenburg": 71.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 231.7,
+        "Mecklenburg-Vorpommern": 169.8,
+        "Niedersachsen": 222.9,
+        "Nordrhein-Westfalen": 737.0,
+        "Rheinland-Pfalz": 290.2,
+        "Saarland": 67.1,
+        "Sachsen": 212.3,
+        "Sachsen-Anhalt": 7.8,
+        "Schleswig-Holstein": 40.9,
+        "Thüringen": 1248.1
+      }
+    },
+    "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1725.8,
+        "Bayern": 5066.6,
+        "Berlin": "-",
+        "Brandenburg": 98.6,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 804.9,
+        "Mecklenburg-Vorpommern": 386.3,
+        "Niedersachsen": 436.6,
+        "Nordrhein-Westfalen": 992.3,
+        "Rheinland-Pfalz": 1047.5,
+        "Saarland": 301.0,
+        "Sachsen": 370.8,
+        "Sachsen-Anhalt": 58.7,
+        "Schleswig-Holstein": 63.4,
+        "Thüringen": 4240.7
+      }
+    },
+    "2024 | Insekten | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 342.5,
+        "Bayern": 1288.4,
+        "Berlin": 0.2,
+        "Brandenburg": 43.6,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 347.0,
+        "Mecklenburg-Vorpommern": 200.0,
+        "Niedersachsen": 197.1,
+        "Nordrhein-Westfalen": 94.1,
+        "Rheinland-Pfalz": 207.9,
+        "Saarland": 113.2,
+        "Sachsen": 118.6,
+        "Sachsen-Anhalt": 151.3,
+        "Schleswig-Holstein": 13.6,
+        "Thüringen": 2570.6
+      }
+    },
+    "2024 | Insekten | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 726.9,
+        "Bayern": 528.3,
+        "Berlin": "-",
+        "Brandenburg": 20.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 352.5,
+        "Mecklenburg-Vorpommern": 22.3,
+        "Niedersachsen": 42.2,
+        "Nordrhein-Westfalen": 177.5,
+        "Rheinland-Pfalz": 576.2,
+        "Saarland": 129.0,
+        "Sachsen": 78.8,
+        "Sachsen-Anhalt": 9.0,
+        "Schleswig-Holstein": 9.5,
+        "Thüringen": 439.0
+      }
+    },
+    "2024 | Insekten | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 825.7,
+        "Bayern": 3511.2,
+        "Berlin": "-",
+        "Brandenburg": 176.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 246.8,
+        "Mecklenburg-Vorpommern": 176.9,
+        "Niedersachsen": 249.1,
+        "Nordrhein-Westfalen": 824.9,
+        "Rheinland-Pfalz": 303.8,
+        "Saarland": 68.0,
+        "Sachsen": 275.4,
+        "Sachsen-Anhalt": 50.7,
+        "Schleswig-Holstein": 41.8,
+        "Thüringen": 1259.6
+      }
+    },
+    "2024 | Insekten | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1895.1,
+        "Bayern": 5327.9,
+        "Berlin": 0.2,
+        "Brandenburg": 240.1,
+        "Bremen": "-",
+        "Hamburg": 0.1,
+        "Hessen": 946.3,
+        "Mecklenburg-Vorpommern": 399.2,
+        "Niedersachsen": 488.4,
+        "Nordrhein-Westfalen": 1096.5,
+        "Rheinland-Pfalz": 1087.9,
+        "Saarland": 310.2,
+        "Sachsen": 472.9,
+        "Sachsen-Anhalt": 211.0,
+        "Schleswig-Holstein": 64.9,
+        "Thüringen": 4269.1
+      }
+    },
+    "2024 | Trockenheit | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.2,
+        "Bayern": 5.5,
+        "Berlin": "-",
+        "Brandenburg": 2.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.1,
+        "Mecklenburg-Vorpommern": 0.6,
+        "Niedersachsen": 1.3,
+        "Nordrhein-Westfalen": 1.1,
+        "Rheinland-Pfalz": 2.7,
+        "Saarland": 0.6,
+        "Sachsen": 0.6,
+        "Sachsen-Anhalt": 19.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.5
+      }
+    },
+    "2024 | Trockenheit | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12.8,
+        "Bayern": 1.6,
+        "Berlin": "-",
+        "Brandenburg": 0.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.5,
+        "Mecklenburg-Vorpommern": 0.5,
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 2.5,
+        "Rheinland-Pfalz": 3.6,
+        "Saarland": 2.0,
+        "Sachsen": 1.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.2
+      }
+    },
+    "2024 | Trockenheit | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.6,
+        "Bayern": 13.6,
+        "Berlin": "-",
+        "Brandenburg": 5.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.4,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 3.5,
+        "Nordrhein-Westfalen": 26.4,
+        "Rheinland-Pfalz": 4.5,
+        "Saarland": 0.2,
+        "Sachsen": 4.5,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 0.3
+      }
+    },
+    "2024 | Trockenheit | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 22.7,
+        "Bayern": 20.7,
+        "Berlin": "-",
+        "Brandenburg": 8.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 6.0,
+        "Mecklenburg-Vorpommern": 2.2,
+        "Niedersachsen": 5.8,
+        "Nordrhein-Westfalen": 30.0,
+        "Rheinland-Pfalz": 10.8,
+        "Saarland": 2.7,
+        "Sachsen": 6.2,
+        "Sachsen-Anhalt": 19.0,
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 1.0
+      }
+    },
+    "2024 | Trockenheit | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 54.3,
+        "Bayern": 59.9,
+        "Berlin": "-",
+        "Brandenburg": 1.7,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.6,
+        "Mecklenburg-Vorpommern": 0.1,
+        "Niedersachsen": 29.2,
+        "Nordrhein-Westfalen": 3.1,
+        "Rheinland-Pfalz": 18.1,
+        "Saarland": 6.3,
+        "Sachsen": 2.1,
+        "Sachsen-Anhalt": 29.5,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 11.5
+      }
+    },
+    "2024 | Trockenheit | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 142.5,
+        "Bayern": 33.8,
+        "Berlin": "-",
+        "Brandenburg": 0.9,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 26.2,
+        "Mecklenburg-Vorpommern": 2.2,
+        "Niedersachsen": 21.6,
+        "Nordrhein-Westfalen": 38.8,
+        "Rheinland-Pfalz": 27.4,
+        "Saarland": 7.3,
+        "Sachsen": 4.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 1.6
+      }
+    },
+    "2024 | Trockenheit | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 33.1,
+        "Bayern": 144.3,
+        "Berlin": "-",
+        "Brandenburg": 19.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 62.1,
+        "Mecklenburg-Vorpommern": 3.8,
+        "Niedersachsen": 68.5,
+        "Nordrhein-Westfalen": 91.8,
+        "Rheinland-Pfalz": 16.5,
+        "Saarland": 0.5,
+        "Sachsen": 7.5,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 2.5,
+        "Thüringen": 4.7
+      }
+    },
+    "2024 | Trockenheit | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 229.9,
+        "Bayern": 238.0,
+        "Berlin": "-",
+        "Brandenburg": 21.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 91.8,
+        "Mecklenburg-Vorpommern": 6.1,
+        "Niedersachsen": 119.2,
+        "Nordrhein-Westfalen": 133.8,
+        "Rheinland-Pfalz": 62.1,
+        "Saarland": 14.0,
+        "Sachsen": 13.6,
+        "Sachsen-Anhalt": 29.5,
+        "Schleswig-Holstein": 2.5,
+        "Thüringen": 17.8
+      }
+    },
+    "2024 | Trockenheit | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 50.4,
+        "Bayern": 34.4,
+        "Berlin": "-",
+        "Brandenburg": 8.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.8,
+        "Mecklenburg-Vorpommern": 3.1,
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 1.4,
+        "Rheinland-Pfalz": 13.1,
+        "Saarland": 0.6,
+        "Sachsen": 2.3,
+        "Sachsen-Anhalt": 8.4,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.3
+      }
+    },
+    "2024 | Trockenheit | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 28.3,
+        "Bayern": 30.9,
+        "Berlin": "-",
+        "Brandenburg": 8.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 9.7,
+        "Mecklenburg-Vorpommern": 0.7,
+        "Niedersachsen": 0.7,
+        "Nordrhein-Westfalen": 4.9,
+        "Rheinland-Pfalz": 12.0,
+        "Saarland": 0.6,
+        "Sachsen": 0.2,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.1
+      }
+    },
+    "2024 | Trockenheit | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.7,
+        "Bayern": 217.3,
+        "Berlin": "-",
+        "Brandenburg": 106.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 3.8,
+        "Mecklenburg-Vorpommern": 3.2,
+        "Niedersachsen": 9.8,
+        "Nordrhein-Westfalen": 11.9,
+        "Rheinland-Pfalz": 4.7,
+        "Saarland": 0.1,
+        "Sachsen": 18.5,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.2
+      }
+    },
+    "2024 | Trockenheit | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 82.4,
+        "Bayern": 282.6,
+        "Berlin": "-",
+        "Brandenburg": 123.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 17.3,
+        "Mecklenburg-Vorpommern": 7.0,
+        "Niedersachsen": 12.4,
+        "Nordrhein-Westfalen": 18.3,
+        "Rheinland-Pfalz": 29.8,
+        "Saarland": 1.3,
+        "Sachsen": 21.1,
+        "Sachsen-Anhalt": 8.4,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.6
+      }
+    },
+    "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 35.4,
+        "Bayern": 20.2,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 0.6,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 1.4,
+        "Nordrhein-Westfalen": 1.6,
+        "Rheinland-Pfalz": 8.3,
+        "Saarland": 1.6,
+        "Sachsen": 0.5,
+        "Sachsen-Anhalt": 2.4,
+        "Schleswig-Holstein": 0.2,
+        "Thüringen": 0.1
+      }
+    },
+    "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 97.4,
+        "Bayern": 25.7,
+        "Berlin": "-",
+        "Brandenburg": 0.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 17.9,
+        "Mecklenburg-Vorpommern": 1.5,
+        "Niedersachsen": 1.2,
+        "Nordrhein-Westfalen": 4.1,
+        "Rheinland-Pfalz": 17.0,
+        "Saarland": 2.9,
+        "Sachsen": 5.5,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 87.9,
+        "Bayern": 219.4,
+        "Berlin": "-",
+        "Brandenburg": 3.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.1,
+        "Mecklenburg-Vorpommern": 5.1,
+        "Niedersachsen": 5.1,
+        "Nordrhein-Westfalen": 178.1,
+        "Rheinland-Pfalz": 28.5,
+        "Saarland": 14.8,
+        "Sachsen": 4.7,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.5,
+        "Thüringen": 0.1
+      }
+    },
+    "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 220.6,
+        "Bayern": 265.3,
+        "Berlin": "-",
+        "Brandenburg": 4.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 25.5,
+        "Mecklenburg-Vorpommern": 7.6,
+        "Niedersachsen": 7.7,
+        "Nordrhein-Westfalen": 183.8,
+        "Rheinland-Pfalz": 53.7,
+        "Saarland": 19.4,
+        "Sachsen": 10.7,
+        "Sachsen-Anhalt": 2.4,
+        "Schleswig-Holstein": 1.0,
+        "Thüringen": 0.2
+      }
+    },
+    "2024 | Trockenheit | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 146.2,
+        "Bayern": 119.9,
+        "Berlin": "-",
+        "Brandenburg": 12.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 8.0,
+        "Mecklenburg-Vorpommern": 4.9,
+        "Niedersachsen": 33.9,
+        "Nordrhein-Westfalen": 7.1,
+        "Rheinland-Pfalz": 42.3,
+        "Saarland": 9.2,
+        "Sachsen": 5.6,
+        "Sachsen-Anhalt": 59.3,
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 12.3
+      }
+    },
+    "2024 | Trockenheit | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 281.0,
+        "Bayern": 92.0,
+        "Berlin": "-",
+        "Brandenburg": 10.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 57.2,
+        "Mecklenburg-Vorpommern": 4.9,
+        "Niedersachsen": 24.4,
+        "Nordrhein-Westfalen": 50.3,
+        "Rheinland-Pfalz": 60.0,
+        "Saarland": 12.7,
+        "Sachsen": 10.7,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.3,
+        "Thüringen": 2.0
+      }
+    },
+    "2024 | Trockenheit | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 128.3,
+        "Bayern": 594.6,
+        "Berlin": "-",
+        "Brandenburg": 134.9,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 75.3,
+        "Mecklenburg-Vorpommern": 13.1,
+        "Niedersachsen": 86.8,
+        "Nordrhein-Westfalen": 308.3,
+        "Rheinland-Pfalz": 54.2,
+        "Saarland": 15.6,
+        "Sachsen": 35.4,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 3.3,
+        "Thüringen": 5.2
+      }
+    },
+    "2024 | Trockenheit | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 555.6,
+        "Bayern": 806.5,
+        "Berlin": "-",
+        "Brandenburg": 157.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 140.6,
+        "Mecklenburg-Vorpommern": 22.8,
+        "Niedersachsen": 145.1,
+        "Nordrhein-Westfalen": 365.8,
+        "Rheinland-Pfalz": 156.5,
+        "Saarland": 37.4,
+        "Sachsen": 51.6,
+        "Sachsen-Anhalt": 59.3,
+        "Schleswig-Holstein": 3.9,
+        "Thüringen": 19.5
+      }
+    },
+    "2024 | Sonstiges | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.5,
+        "Bayern": 1.1,
+        "Berlin": "-",
+        "Brandenburg": 2.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 4.5,
+        "Mecklenburg-Vorpommern": 1.8,
+        "Niedersachsen": 1.2,
+        "Nordrhein-Westfalen": 0.2,
+        "Rheinland-Pfalz": 0.9,
+        "Saarland": 0.1,
+        "Sachsen": 0.1,
+        "Sachsen-Anhalt": 9.8,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.8
+      }
+    },
+    "2024 | Sonstiges | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7.2,
+        "Bayern": 0.1,
+        "Berlin": "-",
+        "Brandenburg": 0.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 11.7,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.3,
+        "Nordrhein-Westfalen": 1.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.7,
+        "Sachsen": 0.3,
+        "Sachsen-Anhalt": 0.8,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.7
+      }
+    },
+    "2024 | Sonstiges | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1.0,
+        "Bayern": 7.8,
+        "Berlin": "-",
+        "Brandenburg": 5.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 2.8,
+        "Mecklenburg-Vorpommern": 0.3,
+        "Niedersachsen": 2.1,
+        "Nordrhein-Westfalen": 5.4,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": 0.1,
+        "Sachsen": 0.6,
+        "Sachsen-Anhalt": 0.7,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.8
+      }
+    },
+    "2024 | Sonstiges | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 10.7,
+        "Bayern": 9.0,
+        "Berlin": "-",
+        "Brandenburg": 7.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 19.1,
+        "Mecklenburg-Vorpommern": 2.2,
+        "Niedersachsen": 3.6,
+        "Nordrhein-Westfalen": 6.6,
+        "Rheinland-Pfalz": 1.9,
+        "Saarland": 0.9,
+        "Sachsen": 0.9,
+        "Sachsen-Anhalt": 11.3,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 2.3
+      }
+    },
+    "2024 | Sonstiges | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 25.0,
+        "Bayern": 29.8,
+        "Berlin": "-",
+        "Brandenburg": 1.6,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 59.7,
+        "Mecklenburg-Vorpommern": 5.5,
+        "Niedersachsen": 15.3,
+        "Nordrhein-Westfalen": 10.0,
+        "Rheinland-Pfalz": 3.4,
+        "Saarland": 2.8,
+        "Sachsen": 1.1,
+        "Sachsen-Anhalt": 14.6,
+        "Schleswig-Holstein": 2.1,
+        "Thüringen": 35.9
+      }
+    },
+    "2024 | Sonstiges | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 112.2,
+        "Bayern": 32.1,
+        "Berlin": "-",
+        "Brandenburg": 0.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 137.3,
+        "Mecklenburg-Vorpommern": 0.6,
+        "Niedersachsen": 5.3,
+        "Nordrhein-Westfalen": 10.7,
+        "Rheinland-Pfalz": 4.5,
+        "Saarland": 3.8,
+        "Sachsen": 1.2,
+        "Sachsen-Anhalt": 0.1,
+        "Schleswig-Holstein": 1.9,
+        "Thüringen": 7.2
+      }
+    },
+    "2024 | Sonstiges | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 23.6,
+        "Bayern": 354.1,
+        "Berlin": "-",
+        "Brandenburg": 8.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 69.8,
+        "Mecklenburg-Vorpommern": 5.4,
+        "Niedersachsen": 24.2,
+        "Nordrhein-Westfalen": 43.7,
+        "Rheinland-Pfalz": 1.3,
+        "Saarland": 2.4,
+        "Sachsen": 2.9,
+        "Sachsen-Anhalt": 3.1,
+        "Schleswig-Holstein": 1.4,
+        "Thüringen": 20.6
+      }
+    },
+    "2024 | Sonstiges | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 160.9,
+        "Bayern": 416.0,
+        "Berlin": "-",
+        "Brandenburg": 10.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 266.7,
+        "Mecklenburg-Vorpommern": 11.5,
+        "Niedersachsen": 44.7,
+        "Nordrhein-Westfalen": 64.5,
+        "Rheinland-Pfalz": 9.2,
+        "Saarland": 8.9,
+        "Sachsen": 5.2,
+        "Sachsen-Anhalt": 17.8,
+        "Schleswig-Holstein": 5.4,
+        "Thüringen": 63.7
+      }
+    },
+    "2024 | Sonstiges | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.1,
+        "Bayern": 12.2,
+        "Berlin": 0.0,
+        "Brandenburg": 14.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 24.4,
+        "Mecklenburg-Vorpommern": 3.5,
+        "Niedersachsen": 2.5,
+        "Nordrhein-Westfalen": 0.4,
+        "Rheinland-Pfalz": 0.5,
+        "Saarland": 0.1,
+        "Sachsen": 0.4,
+        "Sachsen-Anhalt": 22.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Sonstiges | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3.4,
+        "Bayern": 3.1,
+        "Berlin": "-",
+        "Brandenburg": 7.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 27.6,
+        "Mecklenburg-Vorpommern": 0.6,
+        "Niedersachsen": 0.7,
+        "Nordrhein-Westfalen": 1.7,
+        "Rheinland-Pfalz": 2.5,
+        "Saarland": 0.0,
+        "Sachsen": 0.3,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.1
+      }
+    },
+    "2024 | Sonstiges | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.9,
+        "Bayern": 30.1,
+        "Berlin": "-",
+        "Brandenburg": 45.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 4.3,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 21.6,
+        "Nordrhein-Westfalen": 6.7,
+        "Rheinland-Pfalz": 0.8,
+        "Saarland": "-",
+        "Sachsen": 0.9,
+        "Sachsen-Anhalt": 0.2,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.2
+      }
+    },
+    "2024 | Sonstiges | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 10.4,
+        "Bayern": 45.4,
+        "Berlin": 0.0,
+        "Brandenburg": 67.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 56.4,
+        "Mecklenburg-Vorpommern": 5.1,
+        "Niedersachsen": 24.9,
+        "Nordrhein-Westfalen": 8.8,
+        "Rheinland-Pfalz": 3.7,
+        "Saarland": 0.1,
+        "Sachsen": 1.6,
+        "Sachsen-Anhalt": 22.2,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 0.3
+      }
+    },
+    "2024 | Sonstiges | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.4,
+        "Bayern": 43.2,
+        "Berlin": "-",
+        "Brandenburg": 0.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 4.2,
+        "Mecklenburg-Vorpommern": 3.6,
+        "Niedersachsen": 3.7,
+        "Nordrhein-Westfalen": 0.2,
+        "Rheinland-Pfalz": 0.1,
+        "Saarland": 0.6,
+        "Sachsen": 0.1,
+        "Sachsen-Anhalt": 5.9,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 1.5
+      }
+    },
+    "2024 | Sonstiges | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27.7,
+        "Bayern": 2.4,
+        "Berlin": "-",
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 8.0,
+        "Mecklenburg-Vorpommern": 0.3,
+        "Niedersachsen": 0.4,
+        "Nordrhein-Westfalen": 1.6,
+        "Rheinland-Pfalz": 1.1,
+        "Saarland": 0.8,
+        "Sachsen": 0.3,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Sonstiges | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 28.3,
+        "Bayern": 314.6,
+        "Berlin": "-",
+        "Brandenburg": 1.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 6.9,
+        "Mecklenburg-Vorpommern": 1.4,
+        "Niedersachsen": 8.1,
+        "Nordrhein-Westfalen": 86.8,
+        "Rheinland-Pfalz": 1.1,
+        "Saarland": 0.0,
+        "Sachsen": 5.3,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.1
+      }
+    },
+    "2024 | Sonstiges | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 74.4,
+        "Bayern": 360.2,
+        "Berlin": "-",
+        "Brandenburg": 1.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 19.2,
+        "Mecklenburg-Vorpommern": 5.2,
+        "Niedersachsen": 12.2,
+        "Nordrhein-Westfalen": 88.6,
+        "Rheinland-Pfalz": 2.3,
+        "Saarland": 1.4,
+        "Sachsen": 5.6,
+        "Sachsen-Anhalt": 5.9,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 1.7
+      }
+    },
+    "2024 | Sonstiges | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 52.0,
+        "Bayern": 86.2,
+        "Berlin": 0.0,
+        "Brandenburg": 18.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 92.8,
+        "Mecklenburg-Vorpommern": 14.3,
+        "Niedersachsen": 22.7,
+        "Nordrhein-Westfalen": 10.9,
+        "Rheinland-Pfalz": 4.9,
+        "Saarland": 3.5,
+        "Sachsen": 1.7,
+        "Sachsen-Anhalt": 52.3,
+        "Schleswig-Holstein": 2.2,
+        "Thüringen": 38.2
+      }
+    },
+    "2024 | Sonstiges | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150.6,
+        "Bayern": 37.7,
+        "Berlin": "-",
+        "Brandenburg": 8.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 184.7,
+        "Mecklenburg-Vorpommern": 1.5,
+        "Niedersachsen": 6.7,
+        "Nordrhein-Westfalen": 15.0,
+        "Rheinland-Pfalz": 8.1,
+        "Saarland": 5.3,
+        "Sachsen": 2.0,
+        "Sachsen-Anhalt": 0.9,
+        "Schleswig-Holstein": 2.1,
+        "Thüringen": 8.0
+      }
+    },
+    "2024 | Sonstiges | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 53.7,
+        "Bayern": 706.6,
+        "Berlin": "-",
+        "Brandenburg": 60.2,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 83.9,
+        "Mecklenburg-Vorpommern": 8.1,
+        "Niedersachsen": 56.0,
+        "Nordrhein-Westfalen": 142.7,
+        "Rheinland-Pfalz": 4.1,
+        "Saarland": 2.5,
+        "Sachsen": 9.6,
+        "Sachsen-Anhalt": 4.0,
+        "Schleswig-Holstein": 1.4,
+        "Thüringen": 21.6
+      }
+    },
+    "2024 | Sonstiges | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 256.3,
+        "Bayern": 830.5,
+        "Berlin": 0.0,
+        "Brandenburg": 86.5,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 361.4,
+        "Mecklenburg-Vorpommern": 23.9,
+        "Niedersachsen": 85.4,
+        "Nordrhein-Westfalen": 168.5,
+        "Rheinland-Pfalz": 17.1,
+        "Saarland": 11.3,
+        "Sachsen": 13.4,
+        "Sachsen-Anhalt": 57.2,
+        "Schleswig-Holstein": 5.6,
+        "Thüringen": 67.9
+      }
+    },
+    "2024 | Insgesamt | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18.0,
+        "Bayern": 23.5,
+        "Berlin": 0.0,
+        "Brandenburg": 5.9,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 25.0,
+        "Mecklenburg-Vorpommern": 3.8,
+        "Niedersachsen": 12.5,
+        "Nordrhein-Westfalen": 3.6,
+        "Rheinland-Pfalz": 8.5,
+        "Saarland": 2.1,
+        "Sachsen": 1.8,
+        "Sachsen-Anhalt": 62.8,
+        "Schleswig-Holstein": 0.1,
+        "Thüringen": 4.1
+      }
+    },
+    "2024 | Insgesamt | Eiche und Roteiche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 30.6,
+        "Bayern": 24.1,
+        "Berlin": "-",
+        "Brandenburg": 1.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 76.3,
+        "Mecklenburg-Vorpommern": 0.9,
+        "Niedersachsen": 3.1,
+        "Nordrhein-Westfalen": 6.2,
+        "Rheinland-Pfalz": 12.1,
+        "Saarland": 5.1,
+        "Sachsen": 1.6,
+        "Sachsen-Anhalt": 7.0,
+        "Schleswig-Holstein": 0.2,
+        "Thüringen": 3.3
+      }
+    },
+    "2024 | Insgesamt | Eiche und Roteiche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14.2,
+        "Bayern": 57.2,
+        "Berlin": "-",
+        "Brandenburg": 14.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 11.0,
+        "Mecklenburg-Vorpommern": 2.5,
+        "Niedersachsen": 9.7,
+        "Nordrhein-Westfalen": 62.9,
+        "Rheinland-Pfalz": 11.9,
+        "Saarland": 0.5,
+        "Sachsen": 9.0,
+        "Sachsen-Anhalt": 10.5,
+        "Schleswig-Holstein": 0.5,
+        "Thüringen": 3.6
+      }
+    },
+    "2024 | Insgesamt | Eiche und Roteiche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 62.8,
+        "Bayern": 104.8,
+        "Berlin": 0.0,
+        "Brandenburg": 21.7,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 112.2,
+        "Mecklenburg-Vorpommern": 7.1,
+        "Niedersachsen": 25.3,
+        "Nordrhein-Westfalen": 72.6,
+        "Rheinland-Pfalz": 32.5,
+        "Saarland": 7.6,
+        "Sachsen": 12.4,
+        "Sachsen-Anhalt": 80.2,
+        "Schleswig-Holstein": 0.8,
+        "Thüringen": 11.1
+      }
+    },
+    "2024 | Insgesamt | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 122.0,
+        "Bayern": 115.0,
+        "Berlin": "-",
+        "Brandenburg": 6.7,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 75.8,
+        "Mecklenburg-Vorpommern": 13.7,
+        "Niedersachsen": 49.9,
+        "Nordrhein-Westfalen": 16.9,
+        "Rheinland-Pfalz": 24.7,
+        "Saarland": 9.9,
+        "Sachsen": 7.5,
+        "Sachsen-Anhalt": 57.3,
+        "Schleswig-Holstein": 2.9,
+        "Thüringen": 62.7
+      }
+    },
+    "2024 | Insgesamt | Buche und sonstiges Laubholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 353.4,
+        "Bayern": 85.2,
+        "Berlin": "-",
+        "Brandenburg": 2.3,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 182.0,
+        "Mecklenburg-Vorpommern": 3.7,
+        "Niedersachsen": 28.1,
+        "Nordrhein-Westfalen": 61.4,
+        "Rheinland-Pfalz": 43.6,
+        "Saarland": 13.9,
+        "Sachsen": 6.6,
+        "Sachsen-Anhalt": 0.6,
+        "Schleswig-Holstein": 2.1,
+        "Thüringen": 14.7
+      }
+    },
+    "2024 | Insgesamt | Buche und sonstiges Laubholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 181.3,
+        "Bayern": 733.4,
+        "Berlin": "-",
+        "Brandenburg": 33.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 144.4,
+        "Mecklenburg-Vorpommern": 15.0,
+        "Niedersachsen": 98.5,
+        "Nordrhein-Westfalen": 169.3,
+        "Rheinland-Pfalz": 24.4,
+        "Saarland": 3.0,
+        "Sachsen": 16.1,
+        "Sachsen-Anhalt": 7.4,
+        "Schleswig-Holstein": 5.6,
+        "Thüringen": 42.1
+      }
+    },
+    "2024 | Insgesamt | Buche und sonstiges Laubholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 656.7,
+        "Bayern": 933.6,
+        "Berlin": "-",
+        "Brandenburg": 42.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 402.2,
+        "Mecklenburg-Vorpommern": 32.5,
+        "Niedersachsen": 176.5,
+        "Nordrhein-Westfalen": 247.5,
+        "Rheinland-Pfalz": 92.7,
+        "Saarland": 26.9,
+        "Sachsen": 30.2,
+        "Sachsen-Anhalt": 65.3,
+        "Schleswig-Holstein": 10.7,
+        "Thüringen": 119.5
+      }
+    },
+    "2024 | Insgesamt | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 81.0,
+        "Bayern": 118.7,
+        "Berlin": 0.2,
+        "Brandenburg": 53.0,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": 56.5,
+        "Mecklenburg-Vorpommern": 16.4,
+        "Niedersachsen": 19.0,
+        "Nordrhein-Westfalen": 8.4,
+        "Rheinland-Pfalz": 18.1,
+        "Saarland": 1.9,
+        "Sachsen": 40.4,
+        "Sachsen-Anhalt": 99.3,
+        "Schleswig-Holstein": 0.6,
+        "Thüringen": 16.9
+      }
+    },
+    "2024 | Insgesamt | Kiefer und Lärche | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 57.2,
+        "Bayern": 102.8,
+        "Berlin": "-",
+        "Brandenburg": 29.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 78.5,
+        "Mecklenburg-Vorpommern": 8.0,
+        "Niedersachsen": 5.5,
+        "Nordrhein-Westfalen": 15.0,
+        "Rheinland-Pfalz": 25.9,
+        "Saarland": 2.6,
+        "Sachsen": 5.3,
+        "Sachsen-Anhalt": 1.4,
+        "Schleswig-Holstein": 0.2,
+        "Thüringen": 10.0
+      }
+    },
+    "2024 | Insgesamt | Kiefer und Lärche | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 22.5,
+        "Bayern": 650.3,
+        "Berlin": "-",
+        "Brandenburg": 300.1,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 18.4,
+        "Mecklenburg-Vorpommern": 17.7,
+        "Niedersachsen": 63.7,
+        "Nordrhein-Westfalen": 102.2,
+        "Rheinland-Pfalz": 14.2,
+        "Saarland": 0.8,
+        "Sachsen": 92.3,
+        "Sachsen-Anhalt": 32.7,
+        "Schleswig-Holstein": 0.8,
+        "Thüringen": 18.0
+      }
+    },
+    "2024 | Insgesamt | Kiefer und Lärche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 160.7,
+        "Bayern": 871.7,
+        "Berlin": 0.2,
+        "Brandenburg": 382.0,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": 153.4,
+        "Mecklenburg-Vorpommern": 42.0,
+        "Niedersachsen": 88.3,
+        "Nordrhein-Westfalen": 125.6,
+        "Rheinland-Pfalz": 58.3,
+        "Saarland": 5.3,
+        "Sachsen": 137.9,
+        "Sachsen-Anhalt": 133.4,
+        "Schleswig-Holstein": 1.6,
+        "Thüringen": 44.8
+      }
+    },
+    "2024 | Insgesamt | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 513.8,
+        "Bayern": 2115.2,
+        "Berlin": "-",
+        "Brandenburg": 19.8,
+        "Bremen": "-",
+        "Hamburg": 0.3,
+        "Hessen": 353.2,
+        "Mecklenburg-Vorpommern": 223.3,
+        "Niedersachsen": 225.1,
+        "Nordrhein-Westfalen": 101.0,
+        "Rheinland-Pfalz": 234.7,
+        "Saarland": 112.9,
+        "Sachsen": 141.1,
+        "Sachsen-Anhalt": 79.6,
+        "Schleswig-Holstein": 19.7,
+        "Thüringen": 2674.0
+      }
+    },
+    "2024 | Insgesamt | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1122.9,
+        "Bayern": 581.1,
+        "Berlin": "-",
+        "Brandenburg": 8.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 339.8,
+        "Mecklenburg-Vorpommern": 29.7,
+        "Niedersachsen": 40.8,
+        "Nordrhein-Westfalen": 194.6,
+        "Rheinland-Pfalz": 641.3,
+        "Saarland": 128.1,
+        "Sachsen": 94.6,
+        "Sachsen-Anhalt": 2.0,
+        "Schleswig-Holstein": 10.1,
+        "Thüringen": 449.4
+      }
+    },
+    "2024 | Insgesamt | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1308.4,
+        "Bayern": 6051.8,
+        "Berlin": "-",
+        "Brandenburg": 82.8,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 283.8,
+        "Mecklenburg-Vorpommern": 186.1,
+        "Niedersachsen": 251.6,
+        "Nordrhein-Westfalen": 1102.0,
+        "Rheinland-Pfalz": 329.5,
+        "Saarland": 82.4,
+        "Sachsen": 261.7,
+        "Sachsen-Anhalt": 11.2,
+        "Schleswig-Holstein": 46.6,
+        "Thüringen": 1297.7
+      }
+    },
+    "2024 | Insgesamt | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2945.0,
+        "Bayern": 8748.1,
+        "Berlin": "-",
+        "Brandenburg": 111.4,
+        "Bremen": "-",
+        "Hamburg": 0.3,
+        "Hessen": 976.7,
+        "Mecklenburg-Vorpommern": 439.0,
+        "Niedersachsen": 517.4,
+        "Nordrhein-Westfalen": 1397.6,
+        "Rheinland-Pfalz": 1205.5,
+        "Saarland": 323.4,
+        "Sachsen": 497.5,
+        "Sachsen-Anhalt": 92.9,
+        "Schleswig-Holstein": 76.3,
+        "Thüringen": 4421.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt | Staatswald (Bundes- und Landeswald)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 734.8,
+        "Bayern": 2372.4,
+        "Berlin": 0.2,
+        "Brandenburg": 85.3,
+        "Bremen": "-",
+        "Hamburg": 0.3,
+        "Hessen": 510.4,
+        "Mecklenburg-Vorpommern": 257.1,
+        "Niedersachsen": 306.4,
+        "Nordrhein-Westfalen": 129.9,
+        "Rheinland-Pfalz": 286.1,
+        "Saarland": 127.0,
+        "Sachsen": 190.9,
+        "Sachsen-Anhalt": 299.0,
+        "Schleswig-Holstein": 23.3,
+        "Thüringen": 2757.7
+      }
+    },
+    "2024 | Insgesamt | Insgesamt | Körperschaftswald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1564.0,
+        "Bayern": 793.2,
+        "Berlin": "-",
+        "Brandenburg": 41.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 676.6,
+        "Mecklenburg-Vorpommern": 42.2,
+        "Niedersachsen": 77.5,
+        "Nordrhein-Westfalen": 277.1,
+        "Rheinland-Pfalz": 722.8,
+        "Saarland": 149.6,
+        "Sachsen": 108.2,
+        "Sachsen-Anhalt": 11.0,
+        "Schleswig-Holstein": 12.6,
+        "Thüringen": 477.4
+      }
+    },
+    "2024 | Insgesamt | Insgesamt | Privatwald": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1526.4,
+        "Bayern": 7492.7,
+        "Berlin": "-",
+        "Brandenburg": 430.4,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 457.5,
+        "Mecklenburg-Vorpommern": 221.3,
+        "Niedersachsen": 423.5,
+        "Nordrhein-Westfalen": 1436.3,
+        "Rheinland-Pfalz": 380.1,
+        "Saarland": 86.6,
+        "Sachsen": 379.0,
+        "Sachsen-Anhalt": 61.8,
+        "Schleswig-Holstein": 53.5,
+        "Thüringen": 1361.3
+      }
+    },
+    "2024 | Insgesamt | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3825.3,
+        "Bayern": 10658.3,
+        "Berlin": 0.2,
+        "Brandenburg": 557.1,
+        "Bremen": "-",
+        "Hamburg": 0.3,
+        "Hessen": 1644.6,
+        "Mecklenburg-Vorpommern": 520.7,
+        "Niedersachsen": 807.4,
+        "Nordrhein-Westfalen": 1843.3,
+        "Rheinland-Pfalz": 1389.1,
+        "Saarland": 363.2,
+        "Sachsen": 678.0,
+        "Sachsen-Anhalt": 371.8,
+        "Schleswig-Holstein": 89.4,
+        "Thüringen": 4596.4
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 121,
+      "sampled_headers": [
+        "2024 | 2024 | 2024",
+        "2024 | Wind/Sturm | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Wind/Sturm | Eiche und Roteiche | Privatwald",
+        "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Wind/Sturm | Buche und sonstiges Laubholz | Privatwald",
+        "2024 | Wind/Sturm | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Wind/Sturm | Kiefer und Lärche | Privatwald",
+        "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Körperschaftswald",
+        "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald",
+        "2024 | Wind/Sturm | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Insgesamt",
+        "2024 | Wind/Sturm | Insgesamt | Staatswald (Bundes- und Landeswald)",
+        "2024 | Wind/Sturm | Insgesamt | Privatwald",
+        "2024 | Schnee/Duft | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Schnee/Duft | Eiche und Roteiche | Privatwald",
+        "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Schnee/Duft | Buche und sonstiges Laubholz | Privatwald",
+        "2024 | Schnee/Duft | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Schnee/Duft | Kiefer und Lärche | Privatwald",
+        "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Schnee/Duft | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald",
+        "2024 | Schnee/Duft | Insgesamt | Staatswald (Bundes- und Landeswald)",
+        "2024 | Schnee/Duft | Insgesamt | Privatwald",
+        "2024 | Insekten | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Insekten | Eiche und Roteiche | Privatwald",
+        "2024 | Insekten | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Insekten | Buche und sonstiges Laubholz | Privatwald",
+        "2024 | Insekten | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Insekten | Kiefer und Lärche | Privatwald",
+        "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Insekten | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald",
+        "2024 | Insekten | Insgesamt | Staatswald (Bundes- und Landeswald)",
+        "2024 | Insekten | Insgesamt | Privatwald",
+        "2024 | Trockenheit | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Trockenheit | Eiche und Roteiche | Privatwald",
+        "2024 | Trockenheit | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Trockenheit | Buche und sonstiges Laubholz | Privatwald",
+        "2024 | Trockenheit | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Trockenheit | Kiefer und Lärche | Privatwald",
+        "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Trockenheit | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Privatwald",
+        "2024 | Trockenheit | Insgesamt | Staatswald (Bundes- und Landeswald)",
+        "2024 | Trockenheit | Insgesamt | Privatwald",
+        "2024 | Sonstiges | Eiche und Roteiche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Sonstiges | Eiche und Roteiche | Privatwald",
+        "2024 | Sonstiges | Buche und sonstiges Laubholz | Staatswald (Bundes- und Landeswald)",
+        "2024 | Sonstiges | Buche und sonstiges Laubholz | Privatwald",
+        "2024 | Sonstiges | Kiefer und Lärche | Staatswald (Bundes- und Landeswald)",
+        "2024 | Sonstiges | Kiefer und Lärche | Privatwald",
+        "2024 | Sonstiges | Fichte, Tanne, Douglasie und sonstiges Nadelholz | Staatswald (Bundes- und Landeswald)"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024 | 2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | Insekten | Insgesamt | Insgesamt']['Bundesländer']['Niedersachsen']",
+      "data['2024 | Insgesamt | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

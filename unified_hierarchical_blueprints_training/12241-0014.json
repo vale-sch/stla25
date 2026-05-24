@@ -1,0 +1,117 @@
+{
+  "file_name": "12241-0014.xlsx",
+  "sheet_name": "12241-0014",
+  "title": [
+    "EU-SILC - Personen ab 16 Jahren in Hauptwohnsitzhaushalten, Nettoäquivalenzeinkommen: Deutschland, Jahre, Überwiegender Erwerbsstatus",
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland",
+    "Durchschnittliches Nettoäquivalenzeinkommen Jahr Überwiegender Erwerbsstatus Personen ab 16 Jahren in Hauptwohnsitzhaushalten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:26:37"
+  ],
+  "data": {
+    "2024": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 2024
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 2024
+      }
+    },
+    "2024 | Erwerbstätige": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 39344.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 37243.0
+      }
+    },
+    "2024 | Vollzeit-Erwerbstätige": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 30926.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 38014.0
+      }
+    },
+    "2024 | Teilzeit-Erwerbstätige": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 8417.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 34407.0
+      }
+    },
+    "2024 | Nichterwerbstätige": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 30899.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 25420.0
+      }
+    },
+    "2024 | Arbeitslose": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 2290.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 17248.0
+      }
+    },
+    "2024 | Personen im Ruhestand": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 17088.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 26723.0
+      }
+    },
+    "2024 | Sonstige Nichterwerbstätige": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 11463.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 25116.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 70738.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 32075.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": "<value>"
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2024",
+        "2024 | Erwerbstätige",
+        "2024 | Vollzeit-Erwerbstätige",
+        "2024 | Teilzeit-Erwerbstätige",
+        "2024 | Nichterwerbstätige",
+        "2024 | Arbeitslose",
+        "2024 | Personen im Ruhestand",
+        "2024 | Sonstige Nichterwerbstätige",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Personen ab 16 Jahren in Hauptwohnsitzhaushalten']['1000']",
+      "data['2024 | Nichterwerbstätige']['Durchschnittliches Nettoäquivalenzeinkommen']['EUR/Jahr']"
+    ]
+  }
+}

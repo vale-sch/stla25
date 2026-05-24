@@ -1,0 +1,744 @@
+{
+  "file_name": "81000-0110.xlsx",
+  "sheet_name": "81000-0110",
+  "title": [
+    "VGR des Bundes - Sonstige Produktionsabgaben (nominal): Deutschland, Jahre, Wirtschaftsbereiche",
+    "Volkswirtschaftliche Gesamtrechnungen des Bundes",
+    "Deutschland",
+    "Sonstige Produktionsabgaben (jew. ME)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:34:26"
+  ],
+  "data": {
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Land- und Forstwirtschaft, Fischerei": {
+      "2019": 0.725,
+      "2020": 0.728,
+      "2021": 0.731,
+      "2022": 0.733,
+      "2023": 0.735
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Landwirtschaft, Jagd und verbundene Tätigkeiten": {
+      "2019": 0.653,
+      "2020": 0.655,
+      "2021": 0.658,
+      "2022": 0.66,
+      "2023": 0.662
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Forstwirtschaft": {
+      "2019": 0.065,
+      "2020": 0.066,
+      "2021": 0.066,
+      "2022": 0.066,
+      "2023": 0.066
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Fischerei": {
+      "2019": 0.007,
+      "2020": 0.007,
+      "2021": 0.007,
+      "2022": 0.007,
+      "2023": 0.007
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Produzierendes Gewerbe": {
+      "2019": 4.545,
+      "2020": 5.188,
+      "2021": 4.38,
+      "2022": 12.583,
+      "2023": 12.941
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Produzierendes Gewerbe ohne Baugewerbe": {
+      "2019": 3.977,
+      "2020": 4.513,
+      "2021": 3.893,
+      "2022": 12.04,
+      "2023": 12.353
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Bergbau und Gewinnung von Steinen und Erden": {
+      "2019": 0.037,
+      "2020": 0.036,
+      "2021": 0.037,
+      "2022": 0.293,
+      "2023": 0.268
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verarbeitendes Gewerbe": {
+      "2019": 2.041,
+      "2020": 2.372,
+      "2021": 2.141,
+      "2022": 6.106,
+      "2023": 5.913
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Ernährungsgewerbe und Tabakverarbeitung": {
+      "2019": 0.149,
+      "2020": 0.161,
+      "2021": 0.124,
+      "2022": 0.15,
+      "2023": 0.176
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Textil- und Bekleidungsgewerbe": {
+      "2019": 0.023,
+      "2020": 0.017,
+      "2021": 0.016,
+      "2022": 0.014,
+      "2023": 0.013
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Holzwaren, Papier und Druckerzeugnissen": {
+      "2019": 0.097,
+      "2020": 0.109,
+      "2021": 0.101,
+      "2022": 0.152,
+      "2023": 0.151
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)": {
+      "2019": 0.022,
+      "2020": 0.03,
+      "2021": 0.034,
+      "2022": 0.033,
+      "2023": 0.021
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Papier, Pappe und Waren daraus": {
+      "2019": 0.063,
+      "2020": 0.071,
+      "2021": 0.061,
+      "2022": 0.112,
+      "2023": 0.124
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern": {
+      "2019": 0.012,
+      "2020": 0.008,
+      "2021": 0.006,
+      "2022": 0.007,
+      "2023": 0.006
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kokerei und Mineralölverarbeitung": {
+      "2019": 0.169,
+      "2020": 0.323,
+      "2021": 0.303,
+      "2022": 3.226,
+      "2023": 2.876
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von chemischen Erzeugnissen": {
+      "2019": 0.312,
+      "2020": 0.369,
+      "2021": 0.335,
+      "2022": 0.541,
+      "2023": 0.532
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von pharmazeutischen Erzeugnissen": {
+      "2019": 0.053,
+      "2020": 0.077,
+      "2021": 0.079,
+      "2022": 0.07,
+      "2023": 0.067
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Gummi-, Kunststoff-, Glaswaren, Keramik u.Ä.": {
+      "2019": 0.289,
+      "2020": 0.373,
+      "2021": 0.342,
+      "2022": 0.592,
+      "2023": 0.68
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Gummi- und Kunststoffwaren": {
+      "2019": 0.05,
+      "2020": 0.054,
+      "2021": 0.043,
+      "2022": 0.049,
+      "2023": 0.041
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden": {
+      "2019": 0.239,
+      "2020": 0.319,
+      "2021": 0.299,
+      "2022": 0.543,
+      "2023": 0.639
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Metallgewerbe": {
+      "2019": 0.429,
+      "2020": 0.519,
+      "2021": 0.456,
+      "2022": 0.832,
+      "2023": 0.978
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Metallerzeugung und -bearbeitung": {
+      "2019": 0.327,
+      "2020": 0.423,
+      "2021": 0.37,
+      "2022": 0.735,
+      "2023": 0.885
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Metallerzeugnissen": {
+      "2019": 0.102,
+      "2020": 0.096,
+      "2021": 0.086,
+      "2022": 0.097,
+      "2023": 0.093
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen": {
+      "2019": 0.052,
+      "2020": 0.043,
+      "2021": 0.053,
+      "2022": 0.044,
+      "2023": 0.058
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von elektrischen Ausrüstungen": {
+      "2019": 0.059,
+      "2020": 0.059,
+      "2021": 0.052,
+      "2022": 0.058,
+      "2023": 0.047
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Maschinenbau": {
+      "2019": 0.136,
+      "2020": 0.128,
+      "2021": 0.116,
+      "2022": 0.123,
+      "2023": 0.109
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Fahrzeugbau": {
+      "2019": 0.198,
+      "2020": 0.115,
+      "2021": 0.093,
+      "2022": 0.223,
+      "2023": 0.162
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Kraftwagen und Kraftwagenteilen": {
+      "2019": 0.173,
+      "2020": 0.095,
+      "2021": 0.077,
+      "2022": 0.207,
+      "2023": 0.148
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonstiger Fahrzeugbau": {
+      "2019": 0.025,
+      "2020": 0.02,
+      "2021": 0.016,
+      "2022": 0.016,
+      "2023": 0.014
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Möbelherstellung, Installation von Maschinen": {
+      "2019": 0.075,
+      "2020": 0.079,
+      "2021": 0.071,
+      "2022": 0.081,
+      "2023": 0.064
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Möbeln und sonstigen Waren": {
+      "2019": 0.056,
+      "2020": 0.058,
+      "2021": 0.052,
+      "2022": 0.055,
+      "2023": 0.047
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Reparatur u.Installation von Masch.u.Ausrüstungen": {
+      "2019": 0.019,
+      "2020": 0.021,
+      "2021": 0.019,
+      "2022": 0.026,
+      "2023": 0.017
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Energieversorgung": {
+      "2019": 1.801,
+      "2020": 2.012,
+      "2021": 1.636,
+      "2022": 5.522,
+      "2023": 6.062
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+      "2019": 0.098,
+      "2020": 0.093,
+      "2021": 0.079,
+      "2022": 0.119,
+      "2023": 0.11
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Wasserversorgung": {
+      "2019": 0.03,
+      "2020": 0.029,
+      "2021": 0.024,
+      "2022": 0.058,
+      "2023": 0.048
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Abwasser-, Abfallentsorgung, Rückgewinnung": {
+      "2019": 0.068,
+      "2020": 0.064,
+      "2021": 0.055,
+      "2022": 0.061,
+      "2023": 0.062
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Baugewerbe": {
+      "2019": 0.568,
+      "2020": 0.675,
+      "2021": 0.487,
+      "2022": 0.543,
+      "2023": 0.588
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Hochbau": {
+      "2019": 0.107,
+      "2020": 0.136,
+      "2021": 0.107,
+      "2022": 0.099,
+      "2023": 0.089
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Tiefbau": {
+      "2019": 0.087,
+      "2020": 0.119,
+      "2021": 0.074,
+      "2022": 0.087,
+      "2023": 0.094
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Vorb.Baustellenarbeiten, Bauinstall., sonst.Ausbau": {
+      "2019": 0.374,
+      "2020": 0.42,
+      "2021": 0.306,
+      "2022": 0.357,
+      "2023": 0.405
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Dienstleistungsbereiche": {
+      "2019": 20.48,
+      "2020": 21.045,
+      "2021": 22.009,
+      "2022": 25.191,
+      "2023": 24.707
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Handel, Verkehr, Gastgewerbe": {
+      "2019": 3.246,
+      "2020": 3.366,
+      "2021": 2.607,
+      "2022": 4.85,
+      "2023": 4.749
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Handel, Instandhaltung und Reparatur von Kfz": {
+      "2019": 2.236,
+      "2020": 2.535,
+      "2021": 1.866,
+      "2022": 3.583,
+      "2023": 3.625
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+      "2019": 0.253,
+      "2020": 0.241,
+      "2021": 0.209,
+      "2022": 0.221,
+      "2023": 0.279
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+      "2019": 1.366,
+      "2020": 1.523,
+      "2021": 1.08,
+      "2022": 2.65,
+      "2023": 2.605
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+      "2019": 0.617,
+      "2020": 0.771,
+      "2021": 0.577,
+      "2022": 0.712,
+      "2023": 0.741
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verkehr und Lagerei": {
+      "2019": 0.86,
+      "2020": 0.725,
+      "2021": 0.626,
+      "2022": 1.216,
+      "2023": 0.926
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Landverkehr und Transport in Rohrfernleitungen": {
+      "2019": 0.339,
+      "2020": 0.243,
+      "2021": 0.224,
+      "2022": 0.36,
+      "2023": 0.277
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Schifffahrt": {
+      "2019": 0.08,
+      "2020": 0.062,
+      "2021": 0.069,
+      "2022": 0.104,
+      "2023": 0.066
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Luftfahrt": {
+      "2019": 0.084,
+      "2020": 0.094,
+      "2021": 0.051,
+      "2022": 0.101,
+      "2023": 0.17
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Lagerei, sonstige Dienstleistungen für den Verkehr": {
+      "2019": 0.279,
+      "2020": 0.242,
+      "2021": 0.208,
+      "2022": 0.56,
+      "2023": 0.336
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Post-, Kurier- und Expressdienste": {
+      "2019": 0.078,
+      "2020": 0.084,
+      "2021": 0.074,
+      "2022": 0.091,
+      "2023": 0.077
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Gastgewerbe": {
+      "2019": 0.15,
+      "2020": 0.106,
+      "2021": 0.115,
+      "2022": 0.051,
+      "2023": 0.198
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Information und Kommunikation": {
+      "2019": 0.597,
+      "2020": 0.577,
+      "2021": 0.501,
+      "2022": 0.562,
+      "2023": 0.533
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verlagswesen, audiovisuelle Medien und Rundfunk": {
+      "2019": 0.133,
+      "2020": 0.126,
+      "2021": 0.104,
+      "2022": 0.1,
+      "2023": 0.096
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verlagswesen": {
+      "2019": 0.078,
+      "2020": 0.07,
+      "2021": 0.05,
+      "2022": 0.054,
+      "2023": 0.05
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Audiovisuelle Medien und Rundfunk": {
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Telekommunikation": {
+      "2019": 0.063,
+      "2020": 0.062,
+      "2021": 0.048,
+      "2022": 0.051,
+      "2023": 0.047
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | IT- und Informationsdienstleister": {
+      "2019": 0.401,
+      "2020": 0.389,
+      "2021": 0.349,
+      "2022": 0.411,
+      "2023": 0.39
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+      "2019": 3.879,
+      "2020": 4.167,
+      "2021": 4.692,
+      "2022": 5.442,
+      "2023": 4.712
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Erbringung von Finanzdienstleistungen": {
+      "2019": 3.723,
+      "2020": 4.025,
+      "2021": 4.515,
+      "2022": 5.24,
+      "2023": 4.505
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Versicherungen, Rückversicherungen, Pensionskassen": {
+      "2019": 0.117,
+      "2020": 0.102,
+      "2021": 0.129,
+      "2022": 0.137,
+      "2023": 0.139
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+      "2019": 0.039,
+      "2020": 0.04,
+      "2021": 0.048,
+      "2022": 0.065,
+      "2023": 0.068
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Grundstücks- und Wohnungswesen": {
+      "2019": 9.343,
+      "2020": 9.545,
+      "2021": 9.77,
+      "2022": 10.086,
+      "2023": 10.274
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Unternehmensdienstleister": {
+      "2019": 1.698,
+      "2020": 1.524,
+      "2021": 2.514,
+      "2022": 2.396,
+      "2023": 2.455
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Freiberufliche, wiss. u. techn. Dienstleistungen": {
+      "2019": 1.161,
+      "2020": 1.073,
+      "2021": 2.046,
+      "2022": 1.824,
+      "2023": 1.932
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Unternehmensnahe Beratungsleistungen": {
+      "2019": 0.999,
+      "2020": 0.925,
+      "2021": 1.722,
+      "2022": 1.446,
+      "2023": 1.736
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Rechts- und Steuerberatung, Unternehmensberatung": {
+      "2019": 0.808,
+      "2020": 0.728,
+      "2021": 1.547,
+      "2022": 1.248,
+      "2023": 1.527
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Architektur-,Ing.büros,techn.,physik.Untersuchung": {
+      "2019": 0.191,
+      "2020": 0.197,
+      "2021": 0.175,
+      "2022": 0.198,
+      "2023": 0.209
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Forschung und Entwicklung": {
+      "2019": 0.042,
+      "2020": 0.035,
+      "2021": 0.21,
+      "2022": 0.245,
+      "2023": 0.057
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonst.freiberufl., wissenschaftl., techn. Dienstl.": {
+      "2019": 0.12,
+      "2020": 0.113,
+      "2021": 0.114,
+      "2022": 0.133,
+      "2023": 0.139
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Werbung und Marktforschung": {
+      "2019": 0.059,
+      "2020": 0.049,
+      "2021": 0.05,
+      "2022": 0.064,
+      "2023": 0.06
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Freiberufl.,wiss.,techn.DL a.n.g., Veterinärwesen": {
+      "2019": 0.061,
+      "2020": 0.064,
+      "2021": 0.064,
+      "2022": 0.069,
+      "2023": 0.079
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonstige wirtschaftliche Dienstleistungen": {
+      "2019": 0.537,
+      "2020": 0.451,
+      "2021": 0.468,
+      "2022": 0.572,
+      "2023": 0.523
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Vermietung von beweglichen Sachen": {
+      "2019": 0.174,
+      "2020": 0.131,
+      "2021": 0.158,
+      "2022": 0.179,
+      "2023": 0.165
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Vermittlung und Überlassung von Arbeitskräften": {
+      "2019": 0.05,
+      "2020": 0.041,
+      "2021": 0.049,
+      "2022": 0.049,
+      "2023": 0.045
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Reisebüros, -veranstalter u. sonst. Reservierungen": {
+      "2019": 0.038,
+      "2020": 0.008,
+      "2021": 0.012,
+      "2022": 0.022,
+      "2023": 0.02
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Unternehmensdienstleister a.n.g.": {
+      "2019": 0.275,
+      "2020": 0.271,
+      "2021": 0.249,
+      "2022": 0.322,
+      "2023": 0.293
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Öffentliche Dienstleister, Erziehung, Gesundheit": {
+      "2019": 0.517,
+      "2020": 0.634,
+      "2021": 0.599,
+      "2022": 0.506,
+      "2023": 0.589
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Öff. Verwaltung, Verteidigung, Sozialversicherung": {
+      "2019": 0.385,
+      "2020": 0.416,
+      "2021": 0.356,
+      "2022": 0.233,
+      "2023": 0.252
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Erziehung und Unterricht": {
+      "2019": 0.039,
+      "2020": 0.041,
+      "2021": 0.04,
+      "2022": 0.054,
+      "2023": 0.067
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Gesundheits- und Sozialwesen": {
+      "2019": 0.093,
+      "2020": 0.177,
+      "2021": 0.203,
+      "2022": 0.219,
+      "2023": 0.27
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Gesundheitswesen": {
+      "2019": 0.07,
+      "2020": 0.098,
+      "2021": 0.109,
+      "2022": 0.115,
+      "2023": 0.094
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Heime und Sozialwesen": {
+      "2019": 0.023,
+      "2020": 0.079,
+      "2021": 0.094,
+      "2022": 0.104,
+      "2023": 0.176
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonstige Dienstleister": {
+      "2019": 1.2,
+      "2020": 1.232,
+      "2021": 1.326,
+      "2022": 1.349,
+      "2023": 1.395
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kunst, Unterhaltung und Erholung": {
+      "2019": 1.117,
+      "2020": 1.151,
+      "2021": 1.252,
+      "2022": 1.257,
+      "2023": 1.304
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kunst und Kultur, Glücksspiel": {
+      "2019": 1.063,
+      "2020": 1.116,
+      "2021": 1.223,
+      "2022": 1.211,
+      "2023": 1.262
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Dienstleistungen d.Sports,d.Unterhaltg.u.Erholung": {
+      "2019": 0.054,
+      "2020": 0.035,
+      "2021": 0.029,
+      "2022": 0.046,
+      "2023": 0.042
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Erbringung von sonstigen Dienstleistungen": {
+      "2019": 0.083,
+      "2020": 0.081,
+      "2021": 0.074,
+      "2022": 0.092,
+      "2023": 0.091
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Interessenvertr., kirchl. u. sonst. Vereinigungen": {
+      "2019": 0.064,
+      "2020": 0.063,
+      "2021": 0.06,
+      "2022": 0.061,
+      "2023": 0.064
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Reparatur von DV-Geräten und Gebrauchsgütern": {
+      "2019": 0.008,
+      "2020": 0.009,
+      "2021": 0.006,
+      "2022": 0.009,
+      "2023": 0.008
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonstige überwiegend persönliche Dienstleistungen": {
+      "2019": 0.011,
+      "2020": 0.009,
+      "2021": 0.008,
+      "2022": 0.022,
+      "2023": 0.019
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Private Haushalte": {
+      "2019": 0.0,
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0
+    },
+    "in jeweiligen Preisen (Mrd. EUR) | WZ08-A-02 | Alle Wirtschaftsbereiche": {
+      "2019": 25.75,
+      "2020": 26.961,
+      "2021": 27.12,
+      "2022": 38.507,
+      "2023": 38.383
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 94,
+      "sampled_headers": [
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Land- und Forstwirtschaft, Fischerei",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Landwirtschaft, Jagd und verbundene Tätigkeiten",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Forstwirtschaft",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Fischerei",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Produzierendes Gewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Produzierendes Gewerbe ohne Baugewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Bergbau und Gewinnung von Steinen und Erden",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verarbeitendes Gewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Ernährungsgewerbe und Tabakverarbeitung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Textil- und Bekleidungsgewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Holzwaren, Papier und Druckerzeugnissen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel)",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Papier, Pappe und Waren daraus",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kokerei und Mineralölverarbeitung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von chemischen Erzeugnissen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von pharmazeutischen Erzeugnissen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. Gummi-, Kunststoff-, Glaswaren, Keramik u.Ä.",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Gummi- und Kunststoffwaren",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Metallgewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Metallerzeugung und -bearbeitung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Metallerzeugnissen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von elektrischen Ausrüstungen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Maschinenbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Fahrzeugbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Kraftwagen und Kraftwagenteilen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Sonstiger Fahrzeugbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Möbelherstellung, Installation von Maschinen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Herstellung von Möbeln und sonstigen Waren",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Reparatur u.Installation von Masch.u.Ausrüstungen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Energieversorgung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Wasserversorgung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Abwasser-, Abfallentsorgung, Rückgewinnung",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Baugewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Hochbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Tiefbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Vorb.Baustellenarbeiten, Bauinstall., sonst.Ausbau",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Dienstleistungsbereiche",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Handel, Verkehr, Gastgewerbe",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Handel, Instandhaltung und Reparatur von Kfz",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Kfz-Handel, Instandhaltung und Reparatur von Kfz",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Großhandel (ohne Handel mit Kraftfahrzeugen)",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Einzelhandel (ohne Handel mit Kraftfahrzeugen)",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Verkehr und Lagerei",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Landverkehr und Transport in Rohrfernleitungen",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Schifffahrt",
+        "in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Luftfahrt"
+      ]
+    },
+    "example_access_paths": [
+      "data['in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Land- und Forstwirtschaft, Fischerei']['2019']",
+      "data['in jeweiligen Preisen (Mrd. EUR) | in jeweiligen Preisen (Mrd. EUR) | Landverkehr und Transport in Rohrfernleitungen']['2021']",
+      "data['in jeweiligen Preisen (Mrd. EUR) | WZ08-A-02 | Alle Wirtschaftsbereiche']['2023']"
+    ]
+  }
+}

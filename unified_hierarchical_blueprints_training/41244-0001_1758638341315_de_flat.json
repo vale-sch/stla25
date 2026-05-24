@@ -1,0 +1,72 @@
+{
+  "file_name": "41244-0001_1758638341315_de_flat.csv",
+  "sheet_name": "41244-0001_1758638341315_de_flat",
+  "title": [
+    "Ernte- und Betriebsbericht: Reben und Weinmost",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2025"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Erntemenge an Weinmost": {
+        "hl": 9296200.0
+      },
+      "Rebfläche im Ertrag": {
+        "ha": 101400.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 91.7
+      }
+    },
+    "Rotmost": {
+      "Erntemenge an Weinmost": {
+        "hl": 2912500.0
+      },
+      "Rebfläche im Ertrag": {
+        "ha": 31500.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 92.5
+      }
+    },
+    "Weißmost": {
+      "Erntemenge an Weinmost": {
+        "hl": 6383700.0
+      },
+      "Rebfläche im Ertrag": {
+        "ha": 69900.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 91.3
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erntemenge an Weinmost": {
+        "hl": "<value>"
+      },
+      "Rebfläche im Ertrag": {
+        "ha": "<value>"
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "Rotmost",
+        "Weißmost"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Erntemenge an Weinmost']['hl']",
+      "data['Rotmost']['Rebfläche im Ertrag']['ha']",
+      "data['Weißmost']['Weinmostertrag je Hektar']['hl']"
+    ]
+  }
+}

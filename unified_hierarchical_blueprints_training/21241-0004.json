@@ -1,0 +1,77 @@
+{
+  "file_name": "21241-0004.xlsx",
+  "sheet_name": "21241-0004",
+  "title": [
+    "Auszubildende in Pflegeberufen mit neu abgeschlossenem Ausbildungsvertrag: Deutschland, Stichtag, Ausbildungsumfang",
+    "Pflegeausbildungsstatistik",
+    "Deutschland",
+    "Auszubildende m.neu abgeschloss.Ausbildungsvertrag (Anzahl)",
+    "Ausbildungsumfang Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:21:41"
+  ],
+  "data": {
+    "31.12.2020": {
+      "Ausbildungsumfang": {
+        "Teilzeit": 507.0,
+        "Vollzeit": 53103.0,
+        "Insgesamt": 53610.0
+      }
+    },
+    "31.12.2021": {
+      "Ausbildungsumfang": {
+        "Teilzeit": 591.0,
+        "Vollzeit": 55671.0,
+        "Insgesamt": 56259.0
+      }
+    },
+    "31.12.2022": {
+      "Ausbildungsumfang": {
+        "Teilzeit": 546.0,
+        "Vollzeit": 51588.0,
+        "Insgesamt": 52134.0
+      }
+    },
+    "31.12.2023": {
+      "Ausbildungsumfang": {
+        "Teilzeit": 717.0,
+        "Vollzeit": 53643.0,
+        "Insgesamt": 54360.0
+      }
+    },
+    "31.12.2024": {
+      "Ausbildungsumfang": {
+        "Teilzeit": 684.0,
+        "Vollzeit": 58710.0,
+        "Insgesamt": 59394.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausbildungsumfang": {
+        "Teilzeit": "<value>",
+        "Vollzeit": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Ausbildungsumfang']['Teilzeit']",
+      "data['31.12.2022']['Ausbildungsumfang']['Vollzeit']",
+      "data['31.12.2024']['Ausbildungsumfang']['Insgesamt']"
+    ]
+  }
+}

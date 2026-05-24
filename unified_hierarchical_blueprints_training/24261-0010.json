@@ -1,0 +1,282 @@
+{
+  "file_name": "24261-0010.xlsx",
+  "sheet_name": "24261-0010",
+  "title": [
+    "Vor dem Finanzgericht erledigte Klagen: Bundesländer, Jahre, Art der Erledigung",
+    "Statistik in der Finanzgerichtsbarkeit",
+    "Vor dem Finanzgericht erledigte Klagen (Anzahl)",
+    "Bundesländer Jahr Art der Erledigung"
+  ],
+  "footnotes": [
+    "______________",
+    "Brandenburg: ",
+    "Einschließlich Berlin.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:30:22"
+  ],
+  "data": {
+    "2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | Urteil aufgrund mündlicher Verhandlung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 216.0,
+        "Bayern": 492.0,
+        "Berlin": "-",
+        "Brandenburg": 492.0,
+        "Bremen": 24.0,
+        "Hamburg": 97.0,
+        "Hessen": 251.0,
+        "Mecklenburg-Vorpommern": 42.0,
+        "Niedersachsen": 356.0,
+        "Nordrhein-Westfalen": 872.0,
+        "Rheinland-Pfalz": 127.0,
+        "Saarland": 33.0,
+        "Sachsen": 247.0,
+        "Sachsen-Anhalt": 94.0,
+        "Schleswig-Holstein": 88.0,
+        "Thüringen": 69.0
+      }
+    },
+    "2024 | Urteil ohne mündliche Verhandlung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 43.0,
+        "Bayern": 174.0,
+        "Berlin": "-",
+        "Brandenburg": 99.0,
+        "Bremen": 11.0,
+        "Hamburg": 35.0,
+        "Hessen": 38.0,
+        "Mecklenburg-Vorpommern": 18.0,
+        "Niedersachsen": 79.0,
+        "Nordrhein-Westfalen": 141.0,
+        "Rheinland-Pfalz": 39.0,
+        "Saarland": 21.0,
+        "Sachsen": 79.0,
+        "Sachsen-Anhalt": 34.0,
+        "Schleswig-Holstein": 33.0,
+        "Thüringen": 12.0
+      }
+    },
+    "2024 | Gerichtsbescheid": {
+      "Bundesländer": {
+        "Baden-Württemberg": 175.0,
+        "Bayern": 338.0,
+        "Berlin": "-",
+        "Brandenburg": 200.0,
+        "Bremen": 13.0,
+        "Hamburg": 32.0,
+        "Hessen": 46.0,
+        "Mecklenburg-Vorpommern": 35.0,
+        "Niedersachsen": 149.0,
+        "Nordrhein-Westfalen": 595.0,
+        "Rheinland-Pfalz": 105.0,
+        "Saarland": 23.0,
+        "Sachsen": 65.0,
+        "Sachsen-Anhalt": 52.0,
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 7.0
+      }
+    },
+    "2024 | Beschluss nach § 138 FGO": {
+      "Bundesländer": {
+        "Baden-Württemberg": 818.0,
+        "Bayern": 1127.0,
+        "Berlin": "-",
+        "Brandenburg": 684.0,
+        "Bremen": 89.0,
+        "Hamburg": 323.0,
+        "Hessen": 300.0,
+        "Mecklenburg-Vorpommern": 59.0,
+        "Niedersachsen": 1099.0,
+        "Nordrhein-Westfalen": 2966.0,
+        "Rheinland-Pfalz": 291.0,
+        "Saarland": 65.0,
+        "Sachsen": 335.0,
+        "Sachsen-Anhalt": 255.0,
+        "Schleswig-Holstein": 204.0,
+        "Thüringen": 205.0
+      }
+    },
+    "2024 | Einstellung wegen Rücknahme der Klage (§ 72 FGO)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 839.0,
+        "Bayern": 965.0,
+        "Berlin": "-",
+        "Brandenburg": 787.0,
+        "Bremen": 50.0,
+        "Hamburg": 229.0,
+        "Hessen": 317.0,
+        "Mecklenburg-Vorpommern": 56.0,
+        "Niedersachsen": 1035.0,
+        "Nordrhein-Westfalen": 1783.0,
+        "Rheinland-Pfalz": 213.0,
+        "Saarland": 55.0,
+        "Sachsen": 253.0,
+        "Sachsen-Anhalt": 257.0,
+        "Schleswig-Holstein": 104.0,
+        "Thüringen": 189.0
+      }
+    },
+    "2024 | Aussetzung oder Ruhen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 97.0,
+        "Bayern": 194.0,
+        "Berlin": "-",
+        "Brandenburg": 52.0,
+        "Bremen": 63.0,
+        "Hamburg": 31.0,
+        "Hessen": 95.0,
+        "Mecklenburg-Vorpommern": 22.0,
+        "Niedersachsen": 85.0,
+        "Nordrhein-Westfalen": 159.0,
+        "Rheinland-Pfalz": 51.0,
+        "Saarland": 11.0,
+        "Sachsen": 23.0,
+        "Sachsen-Anhalt": 19.0,
+        "Schleswig-Holstein": 11.0,
+        "Thüringen": 22.0
+      }
+    },
+    "2024 | Verweisung oder Abgabe an ein anderes Gericht": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13.0,
+        "Bayern": 71.0,
+        "Berlin": "-",
+        "Brandenburg": 10.0,
+        "Bremen": 2.0,
+        "Hamburg": 4.0,
+        "Hessen": 11.0,
+        "Mecklenburg-Vorpommern": 2.0,
+        "Niedersachsen": 12.0,
+        "Nordrhein-Westfalen": 42.0,
+        "Rheinland-Pfalz": 8.0,
+        "Saarland": 2.0,
+        "Sachsen": 17.0,
+        "Sachsen-Anhalt": 20.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 3.0
+      }
+    },
+    "2024 | Verbindung mit einem anderen Verfahren": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2.0,
+        "Bayern": 50.0,
+        "Berlin": "-",
+        "Brandenburg": 51.0,
+        "Bremen": 0.0,
+        "Hamburg": 8.0,
+        "Hessen": 17.0,
+        "Mecklenburg-Vorpommern": 7.0,
+        "Niedersachsen": 8.0,
+        "Nordrhein-Westfalen": 257.0,
+        "Rheinland-Pfalz": 20.0,
+        "Saarland": 1.0,
+        "Sachsen": 22.0,
+        "Sachsen-Anhalt": 17.0,
+        "Schleswig-Holstein": 16.0,
+        "Thüringen": 6.0
+      }
+    },
+    "2024 | Auf andere Weise erledigt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 53.0,
+        "Bayern": 69.0,
+        "Berlin": "-",
+        "Brandenburg": 65.0,
+        "Bremen": 16.0,
+        "Hamburg": 33.0,
+        "Hessen": 96.0,
+        "Mecklenburg-Vorpommern": 11.0,
+        "Niedersachsen": 80.0,
+        "Nordrhein-Westfalen": 203.0,
+        "Rheinland-Pfalz": 31.0,
+        "Saarland": 11.0,
+        "Sachsen": 32.0,
+        "Sachsen-Anhalt": 22.0,
+        "Schleswig-Holstein": 29.0,
+        "Thüringen": 9.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2256.0,
+        "Bayern": 3480.0,
+        "Berlin": "-",
+        "Brandenburg": 2440.0,
+        "Bremen": 268.0,
+        "Hamburg": 792.0,
+        "Hessen": 1171.0,
+        "Mecklenburg-Vorpommern": 252.0,
+        "Niedersachsen": 2903.0,
+        "Nordrhein-Westfalen": 7018.0,
+        "Rheinland-Pfalz": 885.0,
+        "Saarland": 222.0,
+        "Sachsen": 1073.0,
+        "Sachsen-Anhalt": 770.0,
+        "Schleswig-Holstein": 494.0,
+        "Thüringen": 522.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2024",
+        "2024 | Urteil aufgrund mündlicher Verhandlung",
+        "2024 | Urteil ohne mündliche Verhandlung",
+        "2024 | Gerichtsbescheid",
+        "2024 | Beschluss nach § 138 FGO",
+        "2024 | Einstellung wegen Rücknahme der Klage (§ 72 FGO)",
+        "2024 | Aussetzung oder Ruhen",
+        "2024 | Verweisung oder Abgabe an ein anderes Gericht",
+        "2024 | Verbindung mit einem anderen Verfahren",
+        "2024 | Auf andere Weise erledigt",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | Einstellung wegen Rücknahme der Klage (§ 72 FGO)']['Bundesländer']['Niedersachsen']",
+      "data['2024 | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

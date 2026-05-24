@@ -1,0 +1,3400 @@
+{
+  "file_name": "22111-0021_1758632970755_de_flat.csv",
+  "sheet_name": "22111-0021_1758632970755_de_flat",
+  "title": [
+    "Statistik d. Ausgaben u. Einnahmen der Sozialhilfe"
+  ],
+  "footnotes": [],
+  "data": {
+    "2020": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 813059
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 62470
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 750589
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 188096
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11880
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 176216
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 578239
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 49771
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 528469
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1292972
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 328184
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 964788
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 300803
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12129
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 288674
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 900910
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 314745
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 586166
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 556552
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 16693
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 539859
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 315376
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9749
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 305627
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 177113
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4949
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 172163
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 136885
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6519
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 130365
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 48880
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2218
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 46662
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 73528
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4208
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 69320
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 90565
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3887
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 86678
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 38748
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1680
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 37069
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 42768
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2069
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 40700
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 344383
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6108
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 338275
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 165304
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4664
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 160640
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 108620
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1444
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 107176
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 678722
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 66052
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 612670
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 249177
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12766
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 236411
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 344085
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 52570
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 291515
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 116566
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5124
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 111443
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 42168
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1950
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 40218
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 64510
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2947
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 61563
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 619298
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 26191
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 593107
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 194911
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9130
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 185781
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 353845
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 16765
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 337081
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1775983
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 98662
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1677320
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 491915
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 27582
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 464333
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1078785
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 66924
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1011861
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 324382
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 24559
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 299824
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 71752
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4627
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 67125
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 227696
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 19553
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 208143
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 116403
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6023
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 110380
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 17646
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 965
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 16681
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 91883
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5028
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 86854
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 199401
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 14276
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 185125
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 78817
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4527
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 74290
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 106315
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9559
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 96756
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 111612
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3136
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 108476
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 32284
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1369
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 30915
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 69922
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1650
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 68272
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 238306
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12611
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 225695
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 95474
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5119
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 90354
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 117184
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 7255
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 109930
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 114113
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 18717
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 95396
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 31888
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1978
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 29910
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 76413
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 16729
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 59684
+          }
+        }
+      }
+    },
+    "2021": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 873169
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 60372
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 812797
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 183996
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 10883
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 173113
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 642649
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 48874
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 593774
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1354285
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 338656
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1015629
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 320913
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12790
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 308123
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 952257
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 324360
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 627898
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 567456
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 14907
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 552550
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 318438
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8598
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 309840
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 187586
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6005
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 181581
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 144075
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6902
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 137173
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 51552
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2816
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 48736
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 81215
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4028
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 77187
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 101018
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4209
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 96809
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 41149
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1854
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 39295
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 48176
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2190
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 45986
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 357770
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 7950
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 349821
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 171913
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4549
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 167365
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 117073
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3401
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 113672
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 702886
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 84616
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 618270
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 254954
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13369
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 241586
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 375248
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 70716
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 304533
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 127876
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5395
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 122482
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 45206
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2537
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 42670
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 75015
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2748
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 72267
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 629533
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 25798
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 603735
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 198461
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8782
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 189679
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 372403
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 16615
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 355789
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1909750
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 99886
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1809864
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 504709
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 25894
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 478815
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1210029
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 70954
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1139075
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 333876
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 26460
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 307416
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 72815
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4889
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 67927
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 244306
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 20800
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 223507
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 120811
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6194
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 114618
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 15193
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1127
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 14066
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 98468
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5010
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 93458
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 222599
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13397
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 209202
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 80591
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4520
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 76072
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 128710
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8679
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 120031
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 123120
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2627
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 120492
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 34242
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1320
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 32922
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 80614
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1271
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 79343
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 238267
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 14260
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 224006
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 92107
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4610
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 87497
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 128960
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9284
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 119676
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 124967
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 20124
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 104844
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 30919
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2062
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 28857
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 88563
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 17974
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 70589
+          }
+        }
+      }
+    },
+    "2022": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 707123
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 60339
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 646784
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 200781
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11478
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 189303
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 459130
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 48494
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 410636
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1188933
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 335427
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 853505
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 334242
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11468
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 322774
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 760515
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 323075
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 437440
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 511678
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13944
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 497734
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 327973
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9061
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 318911
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 124032
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4316
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 119717
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 130417
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6931
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 123486
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 57447
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2170
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 55277
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 57513
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4730
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 52783
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 93368
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4412
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 88955
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 42030
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1698
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 40332
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 39468
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2602
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 36866
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 306338
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3842
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 302496
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 166789
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2858
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 163931
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 87568
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 984
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 86584
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 629997
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 76614
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 553383
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 266613
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12378
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 254234
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 281861
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 62029
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 219832
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 109060
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5706
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 103353
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 47035
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2287
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 44748
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 54270
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3372
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 50898
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 566019
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 22693
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 543326
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 199914
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6519
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 193395
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 288670
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 16103
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 272567
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1596218
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 110178
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1486040
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 532750
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 28355
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 504395
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 850274
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 74796
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 775478
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 281031
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 23486
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 257545
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 77761
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5080
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 72681
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 190291
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 18044
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 172247
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 91892
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6301
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 85591
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 15911
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 832
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 15079
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 71702
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5447
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 66254
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 200150
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13716
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 186434
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 85313
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4378
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 80936
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 100777
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9195
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 91582
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 107733
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2317
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 105416
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 38697
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1195
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 37502
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 60691
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1059
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 59632
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 215793
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12122
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 203671
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 90616
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4261
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 86355
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 95617
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 7586
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 88031
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 112976
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 20917
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 92059
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 35615
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1900
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 33715
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 70659
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 18936
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 51723
+          }
+        }
+      }
+    },
+    "2023": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 868407
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 61739
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 806668
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 251646
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11346
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 240301
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 525292
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 50184
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 475108
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1375829
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 351404
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1024426
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 376158
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11886
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 364272
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 877612
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 337621
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 539992
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 640142
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 15185
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 624957
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 411130
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8023
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 403107
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 158620
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4405
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 154214
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 174208
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6317
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 167891
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 77915
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2254
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 75661
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 75836
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3967
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 71869
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 104189
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4590
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 99599
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 43705
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1690
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 42015
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 46264
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2768
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 43496
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 349565
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4735
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 344830
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 198005
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3583
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 194422
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 96390
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1102
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 95288
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 757659
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 80820
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 676839
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 312734
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 14715
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 298019
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 352600
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 63554
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 289046
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 146166
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5795
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 140371
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 63703
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2336
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 61367
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 73220
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3112
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 70108
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 723266
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 23822
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 699444
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 244025
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5715
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 238310
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 386167
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 18038
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 368129
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1880713
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 113766
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1766947
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 620275
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 28540
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 591734
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1005224
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 79956
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 925268
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 338745
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 27106
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 311639
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 92953
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4837
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 88116
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 227400
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 21700
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 205700
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 109252
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6233
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 103019
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 19306
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 593
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 18713
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 84230
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5496
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 78734
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 277559
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 14187
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 263372
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 110002
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4967
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 105036
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 135878
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9028
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 126850
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 148770
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2638
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 146131
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 49081
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1464
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 47616
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 84692
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1029
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 83664
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 244998
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 11822
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 233176
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 98470
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4140
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 94330
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 114736
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 7430
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 107306
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 156492
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 23477
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 133016
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 45933
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2021
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 43912
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 97191
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 21318
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 75873
+          }
+        }
+      }
+    },
+    "2024": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 969520
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 67278
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 902242
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 275388
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 12364
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 263024
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 584471
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 54683
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 529788
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1555806
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 360688
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1195118
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 413810
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13504
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 400306
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 985478
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 345599
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 639879
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 710976
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 15391
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 695585
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 452525
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8810
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 443714
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 180302
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5390
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 174912
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 215058
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 7517
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 207541
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 91618
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2635
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 88984
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 94780
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4826
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 89955
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 118758
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4238
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 114520
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 48149
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1745
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 46404
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 55932
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2355
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 53577
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 420228
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5845
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 414382
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 247655
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3670
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 243985
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 109496
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2167
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 107329
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 838620
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 86542
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 752078
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 327154
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 15407
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 311747
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 397932
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 68379
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 329553
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 177864
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 6110
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 171755
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 76804
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2333
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 74471
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 87584
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3761
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 83823
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 819802
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 20720
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 799082
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 271216
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5371
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 265845
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 433384
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 15244
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 418140
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 2250563
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 124206
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 2126357
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 704508
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 31690
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 672817
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 1217043
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 87979
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 1129064
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 385474
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 28592
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 356882
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 106832
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3595
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 103236
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 248411
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 24591
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 223820
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 123889
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 10223
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 113666
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 20885
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 848
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 20037
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 96216
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9307
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 86908
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 335403
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 15034
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 320368
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 130545
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 5321
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 125224
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 165376
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 9356
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 156020
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 185963
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 3118
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 182844
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 55316
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1908
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 53408
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 108553
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 1148
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 107405
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 300208
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 13430
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 286778
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 116753
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 4579
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 112175
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 143492
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 8589
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 134904
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 196321
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 28843
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 167478
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 53632
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 2203
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 51429
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": 121825
+          },
+          "Einnahmen": {
+            "Tsd. EUR": 26500
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": 95325
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baden-Württemberg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Bayern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Berlin": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Brandenburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Bremen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Hamburg": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Hessen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Saarland": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Sachsen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      },
+      "Thüringen": {
+        "Insgesamt": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "außerhalb von Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "in Einrichtungen": {
+          "Bruttoausgaben": {
+            "Tsd. EUR": "<value>"
+          },
+          "Einnahmen": {
+            "Tsd. EUR": "<value>"
+          },
+          "Nettoausgaben": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Baden-Württemberg']['Insgesamt']['Bruttoausgaben']['Tsd. EUR']",
+      "data['2022']['Niedersachsen']['Insgesamt']['Bruttoausgaben']['Tsd. EUR']",
+      "data['2024']['Thüringen']['in Einrichtungen']['Nettoausgaben']['Tsd. EUR']"
+    ]
+  }
+}

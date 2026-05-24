@@ -1,0 +1,511 @@
+{
+  "file_name": "21353-0002.xlsx",
+  "sheet_name": "21353-0002",
+  "title": [
+    "Hochschulräte: Bundesländer, Jahre, Hochschulart, Geschlecht",
+    "Statistik der Hochschulräte",
+    "Hochschulräte (Anzahl)",
+    "Bundesländer Jahr Hochschulart Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:31:59"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | Universitäten | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 61.0,
+        "Bayern": 139.0,
+        "Berlin": 54.0,
+        "Brandenburg": 5.0,
+        "Bremen": 15.0,
+        "Hamburg": 25.0,
+        "Hessen": 40.0,
+        "Mecklenburg-Vorpommern": 4.0,
+        "Niedersachsen": 42.0,
+        "Nordrhein-Westfalen": 87.0,
+        "Rheinland-Pfalz": 36.0,
+        "Saarland": 7.0,
+        "Sachsen": 50.0,
+        "Sachsen-Anhalt": 7.0,
+        "Schleswig-Holstein": 8.0,
+        "Thüringen": 17.0
+      }
+    },
+    "2024 | Universitäten | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 57.0,
+        "Bayern": 89.0,
+        "Berlin": 42.0,
+        "Brandenburg": 4.0,
+        "Bremen": 3.0,
+        "Hamburg": 18.0,
+        "Hessen": 28.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 32.0,
+        "Nordrhein-Westfalen": 80.0,
+        "Rheinland-Pfalz": 33.0,
+        "Saarland": 5.0,
+        "Sachsen": 23.0,
+        "Sachsen-Anhalt": 3.0,
+        "Schleswig-Holstein": 11.0,
+        "Thüringen": 16.0
+      }
+    },
+    "2024 | Universitäten | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 118.0,
+        "Bayern": 228.0,
+        "Berlin": 96.0,
+        "Brandenburg": 9.0,
+        "Bremen": 18.0,
+        "Hamburg": 43.0,
+        "Hessen": 68.0,
+        "Mecklenburg-Vorpommern": 5.0,
+        "Niedersachsen": 74.0,
+        "Nordrhein-Westfalen": 167.0,
+        "Rheinland-Pfalz": 69.0,
+        "Saarland": 12.0,
+        "Sachsen": 73.0,
+        "Sachsen-Anhalt": 10.0,
+        "Schleswig-Holstein": 19.0,
+        "Thüringen": 33.0
+      }
+    },
+    "2024 | Pädagogische Hochschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 21.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Pädagogische Hochschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 33.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Pädagogische Hochschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 54.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Theologische Hochschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 14.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 29.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 22.0,
+        "Rheinland-Pfalz": 7.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 18.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Theologische Hochschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 11.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 7.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 7.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 1.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Theologische Hochschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 25.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 36.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 29.0,
+        "Rheinland-Pfalz": 10.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 19.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Kunsthochschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27.0,
+        "Bayern": 67.0,
+        "Berlin": 12.0,
+        "Brandenburg": "-",
+        "Bremen": 9.0,
+        "Hamburg": 4.0,
+        "Hessen": 11.0,
+        "Mecklenburg-Vorpommern": 7.0,
+        "Niedersachsen": 6.0,
+        "Nordrhein-Westfalen": 18.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 12.0,
+        "Sachsen-Anhalt": 10.0,
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 3.0
+      }
+    },
+    "2024 | Kunsthochschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 34.0,
+        "Bayern": 57.0,
+        "Berlin": 20.0,
+        "Brandenburg": "-",
+        "Bremen": 7.0,
+        "Hamburg": 6.0,
+        "Hessen": 10.0,
+        "Mecklenburg-Vorpommern": 2.0,
+        "Niedersachsen": 7.0,
+        "Nordrhein-Westfalen": 9.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 8.0,
+        "Sachsen-Anhalt": 7.0,
+        "Schleswig-Holstein": 4.0,
+        "Thüringen": 5.0
+      }
+    },
+    "2024 | Kunsthochschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 61.0,
+        "Bayern": 124.0,
+        "Berlin": 32.0,
+        "Brandenburg": "-",
+        "Bremen": 16.0,
+        "Hamburg": 10.0,
+        "Hessen": 21.0,
+        "Mecklenburg-Vorpommern": 9.0,
+        "Niedersachsen": 13.0,
+        "Nordrhein-Westfalen": 27.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 20.0,
+        "Sachsen-Anhalt": 17.0,
+        "Schleswig-Holstein": 10.0,
+        "Thüringen": 8.0
+      }
+    },
+    "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 185.0,
+        "Bayern": 245.0,
+        "Berlin": 68.0,
+        "Brandenburg": 23.0,
+        "Bremen": 5.0,
+        "Hamburg": 52.0,
+        "Hessen": 89.0,
+        "Mecklenburg-Vorpommern": 4.0,
+        "Niedersachsen": 48.0,
+        "Nordrhein-Westfalen": 202.0,
+        "Rheinland-Pfalz": 46.0,
+        "Saarland": 8.0,
+        "Sachsen": 27.0,
+        "Sachsen-Anhalt": 15.0,
+        "Schleswig-Holstein": 21.0,
+        "Thüringen": 45.0
+      }
+    },
+    "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 144.0,
+        "Bayern": 130.0,
+        "Berlin": 58.0,
+        "Brandenburg": 11.0,
+        "Bremen": 7.0,
+        "Hamburg": 34.0,
+        "Hessen": 55.0,
+        "Mecklenburg-Vorpommern": 1.0,
+        "Niedersachsen": 31.0,
+        "Nordrhein-Westfalen": 117.0,
+        "Rheinland-Pfalz": 42.0,
+        "Saarland": 4.0,
+        "Sachsen": 22.0,
+        "Sachsen-Anhalt": 7.0,
+        "Schleswig-Holstein": 13.0,
+        "Thüringen": 20.0
+      }
+    },
+    "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 329.0,
+        "Bayern": 375.0,
+        "Berlin": 126.0,
+        "Brandenburg": 34.0,
+        "Bremen": 12.0,
+        "Hamburg": 86.0,
+        "Hessen": 144.0,
+        "Mecklenburg-Vorpommern": 5.0,
+        "Niedersachsen": 79.0,
+        "Nordrhein-Westfalen": 319.0,
+        "Rheinland-Pfalz": 88.0,
+        "Saarland": 12.0,
+        "Sachsen": 49.0,
+        "Sachsen-Anhalt": 22.0,
+        "Schleswig-Holstein": 34.0,
+        "Thüringen": 65.0
+      }
+    },
+    "2024 | Verwaltungsfachhochschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 24.0,
+        "Bayern": 15.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 17.0,
+        "Hamburg": 13.0,
+        "Hessen": 23.0,
+        "Mecklenburg-Vorpommern": 9.0,
+        "Niedersachsen": 12.0,
+        "Nordrhein-Westfalen": 4.0,
+        "Rheinland-Pfalz": 24.0,
+        "Saarland": "-",
+        "Sachsen": 25.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 8.0,
+        "Thüringen": 8.0
+      }
+    },
+    "2024 | Verwaltungsfachhochschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20.0,
+        "Bayern": 9.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 10.0,
+        "Hamburg": 4.0,
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": 4.0,
+        "Niedersachsen": 3.0,
+        "Nordrhein-Westfalen": 8.0,
+        "Rheinland-Pfalz": 18.0,
+        "Saarland": "-",
+        "Sachsen": 6.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 4.0,
+        "Thüringen": "-"
+      }
+    },
+    "2024 | Verwaltungsfachhochschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 44.0,
+        "Bayern": 24.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 27.0,
+        "Hamburg": 17.0,
+        "Hessen": 41.0,
+        "Mecklenburg-Vorpommern": 13.0,
+        "Niedersachsen": 15.0,
+        "Nordrhein-Westfalen": 12.0,
+        "Rheinland-Pfalz": 42.0,
+        "Saarland": "-",
+        "Sachsen": 31.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 12.0,
+        "Thüringen": 8.0
+      }
+    },
+    "2024 | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 318.0,
+        "Bayern": 480.0,
+        "Berlin": 134.0,
+        "Brandenburg": 31.0,
+        "Bremen": 46.0,
+        "Hamburg": 94.0,
+        "Hessen": 192.0,
+        "Mecklenburg-Vorpommern": 24.0,
+        "Niedersachsen": 108.0,
+        "Nordrhein-Westfalen": 333.0,
+        "Rheinland-Pfalz": 113.0,
+        "Saarland": 15.0,
+        "Sachsen": 114.0,
+        "Sachsen-Anhalt": 50.0,
+        "Schleswig-Holstein": 43.0,
+        "Thüringen": 73.0
+      }
+    },
+    "2024 | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 288.0,
+        "Bayern": 296.0,
+        "Berlin": 120.0,
+        "Brandenburg": 18.0,
+        "Bremen": 27.0,
+        "Hamburg": 62.0,
+        "Hessen": 118.0,
+        "Mecklenburg-Vorpommern": 8.0,
+        "Niedersachsen": 73.0,
+        "Nordrhein-Westfalen": 221.0,
+        "Rheinland-Pfalz": 96.0,
+        "Saarland": 9.0,
+        "Sachsen": 59.0,
+        "Sachsen-Anhalt": 18.0,
+        "Schleswig-Holstein": 32.0,
+        "Thüringen": 41.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 606.0,
+        "Bayern": 776.0,
+        "Berlin": 254.0,
+        "Brandenburg": 49.0,
+        "Bremen": 73.0,
+        "Hamburg": 156.0,
+        "Hessen": 310.0,
+        "Mecklenburg-Vorpommern": 32.0,
+        "Niedersachsen": 181.0,
+        "Nordrhein-Westfalen": 554.0,
+        "Rheinland-Pfalz": 209.0,
+        "Saarland": 24.0,
+        "Sachsen": 173.0,
+        "Sachsen-Anhalt": 68.0,
+        "Schleswig-Holstein": 75.0,
+        "Thüringen": 114.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Universitäten | männlich",
+        "2024 | Universitäten | weiblich",
+        "2024 | Universitäten | Insgesamt",
+        "2024 | Pädagogische Hochschulen | männlich",
+        "2024 | Pädagogische Hochschulen | weiblich",
+        "2024 | Pädagogische Hochschulen | Insgesamt",
+        "2024 | Theologische Hochschulen | männlich",
+        "2024 | Theologische Hochschulen | weiblich",
+        "2024 | Theologische Hochschulen | Insgesamt",
+        "2024 | Kunsthochschulen | männlich",
+        "2024 | Kunsthochschulen | weiblich",
+        "2024 | Kunsthochschulen | Insgesamt",
+        "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | männlich",
+        "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | weiblich",
+        "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen) | Insgesamt",
+        "2024 | Verwaltungsfachhochschulen | männlich",
+        "2024 | Verwaltungsfachhochschulen | weiblich",
+        "2024 | Verwaltungsfachhochschulen | Insgesamt",
+        "2024 | Insgesamt | männlich",
+        "2024 | Insgesamt | weiblich",
+        "2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | Kunsthochschulen | weiblich']['Bundesländer']['Niedersachsen']",
+      "data['2024 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

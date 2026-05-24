@@ -1,0 +1,68 @@
+{
+  "file_name": "41161-0001.xlsx",
+  "sheet_name": "41161-0001",
+  "title": [
+    "Waldfläche: Deutschland, Jahre, Waldeigentumsarten",
+    "Strukturerhebung der Forstbetriebe",
+    "Deutschland",
+    "Jahr Waldeigentumsarten Waldfläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:34:15"
+  ],
+  "data": {
+    "2022": {
+      "Waldfläche": {
+        "ha": 2022
+      }
+    },
+    "2022 | Bundeswald": {
+      "Waldfläche": {
+        "ha": 306136.33
+      }
+    },
+    "2022 | Landeswald": {
+      "Waldfläche": {
+        "ha": 3301391.54
+      }
+    },
+    "2022 | Körperschaftswald": {
+      "Waldfläche": {
+        "ha": 2199260.01
+      }
+    },
+    "2022 | Privatwald": {
+      "Waldfläche": {
+        "ha": 4375184.27
+      }
+    },
+    "2022 | Insgesamt": {
+      "Waldfläche": {
+        "ha": 10181972.15
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Waldfläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2022",
+        "2022 | Bundeswald",
+        "2022 | Landeswald",
+        "2022 | Körperschaftswald",
+        "2022 | Privatwald",
+        "2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Waldfläche']['ha']"
+    ]
+  }
+}

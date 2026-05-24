@@ -1,0 +1,221 @@
+{
+  "file_name": "12211-0202.xlsx",
+  "sheet_name": "12211-0202",
+  "title": [
+    "Personen mit Migrationshintergrund (i.w.S.) aus Hauptwohnsitzhaushalten: Deutschland, Jahre, Geschlecht, Geburtsland bzw. Geburtsland der Eltern",
+    "Mikrozensus",
+    "Deutschland",
+    "Personen mit Migrationshintergrund (i.w.S.) (1000)",
+    "Geschlecht Jahr Geburtsland bzw. Geburtsland der Eltern"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 10:53:28"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": 2024,
+        "weiblich": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Europa": {
+      "Geschlecht": {
+        "männlich": 7663.0,
+        "weiblich": 7832.0,
+        "Insgesamt": 15495.0
+      }
+    },
+    "2024 | Bulgarien": {
+      "Geschlecht": {
+        "männlich": 177.0,
+        "weiblich": 191.0,
+        "Insgesamt": 367.0
+      }
+    },
+    "2024 | Italien": {
+      "Geschlecht": {
+        "männlich": 480.0,
+        "weiblich": 373.0,
+        "Insgesamt": 853.0
+      }
+    },
+    "2024 | Kroatien": {
+      "Geschlecht": {
+        "männlich": 182.0,
+        "weiblich": 186.0,
+        "Insgesamt": 368.0
+      }
+    },
+    "2024 | Polen": {
+      "Geschlecht": {
+        "männlich": 1048.0,
+        "weiblich": 1165.0,
+        "Insgesamt": 2213.0
+      }
+    },
+    "2024 | Rumänien": {
+      "Geschlecht": {
+        "männlich": 564.0,
+        "weiblich": 545.0,
+        "Insgesamt": 1108.0
+      }
+    },
+    "2024 | Spanien": {
+      "Geschlecht": {
+        "männlich": 119.0,
+        "weiblich": 117.0,
+        "Insgesamt": 235.0
+      }
+    },
+    "2024 | Kosovo": {
+      "Geschlecht": {
+        "männlich": 313.0,
+        "weiblich": 271.0,
+        "Insgesamt": 584.0
+      }
+    },
+    "2024 | Russische Föderation": {
+      "Geschlecht": {
+        "männlich": 595.0,
+        "weiblich": 747.0,
+        "Insgesamt": 1341.0
+      }
+    },
+    "2024 | Serbien": {
+      "Geschlecht": {
+        "männlich": 184.0,
+        "weiblich": 177.0,
+        "Insgesamt": 361.0
+      }
+    },
+    "2024 | Türkei": {
+      "Geschlecht": {
+        "männlich": 1548.0,
+        "weiblich": 1475.0,
+        "Insgesamt": 3023.0
+      }
+    },
+    "2024 | Afrika": {
+      "Geschlecht": {
+        "männlich": 699.0,
+        "weiblich": 575.0,
+        "Insgesamt": 1274.0
+      }
+    },
+    "2024 | Marokko": {
+      "Geschlecht": {
+        "männlich": 147.0,
+        "weiblich": 135.0,
+        "Insgesamt": 282.0
+      }
+    },
+    "2024 | Amerika": {
+      "Geschlecht": {
+        "männlich": 359.0,
+        "weiblich": 382.0,
+        "Insgesamt": 741.0
+      }
+    },
+    "2024 | Asien, Australien und Ozeanien": {
+      "Geschlecht": {
+        "männlich": 3080.0,
+        "weiblich": 2792.0,
+        "Insgesamt": 5872.0
+      }
+    },
+    "2024 | Afghanistan": {
+      "Geschlecht": {
+        "männlich": 281.0,
+        "weiblich": 183.0,
+        "Insgesamt": 465.0
+      }
+    },
+    "2024 | Irak": {
+      "Geschlecht": {
+        "männlich": 216.0,
+        "weiblich": 164.0,
+        "Insgesamt": 380.0
+      }
+    },
+    "2024 | Kasachstan": {
+      "Geschlecht": {
+        "männlich": 642.0,
+        "weiblich": 679.0,
+        "Insgesamt": 1321.0
+      }
+    },
+    "2024 | Syrien": {
+      "Geschlecht": {
+        "männlich": 703.0,
+        "weiblich": 520.0,
+        "Insgesamt": 1223.0
+      }
+    },
+    "2024 | Vietnam": {
+      "Geschlecht": {
+        "männlich": 103.0,
+        "weiblich": 123.0,
+        "Insgesamt": 226.0
+      }
+    },
+    "2024 | Ohne Angabe": {
+      "Geschlecht": {
+        "männlich": 910.0,
+        "weiblich": 872.0,
+        "Insgesamt": 1783.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 12711.0,
+        "weiblich": 12453.0,
+        "Insgesamt": 25164.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 23,
+      "total_count": 23,
+      "sampled_headers": [
+        "2024",
+        "2024 | Europa",
+        "2024 | Bulgarien",
+        "2024 | Italien",
+        "2024 | Kroatien",
+        "2024 | Polen",
+        "2024 | Rumänien",
+        "2024 | Spanien",
+        "2024 | Kosovo",
+        "2024 | Russische Föderation",
+        "2024 | Serbien",
+        "2024 | Türkei",
+        "2024 | Afrika",
+        "2024 | Marokko",
+        "2024 | Amerika",
+        "2024 | Asien, Australien und Ozeanien",
+        "2024 | Afghanistan",
+        "2024 | Irak",
+        "2024 | Kasachstan",
+        "2024 | Syrien",
+        "2024 | Vietnam",
+        "2024 | Ohne Angabe",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']",
+      "data['2024 | Türkei']['Geschlecht']['weiblich']",
+      "data['2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

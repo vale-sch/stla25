@@ -1,0 +1,132 @@
+{
+  "file_name": "12241-0007_1758631079740_de_flat.csv",
+  "sheet_name": "12241-0007_1758631079740_de_flat",
+  "title": [
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Armuts- oder ausgrenzungsgefährdete Personen": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 5166
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 12521
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 17687
+        }
+      }
+    },
+    "Armutsgefährdete Personen": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 3872
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 9118
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 12989
+        }
+      }
+    },
+    "Erhebl. materiell und sozial deprivierte Personen": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 1585
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 3578
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 5163
+        }
+      }
+    },
+    "Insgesamt": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 12918
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 71035
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 83953
+        }
+      }
+    },
+    "Personen in Haush. m.sehr niedr. Erwerbsintensität": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 2317
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 3975
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 6292
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausländer": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Deutsche": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Armuts- oder ausgrenzungsgefährdete Personen",
+        "Armutsgefährdete Personen",
+        "Erhebl. materiell und sozial deprivierte Personen",
+        "Insgesamt",
+        "Personen in Haush. m.sehr niedr. Erwerbsintensität"
+      ]
+    },
+    "example_access_paths": [
+      "data['Armuts- oder ausgrenzungsgefährdete Personen']['Ausländer']['Personen in Hauptwohnsitzhaushalten']['1000']",
+      "data['Erhebl. materiell und sozial deprivierte Personen']['Deutsche']['Personen in Hauptwohnsitzhaushalten']['1000']",
+      "data['Personen in Haush. m.sehr niedr. Erwerbsintensität']['Insgesamt']['Personen in Hauptwohnsitzhaushalten']['1000']"
+    ]
+  }
+}

@@ -1,0 +1,996 @@
+{
+  "file_name": "21521-0001_1758632731687_de_flat.csv",
+  "sheet_name": "21521-0001_1758632731687_de_flat",
+  "title": [
+    "Europ. Erheb. über betriebl. Weiterbildung (CVTS)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Informationsveranstaltungen": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 35.2
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 50.9
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 48.7
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 65.2
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 87.0
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 35.8
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 53.9
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 30.9
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 53.2
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 70.8
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 47.1
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 40.1
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 66.0
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 50.3
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.9
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 47.2
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 36.5
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 77.9
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 38.3
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 41.0
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 24.9
+        }
+      }
+    },
+    "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 4.7
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.6
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.0
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.4
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 32.0
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.7
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 15.3
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 11.2
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 14.5
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 9.2
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 14.5
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 16.7
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 25.7
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.2
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.7
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.7
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.4
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 24.7
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 14.7
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 20.9
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 4.3
+        }
+      }
+    },
+    "Lehrveranstaltungen": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 50.2
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 57.1
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.1
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 83.6
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 93.6
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 46.4
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 74.2
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 45.1
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 74.0
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 70.5
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 65.0
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 56.3
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 85.9
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 63.2
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 74.8
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 70.3
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.5
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 78.0
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 55.3
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 49.9
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 48.6
+        }
+      }
+    },
+    "Lern- und Qualitätszirkel": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 8.9
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.8
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.2
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 20.3
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 40.5
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.7
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.6
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 13.4
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.7
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.8
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 16.3
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.6
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 18.8
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 16.5
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 32.5
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 15.0
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 22.9
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 23.5
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 16.7
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 14.7
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 9.0
+        }
+      }
+    },
+    "Selbstgesteuertes Lernen": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.3
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 24.9
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 50.1
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 46.5
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 92.8
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 15.5
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 45.1
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.5
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 46.4
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 54.7
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 44.5
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 28.4
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 70.8
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 41.7
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 72.5
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 37.2
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 30.4
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 71.4
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 35.3
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 28.8
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 19.9
+        }
+      }
+    },
+    "Unternehmen mit Weiterbildung": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 65.0
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 79.4
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 78.1
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 92.6
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 97.7
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 62.2
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 86.1
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 64.0
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 89.5
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 81.0
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 78.7
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 78.0
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 95.0
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 77.2
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 88.4
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 81.4
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 82.1
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 96.3
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 76.3
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 65.1
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.0
+        }
+      }
+    },
+    "Unternehmen ohne Weiterbildung": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 35.0
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 20.6
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.9
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 7.4
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 2.3
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 37.8
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 13.9
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 36.0
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 10.5
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 19.0
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 21.3
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 22.0
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "."
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 22.8
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 11.6
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 18.6
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 17.9
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "."
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 23.7
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 34.9
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 40.0
+        }
+      }
+    },
+    "Weiterbildung am Arbeitsplatz": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 42.9
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 65.2
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 58.8
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 73.5
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 82.3
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 51.1
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 73.9
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 49.9
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 73.2
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 61.7
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 68.8
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 61.3
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 85.6
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.8
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 72.3
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 73.5
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 71.9
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 83.2
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 60.2
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 54.0
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": 45.6
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baugewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Einzelhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Energ.-u.Wasservers.,Entsorg.,Beseit.v.Umweltvers.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Ernährungsgewerbe und Tabakverarbeitung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Fahrzeugbau": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Gastgewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Großhandel (ohne Handel mit Kraftfahrzeugen)": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Grundstück- u.Wohnungsw., freib.,wiss. u.techn. DL": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Holzgewerbe, Herstellung von Möbeln, sonst. Waren": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Information und Kommunikation": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Kfz-Handel, Instandhaltung und Reparatur von Kfz": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Kokerei, Mineralölverarb., Herst. chem. Erz., etc.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Metallerzeugung u. -bearb., Herstell. v.Metallerz.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Mit Finanz- u. Versicherungsdienstl. verb. Tätigk.": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Papier- und Druckgewerbe, Vervielfältigung": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Textil- und Bekleidungsgewerbe, Ledergewerbe": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Verkehr und Lagerei": {
+        "Betriebliche Weiterbildung in Unternehmen": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "Informationsveranstaltungen",
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche",
+        "Lehrveranstaltungen",
+        "Lern- und Qualitätszirkel",
+        "Selbstgesteuertes Lernen",
+        "Unternehmen mit Weiterbildung",
+        "Unternehmen ohne Weiterbildung",
+        "Weiterbildung am Arbeitsplatz"
+      ]
+    },
+    "example_access_paths": [
+      "data['Informationsveranstaltungen']['Baugewerbe']['Betriebliche Weiterbildung in Unternehmen']['Prozent']",
+      "data['Selbstgesteuertes Lernen']['Herst. v. DV-Geräten, elekt. u. opt.Erzeugn., etc.']['Betriebliche Weiterbildung in Unternehmen']['Prozent']",
+      "data['Weiterbildung am Arbeitsplatz']['Verkehr und Lagerei']['Betriebliche Weiterbildung in Unternehmen']['Prozent']"
+    ]
+  }
+}

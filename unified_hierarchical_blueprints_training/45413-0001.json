@@ -1,0 +1,198 @@
+{
+  "file_name": "45413-0001.xlsx",
+  "sheet_name": "45413-0001",
+  "title": [
+    "Reisende, Nichtgereiste, Reisen: Deutschland, Jahre",
+    "Statistik über die touristische Nachfrage",
+    "Deutschland",
+    "Jahr Nichtgereiste Reisen Reisende"
+  ],
+  "footnotes": [
+    "______________",
+    "Reisende: nur Privatreisen.",
+    "Reisen: Privat- und Dienstreisen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:51:48"
+  ],
+  "data": {
+    "2012": {
+      "Reisende": {
+        "Anzahl": 54801532.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 16008866.0
+      },
+      "Reisen": {
+        "Anzahl": 247523986.0
+      }
+    },
+    "2013": {
+      "Reisende": {
+        "Anzahl": 54860590.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 15667410.0
+      },
+      "Reisen": {
+        "Anzahl": 248582018.0
+      }
+    },
+    "2014": {
+      "Reisende": {
+        "Anzahl": 53295033.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 15798967.0
+      },
+      "Reisen": {
+        "Anzahl": 236909947.0
+      }
+    },
+    "2015": {
+      "Reisende": {
+        "Anzahl": 53820334.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 15617666.0
+      },
+      "Reisen": {
+        "Anzahl": 247875946.0
+      }
+    },
+    "2016": {
+      "Reisende": {
+        "Anzahl": 53761868.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 17532690.0
+      },
+      "Reisen": {
+        "Anzahl": 255648078.0
+      }
+    },
+    "2017": {
+      "Reisende": {
+        "Anzahl": 51707246.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 19765839.0
+      },
+      "Reisen": {
+        "Anzahl": 243577109.0
+      }
+    },
+    "2018": {
+      "Reisende": {
+        "Anzahl": 53945660.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 17674932.0
+      },
+      "Reisen": {
+        "Anzahl": 267879111.0
+      }
+    },
+    "2019": {
+      "Reisende": {
+        "Anzahl": 54875841.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 16852557.0
+      },
+      "Reisen": {
+        "Anzahl": 260517886.0
+      }
+    },
+    "2020": {
+      "Reisende": {
+        "Anzahl": 43064242.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 28711210.0
+      },
+      "Reisen": {
+        "Anzahl": 146162413.0
+      }
+    },
+    "2021": {
+      "Reisende": {
+        "Anzahl": 46994591.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 24682640.0
+      },
+      "Reisen": {
+        "Anzahl": 178158289.0
+      }
+    },
+    "2022": {
+      "Reisende": {
+        "Anzahl": 49762712.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 21867477.0
+      },
+      "Reisen": {
+        "Anzahl": 221691723.0
+      }
+    },
+    "2023": {
+      "Reisende": {
+        "Anzahl": 53565918.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 18863950.0
+      },
+      "Reisen": {
+        "Anzahl": 250644936.0
+      }
+    },
+    "2024": {
+      "Reisende": {
+        "Anzahl": 57296989.0
+      },
+      "Nichtgereiste": {
+        "Anzahl": 14521310.0
+      },
+      "Reisen": {
+        "Anzahl": 277155535.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Reisende": {
+        "Anzahl": "<value>"
+      },
+      "Nichtgereiste": {
+        "Anzahl": "<value>"
+      },
+      "Reisen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Reisende']['Anzahl']",
+      "data['2018']['Nichtgereiste']['Anzahl']",
+      "data['2024']['Reisen']['Anzahl']"
+    ]
+  }
+}

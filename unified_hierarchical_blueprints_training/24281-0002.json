@@ -1,0 +1,91 @@
+{
+  "file_name": "24281-0002.xlsx",
+  "sheet_name": "24281-0002",
+  "title": [
+    "Urteilsverfahren vor dem Arbeitsgericht: Deutschland, Jahre, Stand der Erledigung",
+    "Statistik in der Arbeitsgerichtsbarkeit",
+    "Deutschland",
+    "Urteilsverfahren vor dem Arbeitsgericht (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "Urteilsverfahren vor dem Arbeitsgericht:",
+    "Einschließlich Verfahren zur Gewährung von vorläufigem",
+    "Rechtsschutz.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:55"
+  ],
+  "data": {
+    "Anhängige Verfahren zu Jahresbeginn": {
+      "2017": 105713.0,
+      "2018": 96677.0,
+      "2019": 97395.0,
+      "2020": 105906.0,
+      "2021": 105569.0,
+      "2022": 83447.0,
+      "2023": 83426.0
+    },
+    "Neuzugänge (ohne Abgaben innerhalb des Gerichts)": {
+      "2017": 330832.0,
+      "2018": 320094.0,
+      "2019": 328713.0,
+      "2020": 332407.0,
+      "2021": 266696.0,
+      "2022": 259177.0,
+      "2023": 282088.0
+    },
+    "Abgaben innerhalb des Gerichts": {
+      "2017": 25322.0,
+      "2018": 23898.0,
+      "2019": 24395.0,
+      "2020": 27204.0,
+      "2021": 23943.0,
+      "2022": 20846.0,
+      "2023": 22884.0
+    },
+    "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)": {
+      "2017": 339794.0,
+      "2018": 319381.0,
+      "2019": 320384.0,
+      "2020": 332957.0,
+      "2021": 289007.0,
+      "2022": 259438.0,
+      "2023": 275550.0
+    },
+    "Anhängige Verfahren am Jahresende": {
+      "2017": 96751.0,
+      "2018": 97329.0,
+      "2019": 105896.0,
+      "2020": 105546.0,
+      "2021": 83429.0,
+      "2022": 83378.0,
+      "2023": 90194.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anhängige Verfahren zu Jahresbeginn",
+        "Neuzugänge (ohne Abgaben innerhalb des Gerichts)",
+        "Abgaben innerhalb des Gerichts",
+        "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)",
+        "Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anhängige Verfahren zu Jahresbeginn']['2017']",
+      "data['Abgaben innerhalb des Gerichts']['2020']",
+      "data['Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "file_name": "22521-0011.xlsx",
+  "sheet_name": "22521-0011",
+  "title": [
+    "Adoptierte Kinder und Jugendliche, Aufgehobene Adoptionen, Abgebrochene Adoptionspflegen: Deutschland, Jahre, Trägergruppen",
+    "Statistik der Adoptionen",
+    "Deutschland",
+    "Abgebrochene Adoptionspflegen Adoptierte Kinder und Jugendliche Aufgehobene Adoptionen Jahr Trägergruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:51:57"
+  ],
+  "data": {
+    "2023": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 2023
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": 2023
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 2023
+      }
+    },
+    "2023 | Träger der öffentlichen Jugendhilfe": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 3465.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": 6.0
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 63.0
+      }
+    },
+    "2023 | Anerkannte Adoptionsvermittlungsstellen": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 95.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": "."
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 5.0
+      }
+    },
+    "2023 | Anerkannte Auslandsvermittlungsstellen": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 41.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": 0.0
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 0.0
+      }
+    },
+    "2024": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 2024
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": 2024
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Träger der öffentlichen Jugendhilfe": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 3490.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": 13.0
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 57.0
+      }
+    },
+    "2024 | Anerkannte Adoptionsvermittlungsstellen": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 121.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": "."
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": 4.0
+      }
+    },
+    "2024 | Anerkannte Auslandsvermittlungsstellen": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": 51.0
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": "."
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": "."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Adoptierte Kinder und Jugendliche": {
+        "Anzahl": "<value>"
+      },
+      "Aufgehobene Adoptionen": {
+        "Anzahl": "<value>"
+      },
+      "Abgebrochene Adoptionspflegen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2023",
+        "2023 | Träger der öffentlichen Jugendhilfe",
+        "2023 | Anerkannte Adoptionsvermittlungsstellen",
+        "2023 | Anerkannte Auslandsvermittlungsstellen",
+        "2024",
+        "2024 | Träger der öffentlichen Jugendhilfe",
+        "2024 | Anerkannte Adoptionsvermittlungsstellen",
+        "2024 | Anerkannte Auslandsvermittlungsstellen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Adoptierte Kinder und Jugendliche']['Anzahl']",
+      "data['2024']['Aufgehobene Adoptionen']['Anzahl']",
+      "data['2024 | Anerkannte Auslandsvermittlungsstellen']['Abgebrochene Adoptionspflegen']['Anzahl']"
+    ]
+  }
+}

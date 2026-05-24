@@ -1,0 +1,131 @@
+{
+  "file_name": "41215-0007.xlsx",
+  "sheet_name": "41215-0007",
+  "title": [
+    "Betriebe mit Erdbeeranbau, Anbaufläche, Erntemenge: Deutschland, Jahre, Anbauform",
+    "Gemüseerhebung",
+    "Deutschland"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:43:11"
+  ],
+  "data": {
+    "Freiland (im Ertrag) | Betriebe mit Erdbeeranbau | Anzahl": {
+      "2020": 1823.0,
+      "2021": 1828.0,
+      "2022": 1786.0,
+      "2023": 1659.0,
+      "2024": 1536.0
+    },
+    "Freiland (im Ertrag) | Anbaufläche Erdbeeren | ha": {
+      "2020": 11189.4,
+      "2021": 10643.1,
+      "2022": 9969.6,
+      "2023": 9324.2,
+      "2024": 8474.3
+    },
+    "Freiland (im Ertrag) | Erntemenge Erdbeeren | t": {
+      "2020": 120040.9,
+      "2021": 96046.9,
+      "2022": 98512.0,
+      "2023": 92694.5,
+      "2024": 78597.7
+    },
+    "Freiland (nicht im Ertrag) | Betriebe mit Erdbeeranbau | Anzahl": {
+      "2020": 943.0,
+      "2021": 1073.0,
+      "2022": 885.0,
+      "2023": 798.0,
+      "2024": 771.0
+    },
+    "Freiland (nicht im Ertrag) | Anbaufläche Erdbeeren | ha": {
+      "2020": 3291.0,
+      "2021": 3922.7,
+      "2022": 2964.8,
+      "2023": 2643.4,
+      "2024": 2629.8
+    },
+    "Freiland (nicht im Ertrag) | Erntemenge Erdbeeren | t": {
+      "2020": "x",
+      "2021": "x",
+      "2022": "x",
+      "2023": "x",
+      "2024": "x"
+    },
+    "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Betriebe mit Erdbeeranbau | Anzahl": {
+      "2020": 589.0,
+      "2021": 645.0,
+      "2022": 636.0,
+      "2023": 636.0,
+      "2024": 619.0
+    },
+    "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Anbaufläche Erdbeeren | ha": {
+      "2020": 1669.1,
+      "2021": 1857.0,
+      "2022": 1927.7,
+      "2023": 2042.8,
+      "2024": 2045.5
+    },
+    "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Erntemenge Erdbeeren | t": {
+      "2020": 32135.9,
+      "2021": 34582.6,
+      "2022": 34622.9,
+      "2023": 37954.9,
+      "2024": 41754.3
+    },
+    "Insgesamt | Betriebe mit Erdbeeranbau | Anzahl": {
+      "2020": 1952.0,
+      "2021": 2000.0,
+      "2022": 1920.0,
+      "2023": 1842.0,
+      "2024": 1702.0
+    },
+    "Insgesamt | Anbaufläche Erdbeeren | ha": {
+      "2020": 16149.5,
+      "2021": 16422.8,
+      "2022": 14862.1,
+      "2023": 14010.4,
+      "2024": 13149.5
+    },
+    "Insgesamt | Erntemenge Erdbeeren | t": {
+      "2020": 152176.9,
+      "2021": 130629.5,
+      "2022": 133134.9,
+      "2023": 130649.4,
+      "2024": 120352.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Freiland (im Ertrag) | Betriebe mit Erdbeeranbau | Anzahl",
+        "Freiland (im Ertrag) | Anbaufläche Erdbeeren | ha",
+        "Freiland (im Ertrag) | Erntemenge Erdbeeren | t",
+        "Freiland (nicht im Ertrag) | Betriebe mit Erdbeeranbau | Anzahl",
+        "Freiland (nicht im Ertrag) | Anbaufläche Erdbeeren | ha",
+        "Freiland (nicht im Ertrag) | Erntemenge Erdbeeren | t",
+        "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Betriebe mit Erdbeeranbau | Anzahl",
+        "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Anbaufläche Erdbeeren | ha",
+        "Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Erntemenge Erdbeeren | t",
+        "Insgesamt | Betriebe mit Erdbeeranbau | Anzahl",
+        "Insgesamt | Anbaufläche Erdbeeren | ha",
+        "Insgesamt | Erntemenge Erdbeeren | t"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freiland (im Ertrag) | Betriebe mit Erdbeeranbau | Anzahl']['2020']",
+      "data['Unter hohen begehb. Schutzabdeck. inkl. Gewächsh. | Betriebe mit Erdbeeranbau | Anzahl']['2022']",
+      "data['Insgesamt | Erntemenge Erdbeeren | t']['2024']"
+    ]
+  }
+}

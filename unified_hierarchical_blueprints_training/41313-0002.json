@@ -1,0 +1,108 @@
+{
+  "file_name": "41313-0002.xlsx",
+  "sheet_name": "41313-0002",
+  "title": [
+    "Betriebe mit Schweinehaltung: Deutschland, Stichmonat, Bestandsgrößenklassen",
+    "Viehbestandserhebung Schweine",
+    "Deutschland",
+    "Betriebe mit Schweinehaltung Schweine Stichmonat Bestandsgrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:40:52"
+  ],
+  "data": {
+    "05/2025 | 1 bis 99 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 850.0
+      },
+      "Schweine": {
+        "Anzahl": 61200.0
+      }
+    },
+    "05/2025 | 100 bis 249 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 1540.0
+      },
+      "Schweine": {
+        "Anzahl": 261700.0
+      }
+    },
+    "05/2025 | 250 bis 499 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 2050.0
+      },
+      "Schweine": {
+        "Anzahl": 758000.0
+      }
+    },
+    "05/2025 | 500 bis 999 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4110.0
+      },
+      "Schweine": {
+        "Anzahl": 3058500.0
+      }
+    },
+    "05/2025 | 1000 bis 1999 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4320.0
+      },
+      "Schweine": {
+        "Anzahl": 6057300.0
+      }
+    },
+    "05/2025 | 2000 bis 4999 Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 1850.0
+      },
+      "Schweine": {
+        "Anzahl": 5495300.0
+      }
+    },
+    "05/2025 | 5000 und mehr Tiere": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 520.0
+      },
+      "Schweine": {
+        "Anzahl": 5225300.0
+      }
+    },
+    "05/2025 | Insgesamt": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 15250.0
+      },
+      "Schweine": {
+        "Anzahl": 20917300.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": "<value>"
+      },
+      "Schweine": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "05/2025 | 1 bis 99 Tiere",
+        "05/2025 | 100 bis 249 Tiere",
+        "05/2025 | 250 bis 499 Tiere",
+        "05/2025 | 500 bis 999 Tiere",
+        "05/2025 | 1000 bis 1999 Tiere",
+        "05/2025 | 2000 bis 4999 Tiere",
+        "05/2025 | 5000 und mehr Tiere",
+        "05/2025 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['05/2025 | 1 bis 99 Tiere']['Betriebe mit Schweinehaltung']['Anzahl']",
+      "data['05/2025 | 1000 bis 1999 Tiere']['Schweine']['Anzahl']"
+    ]
+  }
+}

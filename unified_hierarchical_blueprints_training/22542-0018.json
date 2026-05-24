@@ -1,0 +1,100 @@
+{
+  "file_name": "22542-0018.xlsx",
+  "sheet_name": "22542-0018",
+  "title": [
+    "Einrichtungen der Jugendhilfe, Gruppen, Soll-Stellen, genehmigte Plätze, belegte Plätze: Deutschland, Stichtag, Art des Trägers",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Belegte Plätze in Einrichtungen der Jugendhilfe Einrichtungen der Jugendhilfe Genehmigte Plätze in Einrichtungen der Jugendhilfe Gruppen in Einrichtungen der Jugendhilfe Soll-Stellen in betriebserlaubnispfl.Einrichtungen Stichtag Art des Trägers"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:37"
+  ],
+  "data": {
+    "15.12.2022 | Öffentliche Träger": {
+      "Einrichtungen der Jugendhilfe": {
+        "Anzahl": 439.0
+      },
+      "Gruppen in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 641.0
+      },
+      "Soll-Stellen in betriebserlaubnispfl.Einrichtungen": {
+        "Anzahl": 5062.0
+      },
+      "Genehmigte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 9288.0
+      },
+      "Belegte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 8309.0
+      }
+    },
+    "15.12.2022 | Freie Träger": {
+      "Einrichtungen der Jugendhilfe": {
+        "Anzahl": 10297.0
+      },
+      "Gruppen in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 14556.0
+      },
+      "Soll-Stellen in betriebserlaubnispfl.Einrichtungen": {
+        "Anzahl": 81614.0
+      },
+      "Genehmigte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 145118.0
+      },
+      "Belegte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 131663.0
+      }
+    },
+    "15.12.2022 | Insgesamt": {
+      "Einrichtungen der Jugendhilfe": {
+        "Anzahl": 11152.0
+      },
+      "Gruppen in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 15197.0
+      },
+      "Soll-Stellen in betriebserlaubnispfl.Einrichtungen": {
+        "Anzahl": 86676.0
+      },
+      "Genehmigte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 154406.0
+      },
+      "Belegte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": 139972.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Einrichtungen der Jugendhilfe": {
+        "Anzahl": "<value>"
+      },
+      "Gruppen in Einrichtungen der Jugendhilfe": {
+        "Anzahl": "<value>"
+      },
+      "Soll-Stellen in betriebserlaubnispfl.Einrichtungen": {
+        "Anzahl": "<value>"
+      },
+      "Genehmigte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": "<value>"
+      },
+      "Belegte Plätze in Einrichtungen der Jugendhilfe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "15.12.2022 | Öffentliche Träger",
+        "15.12.2022 | Freie Träger",
+        "15.12.2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Öffentliche Träger']['Einrichtungen der Jugendhilfe']['Anzahl']",
+      "data['15.12.2022 | Freie Träger']['Soll-Stellen in betriebserlaubnispfl.Einrichtungen']['Anzahl']",
+      "data['15.12.2022 | Insgesamt']['Belegte Plätze in Einrichtungen der Jugendhilfe']['Anzahl']"
+    ]
+  }
+}

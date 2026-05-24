@@ -1,0 +1,58 @@
+{
+  "file_name": "41161-0001_1758638123217_de_flat.csv",
+  "sheet_name": "41161-0001_1758638123217_de_flat",
+  "title": [
+    "Strukturerhebung der Forstbetriebe",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Bundeswald": {
+      "Waldfläche": {
+        "ha": 306136.33
+      }
+    },
+    "Insgesamt": {
+      "Waldfläche": {
+        "ha": 10181972.15
+      }
+    },
+    "Körperschaftswald": {
+      "Waldfläche": {
+        "ha": 2199260.01
+      }
+    },
+    "Landeswald": {
+      "Waldfläche": {
+        "ha": 3301391.54
+      }
+    },
+    "Privatwald": {
+      "Waldfläche": {
+        "ha": 4375184.27
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Waldfläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Bundeswald",
+        "Insgesamt",
+        "Körperschaftswald",
+        "Landeswald",
+        "Privatwald"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bundeswald']['Waldfläche']['ha']"
+    ]
+  }
+}

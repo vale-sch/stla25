@@ -1,0 +1,158 @@
+{
+  "file_name": "41213-0001.xlsx",
+  "sheet_name": "41213-0001",
+  "title": [
+    "Anbaufläche (Zierpflanzen): Deutschland, Jahre (bis 2004), Pflanzenarten",
+    "Allgemeine Zierpflanzenerhebung",
+    "Deutschland",
+    "Anbaufläche (ha)"
+  ],
+  "footnotes": [
+    "______________",
+    "Bis 1988: Früheres Bundesgebiet.",
+    "1996, 2000 und 2004 wurde der Merkmalskatalog geändert;",
+    "daher ist ein Vergleich zu anderen Jahren nicht immer",
+    "gegeben.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:34:19"
+  ],
+  "data": {
+    "Blumenzwiebeln": {
+      "1969": 269.0,
+      "1972": 218.0,
+      "1975": 97.0,
+      "1978": 118.0,
+      "1981": 91.0,
+      "1984": 98.0,
+      "1988": 78.0,
+      "1992": 151.0,
+      "1996": ".",
+      "2000": 87.0,
+      "2004": 94.0
+    },
+    "Maiblumen": {
+      "1969": 124.0,
+      "1972": 125.0,
+      "1975": 93.0,
+      "1978": 92.0,
+      "1981": 75.0,
+      "1984": 71.0,
+      "1988": 116.0,
+      "1992": 67.0,
+      "1996": ".",
+      "2000": ".",
+      "2004": "."
+    },
+    "Blumenknollen": {
+      "1969": 104.0,
+      "1972": 122.0,
+      "1975": 79.0,
+      "1978": 66.0,
+      "1981": 50.0,
+      "1984": 49.0,
+      "1988": 47.0,
+      "1992": 53.0,
+      "1996": ".",
+      "2000": 28.0,
+      "2004": 21.0
+    },
+    "Blumensamen": {
+      "1969": 33.0,
+      "1972": 24.0,
+      "1975": 17.0,
+      "1978": 16.0,
+      "1981": 23.0,
+      "1984": 14.0,
+      "1988": 10.0,
+      "1992": 170.0,
+      "1996": ".",
+      "2000": 86.0,
+      "2004": 33.0
+    },
+    "Stauden": {
+      "1969": 232.0,
+      "1972": 224.0,
+      "1975": 191.0,
+      "1978": 195.0,
+      "1981": 190.0,
+      "1984": 207.0,
+      "1988": 234.0,
+      "1992": 317.0,
+      "1996": ".",
+      "2000": 390.0,
+      "2004": 140.0
+    },
+    "Sonstige Frühlings- und Sommerblumen": {
+      "1969": 580.0,
+      "1972": 685.0,
+      "1975": 598.0,
+      "1978": 653.0,
+      "1981": 689.0,
+      "1984": 747.0,
+      "1988": 164.0,
+      "1992": 126.0,
+      "1996": ".",
+      "2000": 187.0,
+      "2004": 81.0
+    },
+    "Mutterpflanzen und Samenträger": {
+      "1969": 68.0,
+      "1972": 74.0,
+      "1975": 64.0,
+      "1978": 72.0,
+      "1981": 72.0,
+      "1984": 98.0,
+      "1988": 76.0,
+      "1992": 90.0,
+      "1996": ".",
+      "2000": 41.0,
+      "2004": 22.0
+    },
+    "Stecklinge und Jungpflanzen": {
+      "1969": ".",
+      "1972": 730.0,
+      "1975": 800.0,
+      "1978": 911.0,
+      "1981": 1071.0,
+      "1984": 1233.0,
+      "1988": 1154.0,
+      "1992": 1345.0,
+      "1996": ".",
+      "2000": 542.0,
+      "2004": 246.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1969": "<value>",
+      "1972": "<value>",
+      "1975": "<value>",
+      "1978": "<value>",
+      "1981": "<value>",
+      "1984": "<value>",
+      "1988": "<value>",
+      "1992": "<value>",
+      "1996": "<value>",
+      "2000": "<value>",
+      "2004": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "Blumenzwiebeln",
+        "Maiblumen",
+        "Blumenknollen",
+        "Blumensamen",
+        "Stauden",
+        "Sonstige Frühlings- und Sommerblumen",
+        "Mutterpflanzen und Samenträger",
+        "Stecklinge und Jungpflanzen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Blumenzwiebeln']['1969']",
+      "data['Stauden']['1984']",
+      "data['Stecklinge und Jungpflanzen']['2004']"
+    ]
+  }
+}

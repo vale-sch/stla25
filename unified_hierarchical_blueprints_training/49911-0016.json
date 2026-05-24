@@ -1,0 +1,62 @@
+{
+  "file_name": "49911-0016.xlsx",
+  "sheet_name": "49911-0016",
+  "title": [
+    "Durchgeführte Trichinenuntersuchungen bei Schwarzwild: Deutschland, Jahre, Herkunft, Ergebnisse der Trichinenuntersuchungen",
+    "Fleischuntersuchungsstatistik",
+    "Deutschland",
+    "Durchgeführte Trichinenuntersuch. bei Schwarzwild Jahr Herkunft Ergebnisse der Trichinenuntersuchungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:32:21"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 6.0
+      }
+    },
+    "2024 | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 464128.0
+      }
+    },
+    "2024 | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    },
+    "2024 | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen",
+        "2024 | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen",
+        "2024 | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen",
+        "2024 | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Durchgeführte Trichinenuntersuch. bei Schwarzwild']['Anzahl']"
+    ]
+  }
+}

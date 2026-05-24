@@ -1,0 +1,456 @@
+{
+  "file_name": "46251-0006_1758647150653_de_flat.csv",
+  "sheet_name": "46251-0006_1758647150653_de_flat",
+  "title": [
+    "Statistik des Kraftfahrzeug- und Anhängerbestandes",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 01.01.2025"
+  ],
+  "footnotes": [],
+  "data": {
+    "Benzin": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 291970.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 1138255.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 1034696.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 6900294.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 5981572.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 7132580.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 3249698.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 3295671.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 29918520.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 893784.0
+        }
+      }
+    },
+    "Diesel": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 45131.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 313793.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 817526.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 1468590.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 4017497.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 4000353.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 1595992.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 1413606.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 13829261.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 156773.0
+        }
+      }
+    },
+    "Elektro": {
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 1651643.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 1651643.0
+        }
+      }
+    },
+    "Gas": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 2141.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 23124.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 26191.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 125074.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 59473.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 51605.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 52645.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 26006.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 373045.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 6786.0
+        }
+      }
+    },
+    "Hybrid (ohne Plug-in)": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 4.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 27.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 48.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 11262.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 60142.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 582165.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 1674958.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 258737.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 2589533.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 2190.0
+        }
+      }
+    },
+    "Insgesamt": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 339262.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 1475235.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 1878514.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 8506954.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 10126864.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 11916651.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 7308620.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 5071669.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 49339166.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 2715397.0
+        }
+      }
+    },
+    "Plug-in-Hybrid": {
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 4.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 2.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 13.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 2832.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 149731.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 735251.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 77610.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 967423.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 1980.0
+        }
+      }
+    },
+    "Sonstige Kraftstoffarten": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": 16.0
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": 32.0
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": 51.0
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": 1721.0
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": 5348.0
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": 217.0
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": 76.0
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": 39.0
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": 9741.0
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": 2241.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Euro 1": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 2": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 3": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 4": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 5": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 6 (ohne 6d und 6d-temp)": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 6d": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Euro 6d-temp": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige": {
+        "Personenkraftwagen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "Benzin",
+        "Diesel",
+        "Elektro",
+        "Gas",
+        "Hybrid (ohne Plug-in)",
+        "Insgesamt",
+        "Plug-in-Hybrid",
+        "Sonstige Kraftstoffarten"
+      ]
+    },
+    "example_access_paths": [
+      "data['Benzin']['Euro 1']['Personenkraftwagen']['Anzahl']",
+      "data['Hybrid (ohne Plug-in)']['Euro 6 (ohne 6d und 6d-temp)']['Personenkraftwagen']['Anzahl']",
+      "data['Sonstige Kraftstoffarten']['Sonstige']['Personenkraftwagen']['Anzahl']"
+    ]
+  }
+}

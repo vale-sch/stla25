@@ -1,0 +1,113 @@
+{
+  "file_name": "32151-0004_1758637457908_de_flat.csv",
+  "sheet_name": "32151-0004_1758637457908_de_flat",
+  "title": [
+    "Erhebung der gefährlichen Abfälle",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2005": {
+      "Insgesamt": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 17902148
+        }
+      },
+      "im eigenen Bundesland": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 12099252
+        }
+      },
+      "in anderen Bundesländern": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 5802897
+        }
+      }
+    },
+    "2006": {
+      "Insgesamt": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 17096385
+        }
+      },
+      "im eigenen Bundesland": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 11564763
+        }
+      },
+      "in anderen Bundesländern": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 5531623
+        }
+      }
+    },
+    "2007": {
+      "Insgesamt": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 16666523
+        }
+      },
+      "im eigenen Bundesland": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 11431408
+        }
+      },
+      "in anderen Bundesländern": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 5235114
+        }
+      }
+    },
+    "2008": {
+      "Insgesamt": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 17369297
+        }
+      },
+      "im eigenen Bundesland": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 11456907
+        }
+      },
+      "in anderen Bundesländern": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": 5912390
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": "<value>"
+        }
+      },
+      "im eigenen Bundesland": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": "<value>"
+        }
+      },
+      "in anderen Bundesländern": {
+        "Abgegebene Abfallmenge an Entsorger": {
+          "t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2005",
+        "2006",
+        "2007",
+        "2008"
+      ]
+    },
+    "example_access_paths": [
+      "data['2005']['Insgesamt']['Abgegebene Abfallmenge an Entsorger']['t']",
+      "data['2007']['im eigenen Bundesland']['Abgegebene Abfallmenge an Entsorger']['t']",
+      "data['2008']['in anderen Bundesländern']['Abgegebene Abfallmenge an Entsorger']['t']"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "file_name": "32311-0004_1758637567279_de_flat.csv",
+  "sheet_name": "32311-0004_1758637567279_de_flat",
+  "title": [
+    "Erhebung d. Unfälle mit wassergefährdenden Stoffen",
+    "Jahr: 2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Donau": {
+      "Freigesetzte Menge": {
+        "cbm": 1292.5
+      },
+      "Unfälle": {
+        "Anzahl": 311.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 808.8
+      }
+    },
+    "Eider": {
+      "Freigesetzte Menge": {
+        "cbm": 277.1
+      },
+      "Unfälle": {
+        "Anzahl": 24.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 166.5
+      }
+    },
+    "Elbe/Labe": {
+      "Freigesetzte Menge": {
+        "cbm": 4659.8
+      },
+      "Unfälle": {
+        "Anzahl": 351.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 3642.6
+      }
+    },
+    "Ems": {
+      "Freigesetzte Menge": {
+        "cbm": 169.8
+      },
+      "Unfälle": {
+        "Anzahl": 70.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 128.6
+      }
+    },
+    "Maas": {
+      "Freigesetzte Menge": {
+        "cbm": 16.1
+      },
+      "Unfälle": {
+        "Anzahl": 33.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 14.3
+      }
+    },
+    "Rhein": {
+      "Freigesetzte Menge": {
+        "cbm": 6333.6
+      },
+      "Unfälle": {
+        "Anzahl": 823.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 4890.0
+      }
+    },
+    "Schlei/Trave": {
+      "Freigesetzte Menge": {
+        "cbm": 1455.4
+      },
+      "Unfälle": {
+        "Anzahl": 31.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 1453.1
+      }
+    },
+    "Warnow/Peene": {
+      "Freigesetzte Menge": {
+        "cbm": 509.0
+      },
+      "Unfälle": {
+        "Anzahl": 10.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 453.6
+      }
+    },
+    "Weser": {
+      "Freigesetzte Menge": {
+        "cbm": 6244.7
+      },
+      "Unfälle": {
+        "Anzahl": 223.0
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": 6077.7
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Freigesetzte Menge": {
+        "cbm": "<value>"
+      },
+      "Unfälle": {
+        "Anzahl": "<value>"
+      },
+      "Wiedergewonnene Menge": {
+        "cbm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "Donau",
+        "Eider",
+        "Elbe/Labe",
+        "Ems",
+        "Maas",
+        "Rhein",
+        "Schlei/Trave",
+        "Warnow/Peene",
+        "Weser"
+      ]
+    },
+    "example_access_paths": [
+      "data['Donau']['Freigesetzte Menge']['cbm']",
+      "data['Maas']['Unfälle']['Anzahl']",
+      "data['Weser']['Wiedergewonnene Menge']['cbm']"
+    ]
+  }
+}

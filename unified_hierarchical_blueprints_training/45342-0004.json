@@ -1,0 +1,982 @@
+{
+  "file_name": "45342-0004.xlsx",
+  "sheet_name": "45342-0004",
+  "title": [
+    "Beschäftigte im Gastgewerbe: Deutschland, Jahre, Stellung im Beruf, Geschlecht, Wirtschaftszweige",
+    "Jahresstatistik im Gastgewerbe",
+    "Deutschland",
+    "Beschäftigte Jahr WZ2008 (ausgewählte Positionen): Gastgewerbe",
+    "Geschlecht Jahr WZ2008 (ausgewählte Positionen): Gastgewerbe Stellung im Beruf",
+    "Arbeitnehmer Insgesamt Jahr WZ2008 (ausgewählte Positionen): Gastgewerbe Sonstige Beschäftigte Tätige Inhaber männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "Beschäftigte: Anzahl am 30.09.",
+    "2006:",
+    "Das Bundesergebnis für 2006 enthält für Bremen geschätzte",
+    "Werte.",
+    "2009:",
+    "Aufgrund methodischer Änderungen sind die Jahreswerte 2009",
+    "nicht mit den Vorjahren vergleichbar.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:47:06"
+  ],
+  "data": {
+    "2020 | 2020": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 2020
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 2020
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 2020
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 2020
+          },
+          "weiblich": {
+            "Anzahl": 2020
+          },
+          "Insgesamt": {
+            "Anzahl": 2020
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Beherbergung": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 40180.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 388174.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 5914.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 161325.0
+          },
+          "weiblich": {
+            "Anzahl": 272944.0
+          },
+          "Insgesamt": {
+            "Anzahl": 434269.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Hotels, Gasthöfe und Pensionen": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 26456.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 332963.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 4171.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 133396.0
+          },
+          "weiblich": {
+            "Anzahl": 230194.0
+          },
+          "Insgesamt": {
+            "Anzahl": 363590.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Hotels (ohne Hotels garnis)": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 8156.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 227933.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1100.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 92256.0
+          },
+          "weiblich": {
+            "Anzahl": 144932.0
+          },
+          "Insgesamt": {
+            "Anzahl": 237189.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Hotels garnis": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 5284.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 43491.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 650.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 15132.0
+          },
+          "weiblich": {
+            "Anzahl": 34293.0
+          },
+          "Insgesamt": {
+            "Anzahl": 49425.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Gasthöfe": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 7753.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 49038.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1579.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 19480.0
+          },
+          "weiblich": {
+            "Anzahl": 38890.0
+          },
+          "Insgesamt": {
+            "Anzahl": 58370.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Pensionen": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 5264.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 12500.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 842.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 6528.0
+          },
+          "weiblich": {
+            "Anzahl": 12079.0
+          },
+          "Insgesamt": {
+            "Anzahl": 18606.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Ferienunterkünfte u. ähnliche Beherbergungsstätten": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 11048.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 38475.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1411.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 19313.0
+          },
+          "weiblich": {
+            "Anzahl": 31621.0
+          },
+          "Insgesamt": {
+            "Anzahl": 50934.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Erholungs- und Ferienheime": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 137.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 6445.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 27.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 1979.0
+          },
+          "weiblich": {
+            "Anzahl": 4630.0
+          },
+          "Insgesamt": {
+            "Anzahl": 6609.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Ferienzentren": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 29.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 5132.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 6.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 2139.0
+          },
+          "weiblich": {
+            "Anzahl": 3028.0
+          },
+          "Insgesamt": {
+            "Anzahl": 5167.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Ferienhäuser und Ferienwohnungen": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 10428.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 18707.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1296.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 11815.0
+          },
+          "weiblich": {
+            "Anzahl": 18616.0
+          },
+          "Insgesamt": {
+            "Anzahl": 30431.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Jugendherbergen und Hütten": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 454.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 8190.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 82.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 3379.0
+          },
+          "weiblich": {
+            "Anzahl": 5347.0
+          },
+          "Insgesamt": {
+            "Anzahl": 8727.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Campingplätze": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 1446.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 11318.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 139.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 6090.0
+          },
+          "weiblich": {
+            "Anzahl": 6813.0
+          },
+          "Insgesamt": {
+            "Anzahl": 12903.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Sonstige Beherbergungsstätten": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 1231.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 5419.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 192.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 2526.0
+          },
+          "weiblich": {
+            "Anzahl": 4316.0
+          },
+          "Insgesamt": {
+            "Anzahl": 6842.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Privatquartiere": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 929.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 1259.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 140.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 1059.0
+          },
+          "weiblich": {
+            "Anzahl": 1269.0
+          },
+          "Insgesamt": {
+            "Anzahl": 2328.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Sonstige Beherbergungsstätten a.n.g.": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 302.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 4159.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 53.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 1467.0
+          },
+          "weiblich": {
+            "Anzahl": 3047.0
+          },
+          "Insgesamt": {
+            "Anzahl": 4514.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Gastronomie": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 153410.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 1171767.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 25523.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 649310.0
+          },
+          "weiblich": {
+            "Anzahl": 701389.0
+          },
+          "Insgesamt": {
+            "Anzahl": 1350699.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Restaurants, Gaststätten, Imbissstuben, Cafes u.Ä.": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 117900.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 835545.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 17722.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 481740.0
+          },
+          "weiblich": {
+            "Anzahl": 489428.0
+          },
+          "Insgesamt": {
+            "Anzahl": 971168.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Restaurants mit herkömmlicher Bedienung": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 62993.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 513518.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 10138.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 295769.0
+          },
+          "weiblich": {
+            "Anzahl": 290880.0
+          },
+          "Insgesamt": {
+            "Anzahl": 586649.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Restaurants mit Selbstbedienung": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 2352.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 87840.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 519.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 46828.0
+          },
+          "weiblich": {
+            "Anzahl": 43883.0
+          },
+          "Insgesamt": {
+            "Anzahl": 90711.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Imbissstuben und Ähnliches": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 33123.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 113563.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 4416.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 89779.0
+          },
+          "weiblich": {
+            "Anzahl": 61322.0
+          },
+          "Insgesamt": {
+            "Anzahl": 151101.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Cafes": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 11720.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 77257.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1895.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 29504.0
+          },
+          "weiblich": {
+            "Anzahl": 61369.0
+          },
+          "Insgesamt": {
+            "Anzahl": 90873.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Eissalons": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 7713.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 43367.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 754.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 19860.0
+          },
+          "weiblich": {
+            "Anzahl": 31974.0
+          },
+          "Insgesamt": {
+            "Anzahl": 51834.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Caterer und sonstige Verpflegungsdienstleistungen": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 11660.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 226828.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 1035.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 99185.0
+          },
+          "weiblich": {
+            "Anzahl": 140337.0
+          },
+          "Insgesamt": {
+            "Anzahl": 239522.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Event-Caterer": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 4593.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 58513.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 448.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 35038.0
+          },
+          "weiblich": {
+            "Anzahl": 28517.0
+          },
+          "Insgesamt": {
+            "Anzahl": 63555.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Erbringung sonstiger Verpflegungsdienstleistungen": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 7066.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 168315.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 586.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 64147.0
+          },
+          "weiblich": {
+            "Anzahl": 111820.0
+          },
+          "Insgesamt": {
+            "Anzahl": 175967.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Ausschank von Getränken": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 23850.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 109393.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 6766.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 68385.0
+          },
+          "weiblich": {
+            "Anzahl": 71624.0
+          },
+          "Insgesamt": {
+            "Anzahl": 140009.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Schankwirtschaften": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 18723.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 77880.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 5758.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 48134.0
+          },
+          "weiblich": {
+            "Anzahl": 54226.0
+          },
+          "Insgesamt": {
+            "Anzahl": 102360.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Diskotheken und Tanzlokale": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 441.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 8151.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 148.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 4521.0
+          },
+          "weiblich": {
+            "Anzahl": 4220.0
+          },
+          "Insgesamt": {
+            "Anzahl": 8741.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Bars": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 2250.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 14578.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 164.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 9642.0
+          },
+          "weiblich": {
+            "Anzahl": 7350.0
+          },
+          "Insgesamt": {
+            "Anzahl": 16992.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Vergnügungslokale": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 179.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 2075.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 0.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 813.0
+          },
+          "weiblich": {
+            "Anzahl": 1440.0
+          },
+          "Insgesamt": {
+            "Anzahl": 2254.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Sonstige getränkegeprägte Gastronomie": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 2257.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 6709.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 696.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 5275.0
+          },
+          "weiblich": {
+            "Anzahl": 4387.0
+          },
+          "Insgesamt": {
+            "Anzahl": 9663.0
+          }
+        }
+      }
+    },
+    "2020 | 2020 | Gaststättengewerbe": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 141750.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 944939.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 24488.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 550125.0
+          },
+          "weiblich": {
+            "Anzahl": 561052.0
+          },
+          "Insgesamt": {
+            "Anzahl": 1111177.0
+          }
+        }
+      }
+    },
+    "2020 | WZ08-55-01 | Gastgewerbe": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": 193590.0
+          },
+          "Arbeitnehmer": {
+            "Anzahl": 1559941.0
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": 31437.0
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": 810635.0
+          },
+          "weiblich": {
+            "Anzahl": 974332.0
+          },
+          "Insgesamt": {
+            "Anzahl": 1784968.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beschäftigte": {
+        "Stellung im Beruf": {
+          "Tätige Inhaber": {
+            "Anzahl": "<value>"
+          },
+          "Arbeitnehmer": {
+            "Anzahl": "<value>"
+          },
+          "Sonstige Beschäftigte": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Geschlecht": {
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          },
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 34,
+      "total_count": 34,
+      "sampled_headers": [
+        "2020 | 2020",
+        "2020 | 2020 | Beherbergung",
+        "2020 | 2020 | Hotels, Gasthöfe und Pensionen",
+        "2020 | 2020 | Hotels (ohne Hotels garnis)",
+        "2020 | 2020 | Hotels garnis",
+        "2020 | 2020 | Gasthöfe",
+        "2020 | 2020 | Pensionen",
+        "2020 | 2020 | Ferienunterkünfte u. ähnliche Beherbergungsstätten",
+        "2020 | 2020 | Erholungs- und Ferienheime",
+        "2020 | 2020 | Ferienzentren",
+        "2020 | 2020 | Ferienhäuser und Ferienwohnungen",
+        "2020 | 2020 | Jugendherbergen und Hütten",
+        "2020 | 2020 | Campingplätze",
+        "2020 | 2020 | Sonstige Beherbergungsstätten",
+        "2020 | 2020 | Privatquartiere",
+        "2020 | 2020 | Sonstige Beherbergungsstätten a.n.g.",
+        "2020 | 2020 | Gastronomie",
+        "2020 | 2020 | Restaurants, Gaststätten, Imbissstuben, Cafes u.Ä.",
+        "2020 | 2020 | Restaurants mit herkömmlicher Bedienung",
+        "2020 | 2020 | Restaurants mit Selbstbedienung",
+        "2020 | 2020 | Imbissstuben und Ähnliches",
+        "2020 | 2020 | Cafes",
+        "2020 | 2020 | Eissalons",
+        "2020 | 2020 | Caterer und sonstige Verpflegungsdienstleistungen",
+        "2020 | 2020 | Event-Caterer",
+        "2020 | 2020 | Erbringung sonstiger Verpflegungsdienstleistungen",
+        "2020 | 2020 | Ausschank von Getränken",
+        "2020 | 2020 | Schankwirtschaften",
+        "2020 | 2020 | Diskotheken und Tanzlokale",
+        "2020 | 2020 | Bars",
+        "2020 | 2020 | Vergnügungslokale",
+        "2020 | 2020 | Sonstige getränkegeprägte Gastronomie",
+        "2020 | 2020 | Gaststättengewerbe",
+        "2020 | WZ08-55-01 | Gastgewerbe"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020 | 2020']['Beschäftigte']['Stellung im Beruf']['Tätige Inhaber']['Anzahl']",
+      "data['2020 | 2020 | Restaurants, Gaststätten, Imbissstuben, Cafes u.Ä.']['Beschäftigte']['Geschlecht']['männlich']['Anzahl']",
+      "data['2020 | WZ08-55-01 | Gastgewerbe']['Beschäftigte']['Geschlecht']['Insgesamt']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "file_name": "21431-0006.xlsx",
+  "sheet_name": "21431-0006",
+  "title": [
+    "Stipendiaten: Deutschland, Jahre, Geschlecht, Fördermonate",
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland",
+    "Stipendiaten (Anzahl)",
+    "Geschlecht Jahr Fördermonate"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:42:26"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": 2024,
+        "weiblich": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | 1 Monat": {
+      "Geschlecht": {
+        "männlich": 76.0,
+        "weiblich": 93.0,
+        "Insgesamt": 169.0
+      }
+    },
+    "2024 | 2 Monate": {
+      "Geschlecht": {
+        "männlich": 205.0,
+        "weiblich": 224.0,
+        "Insgesamt": 429.0
+      }
+    },
+    "2024 | 3 Monate": {
+      "Geschlecht": {
+        "männlich": 5630.0,
+        "weiblich": 6119.0,
+        "Insgesamt": 11749.0
+      }
+    },
+    "2024 | 4 Monate": {
+      "Geschlecht": {
+        "männlich": 867.0,
+        "weiblich": 836.0,
+        "Insgesamt": 1703.0
+      }
+    },
+    "2024 | 5 Monate": {
+      "Geschlecht": {
+        "männlich": 129.0,
+        "weiblich": 126.0,
+        "Insgesamt": 255.0
+      }
+    },
+    "2024 | 6 Monate": {
+      "Geschlecht": {
+        "männlich": 466.0,
+        "weiblich": 469.0,
+        "Insgesamt": 935.0
+      }
+    },
+    "2024 | 7 Monate": {
+      "Geschlecht": {
+        "männlich": 107.0,
+        "weiblich": 135.0,
+        "Insgesamt": 242.0
+      }
+    },
+    "2024 | 8 Monate": {
+      "Geschlecht": {
+        "männlich": 761.0,
+        "weiblich": 728.0,
+        "Insgesamt": 1489.0
+      }
+    },
+    "2024 | 9 Monate": {
+      "Geschlecht": {
+        "männlich": 4482.0,
+        "weiblich": 5143.0,
+        "Insgesamt": 9625.0
+      }
+    },
+    "2024 | 10 Monate": {
+      "Geschlecht": {
+        "männlich": 96.0,
+        "weiblich": 100.0,
+        "Insgesamt": 196.0
+      }
+    },
+    "2024 | 11 Monate": {
+      "Geschlecht": {
+        "männlich": 33.0,
+        "weiblich": 25.0,
+        "Insgesamt": 58.0
+      }
+    },
+    "2024 | 12 Monate": {
+      "Geschlecht": {
+        "männlich": 2788.0,
+        "weiblich": 3395.0,
+        "Insgesamt": 6183.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 15640.0,
+        "weiblich": 17393.0,
+        "Insgesamt": 33033.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "2024",
+        "2024 | 1 Monat",
+        "2024 | 2 Monate",
+        "2024 | 3 Monate",
+        "2024 | 4 Monate",
+        "2024 | 5 Monate",
+        "2024 | 6 Monate",
+        "2024 | 7 Monate",
+        "2024 | 8 Monate",
+        "2024 | 9 Monate",
+        "2024 | 10 Monate",
+        "2024 | 11 Monate",
+        "2024 | 12 Monate",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']",
+      "data['2024 | 7 Monate']['Geschlecht']['weiblich']",
+      "data['2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

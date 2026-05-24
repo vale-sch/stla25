@@ -1,0 +1,106 @@
+{
+  "file_name": "21241-0007_1758632326896_de_flat.csv",
+  "sheet_name": "21241-0007_1758632326896_de_flat",
+  "title": [
+    "Pflegeausbildungsstatistik",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2020": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 3681.0
+        }
+      }
+    },
+    "31.12.2021": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 5070.0
+        }
+      }
+    },
+    "31.12.2022": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 17982.0
+        }
+      },
+      "Prüfung bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 129.0
+        }
+      }
+    },
+    "31.12.2023": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 21141.0
+        }
+      },
+      "Prüfung bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 33570.0
+        }
+      },
+      "Prüfung endgültig nicht bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 702.0
+        }
+      }
+    },
+    "31.12.2024": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 24081.0
+        }
+      },
+      "Prüfung bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 37419.0
+        }
+      },
+      "Prüfung endgültig nicht bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": 1683.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beendigung der Ausbildung ohne Prüfung": {
+        "Beendete Ausbildungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Prüfung bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Prüfung endgültig nicht bestanden": {
+        "Beendete Ausbildungen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Beendigung der Ausbildung ohne Prüfung']['Beendete Ausbildungen']['Anzahl']",
+      "data['31.12.2022']['Prüfung bestanden']['Beendete Ausbildungen']['Anzahl']",
+      "data['31.12.2024']['Prüfung endgültig nicht bestanden']['Beendete Ausbildungen']['Anzahl']"
+    ]
+  }
+}

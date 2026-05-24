@@ -1,0 +1,121 @@
+{
+  "file_name": "61311-0007_1758649453244_de_flat.csv",
+  "sheet_name": "61311-0007_1758649453244_de_flat",
+  "title": [
+    "Erzeugerpreisindizes für Dienstleistungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2015": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 61.0
+      },
+      "in": {
+        "%": "."
+      }
+    },
+    "2016": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 56.4
+      },
+      "in": {
+        "%": -7.5
+      }
+    },
+    "2017": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 59.7
+      },
+      "in": {
+        "%": 5.9
+      }
+    },
+    "2018": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 63.4
+      },
+      "in": {
+        "%": 6.2
+      }
+    },
+    "2019": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 62.2
+      },
+      "in": {
+        "%": -1.9
+      }
+    },
+    "2020": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 86.1
+      },
+      "in": {
+        "%": 38.4
+      }
+    },
+    "2021": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 100.0
+      },
+      "in": {
+        "%": 16.1
+      }
+    },
+    "2022": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 121.4
+      },
+      "in": {
+        "%": 21.4
+      }
+    },
+    "2023": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 80.3
+      },
+      "in": {
+        "%": -33.9
+      }
+    },
+    "2024": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": 77.5
+      },
+      "in": {
+        "%": -3.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erzeugerpreisindex für die Luftfracht": {
+        "2021=100": "<value>"
+      },
+      "in": {
+        "%": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2015']['Erzeugerpreisindex für die Luftfracht']['2021=100']",
+      "data['2020']['in']['%']"
+    ]
+  }
+}

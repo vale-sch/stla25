@@ -1,0 +1,135 @@
+{
+  "file_name": "46331-0101.xlsx",
+  "sheet_name": "46331-0101",
+  "title": [
+    "Empfang und Versand von Gütern (Seegüterumschlag deutscher Häfen): Deutschland, Jahre (bis 2010), Güterabteilungen/ Gütergruppen",
+    "Seeverkehrsstatistik",
+    "Deutschland",
+    "Empfang von Gütern Jahr Güterverzeichnis f.d.Verkehrsstatistik-Abteilungen Versand von Gütern"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:27:27"
+  ],
+  "data": {
+    "2010 | 2010": {
+      "Empfang von Gütern": {
+        "t": 2010
+      },
+      "Versand von Gütern": {
+        "t": 2010
+      }
+    },
+    "2010 | 2010 | Land-, forstwirtschaftliche und verw. Erzeugnisse": {
+      "Empfang von Gütern": {
+        "t": 10351731.0
+      },
+      "Versand von Gütern": {
+        "t": 10749750.0
+      }
+    },
+    "2010 | 2010 | Andere Nahrungs- und Futtermittel": {
+      "Empfang von Gütern": {
+        "t": 14485871.0
+      },
+      "Versand von Gütern": {
+        "t": 8777299.0
+      }
+    },
+    "2010 | 2010 | Feste mineralische Brennstoffe": {
+      "Empfang von Gütern": {
+        "t": 14133142.0
+      },
+      "Versand von Gütern": {
+        "t": 216378.0
+      }
+    },
+    "2010 | 2010 | Erdöl, Mineralölerzeugnisse, Gase": {
+      "Empfang von Gütern": {
+        "t": 39068480.0
+      },
+      "Versand von Gütern": {
+        "t": 4198605.0
+      }
+    },
+    "2010 | 2010 | Erze und Metallabfälle": {
+      "Empfang von Gütern": {
+        "t": 18303158.0
+      },
+      "Versand von Gütern": {
+        "t": 2158245.0
+      }
+    },
+    "2010 | 2010 | Eisen, Stahl und NE-Metalle (einschl. Halbzeug)": {
+      "Empfang von Gütern": {
+        "t": 3619237.0
+      },
+      "Versand von Gütern": {
+        "t": 6740189.0
+      }
+    },
+    "2010 | 2010 | Steine und Erden (einschließlich Baustoffe)": {
+      "Empfang von Gütern": {
+        "t": 9569413.0
+      },
+      "Versand von Gütern": {
+        "t": 4801564.0
+      }
+    },
+    "2010 | 2010 | Düngemittel": {
+      "Empfang von Gütern": {
+        "t": 1685385.0
+      },
+      "Versand von Gütern": {
+        "t": 3184411.0
+      }
+    },
+    "2010 | 2010 | Chemische Erzeugnisse": {
+      "Empfang von Gütern": {
+        "t": 9308970.0
+      },
+      "Versand von Gütern": {
+        "t": 12994118.0
+      }
+    },
+    "2010 | GV9 | Fahrzeuge, Maschinen, sonst. Halb- und Fertigwaren": {
+      "Empfang von Gütern": {
+        "t": 49420770.0
+      },
+      "Versand von Gütern": {
+        "t": 52186757.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfang von Gütern": {
+        "t": "<value>"
+      },
+      "Versand von Gütern": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2010 | 2010",
+        "2010 | 2010 | Land-, forstwirtschaftliche und verw. Erzeugnisse",
+        "2010 | 2010 | Andere Nahrungs- und Futtermittel",
+        "2010 | 2010 | Feste mineralische Brennstoffe",
+        "2010 | 2010 | Erdöl, Mineralölerzeugnisse, Gase",
+        "2010 | 2010 | Erze und Metallabfälle",
+        "2010 | 2010 | Eisen, Stahl und NE-Metalle (einschl. Halbzeug)",
+        "2010 | 2010 | Steine und Erden (einschließlich Baustoffe)",
+        "2010 | 2010 | Düngemittel",
+        "2010 | 2010 | Chemische Erzeugnisse",
+        "2010 | GV9 | Fahrzeuge, Maschinen, sonst. Halb- und Fertigwaren"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010 | 2010']['Empfang von Gütern']['t']",
+      "data['2010 | 2010 | Erze und Metallabfälle']['Versand von Gütern']['t']"
+    ]
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "file_name": "81511-0011.xlsx",
+  "sheet_name": "81511-0011",
+  "title": [
+    "Erwerbstätige, Arbeitnehmer (im Inland) (Revision 2024): Deutschland, Jahre, Produktionsbereiche",
+    "Input-Output-Rechnung",
+    "Deutschland",
+    "Arbeitnehmer (im Inland) Erwerbstätige (im Inland) Jahr CPA 2008: Produktionsbereiche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:15"
+  ],
+  "data": {
+    "2022 | 2022": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2022
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2022
+      }
+    },
+    "2022 | 2022 | Erz.d. Landwirtschaft u. Jagd sowie damit verb. DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 506.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 299.0
+      }
+    },
+    "2022 | 2022 | Forstwirtschaftl. Erzeugnisse und Dienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 42.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 34.0
+      }
+    },
+    "2022 | 2022 | Fische und Fischereierz., Aquakulturerz., DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 4.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 3.0
+      }
+    },
+    "2022 | 2022 | Kohle": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 11.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 11.0
+      }
+    },
+    "2022 | 2022 | Erdöl und Erdgas": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 5.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 5.0
+      }
+    },
+    "2022 | 2022 | Erze, Steine und Erden, sonstige Bergbauerz., DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 46.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 44.0
+      }
+    },
+    "2022 | 2022 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 859.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 826.0
+      }
+    },
+    "2022 | 2022 | Textilien, Bekleidung, Leder und Lederwaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 110.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 102.0
+      }
+    },
+    "2022 | 2022 | Holz,Holz- u.Korkwaren (oh.Möbel),Flecht- u.Korbw.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 137.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 123.0
+      }
+    },
+    "2022 | 2022 | Papier, Pappe und Waren daraus": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 120.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 118.0
+      }
+    },
+    "2022 | 2022 | DL d.Vervielf. v. besp.Ton-, Bild- u. Datenträgern": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 125.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 113.0
+      }
+    },
+    "2022 | 2022 | Kokerei- und Mineralölerzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 16.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 16.0
+      }
+    },
+    "2022 | 2022 | Chemische Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 241.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 237.0
+      }
+    },
+    "2022 | 2022 | Pharmazeutische Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 58.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 57.0
+      }
+    },
+    "2022 | 2022 | Gummi- und Kunststoffwaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 403.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 394.0
+      }
+    },
+    "2022 | 2022 | Glas und Glaswaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 55.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 54.0
+      }
+    },
+    "2022 | 2022 | Keramik, bearbeitete Steine und Erden": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 166.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 156.0
+      }
+    },
+    "2022 | 2022 | Roheisen, Stahl, Erz.d.erst. Bearb.v.Eisen u.Stahl": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 97.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 96.0
+      }
+    },
+    "2022 | 2022 | NE-Metalle und Halbzeug daraus": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 47.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 46.0
+      }
+    },
+    "2022 | 2022 | Gießereierzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 81.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 80.0
+      }
+    },
+    "2022 | 2022 | Metallerzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 866.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 816.0
+      }
+    },
+    "2022 | 2022 | Datenverarbeitungsgeräte, elektr.u.opt.Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 276.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 268.0
+      }
+    },
+    "2022 | 2022 | Elektrische Ausrüstungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 405.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 398.0
+      }
+    },
+    "2022 | 2022 | Maschinen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 932.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 915.0
+      }
+    },
+    "2022 | 2022 | Kraftwagen und Kraftwagenteile": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 261.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 258.0
+      }
+    },
+    "2022 | 2022 | Sonstige Fahrzeuge": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 115.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 114.0
+      }
+    },
+    "2022 | 2022 | Möbel und Waren, a.n.g.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 380.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 347.0
+      }
+    },
+    "2022 | 2022 | Rep.- u.Installationsarb. an Maschinen u. Ausrüst.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 332.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 312.0
+      }
+    },
+    "2022 | 2022 | Elektr.Strom,DL d.Elektriz.-,Wärme-u.Kälteversorg.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 181.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 181.0
+      }
+    },
+    "2022 | 2022 | Indust.erz.Gase, Dienstleistungen d.Gasversorgung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 33.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 33.0
+      }
+    },
+    "2022 | 2022 | Wasser, DL d. Wasserversorgung u.d. Wasserhandels": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 41.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 41.0
+      }
+    },
+    "2022 | 2022 | DL d. Abwasser-, Abfallentsorgung u. Rückgewinnung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 255.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 247.0
+      }
+    },
+    "2022 | 2022 | Hochbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 372.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 310.0
+      }
+    },
+    "2022 | 2022 | Tiefbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 290.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 280.0
+      }
+    },
+    "2022 | 2022 | Vorb.Baustellen-,Bauinstallations-,Ausbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1996.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1620.0
+      }
+    },
+    "2022 | 2022 | Handelsleist.m. Kfz,Instandh.- u. Rep.-Arb. an Kfz": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1136.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1039.0
+      }
+    },
+    "2022 | 2022 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2056.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1944.0
+      }
+    },
+    "2022 | 2022 | Einzelhandelsleistungen (ohne Handelsleist.m.Kfz)": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 3410.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 3132.0
+      }
+    },
+    "2022 | 2022 | Landverkehrs- u. Transportleist. in Rohrfernleit.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 975.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 909.0
+      }
+    },
+    "2022 | 2022 | Schifffahrtsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 10.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 7.0
+      }
+    },
+    "2022 | 2022 | Luftfahrtleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 61.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 61.0
+      }
+    },
+    "2022 | 2022 | Lagereileist., sonst.Unterstützungs-DL f.d.Verkehr": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 761.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 742.0
+      }
+    },
+    "2022 | 2022 | Post-DL und private Kurier- und Express-DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 570.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 557.0
+      }
+    },
+    "2022 | 2022 | Beherbergungs- und Gastronomiedienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1878.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1667.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen des Verlagswesen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 229.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 221.0
+      }
+    },
+    "2022 | 2022 | DL v. audiovis.Med., Musikverlag. u.RF-veranstalt.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 129.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 116.0
+      }
+    },
+    "2022 | 2022 | Telekommunikationsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 104.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 102.0
+      }
+    },
+    "2022 | 2022 | IT- und Informationsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1115.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1011.0
+      }
+    },
+    "2022 | 2022 | Finanzdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 541.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 541.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen v.Versicherungen u.Pensionskassen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 158.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 158.0
+      }
+    },
+    "2022 | 2022 | Mit Finanz- u.Versicherungs-DL verbundene Dienstl.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 350.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 224.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen d. Grundstücks- u.Wohnungswesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 541.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 488.0
+      }
+    },
+    "2022 | 2022 | DL der Rechts-, Steuer- und Unternehmensberatung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1522.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1255.0
+      }
+    },
+    "2022 | 2022 | DL v.Arch.-/Ing.-büros,techn.,phys.,chem.Unters.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 819.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 682.0
+      }
+    },
+    "2022 | 2022 | Forschungs- und Entwicklungsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 763.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 756.0
+      }
+    },
+    "2022 | 2022 | Werbe- und Marktforschungsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 219.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 187.0
+      }
+    },
+    "2022 | 2022 | Sonst. freiberufl.,wiss.,techn. u.veterinärmed. DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 254.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 160.0
+      }
+    },
+    "2022 | 2022 | Dienstleist. der Vermietung v. beweglichen Sachen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 206.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 178.0
+      }
+    },
+    "2022 | 2022 | DL d. Vermittlung u. Überlassung v.Arbeitskräften": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 894.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 885.0
+      }
+    },
+    "2022 | 2022 | DL v. Reisebüros, -veranstaltern u. sonst. Reserv.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 75.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 64.0
+      }
+    },
+    "2022 | 2022 | Wach-, Sicherheits-DL, wirtschaftliche DL a.n.g": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2148.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1965.0
+      }
+    },
+    "2022 | 2022 | DL d. öffentlichen Verwaltung und der Verteidigung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2438.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2438.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen der Sozialversicherung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 400.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 400.0
+      }
+    },
+    "2022 | 2022 | Erziehungs- und Unterrichtsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2675.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2476.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen des Gesundheitswesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 3401.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 3031.0
+      }
+    },
+    "2022 | 2022 | Dienstleistungen von Heimen und des Sozialwesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2926.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2845.0
+      }
+    },
+    "2022 | 2022 | Dienstleist. der Kunst, Kultur u. des Glücksspiels": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 394.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 256.0
+      }
+    },
+    "2022 | 2022 | DL des Sports, der Unterhaltung und der Erholung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 259.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 230.0
+      }
+    },
+    "2022 | 2022 | DL d. Interessenvertr., kirchl. u.sonst. Vereinig.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 699.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 699.0
+      }
+    },
+    "2022 | 2022 | Reparaturarbeiten an DV-Geräten u. Gebrauchsgütern": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 62.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 41.0
+      }
+    },
+    "2022 | 2022 | Sonstige überwiegend persönliche Dienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 689.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 416.0
+      }
+    },
+    "2022 | CPA08-97-01 | Waren u.Dienstleistungen privater Haushalte o.a.S.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 944.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 944.0
+      }
+    },
+    "2022 | CPA08-97-01 | Insgesamt": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 45675.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 41781.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erwerbstätige (im Inland)": {
+        "1000": "<value>"
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 74,
+      "sampled_headers": [
+        "2022 | 2022",
+        "2022 | 2022 | Erz.d. Landwirtschaft u. Jagd sowie damit verb. DL",
+        "2022 | 2022 | Fische und Fischereierz., Aquakulturerz., DL",
+        "2022 | 2022 | Kohle",
+        "2022 | 2022 | Erze, Steine und Erden, sonstige Bergbauerz., DL",
+        "2022 | 2022 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.",
+        "2022 | 2022 | Textilien, Bekleidung, Leder und Lederwaren",
+        "2022 | 2022 | Holz,Holz- u.Korkwaren (oh.Möbel),Flecht- u.Korbw.",
+        "2022 | 2022 | Papier, Pappe und Waren daraus",
+        "2022 | 2022 | DL d.Vervielf. v. besp.Ton-, Bild- u. Datenträgern",
+        "2022 | 2022 | Kokerei- und Mineralölerzeugnisse",
+        "2022 | 2022 | Pharmazeutische Erzeugnisse",
+        "2022 | 2022 | Glas und Glaswaren",
+        "2022 | 2022 | Keramik, bearbeitete Steine und Erden",
+        "2022 | 2022 | Roheisen, Stahl, Erz.d.erst. Bearb.v.Eisen u.Stahl",
+        "2022 | 2022 | Gießereierzeugnisse",
+        "2022 | 2022 | Datenverarbeitungsgeräte, elektr.u.opt.Erzeugnisse",
+        "2022 | 2022 | Elektrische Ausrüstungen",
+        "2022 | 2022 | Kraftwagen und Kraftwagenteile",
+        "2022 | 2022 | Möbel und Waren, a.n.g.",
+        "2022 | 2022 | Rep.- u.Installationsarb. an Maschinen u. Ausrüst.",
+        "2022 | 2022 | Elektr.Strom,DL d.Elektriz.-,Wärme-u.Kälteversorg.",
+        "2022 | 2022 | Indust.erz.Gase, Dienstleistungen d.Gasversorgung",
+        "2022 | 2022 | Wasser, DL d. Wasserversorgung u.d. Wasserhandels",
+        "2022 | 2022 | DL d. Abwasser-, Abfallentsorgung u. Rückgewinnung",
+        "2022 | 2022 | Tiefbauarbeiten",
+        "2022 | 2022 | Vorb.Baustellen-,Bauinstallations-,Ausbauarbeiten",
+        "2022 | 2022 | Handelsleist.m. Kfz,Instandh.- u. Rep.-Arb. an Kfz",
+        "2022 | 2022 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)",
+        "2022 | 2022 | Einzelhandelsleistungen (ohne Handelsleist.m.Kfz)",
+        "2022 | 2022 | Schifffahrtsleistungen",
+        "2022 | 2022 | Lagereileist., sonst.Unterstützungs-DL f.d.Verkehr",
+        "2022 | 2022 | Post-DL und private Kurier- und Express-DL",
+        "2022 | 2022 | Dienstleistungen des Verlagswesen",
+        "2022 | 2022 | DL v. audiovis.Med., Musikverlag. u.RF-veranstalt.",
+        "2022 | 2022 | IT- und Informationsdienstleistungen",
+        "2022 | 2022 | Dienstleistungen v.Versicherungen u.Pensionskassen",
+        "2022 | 2022 | Dienstleistungen d. Grundstücks- u.Wohnungswesens",
+        "2022 | 2022 | DL der Rechts-, Steuer- und Unternehmensberatung",
+        "2022 | 2022 | DL v.Arch.-/Ing.-büros,techn.,phys.,chem.Unters.",
+        "2022 | 2022 | Werbe- und Marktforschungsleistungen",
+        "2022 | 2022 | Sonst. freiberufl.,wiss.,techn. u.veterinärmed. DL",
+        "2022 | 2022 | DL d. Vermittlung u. Überlassung v.Arbeitskräften",
+        "2022 | 2022 | DL v. Reisebüros, -veranstaltern u. sonst. Reserv.",
+        "2022 | 2022 | Wach-, Sicherheits-DL, wirtschaftliche DL a.n.g",
+        "2022 | 2022 | Dienstleistungen der Sozialversicherung",
+        "2022 | 2022 | Dienstleistungen des Gesundheitswesens",
+        "2022 | 2022 | Dienstleist. der Kunst, Kultur u. des Glücksspiels",
+        "2022 | 2022 | DL des Sports, der Unterhaltung und der Erholung",
+        "2022 | 2022 | DL d. Interessenvertr., kirchl. u.sonst. Vereinig."
+      ]
+    },
+    "example_access_paths": [
+      "data['2022 | 2022']['Erwerbstätige (im Inland)']['1000']",
+      "data['2022 | 2022 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)']['Arbeitnehmer (im Inland)']['1000']"
+    ]
+  }
+}

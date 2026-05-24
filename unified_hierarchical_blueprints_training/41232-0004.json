@@ -1,0 +1,196 @@
+{
+  "file_name": "41232-0004.xlsx",
+  "sheet_name": "41232-0004",
+  "title": [
+    "Betriebe mit ökologischem Strauchbeerenanbau, Ökologische Anbaufläche, Ökologisch erzeugte Erntemenge: Deutschland, Jahre",
+    "Erhebung über Strauchbeeren",
+    "Deutschland",
+    "Betriebe mit ökologischem Strauchbeerenanbau Jahr Ökologisch erzeugte Erntemenge Ökologische Anbaufläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:36:51"
+  ],
+  "data": {
+    "2012": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 187.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 1546.4
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 2605.9
+      }
+    },
+    "2013": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 203.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 1666.13
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 3081.9
+      }
+    },
+    "2014": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 214.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 1865.33
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 3740.4
+      }
+    },
+    "2015": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 236.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2034.17
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4021.1
+      }
+    },
+    "2016": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 250.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2331.11
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4488.4
+      }
+    },
+    "2017": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 241.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2550.92
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 5219.0
+      }
+    },
+    "2018": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 268.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2816.28
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 5642.8
+      }
+    },
+    "2019": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 294.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2969.38
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4278.3
+      }
+    },
+    "2020": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 296.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2991.78
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 3582.5
+      }
+    },
+    "2021": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 298.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2940.22
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 7138.4
+      }
+    },
+    "2022": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 303.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2828.83
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4510.6
+      }
+    },
+    "2023": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 310.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2893.49
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4883.0
+      }
+    },
+    "2024": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": 297.0
+      },
+      "Ökologische Anbaufläche": {
+        "ha": 2983.38
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": 4158.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit ökologischem Strauchbeerenanbau": {
+        "Anzahl": "<value>"
+      },
+      "Ökologische Anbaufläche": {
+        "ha": "<value>"
+      },
+      "Ökologisch erzeugte Erntemenge": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Betriebe mit ökologischem Strauchbeerenanbau']['Anzahl']",
+      "data['2018']['Ökologische Anbaufläche']['ha']",
+      "data['2024']['Ökologisch erzeugte Erntemenge']['t']"
+    ]
+  }
+}

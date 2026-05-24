@@ -1,0 +1,69 @@
+{
+  "file_name": "41255-0005.xlsx",
+  "sheet_name": "41255-0005",
+  "title": [
+    "Bestand an Schaumwein: Deutschland, Jahre, Bestandsort, Herkunft des Weins",
+    "Erhebung der Weinbestände",
+    "Deutschland",
+    "Bestand an Schaumwein (hl)",
+    "Herkunft des Weins Jahr Bestandsort"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:45:23"
+  ],
+  "data": {
+    "2024": {
+      "Herkunft des Weins": {
+        "Europäische Union": 2024,
+        "Drittländer": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Bestand beim Erzeuger": {
+      "Herkunft des Weins": {
+        "Europäische Union": 166607.0,
+        "Drittländer": 9.0,
+        "Insgesamt": 166617.0
+      }
+    },
+    "2024 | Bestand beim Handel": {
+      "Herkunft des Weins": {
+        "Europäische Union": 2135843.0,
+        "Drittländer": 721.0,
+        "Insgesamt": 2136564.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Herkunft des Weins": {
+        "Europäische Union": 2302451.0,
+        "Drittländer": 731.0,
+        "Insgesamt": 2303182.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Herkunft des Weins": {
+        "Europäische Union": "<value>",
+        "Drittländer": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2024",
+        "2024 | Bestand beim Erzeuger",
+        "2024 | Bestand beim Handel",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Herkunft des Weins']['Europäische Union']",
+      "data['2024 | Bestand beim Handel']['Herkunft des Weins']['Drittländer']",
+      "data['2024 | Insgesamt']['Herkunft des Weins']['Insgesamt']"
+    ]
+  }
+}

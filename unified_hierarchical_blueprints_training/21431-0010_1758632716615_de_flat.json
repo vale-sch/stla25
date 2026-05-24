@@ -1,0 +1,250 @@
+{
+  "file_name": "21431-0010_1758632716615_de_flat.csv",
+  "sheet_name": "21431-0010_1758632716615_de_flat",
+  "title": [
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 3578.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 287.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 1598.0
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 358.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 460.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 875.0
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 8936.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 674.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 3075.0
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 665.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 2076.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 2446.0
+        }
+      }
+    },
+    "Kunsthochschulen": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 589.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 33.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 38.0
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 14.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 192.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 312.0
+        }
+      }
+    },
+    "Pädagogische Hochschulen": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 15.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 3.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 1.0
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 2.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 1.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 8.0
+        }
+      }
+    },
+    "Theologische Hochschulen": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 47.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 2.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 7.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 22.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 16.0
+        }
+      }
+    },
+    "Universitäten": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": 4707.0
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 349.0
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 1431.0
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": 291.0
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": 1401.0
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": 1235.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juristische Personen des öffentlichen Rechts": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Kapitalgesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personengesellschaften": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Privatpersonen und Einzelunternehmen": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige juristische Personen des privaten Rechts": {
+        "Mittelgeber": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Fachhochschulen (ohne Verwaltungsfachhochschulen)",
+        "Insgesamt",
+        "Kunsthochschulen",
+        "Pädagogische Hochschulen",
+        "Theologische Hochschulen",
+        "Universitäten"
+      ]
+    },
+    "example_access_paths": [
+      "data['Fachhochschulen (ohne Verwaltungsfachhochschulen)']['Insgesamt']['Mittelgeber']['Anzahl']",
+      "data['Pädagogische Hochschulen']['Personengesellschaften']['Mittelgeber']['Anzahl']",
+      "data['Universitäten']['Sonstige juristische Personen des privaten Rechts']['Mittelgeber']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "file_name": "41362-0003_1758638803792_de_flat.csv",
+  "sheet_name": "41362-0003_1758638803792_de_flat",
+  "title": [
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Afrikanischer Raubwels": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 7
+      },
+      "Erzeugte Menge": {
+        "kg": "."
+      }
+    },
+    "Bachforelle": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 188
+      },
+      "Erzeugte Menge": {
+        "kg": 572077
+      }
+    },
+    "Bachsaibling": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 99
+      },
+      "Erzeugte Menge": {
+        "kg": 282644
+      }
+    },
+    "Elsässer Saibling": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 154
+      },
+      "Erzeugte Menge": {
+        "kg": 1443323
+      }
+    },
+    "Europäischer Aal": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 12
+      },
+      "Erzeugte Menge": {
+        "kg": 1191042
+      }
+    },
+    "Europäischer Wels": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 72
+      },
+      "Erzeugte Menge": {
+        "kg": 113210
+      }
+    },
+    "Gemeiner Karpfen": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1303
+      },
+      "Erzeugte Menge": {
+        "kg": 4334569
+      }
+    },
+    "Hecht": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 179
+      },
+      "Erzeugte Menge": {
+        "kg": "."
+      }
+    },
+    "Lachsforelle": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 233
+      },
+      "Erzeugte Menge": {
+        "kg": 1941600
+      }
+    },
+    "Regenbogenforelle (ohne Lachsforelle)": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 704
+      },
+      "Erzeugte Menge": {
+        "kg": 5401422
+      }
+    },
+    "Schleie": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 253
+      },
+      "Erzeugte Menge": {
+        "kg": 130678
+      }
+    },
+    "Sibirischer Stör": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 37
+      },
+      "Erzeugte Menge": {
+        "kg": 125597
+      }
+    },
+    "Sonstige Fische": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 303
+      },
+      "Erzeugte Menge": {
+        "kg": 576111
+      }
+    },
+    "Zander": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 162
+      },
+      "Erzeugte Menge": {
+        "kg": 146345
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": "<value>"
+      },
+      "Erzeugte Menge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Afrikanischer Raubwels",
+        "Bachforelle",
+        "Bachsaibling",
+        "Elsässer Saibling",
+        "Europäischer Aal",
+        "Europäischer Wels",
+        "Gemeiner Karpfen",
+        "Hecht",
+        "Lachsforelle",
+        "Regenbogenforelle (ohne Lachsforelle)",
+        "Schleie",
+        "Sibirischer Stör",
+        "Sonstige Fische",
+        "Zander"
+      ]
+    },
+    "example_access_paths": [
+      "data['Afrikanischer Raubwels']['Betriebe mit Erzeugung in Aquakultur']['Anzahl']",
+      "data['Hecht']['Erzeugte Menge']['kg']"
+    ]
+  }
+}

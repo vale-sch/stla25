@@ -1,0 +1,126 @@
+{
+  "file_name": "32136-0004.xlsx",
+  "sheet_name": "32136-0004",
+  "title": [
+    "Verkaufsverpackungen nach der Sortierung: Deutschland, Jahre, Materialarten",
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland",
+    "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland Jahr Materialarten Verkaufsverpackungen nach der Sortierung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:27:14"
+  ],
+  "data": {
+    "2020": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 2020
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 2020
+      }
+    },
+    "2020 | Glas": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 2040.8
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 11.4
+      }
+    },
+    "2020 | Kunststoffe": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 1302.9
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 278.2
+      }
+    },
+    "2020 | Papier, Pappe, Karton": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 1872.3
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 214.3
+      }
+    },
+    "2020 | Metalle": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 368.0
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 25.8
+      }
+    },
+    "2020 | Aluminium": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 82.1
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 0.4
+      }
+    },
+    "2020 | Stahl, Weißblech": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 286.0
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 25.5
+      }
+    },
+    "2020 | Sonstige Materialien": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 139.8
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 19.0
+      }
+    },
+    "2020 | Stoffgleiche Nichtverpackungen / Sortierreste": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 712.1
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 19.7
+      }
+    },
+    "2020 | Insgesamt": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 6436.0
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 568.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": "<value>"
+      },
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2020",
+        "2020 | Glas",
+        "2020 | Kunststoffe",
+        "2020 | Papier, Pappe, Karton",
+        "2020 | Metalle",
+        "2020 | Aluminium",
+        "2020 | Stahl, Weißblech",
+        "2020 | Sonstige Materialien",
+        "2020 | Stoffgleiche Nichtverpackungen / Sortierreste",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Verkaufsverpackungen nach der Sortierung']['1000 t']",
+      "data['2020 | Aluminium']['Abgabe von Verkaufsverp. n.d. Sort. an das Ausland']['1000 t']"
+    ]
+  }
+}

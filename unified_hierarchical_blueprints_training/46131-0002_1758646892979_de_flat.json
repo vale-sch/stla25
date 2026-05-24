@@ -1,0 +1,361 @@
+{
+  "file_name": "46131-0002_1758646892979_de_flat.csv",
+  "sheet_name": "46131-0002_1758646892979_de_flat",
+  "title": [
+    "Güterverkehrsstatistik der Eisenbahn",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2024": {
+      "April": {
+        "Beförderte Güter": {
+          "t": 29470479.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 11000724970.0
+        },
+        "in": {
+          "%": 9.3
+        }
+      },
+      "August": {
+        "Beförderte Güter": {
+          "t": 27699752.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10154951511.0
+        },
+        "in": {
+          "%": 0.1
+        }
+      },
+      "Dezember": {
+        "Beförderte Güter": {
+          "t": 23876811.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 8752156534.0
+        },
+        "in": {
+          "%": 1.5
+        }
+      },
+      "Februar": {
+        "Beförderte Güter": {
+          "t": 28659016.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10863136349.0
+        },
+        "in": {
+          "%": 4.1
+        }
+      },
+      "Januar": {
+        "Beförderte Güter": {
+          "t": 25784495.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 9396245694.0
+        },
+        "in": {
+          "%": -7.8
+        }
+      },
+      "Juli": {
+        "Beförderte Güter": {
+          "t": 29911028.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 11321621982.0
+        },
+        "in": {
+          "%": 4.4
+        }
+      },
+      "Juni": {
+        "Beförderte Güter": {
+          "t": 28536870.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10659407316.0
+        },
+        "in": {
+          "%": -4.6
+        }
+      },
+      "Mai": {
+        "Beförderte Güter": {
+          "t": 29167671.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10877106010.0
+        },
+        "in": {
+          "%": 2.4
+        }
+      },
+      "März": {
+        "Beförderte Güter": {
+          "t": 28898817.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10664067608.0
+        },
+        "in": {
+          "%": -8.4
+        }
+      },
+      "November": {
+        "Beförderte Güter": {
+          "t": 28255222.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10639805906.0
+        },
+        "in": {
+          "%": 1.3
+        }
+      },
+      "Oktober": {
+        "Beförderte Güter": {
+          "t": 29313278.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 11355974177.0
+        },
+        "in": {
+          "%": 1.2
+        }
+      },
+      "September": {
+        "Beförderte Güter": {
+          "t": 27941676.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10634609803.0
+        },
+        "in": {
+          "%": -0.3
+        }
+      }
+    },
+    "2025": {
+      "April": {
+        "Beförderte Güter": {
+          "t": 27660539.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10119377818.0
+        },
+        "in": {
+          "%": -6.1
+        }
+      },
+      "Februar": {
+        "Beförderte Güter": {
+          "t": 26565622.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10141331672.0
+        },
+        "in": {
+          "%": -7.3
+        }
+      },
+      "Januar": {
+        "Beförderte Güter": {
+          "t": 26352983.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 9724097307.0
+        },
+        "in": {
+          "%": 2.2
+        }
+      },
+      "Juni": {
+        "Beförderte Güter": {
+          "t": 26650693.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 9893654661.0
+        },
+        "in": {
+          "%": -6.6
+        }
+      },
+      "Mai": {
+        "Beförderte Güter": {
+          "t": 28732929.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 11022165622.0
+        },
+        "in": {
+          "%": -1.5
+        }
+      },
+      "März": {
+        "Beförderte Güter": {
+          "t": 29281148.0
+        },
+        "Beförderungsleistung": {
+          "tkm": 10985947890.0
+        },
+        "in": {
+          "%": 1.3
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "August": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Dezember": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Februar": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Januar": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Juli": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Juni": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Mai": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "März": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "November": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "Oktober": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      },
+      "September": {
+        "Beförderte Güter": {
+          "t": "<value>"
+        },
+        "Beförderungsleistung": {
+          "tkm": "<value>"
+        },
+        "in": {
+          "%": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['April']['Beförderte Güter']['t']",
+      "data['2025']['Juni']['Beförderte Güter']['t']"
+    ]
+  }
+}

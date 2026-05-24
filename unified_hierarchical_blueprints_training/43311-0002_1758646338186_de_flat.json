@@ -1,0 +1,2787 @@
+{
+  "file_name": "43311-0002_1758646338186_de_flat.csv",
+  "sheet_name": "43311-0002_1758646338186_de_flat",
+  "title": [
+    "Monatserhebung ü. Elektrizitäts- u. Wärmeerzeugung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2025"
+  ],
+  "footnotes": [],
+  "data": {
+    "April": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 15256986
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 863320
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 685310
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1381983
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 809972
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 41322
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 27372
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 89820
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 1993004
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 213853
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 206112
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 171955
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 659312
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 70558
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 69248
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 80052
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 51568
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 5191
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 4943
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 2746
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 31297523
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 3356948
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 3241819
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 3225438
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 5939686
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 379371
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 338204
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 522994
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 109329
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 11896
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 11563
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 13144
+        }
+      },
+      "Hartbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 335295
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 25395
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 23142
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 20036
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 83709
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 8118
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 7431
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1059
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 133378040
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 14160647
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 13173135
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 6848155
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 17366
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 818
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 781
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 257842
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 19520
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 16465
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 13751
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 911010
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 902356
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 8943
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 8943
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 53497932
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 5742985
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 5339051
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 368668
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Sonstige hergestellte Gase": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 35210
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 34940
+        }
+      },
+      "Staub- und Trockenkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 21794783
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 2408464
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 2200321
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 740155
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wirbelschichtkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 973378
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 41142
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 39999
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 160408
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    },
+    "Februar": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 15632813
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 776370
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 600073
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1733431
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 780608
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 40600
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 28804
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 81256
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 1958411
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 210408
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 203386
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 172696
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 1003748
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 108837
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 106822
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 123746
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 33862
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 3333
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 3044
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 2344
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": 161
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 21
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 14
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 65196208
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 7345305
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 7153560
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 6473476
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 6238901
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 380642
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 340898
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 597229
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 161755
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 18721
+        }
+      },
+      "Hartbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 559508
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 41875
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 38892
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 37681
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 138612
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 13606
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 12148
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 3246
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 204744168
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 22309510
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 20949423
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 11849591
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 897
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 863
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 249893
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 19703
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 16776
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 15730
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1102695
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1091757
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 38737
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 38737
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 70145746
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 7639675
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 7124256
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 531711
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 42168
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 41720
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 41031100
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 4443170
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 4054574
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1816699
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": 11517
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 3088
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wirbelschichtkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 831164
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 34220
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 33261
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 141169
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    },
+    "Januar": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 16850142
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 811525
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 620716
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1954520
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 748300
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 37817
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 29764
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 79867
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 2148301
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 229476
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 221529
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 192380
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 1041509
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 111564
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 109740
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 128937
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 47759
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 4961
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 4697
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 2989
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 68962935
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 7429442
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 7232448
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 7306272
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 6926324
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 418090
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 373261
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 671548
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Flüssiggas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 499492
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 51975
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 51475
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 22933
+        }
+      },
+      "Hartbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 801730
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 60746
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 55941
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 50155
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 207497
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 20429
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 18432
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 204511313
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 21892536
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 20557623
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 12999597
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 834
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 808
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 246517
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 18986
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 15995
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 15736
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1305168
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1292421
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 77464
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 77464
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 68508004
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 7361170
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 6857684
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 542439
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 76523
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 75920
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 35803463
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 3793675
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 3445511
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1764730
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": 46041
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 12510
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wirbelschichtkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 860839
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 28089
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 27141
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 141007
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    },
+    "Juni": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 14646913
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 851676
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 675320
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1031287
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 891071
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 41705
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 29542
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 89473
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 1825899
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 199780
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 191567
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 153299
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 353573
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 39283
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 38376
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 42827
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 42330
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 4241
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 3926
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1791
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 18353387
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1886559
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1809498
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1811722
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 4925162
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 330595
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 291344
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 329052
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 78515
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 515919
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 42022
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 38097
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 11800
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 111792
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 11023
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 9839
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 93543303
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 9948676
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 9188358
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 4037942
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 195820
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 13667
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 11035
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 8385
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1195265
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1186005
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 9573
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 9573
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 37238075
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 3924804
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 3613162
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 207012
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige hergestellte Gase": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 45978
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 45644
+        }
+      },
+      "Staub- und Trockenkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 13359450
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1302233
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1187392
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 195129
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 828041
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 34298
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 33056
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 117992
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    },
+    "Mai": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 14318599
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 806744
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 636312
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1199170
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 856006
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 41874
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 26652
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 92984
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 2041071
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 219498
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 210931
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 169293
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 523595
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 56781
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 55560
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 63952
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 48795
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 4814
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 4522
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1915
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": 91
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 8
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 24786729
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 2647874
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 2554976
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 2561516
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 5563885
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 357333
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 318082
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 449386
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 98223
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 10575
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 10253
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 11773
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 299625
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 22284
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 20277
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 15001
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 94421
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 9604
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 8788
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 99874327
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 10600250
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 9836881
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 5477794
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 809
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 208905
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 15999
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 13549
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 9052
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 1016956
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 1009156
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 6490
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 6490
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 41062147
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 4430136
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 4092691
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 277620
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Sonstige hergestellte Gase": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 32032
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 31326
+        }
+      },
+      "Staub- und Trockenkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 8961046
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 880960
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 798858
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 462343
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 778354
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 31317
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 115922
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    },
+    "März": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": 16925646
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 879021
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 690102
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1770687
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": 827094
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 39953
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 25453
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 96220
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": 2028676
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 217763
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 209655
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 174799
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": 821163
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 90559
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 89138
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 100543
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": 55552
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 5527
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 5260
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 2796
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": 49932648
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 5436234
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 5284803
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 4989931
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": 6358212
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 404030
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 360344
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 612707
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": 114861
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 12537
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 12178
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 14236
+        }
+      },
+      "Hartbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": 433838
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 33550
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 31179
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 24803
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": 90729
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 8925
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 8135
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": 178670753
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 19016512
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 17768668
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 9842503
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": 201389
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 13926
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 11541
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 13234
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 924162
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 914517
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 10497
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 10497
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 72402435
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 7825573
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 7284303
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 486446
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        }
+      },
+      "Sonstige hergestellte Gase": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 30539
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 30047
+        }
+      },
+      "Staub- und Trockenkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": 26726398
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 2991118
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 2716014
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 1295532
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": 71914
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 19676
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wirbelschichtkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "."
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "."
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "."
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": 891261
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": 38203
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": 37218
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": 152574
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "."
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Abfall (Hausmüll, Siedlungsabfälle)": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Abfall (Industrie)": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Biogas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Biomethan (Bioerdgas)": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Braunkohlenbriketts": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Braunkohlenkoks": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Deponiegas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Dieselkraftstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        }
+      },
+      "Erdgas, Erdölgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Feste biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Flüssige biogene Stoffe": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Flüssiggas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Grubengas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Hartbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Heizöl, leicht": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Heizöl, schwer": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Klärgas": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Klärschlamm": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Laufwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        }
+      },
+      "Pumpspeicher mit natürlichem Zufluss": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        }
+      },
+      "Rohbraunkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Sonstige Energieträger": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Sonstige Mineralölprodukte": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        }
+      },
+      "Sonstige hergestellte Gase": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Speicherwasser": {
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        }
+      },
+      "Staub- und Trockenkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Steinkohlen": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Strom (Elektrokessel)": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Wasserstoff": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Wirbelschichtkohle": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Wärme": {
+        "Brennstoffeinsatz": {
+          "GJ": "<value>"
+        },
+        "Elektrizitätserzeugung (brutto)": {
+          "MWh": "<value>"
+        },
+        "Elektrizitätserzeugung (netto)": {
+          "MWh": "<value>"
+        },
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      },
+      "Wärmepumpen (Erd- und Umweltwärme)": {
+        "Nettowärmeerzeugung": {
+          "MWh": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "April",
+        "Februar",
+        "Januar",
+        "Juni",
+        "Mai",
+        "März"
+      ]
+    },
+    "example_access_paths": [
+      "data['April']['Abfall (Hausmüll, Siedlungsabfälle)']['Brennstoffeinsatz']['GJ']",
+      "data['Juni']['Heizöl, schwer']['Elektrizitätserzeugung (brutto)']['MWh']",
+      "data['März']['Wärmepumpen (Erd- und Umweltwärme)']['Nettowärmeerzeugung']['MWh']"
+    ]
+  }
+}

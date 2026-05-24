@@ -1,0 +1,182 @@
+{
+  "file_name": "22611-0002.xlsx",
+  "sheet_name": "22611-0002",
+  "title": [
+    "Durchschnittlicher monatlicher Rentenzahlbetrag in der gesetzlichen Rentenversicherung: Deutschland, Stichtag, Rentenart, Geschlecht",
+    "Statistik der gesetzlichen Rentenversicherung",
+    "Deutschland",
+    "Durchschnittlicher monatlicher Rentenzahlbetrag (EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle:",
+    "Bundesministerium für Arbeit und Soziales, Bonn",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:34:48"
+  ],
+  "data": {
+    "Rente wegen verminderter Erwerbsfähigkeit | männlich": {
+      "01.07.2019": 818.37,
+      "01.07.2020": 852.08,
+      "01.07.2021": 862.35,
+      "01.07.2022": 917.3,
+      "01.07.2023": 962.65
+    },
+    "Rente wegen verminderter Erwerbsfähigkeit | weiblich": {
+      "01.07.2019": 835.46,
+      "01.07.2020": 869.12,
+      "01.07.2021": 876.65,
+      "01.07.2022": 931.94,
+      "01.07.2023": 979.17
+    },
+    "Rente wegen verminderter Erwerbsfähigkeit | Insgesamt": {
+      "01.07.2019": 827.35,
+      "01.07.2020": 861.1,
+      "01.07.2021": 870.0,
+      "01.07.2022": 925.21,
+      "01.07.2023": 971.66
+    },
+    "Rente wegen Alters | männlich": {
+      "01.07.2019": 1186.72,
+      "01.07.2020": 1227.28,
+      "01.07.2021": 1226.1,
+      "01.07.2022": 1292.3,
+      "01.07.2023": 1346.32
+    },
+    "Rente wegen Alters | weiblich": {
+      "01.07.2019": 764.24,
+      "01.07.2020": 797.15,
+      "01.07.2021": 803.2,
+      "01.07.2022": 854.72,
+      "01.07.2023": 903.19
+    },
+    "Rente wegen Alters | Insgesamt": {
+      "01.07.2019": 951.84,
+      "01.07.2020": 987.79,
+      "01.07.2021": 990.23,
+      "01.07.2022": 1047.99,
+      "01.07.2023": 1098.82
+    },
+    "Erziehungsrente | männlich": {
+      "01.07.2019": 712.1,
+      "01.07.2020": 754.14,
+      "01.07.2021": ".",
+      "01.07.2022": ".",
+      "01.07.2023": "."
+    },
+    "Erziehungsrente | weiblich": {
+      "01.07.2019": 911.98,
+      "01.07.2020": 953.86,
+      "01.07.2021": ".",
+      "01.07.2022": ".",
+      "01.07.2023": "."
+    },
+    "Erziehungsrente | Insgesamt": {
+      "01.07.2019": 888.65,
+      "01.07.2020": 930.32,
+      "01.07.2021": 943.08,
+      "01.07.2022": 999.15,
+      "01.07.2023": 1049.02
+    },
+    "Unterhaltsrente | männlich": {
+      "01.07.2019": "-",
+      "01.07.2020": "-",
+      "01.07.2021": "-",
+      "01.07.2022": "-",
+      "01.07.2023": "-"
+    },
+    "Unterhaltsrente | weiblich": {
+      "01.07.2019": "-",
+      "01.07.2020": "-",
+      "01.07.2021": "-",
+      "01.07.2022": "-",
+      "01.07.2023": "-"
+    },
+    "Unterhaltsrente | Insgesamt": {
+      "01.07.2019": "-",
+      "01.07.2020": "-",
+      "01.07.2021": "-",
+      "01.07.2022": "-",
+      "01.07.2023": "-"
+    },
+    "Witwen- / Witwerrente | männlich": {
+      "01.07.2019": 353.65,
+      "01.07.2020": 366.76,
+      "01.07.2021": 367.28,
+      "01.07.2022": 389.23,
+      "01.07.2023": 408.47
+    },
+    "Witwen- / Witwerrente | weiblich": {
+      "01.07.2019": 670.71,
+      "01.07.2020": 693.19,
+      "01.07.2021": 691.77,
+      "01.07.2022": 727.35,
+      "01.07.2023": 756.07
+    },
+    "Witwen- / Witwerrente | Insgesamt": {
+      "01.07.2019": 629.65,
+      "01.07.2020": 649.88,
+      "01.07.2021": 647.95,
+      "01.07.2022": 680.91,
+      "01.07.2023": 707.34
+    },
+    "Waisenrente | männlich": {
+      "01.07.2019": ".",
+      "01.07.2020": ".",
+      "01.07.2021": ".",
+      "01.07.2022": ".",
+      "01.07.2023": "."
+    },
+    "Waisenrente | weiblich": {
+      "01.07.2019": ".",
+      "01.07.2020": ".",
+      "01.07.2021": ".",
+      "01.07.2022": ".",
+      "01.07.2023": "."
+    },
+    "Waisenrente | Insgesamt": {
+      "01.07.2019": 200.05,
+      "01.07.2020": 207.71,
+      "01.07.2021": 208.59,
+      "01.07.2022": 220.36,
+      "01.07.2023": 231.29
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "01.07.2019": "<value>",
+      "01.07.2020": "<value>",
+      "01.07.2021": "<value>",
+      "01.07.2022": "<value>",
+      "01.07.2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 18,
+      "total_count": 18,
+      "sampled_headers": [
+        "Rente wegen verminderter Erwerbsfähigkeit | männlich",
+        "Rente wegen verminderter Erwerbsfähigkeit | weiblich",
+        "Rente wegen verminderter Erwerbsfähigkeit | Insgesamt",
+        "Rente wegen Alters | männlich",
+        "Rente wegen Alters | weiblich",
+        "Rente wegen Alters | Insgesamt",
+        "Erziehungsrente | männlich",
+        "Erziehungsrente | weiblich",
+        "Erziehungsrente | Insgesamt",
+        "Unterhaltsrente | männlich",
+        "Unterhaltsrente | weiblich",
+        "Unterhaltsrente | Insgesamt",
+        "Witwen- / Witwerrente | männlich",
+        "Witwen- / Witwerrente | weiblich",
+        "Witwen- / Witwerrente | Insgesamt",
+        "Waisenrente | männlich",
+        "Waisenrente | weiblich",
+        "Waisenrente | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Rente wegen verminderter Erwerbsfähigkeit | männlich']['01.07.2019']",
+      "data['Unterhaltsrente | männlich']['01.07.2021']",
+      "data['Waisenrente | Insgesamt']['01.07.2023']"
+    ]
+  }
+}

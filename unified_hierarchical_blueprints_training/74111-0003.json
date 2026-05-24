@@ -1,0 +1,721 @@
+{
+  "file_name": "74111-0003.xlsx",
+  "sheet_name": "74111-0003",
+  "title": [
+    "Durchschnittsalter der Beschäftigten im öffentlichen Dienst: Deutschland, Stichtag, Beschäftigungsbereich, Dienstverhältnis, Geschlecht",
+    "Personalstandstatistik des öffentlichen Dienstes",
+    "Deutschland",
+    "Durchschnittsalter d. Beschäftigten im öff. Dienst (Jahre)",
+    "Beschäftigungsbereich Dienstverhältnis Geschlecht Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "Sozialversicherung:",
+    "Einschließlich Bundesagentur für Arbeit.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 17:19:54"
+  ],
+  "data": {
+    "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich": {
+      "Stichtag": {
+        "30.06.2014": 39.7,
+        "30.06.2015": 39.9,
+        "30.06.2016": 40.0,
+        "30.06.2017": 39.9,
+        "30.06.2018": 39.8,
+        "30.06.2019": 39.7,
+        "30.06.2020": 39.7,
+        "30.06.2021": 39.7,
+        "30.06.2022": 39.7,
+        "30.06.2023": 39.7
+      }
+    },
+    "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 39.3,
+        "30.06.2015": 39.7,
+        "30.06.2016": 40.0,
+        "30.06.2017": 39.9,
+        "30.06.2018": 39.8,
+        "30.06.2019": 39.8,
+        "30.06.2020": 39.7,
+        "30.06.2021": 39.6,
+        "30.06.2022": 39.5,
+        "30.06.2023": 39.7
+      }
+    },
+    "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 39.6,
+        "30.06.2015": 39.9,
+        "30.06.2016": 40.0,
+        "30.06.2017": 39.9,
+        "30.06.2018": 39.8,
+        "30.06.2019": 39.7,
+        "30.06.2020": 39.7,
+        "30.06.2021": 39.7,
+        "30.06.2022": 39.6,
+        "30.06.2023": 39.7
+      }
+    },
+    "Bundesbereich | Arbeitnehmer | männlich": {
+      "Stichtag": {
+        "30.06.2014": 47.1,
+        "30.06.2015": 46.9,
+        "30.06.2016": 46.6,
+        "30.06.2017": 46.4,
+        "30.06.2018": 46.3,
+        "30.06.2019": 46.1,
+        "30.06.2020": 45.8,
+        "30.06.2021": 45.4,
+        "30.06.2022": 45.4,
+        "30.06.2023": 45.7
+      }
+    },
+    "Bundesbereich | Arbeitnehmer | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 45.9,
+        "30.06.2015": 45.8,
+        "30.06.2016": 45.6,
+        "30.06.2017": 45.5,
+        "30.06.2018": 45.6,
+        "30.06.2019": 45.7,
+        "30.06.2020": 45.6,
+        "30.06.2021": 45.4,
+        "30.06.2022": 45.5,
+        "30.06.2023": 45.9
+      }
+    },
+    "Bundesbereich | Arbeitnehmer | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 46.5,
+        "30.06.2015": 46.4,
+        "30.06.2016": 46.1,
+        "30.06.2017": 46.0,
+        "30.06.2018": 46.0,
+        "30.06.2019": 45.9,
+        "30.06.2020": 45.7,
+        "30.06.2021": 45.4,
+        "30.06.2022": 45.5,
+        "30.06.2023": 45.8
+      }
+    },
+    "Bundesbereich | Insgesamt | männlich": {
+      "Stichtag": {
+        "30.06.2014": 41.3,
+        "30.06.2015": 41.4,
+        "30.06.2016": 41.4,
+        "30.06.2017": 41.3,
+        "30.06.2018": 41.2,
+        "30.06.2019": 41.1,
+        "30.06.2020": 41.0,
+        "30.06.2021": 41.0,
+        "30.06.2022": 41.0,
+        "30.06.2023": 41.1
+      }
+    },
+    "Bundesbereich | Insgesamt | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 42.7,
+        "30.06.2015": 42.8,
+        "30.06.2016": 42.8,
+        "30.06.2017": 42.7,
+        "30.06.2018": 42.7,
+        "30.06.2019": 42.6,
+        "30.06.2020": 42.5,
+        "30.06.2021": 42.3,
+        "30.06.2022": 42.3,
+        "30.06.2023": 42.4
+      }
+    },
+    "Bundesbereich | Insgesamt | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 41.7,
+        "30.06.2015": 41.8,
+        "30.06.2016": 41.8,
+        "30.06.2017": 41.7,
+        "30.06.2018": 41.6,
+        "30.06.2019": 41.5,
+        "30.06.2020": 41.4,
+        "30.06.2021": 41.4,
+        "30.06.2022": 41.4,
+        "30.06.2023": 41.5
+      }
+    },
+    "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich": {
+      "Stichtag": {
+        "30.06.2014": 46.7,
+        "30.06.2015": 46.5,
+        "30.06.2016": 46.2,
+        "30.06.2017": 45.9,
+        "30.06.2018": 45.5,
+        "30.06.2019": 45.1,
+        "30.06.2020": 44.8,
+        "30.06.2021": 44.5,
+        "30.06.2022": 44.2,
+        "30.06.2023": 44.0
+      }
+    },
+    "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 43.9,
+        "30.06.2015": 43.8,
+        "30.06.2016": 43.6,
+        "30.06.2017": 43.5,
+        "30.06.2018": 43.3,
+        "30.06.2019": 43.0,
+        "30.06.2020": 42.9,
+        "30.06.2021": 42.7,
+        "30.06.2022": 42.6,
+        "30.06.2023": 42.6
+      }
+    },
+    "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 45.2,
+        "30.06.2015": 45.0,
+        "30.06.2016": 44.8,
+        "30.06.2017": 44.6,
+        "30.06.2018": 44.3,
+        "30.06.2019": 44.0,
+        "30.06.2020": 43.7,
+        "30.06.2021": 43.5,
+        "30.06.2022": 43.3,
+        "30.06.2023": 43.2
+      }
+    },
+    "Landesbereich | Arbeitnehmer | männlich": {
+      "Stichtag": {
+        "30.06.2014": 43.3,
+        "30.06.2015": 43.2,
+        "30.06.2016": 43.2,
+        "30.06.2017": 43.0,
+        "30.06.2018": 42.8,
+        "30.06.2019": 42.7,
+        "30.06.2020": 42.6,
+        "30.06.2021": 42.3,
+        "30.06.2022": 42.2,
+        "30.06.2023": 42.4
+      }
+    },
+    "Landesbereich | Arbeitnehmer | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.6,
+        "30.06.2015": 44.7,
+        "30.06.2016": 44.6,
+        "30.06.2017": 44.5,
+        "30.06.2018": 44.4,
+        "30.06.2019": 44.2,
+        "30.06.2020": 44.1,
+        "30.06.2021": 43.7,
+        "30.06.2022": 43.4,
+        "30.06.2023": 43.6
+      }
+    },
+    "Landesbereich | Arbeitnehmer | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.1,
+        "30.06.2015": 44.1,
+        "30.06.2016": 44.1,
+        "30.06.2017": 43.9,
+        "30.06.2018": 43.8,
+        "30.06.2019": 43.6,
+        "30.06.2020": 43.5,
+        "30.06.2021": 43.1,
+        "30.06.2022": 43.0,
+        "30.06.2023": 43.2
+      }
+    },
+    "Landesbereich | Insgesamt | männlich": {
+      "Stichtag": {
+        "30.06.2014": 45.3,
+        "30.06.2015": 45.1,
+        "30.06.2016": 44.9,
+        "30.06.2017": 44.6,
+        "30.06.2018": 44.3,
+        "30.06.2019": 44.1,
+        "30.06.2020": 43.8,
+        "30.06.2021": 43.5,
+        "30.06.2022": 43.3,
+        "30.06.2023": 43.3
+      }
+    },
+    "Landesbereich | Insgesamt | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.2,
+        "30.06.2015": 44.2,
+        "30.06.2016": 44.1,
+        "30.06.2017": 44.0,
+        "30.06.2018": 43.8,
+        "30.06.2019": 43.6,
+        "30.06.2020": 43.5,
+        "30.06.2021": 43.2,
+        "30.06.2022": 43.0,
+        "30.06.2023": 43.1
+      }
+    },
+    "Landesbereich | Insgesamt | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.7,
+        "30.06.2015": 44.6,
+        "30.06.2016": 44.5,
+        "30.06.2017": 44.3,
+        "30.06.2018": 44.0,
+        "30.06.2019": 43.8,
+        "30.06.2020": 43.6,
+        "30.06.2021": 43.3,
+        "30.06.2022": 43.1,
+        "30.06.2023": 43.2
+      }
+    },
+    "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich": {
+      "Stichtag": {
+        "30.06.2014": 47.2,
+        "30.06.2015": 47.2,
+        "30.06.2016": 47.2,
+        "30.06.2017": 47.0,
+        "30.06.2018": 46.9,
+        "30.06.2019": 46.6,
+        "30.06.2020": 46.2,
+        "30.06.2021": 45.8,
+        "30.06.2022": 45.5,
+        "30.06.2023": 45.1
+      }
+    },
+    "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.0,
+        "30.06.2015": 44.2,
+        "30.06.2016": 44.4,
+        "30.06.2017": 44.5,
+        "30.06.2018": 44.5,
+        "30.06.2019": 44.4,
+        "30.06.2020": 44.2,
+        "30.06.2021": 44.0,
+        "30.06.2022": 43.7,
+        "30.06.2023": 43.5
+      }
+    },
+    "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 45.9,
+        "30.06.2015": 46.0,
+        "30.06.2016": 46.0,
+        "30.06.2017": 45.9,
+        "30.06.2018": 45.8,
+        "30.06.2019": 45.6,
+        "30.06.2020": 45.2,
+        "30.06.2021": 44.9,
+        "30.06.2022": 44.7,
+        "30.06.2023": 44.4
+      }
+    },
+    "Kommunaler Bereich | Arbeitnehmer | männlich": {
+      "Stichtag": {
+        "30.06.2014": 46.5,
+        "30.06.2015": 46.4,
+        "30.06.2016": 46.4,
+        "30.06.2017": 46.4,
+        "30.06.2018": 46.3,
+        "30.06.2019": 46.2,
+        "30.06.2020": 46.1,
+        "30.06.2021": 45.9,
+        "30.06.2022": 45.8,
+        "30.06.2023": 45.8
+      }
+    },
+    "Kommunaler Bereich | Arbeitnehmer | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 45.1,
+        "30.06.2015": 45.1,
+        "30.06.2016": 45.1,
+        "30.06.2017": 45.2,
+        "30.06.2018": 45.2,
+        "30.06.2019": 45.0,
+        "30.06.2020": 44.9,
+        "30.06.2021": 44.7,
+        "30.06.2022": 44.7,
+        "30.06.2023": 44.7
+      }
+    },
+    "Kommunaler Bereich | Arbeitnehmer | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 45.6,
+        "30.06.2015": 45.6,
+        "30.06.2016": 45.6,
+        "30.06.2017": 45.6,
+        "30.06.2018": 45.6,
+        "30.06.2019": 45.5,
+        "30.06.2020": 45.3,
+        "30.06.2021": 45.1,
+        "30.06.2022": 45.1,
+        "30.06.2023": 45.1
+      }
+    },
+    "Kommunaler Bereich | Insgesamt | männlich": {
+      "Stichtag": {
+        "30.06.2014": 46.7,
+        "30.06.2015": 46.6,
+        "30.06.2016": 46.6,
+        "30.06.2017": 46.5,
+        "30.06.2018": 46.4,
+        "30.06.2019": 46.3,
+        "30.06.2020": 46.1,
+        "30.06.2021": 45.8,
+        "30.06.2022": 45.7,
+        "30.06.2023": 45.7
+      }
+    },
+    "Kommunaler Bereich | Insgesamt | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 45.0,
+        "30.06.2015": 45.1,
+        "30.06.2016": 45.1,
+        "30.06.2017": 45.1,
+        "30.06.2018": 45.1,
+        "30.06.2019": 45.0,
+        "30.06.2020": 44.9,
+        "30.06.2021": 44.7,
+        "30.06.2022": 44.6,
+        "30.06.2023": 44.6
+      }
+    },
+    "Kommunaler Bereich | Insgesamt | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 45.6,
+        "30.06.2015": 45.7,
+        "30.06.2016": 45.7,
+        "30.06.2017": 45.6,
+        "30.06.2018": 45.6,
+        "30.06.2019": 45.5,
+        "30.06.2020": 45.3,
+        "30.06.2021": 45.1,
+        "30.06.2022": 45.0,
+        "30.06.2023": 45.0
+      }
+    },
+    "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | männlich": {
+      "Stichtag": {
+        "30.06.2014": 50.1,
+        "30.06.2015": 50.4,
+        "30.06.2016": 50.7,
+        "30.06.2017": 51.0,
+        "30.06.2018": 51.2,
+        "30.06.2019": 51.4,
+        "30.06.2020": 51.6,
+        "30.06.2021": 51.8,
+        "30.06.2022": 51.9,
+        "30.06.2023": 52.1
+      }
+    },
+    "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 45.4,
+        "30.06.2015": 45.9,
+        "30.06.2016": 46.5,
+        "30.06.2017": 47.0,
+        "30.06.2018": 47.5,
+        "30.06.2019": 47.9,
+        "30.06.2020": 48.2,
+        "30.06.2021": 48.5,
+        "30.06.2022": 48.8,
+        "30.06.2023": 49.1
+      }
+    },
+    "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 47.5,
+        "30.06.2015": 47.9,
+        "30.06.2016": 48.3,
+        "30.06.2017": 48.7,
+        "30.06.2018": 49.0,
+        "30.06.2019": 49.3,
+        "30.06.2020": 49.5,
+        "30.06.2021": 49.8,
+        "30.06.2022": 50.0,
+        "30.06.2023": 50.3
+      }
+    },
+    "Sozialversicherung | Arbeitnehmer | männlich": {
+      "Stichtag": {
+        "30.06.2014": 45.2,
+        "30.06.2015": 45.3,
+        "30.06.2016": 45.3,
+        "30.06.2017": 45.3,
+        "30.06.2018": 45.5,
+        "30.06.2019": 45.5,
+        "30.06.2020": 45.6,
+        "30.06.2021": 45.5,
+        "30.06.2022": 45.6,
+        "30.06.2023": 45.7
+      }
+    },
+    "Sozialversicherung | Arbeitnehmer | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.0,
+        "30.06.2015": 44.2,
+        "30.06.2016": 44.2,
+        "30.06.2017": 44.4,
+        "30.06.2018": 44.5,
+        "30.06.2019": 44.6,
+        "30.06.2020": 44.7,
+        "30.06.2021": 44.7,
+        "30.06.2022": 44.9,
+        "30.06.2023": 45.0
+      }
+    },
+    "Sozialversicherung | Arbeitnehmer | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.3,
+        "30.06.2015": 44.5,
+        "30.06.2016": 44.5,
+        "30.06.2017": 44.6,
+        "30.06.2018": 44.8,
+        "30.06.2019": 44.9,
+        "30.06.2020": 44.9,
+        "30.06.2021": 45.0,
+        "30.06.2022": 45.1,
+        "30.06.2023": 45.2
+      }
+    },
+    "Sozialversicherung | Insgesamt | männlich": {
+      "Stichtag": {
+        "30.06.2014": 45.8,
+        "30.06.2015": 45.9,
+        "30.06.2016": 45.9,
+        "30.06.2017": 46.0,
+        "30.06.2018": 46.1,
+        "30.06.2019": 46.2,
+        "30.06.2020": 46.2,
+        "30.06.2021": 46.1,
+        "30.06.2022": 46.2,
+        "30.06.2023": 46.3
+      }
+    },
+    "Sozialversicherung | Insgesamt | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.1,
+        "30.06.2015": 44.3,
+        "30.06.2016": 44.4,
+        "30.06.2017": 44.5,
+        "30.06.2018": 44.7,
+        "30.06.2019": 44.8,
+        "30.06.2020": 44.9,
+        "30.06.2021": 45.0,
+        "30.06.2022": 45.1,
+        "30.06.2023": 45.2
+      }
+    },
+    "Sozialversicherung | Insgesamt | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.6,
+        "30.06.2015": 44.8,
+        "30.06.2016": 44.9,
+        "30.06.2017": 45.0,
+        "30.06.2018": 45.2,
+        "30.06.2019": 45.2,
+        "30.06.2020": 45.3,
+        "30.06.2021": 45.3,
+        "30.06.2022": 45.4,
+        "30.06.2023": 45.5
+      }
+    },
+    "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | männlich": {
+      "Stichtag": {
+        "30.06.2014": 44.8,
+        "30.06.2015": 44.7,
+        "30.06.2016": 44.6,
+        "30.06.2017": 44.4,
+        "30.06.2018": 44.1,
+        "30.06.2019": 43.8,
+        "30.06.2020": 43.5,
+        "30.06.2021": 43.3,
+        "30.06.2022": 43.1,
+        "30.06.2023": 43.0
+      }
+    },
+    "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 43.6,
+        "30.06.2015": 43.6,
+        "30.06.2016": 43.5,
+        "30.06.2017": 43.4,
+        "30.06.2018": 43.2,
+        "30.06.2019": 43.0,
+        "30.06.2020": 42.8,
+        "30.06.2021": 42.7,
+        "30.06.2022": 42.5,
+        "30.06.2023": 42.5
+      }
+    },
+    "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.3,
+        "30.06.2015": 44.2,
+        "30.06.2016": 44.1,
+        "30.06.2017": 43.9,
+        "30.06.2018": 43.7,
+        "30.06.2019": 43.4,
+        "30.06.2020": 43.2,
+        "30.06.2021": 43.0,
+        "30.06.2022": 42.8,
+        "30.06.2023": 42.7
+      }
+    },
+    "Insgesamt | Arbeitnehmer | männlich": {
+      "Stichtag": {
+        "30.06.2014": 45.1,
+        "30.06.2015": 45.1,
+        "30.06.2016": 45.0,
+        "30.06.2017": 44.9,
+        "30.06.2018": 44.8,
+        "30.06.2019": 44.7,
+        "30.06.2020": 44.6,
+        "30.06.2021": 44.4,
+        "30.06.2022": 44.3,
+        "30.06.2023": 44.4
+      }
+    },
+    "Insgesamt | Arbeitnehmer | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.8,
+        "30.06.2015": 44.9,
+        "30.06.2016": 44.8,
+        "30.06.2017": 44.8,
+        "30.06.2018": 44.8,
+        "30.06.2019": 44.7,
+        "30.06.2020": 44.6,
+        "30.06.2021": 44.4,
+        "30.06.2022": 44.3,
+        "30.06.2023": 44.4
+      }
+    },
+    "Insgesamt | Arbeitnehmer | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.9,
+        "30.06.2015": 44.9,
+        "30.06.2016": 44.9,
+        "30.06.2017": 44.9,
+        "30.06.2018": 44.8,
+        "30.06.2019": 44.7,
+        "30.06.2020": 44.6,
+        "30.06.2021": 44.4,
+        "30.06.2022": 44.3,
+        "30.06.2023": 44.4
+      }
+    },
+    "Insgesamt | Insgesamt | männlich": {
+      "Stichtag": {
+        "30.06.2014": 45.0,
+        "30.06.2015": 44.9,
+        "30.06.2016": 44.8,
+        "30.06.2017": 44.7,
+        "30.06.2018": 44.5,
+        "30.06.2019": 44.3,
+        "30.06.2020": 44.1,
+        "30.06.2021": 43.9,
+        "30.06.2022": 43.8,
+        "30.06.2023": 43.8
+      }
+    },
+    "Insgesamt | Insgesamt | weiblich": {
+      "Stichtag": {
+        "30.06.2014": 44.4,
+        "30.06.2015": 44.4,
+        "30.06.2016": 44.4,
+        "30.06.2017": 44.3,
+        "30.06.2018": 44.3,
+        "30.06.2019": 44.1,
+        "30.06.2020": 44.0,
+        "30.06.2021": 43.8,
+        "30.06.2022": 43.7,
+        "30.06.2023": 43.8
+      }
+    },
+    "Insgesamt | Insgesamt | Insgesamt": {
+      "Stichtag": {
+        "30.06.2014": 44.6,
+        "30.06.2015": 44.7,
+        "30.06.2016": 44.6,
+        "30.06.2017": 44.5,
+        "30.06.2018": 44.4,
+        "30.06.2019": 44.2,
+        "30.06.2020": 44.1,
+        "30.06.2021": 43.9,
+        "30.06.2022": 43.8,
+        "30.06.2023": 43.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag": {
+        "30.06.2014": "<value>",
+        "30.06.2015": "<value>",
+        "30.06.2016": "<value>",
+        "30.06.2017": "<value>",
+        "30.06.2018": "<value>",
+        "30.06.2019": "<value>",
+        "30.06.2020": "<value>",
+        "30.06.2021": "<value>",
+        "30.06.2022": "<value>",
+        "30.06.2023": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 45,
+      "total_count": 45,
+      "sampled_headers": [
+        "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich",
+        "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich",
+        "Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt",
+        "Bundesbereich | Arbeitnehmer | männlich",
+        "Bundesbereich | Arbeitnehmer | weiblich",
+        "Bundesbereich | Arbeitnehmer | Insgesamt",
+        "Bundesbereich | Insgesamt | männlich",
+        "Bundesbereich | Insgesamt | weiblich",
+        "Bundesbereich | Insgesamt | Insgesamt",
+        "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich",
+        "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich",
+        "Landesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt",
+        "Landesbereich | Arbeitnehmer | männlich",
+        "Landesbereich | Arbeitnehmer | weiblich",
+        "Landesbereich | Arbeitnehmer | Insgesamt",
+        "Landesbereich | Insgesamt | männlich",
+        "Landesbereich | Insgesamt | weiblich",
+        "Landesbereich | Insgesamt | Insgesamt",
+        "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich",
+        "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich",
+        "Kommunaler Bereich | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt",
+        "Kommunaler Bereich | Arbeitnehmer | männlich",
+        "Kommunaler Bereich | Arbeitnehmer | weiblich",
+        "Kommunaler Bereich | Arbeitnehmer | Insgesamt",
+        "Kommunaler Bereich | Insgesamt | männlich",
+        "Kommunaler Bereich | Insgesamt | weiblich",
+        "Kommunaler Bereich | Insgesamt | Insgesamt",
+        "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | männlich",
+        "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich",
+        "Sozialversicherung | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt",
+        "Sozialversicherung | Arbeitnehmer | männlich",
+        "Sozialversicherung | Arbeitnehmer | weiblich",
+        "Sozialversicherung | Arbeitnehmer | Insgesamt",
+        "Sozialversicherung | Insgesamt | männlich",
+        "Sozialversicherung | Insgesamt | weiblich",
+        "Sozialversicherung | Insgesamt | Insgesamt",
+        "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | männlich",
+        "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | weiblich",
+        "Insgesamt | Beamte, Richter, Berufs- und Zeitsoldaten | Insgesamt",
+        "Insgesamt | Arbeitnehmer | männlich",
+        "Insgesamt | Arbeitnehmer | weiblich",
+        "Insgesamt | Arbeitnehmer | Insgesamt",
+        "Insgesamt | Insgesamt | männlich",
+        "Insgesamt | Insgesamt | weiblich",
+        "Insgesamt | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bundesbereich | Beamte, Richter, Berufs- und Zeitsoldaten | männlich']['Stichtag']['30.06.2014']",
+      "data['Kommunaler Bereich | Arbeitnehmer | weiblich']['Stichtag']['30.06.2019']",
+      "data['Insgesamt | Insgesamt | Insgesamt']['Stichtag']['30.06.2023']"
+    ]
+  }
+}

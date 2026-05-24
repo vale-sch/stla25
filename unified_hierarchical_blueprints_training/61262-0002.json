@@ -1,0 +1,88 @@
+{
+  "file_name": "61262-0002.xlsx",
+  "sheet_name": "61262-0002",
+  "title": [
+    "Häuserpreisindex: Deutschland, Quartale",
+    "Preisindizes für Wohnimmobilien",
+    "Deutschland",
+    "2024 2025 Einheit Gegenstand der Nachweisung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:50:02"
+  ],
+  "data": {
+    "2015=100": {
+      "2024": {
+        "1. Quartal": 145.8,
+        "2. Quartal": 147.8,
+        "3. Quartal": 149.0,
+        "4. Quartal": 149.2
+      },
+      "2025": {
+        "1. Quartal": 151.3,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Neu erstellte Wohnimmobilien | 2015=100": {
+      "2024": {
+        "1. Quartal": 143.1,
+        "2. Quartal": 145.3,
+        "3. Quartal": 147.5,
+        "4. Quartal": 147.0
+      },
+      "2025": {
+        "1. Quartal": 149.9,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Bestehende Wohnimmobilien | 2015=100": {
+      "2024": {
+        "1. Quartal": 146.2,
+        "2. Quartal": 148.2,
+        "3. Quartal": 149.0,
+        "4. Quartal": 149.5
+      },
+      "2025": {
+        "1. Quartal": 151.4,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2024": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      },
+      "2025": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "2015=100",
+        "Neu erstellte Wohnimmobilien | 2015=100",
+        "Bestehende Wohnimmobilien | 2015=100"
+      ]
+    },
+    "example_access_paths": [
+      "data['2015=100']['2024']['1. Quartal']",
+      "data['Neu erstellte Wohnimmobilien | 2015=100']['2025']['1. Quartal']",
+      "data['Bestehende Wohnimmobilien | 2015=100']['2025']['4. Quartal']"
+    ]
+  }
+}

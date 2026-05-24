@@ -1,0 +1,427 @@
+{
+  "file_name": "21211-0103.xlsx",
+  "sheet_name": "21211-0103",
+  "title": [
+    "Auszubildende: Bundesländer, Stichtag, Geschlecht, Schulabschluss",
+    "Berufsbildungsstatistik",
+    "Auszubildende (Anzahl)",
+    "Bundesländer Stichtag Geschlecht Schulabschluss"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:38:41"
+  ],
+  "data": {
+    "31.12.2024 | männlich | Ohne Ersten Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2706.0,
+        "Bayern": 4845.0,
+        "Berlin": 849.0,
+        "Brandenburg": 702.0,
+        "Bremen": 204.0,
+        "Hamburg": 480.0,
+        "Hessen": 1587.0,
+        "Mecklenburg-Vorpommern": 405.0,
+        "Niedersachsen": 2280.0,
+        "Nordrhein-Westfalen": 4344.0,
+        "Rheinland-Pfalz": 837.0,
+        "Saarland": 366.0,
+        "Sachsen": 678.0,
+        "Sachsen-Anhalt": 543.0,
+        "Schleswig-Holstein": 876.0,
+        "Thüringen": 564.0
+      }
+    },
+    "31.12.2024 | männlich | Erster Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 24822.0,
+        "Bayern": 44178.0,
+        "Berlin": 3663.0,
+        "Brandenburg": 4320.0,
+        "Bremen": 1806.0,
+        "Hamburg": 4146.0,
+        "Hessen": 14370.0,
+        "Mecklenburg-Vorpommern": 2616.0,
+        "Niedersachsen": 18123.0,
+        "Nordrhein-Westfalen": 33765.0,
+        "Rheinland-Pfalz": 10194.0,
+        "Saarland": 2898.0,
+        "Sachsen": 6405.0,
+        "Sachsen-Anhalt": 3249.0,
+        "Schleswig-Holstein": 7839.0,
+        "Thüringen": 3954.0
+      }
+    },
+    "31.12.2024 | männlich | Realschul- oder vergleichbarer Abschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 53877.0,
+        "Bayern": 63852.0,
+        "Berlin": 9702.0,
+        "Brandenburg": 8907.0,
+        "Bremen": 3339.0,
+        "Hamburg": 5631.0,
+        "Hessen": 25086.0,
+        "Mecklenburg-Vorpommern": 7551.0,
+        "Niedersachsen": 40518.0,
+        "Nordrhein-Westfalen": 69873.0,
+        "Rheinland-Pfalz": 16608.0,
+        "Saarland": 3165.0,
+        "Sachsen": 21249.0,
+        "Sachsen-Anhalt": 10749.0,
+        "Schleswig-Holstein": 10440.0,
+        "Thüringen": 10305.0
+      }
+    },
+    "31.12.2024 | männlich | Hochschul- oder Fachhochschulreife": {
+      "Bundesländer": {
+        "Baden-Württemberg": 25902.0,
+        "Bayern": 19398.0,
+        "Berlin": 6987.0,
+        "Brandenburg": 4467.0,
+        "Bremen": 2733.0,
+        "Hamburg": 6753.0,
+        "Hessen": 14601.0,
+        "Mecklenburg-Vorpommern": 2706.0,
+        "Niedersachsen": 19377.0,
+        "Nordrhein-Westfalen": 69114.0,
+        "Rheinland-Pfalz": 10107.0,
+        "Saarland": 2772.0,
+        "Sachsen": 5934.0,
+        "Sachsen-Anhalt": 3147.0,
+        "Schleswig-Holstein": 7320.0,
+        "Thüringen": 2640.0
+      }
+    },
+    "31.12.2024 | männlich | Im Ausland erworbener Abschluss (nicht zuordenbar)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3270.0,
+        "Bayern": 5130.0,
+        "Berlin": 639.0,
+        "Brandenburg": 270.0,
+        "Bremen": 183.0,
+        "Hamburg": 573.0,
+        "Hessen": 1332.0,
+        "Mecklenburg-Vorpommern": 459.0,
+        "Niedersachsen": 1878.0,
+        "Nordrhein-Westfalen": 3468.0,
+        "Rheinland-Pfalz": 909.0,
+        "Saarland": 144.0,
+        "Sachsen": 750.0,
+        "Sachsen-Anhalt": 654.0,
+        "Schleswig-Holstein": 801.0,
+        "Thüringen": 639.0
+      }
+    },
+    "31.12.2024 | männlich | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 110574.0,
+        "Bayern": 137406.0,
+        "Berlin": 21837.0,
+        "Brandenburg": 18666.0,
+        "Bremen": 8265.0,
+        "Hamburg": 17583.0,
+        "Hessen": 56979.0,
+        "Mecklenburg-Vorpommern": 13737.0,
+        "Niedersachsen": 82176.0,
+        "Nordrhein-Westfalen": 180561.0,
+        "Rheinland-Pfalz": 38652.0,
+        "Saarland": 9342.0,
+        "Sachsen": 35013.0,
+        "Sachsen-Anhalt": 18342.0,
+        "Schleswig-Holstein": 27276.0,
+        "Thüringen": 18102.0
+      }
+    },
+    "31.12.2024 | weiblich | Ohne Ersten Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1128.0,
+        "Bayern": 2115.0,
+        "Berlin": 405.0,
+        "Brandenburg": 318.0,
+        "Bremen": 129.0,
+        "Hamburg": 150.0,
+        "Hessen": 636.0,
+        "Mecklenburg-Vorpommern": 213.0,
+        "Niedersachsen": 645.0,
+        "Nordrhein-Westfalen": 1533.0,
+        "Rheinland-Pfalz": 243.0,
+        "Saarland": 210.0,
+        "Sachsen": 300.0,
+        "Sachsen-Anhalt": 207.0,
+        "Schleswig-Holstein": 285.0,
+        "Thüringen": 249.0
+      }
+    },
+    "31.12.2024 | weiblich | Erster Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 10038.0,
+        "Bayern": 20397.0,
+        "Berlin": 1806.0,
+        "Brandenburg": 1377.0,
+        "Bremen": 846.0,
+        "Hamburg": 1854.0,
+        "Hessen": 5838.0,
+        "Mecklenburg-Vorpommern": 942.0,
+        "Niedersachsen": 6615.0,
+        "Nordrhein-Westfalen": 11112.0,
+        "Rheinland-Pfalz": 3687.0,
+        "Saarland": 1005.0,
+        "Sachsen": 2484.0,
+        "Sachsen-Anhalt": 1023.0,
+        "Schleswig-Holstein": 3063.0,
+        "Thüringen": 1329.0
+      }
+    },
+    "31.12.2024 | weiblich | Realschul- oder vergleichbarer Abschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 29313.0,
+        "Bayern": 38520.0,
+        "Berlin": 5289.0,
+        "Brandenburg": 3570.0,
+        "Bremen": 1830.0,
+        "Hamburg": 2934.0,
+        "Hessen": 13380.0,
+        "Mecklenburg-Vorpommern": 3660.0,
+        "Niedersachsen": 19920.0,
+        "Nordrhein-Westfalen": 30879.0,
+        "Rheinland-Pfalz": 8397.0,
+        "Saarland": 1563.0,
+        "Sachsen": 9315.0,
+        "Sachsen-Anhalt": 4650.0,
+        "Schleswig-Holstein": 5685.0,
+        "Thüringen": 4629.0
+      }
+    },
+    "31.12.2024 | weiblich | Hochschul- oder Fachhochschulreife": {
+      "Bundesländer": {
+        "Baden-Württemberg": 19266.0,
+        "Bayern": 13779.0,
+        "Berlin": 5316.0,
+        "Brandenburg": 3069.0,
+        "Bremen": 1959.0,
+        "Hamburg": 4488.0,
+        "Hessen": 10206.0,
+        "Mecklenburg-Vorpommern": 1842.0,
+        "Niedersachsen": 14772.0,
+        "Nordrhein-Westfalen": 45255.0,
+        "Rheinland-Pfalz": 6951.0,
+        "Saarland": 1788.0,
+        "Sachsen": 4158.0,
+        "Sachsen-Anhalt": 1914.0,
+        "Schleswig-Holstein": 5385.0,
+        "Thüringen": 1788.0
+      }
+    },
+    "31.12.2024 | weiblich | Im Ausland erworbener Abschluss (nicht zuordenbar)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2343.0,
+        "Bayern": 3897.0,
+        "Berlin": 582.0,
+        "Brandenburg": 171.0,
+        "Bremen": 126.0,
+        "Hamburg": 489.0,
+        "Hessen": 846.0,
+        "Mecklenburg-Vorpommern": 414.0,
+        "Niedersachsen": 1701.0,
+        "Nordrhein-Westfalen": 2598.0,
+        "Rheinland-Pfalz": 570.0,
+        "Saarland": 105.0,
+        "Sachsen": 525.0,
+        "Sachsen-Anhalt": 345.0,
+        "Schleswig-Holstein": 687.0,
+        "Thüringen": 378.0
+      }
+    },
+    "31.12.2024 | weiblich | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 62088.0,
+        "Bayern": 78705.0,
+        "Berlin": 13395.0,
+        "Brandenburg": 8505.0,
+        "Bremen": 4893.0,
+        "Hamburg": 9912.0,
+        "Hessen": 30906.0,
+        "Mecklenburg-Vorpommern": 7071.0,
+        "Niedersachsen": 43653.0,
+        "Nordrhein-Westfalen": 91377.0,
+        "Rheinland-Pfalz": 19848.0,
+        "Saarland": 4674.0,
+        "Sachsen": 16785.0,
+        "Sachsen-Anhalt": 8142.0,
+        "Schleswig-Holstein": 15108.0,
+        "Thüringen": 8373.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Ohne Ersten Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3834.0,
+        "Bayern": 6960.0,
+        "Berlin": 1254.0,
+        "Brandenburg": 1020.0,
+        "Bremen": 333.0,
+        "Hamburg": 630.0,
+        "Hessen": 2223.0,
+        "Mecklenburg-Vorpommern": 618.0,
+        "Niedersachsen": 2922.0,
+        "Nordrhein-Westfalen": 5877.0,
+        "Rheinland-Pfalz": 1080.0,
+        "Saarland": 576.0,
+        "Sachsen": 978.0,
+        "Sachsen-Anhalt": 750.0,
+        "Schleswig-Holstein": 1161.0,
+        "Thüringen": 813.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Erster Schulabschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 34860.0,
+        "Bayern": 64575.0,
+        "Berlin": 5469.0,
+        "Brandenburg": 5694.0,
+        "Bremen": 2652.0,
+        "Hamburg": 6000.0,
+        "Hessen": 20208.0,
+        "Mecklenburg-Vorpommern": 3558.0,
+        "Niedersachsen": 24738.0,
+        "Nordrhein-Westfalen": 44877.0,
+        "Rheinland-Pfalz": 13881.0,
+        "Saarland": 3903.0,
+        "Sachsen": 8886.0,
+        "Sachsen-Anhalt": 4272.0,
+        "Schleswig-Holstein": 10905.0,
+        "Thüringen": 5286.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Realschul- oder vergleichbarer Abschluss": {
+      "Bundesländer": {
+        "Baden-Württemberg": 83190.0,
+        "Bayern": 102375.0,
+        "Berlin": 14988.0,
+        "Brandenburg": 12477.0,
+        "Bremen": 5169.0,
+        "Hamburg": 8565.0,
+        "Hessen": 38466.0,
+        "Mecklenburg-Vorpommern": 11211.0,
+        "Niedersachsen": 60438.0,
+        "Nordrhein-Westfalen": 100752.0,
+        "Rheinland-Pfalz": 25005.0,
+        "Saarland": 4728.0,
+        "Sachsen": 30564.0,
+        "Sachsen-Anhalt": 15399.0,
+        "Schleswig-Holstein": 16125.0,
+        "Thüringen": 14934.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Hochschul- oder Fachhochschulreife": {
+      "Bundesländer": {
+        "Baden-Württemberg": 45165.0,
+        "Bayern": 33177.0,
+        "Berlin": 12303.0,
+        "Brandenburg": 7536.0,
+        "Bremen": 4692.0,
+        "Hamburg": 11241.0,
+        "Hessen": 24807.0,
+        "Mecklenburg-Vorpommern": 4548.0,
+        "Niedersachsen": 34149.0,
+        "Nordrhein-Westfalen": 114369.0,
+        "Rheinland-Pfalz": 17058.0,
+        "Saarland": 4560.0,
+        "Sachsen": 10095.0,
+        "Sachsen-Anhalt": 5064.0,
+        "Schleswig-Holstein": 12702.0,
+        "Thüringen": 4428.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Im Ausland erworbener Abschluss (nicht zuordenbar)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5613.0,
+        "Bayern": 9027.0,
+        "Berlin": 1221.0,
+        "Brandenburg": 441.0,
+        "Bremen": 312.0,
+        "Hamburg": 1062.0,
+        "Hessen": 2178.0,
+        "Mecklenburg-Vorpommern": 873.0,
+        "Niedersachsen": 3579.0,
+        "Nordrhein-Westfalen": 6066.0,
+        "Rheinland-Pfalz": 1479.0,
+        "Saarland": 249.0,
+        "Sachsen": 1275.0,
+        "Sachsen-Anhalt": 999.0,
+        "Schleswig-Holstein": 1488.0,
+        "Thüringen": 1017.0
+      }
+    },
+    "31.12.2024 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 172662.0,
+        "Bayern": 216111.0,
+        "Berlin": 35232.0,
+        "Brandenburg": 27171.0,
+        "Bremen": 13158.0,
+        "Hamburg": 27498.0,
+        "Hessen": 87885.0,
+        "Mecklenburg-Vorpommern": 20808.0,
+        "Niedersachsen": 125826.0,
+        "Nordrhein-Westfalen": 271941.0,
+        "Rheinland-Pfalz": 58503.0,
+        "Saarland": 14016.0,
+        "Sachsen": 51798.0,
+        "Sachsen-Anhalt": 26484.0,
+        "Schleswig-Holstein": 42384.0,
+        "Thüringen": 26475.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 18,
+      "total_count": 18,
+      "sampled_headers": [
+        "31.12.2024 | männlich | Ohne Ersten Schulabschluss",
+        "31.12.2024 | männlich | Erster Schulabschluss",
+        "31.12.2024 | männlich | Realschul- oder vergleichbarer Abschluss",
+        "31.12.2024 | männlich | Hochschul- oder Fachhochschulreife",
+        "31.12.2024 | männlich | Im Ausland erworbener Abschluss (nicht zuordenbar)",
+        "31.12.2024 | männlich | Insgesamt",
+        "31.12.2024 | weiblich | Ohne Ersten Schulabschluss",
+        "31.12.2024 | weiblich | Erster Schulabschluss",
+        "31.12.2024 | weiblich | Realschul- oder vergleichbarer Abschluss",
+        "31.12.2024 | weiblich | Hochschul- oder Fachhochschulreife",
+        "31.12.2024 | weiblich | Im Ausland erworbener Abschluss (nicht zuordenbar)",
+        "31.12.2024 | weiblich | Insgesamt",
+        "31.12.2024 | Insgesamt | Ohne Ersten Schulabschluss",
+        "31.12.2024 | Insgesamt | Erster Schulabschluss",
+        "31.12.2024 | Insgesamt | Realschul- oder vergleichbarer Abschluss",
+        "31.12.2024 | Insgesamt | Hochschul- oder Fachhochschulreife",
+        "31.12.2024 | Insgesamt | Im Ausland erworbener Abschluss (nicht zuordenbar)",
+        "31.12.2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | männlich | Ohne Ersten Schulabschluss']['Bundesländer']['Baden-Württemberg']",
+      "data['31.12.2024 | weiblich | Hochschul- oder Fachhochschulreife']['Bundesländer']['Niedersachsen']",
+      "data['31.12.2024 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

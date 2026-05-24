@@ -1,0 +1,65 @@
+{
+  "file_name": "52311-0066.xlsx",
+  "sheet_name": "52311-0066",
+  "title": [
+    "Einzelunternehmer aus Neugründungen: Deutschland, Jahre, Art der Neugründung, Geschlecht",
+    "Gewerbeanzeigenstatistik",
+    "Deutschland",
+    "Einzelunternehmer aus Neugründungen (Anzahl)",
+    "Art der Neugründung Jahr Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:42:03"
+  ],
+  "data": {
+    "2024": {
+      "Art der Neugründung": {
+        "Betriebsgründung (Hauptniederlassung)": 2024,
+        "Betriebsgründung (Zweigniederl./unselbst.Zweigst.)": 2024,
+        "Sonstige Neugründung (Nebenerwerb)": 2024,
+        "Sonstige Neugründung (Übrige)": 2024
+      }
+    },
+    "2024 | männlich": {
+      "Art der Neugründung": {
+        "Betriebsgründung (Hauptniederlassung)": 16551.0,
+        "Betriebsgründung (Zweigniederl./unselbst.Zweigst.)": 6033.0,
+        "Sonstige Neugründung (Nebenerwerb)": 171737.0,
+        "Sonstige Neugründung (Übrige)": 102721.0
+      }
+    },
+    "2024 | weiblich": {
+      "Art der Neugründung": {
+        "Betriebsgründung (Hauptniederlassung)": 7016.0,
+        "Betriebsgründung (Zweigniederl./unselbst.Zweigst.)": 2385.0,
+        "Sonstige Neugründung (Nebenerwerb)": 126162.0,
+        "Sonstige Neugründung (Übrige)": 48724.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Neugründung": {
+        "Betriebsgründung (Hauptniederlassung)": "<value>",
+        "Betriebsgründung (Zweigniederl./unselbst.Zweigst.)": "<value>",
+        "Sonstige Neugründung (Nebenerwerb)": "<value>",
+        "Sonstige Neugründung (Übrige)": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "2024",
+        "2024 | männlich",
+        "2024 | weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Art der Neugründung']['Betriebsgründung (Hauptniederlassung)']",
+      "data['2024 | männlich']['Art der Neugründung']['Sonstige Neugründung (Nebenerwerb)']",
+      "data['2024 | weiblich']['Art der Neugründung']['Sonstige Neugründung (Übrige)']"
+    ]
+  }
+}

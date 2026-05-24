@@ -1,0 +1,122 @@
+{
+  "file_name": "12231-9001_1758631025609_de_flat.csv",
+  "sheet_name": "12231-9001_1758631025609_de_flat",
+  "title": [
+    "IKT-Nutzung in privaten Haushalten",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 92.1
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 7.7
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 95.6
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 2.0
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": 0.7
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 76.3
+        }
+      }
+    },
+    "unter 1500 EUR": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 82.4
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": 16.9
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 90.4
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "/"
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": "/"
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": 65.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haushalte mit Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Haushalte ohne Internetzugang": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: Handy mit Schmalbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: analoges Modem, ISDN-Anschluss": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      },
+      "Internetzugang: andere Breitbandverbindungen": {
+        "Privathaushalte": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Insgesamt",
+        "unter 1500 EUR"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Haushalte mit Internetzugang']['Privathaushalte']['Prozent']",
+      "data['unter 1500 EUR']['Internetzugang: Handy mit Schmalbandverbindungen']['Privathaushalte']['Prozent']"
+    ]
+  }
+}

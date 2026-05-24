@@ -1,0 +1,68 @@
+{
+  "file_name": "41261-0004.xlsx",
+  "sheet_name": "41261-0004",
+  "title": [
+    "Aufarbeitungsrückstände: Deutschland, Jahre, Holzartengruppen",
+    "Holzeinschlagsstatistik (forstl. Erzeugerbetriebe)",
+    "Deutschland",
+    "Aufarbeitungsrückstände Jahr Holzartengruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:37:20"
+  ],
+  "data": {
+    "2024": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 2024
+      }
+    },
+    "2024 | Eiche und Roteiche": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 84.2
+      }
+    },
+    "2024 | Buche und sonstiges Laubholz": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 27.2
+      }
+    },
+    "2024 | Kiefer und Lärche": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 22.8
+      }
+    },
+    "2024 | Fichte, Tanne, Douglasie und sonstiges Nadelholz": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 40.3
+      }
+    },
+    "2024 | Insgesamt": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 174.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2024",
+        "2024 | Eiche und Roteiche",
+        "2024 | Buche und sonstiges Laubholz",
+        "2024 | Kiefer und Lärche",
+        "2024 | Fichte, Tanne, Douglasie und sonstiges Nadelholz",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Aufarbeitungsrückstände']['1000 cbm']"
+    ]
+  }
+}

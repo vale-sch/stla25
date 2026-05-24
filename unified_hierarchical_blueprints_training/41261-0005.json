@@ -1,0 +1,77 @@
+{
+  "file_name": "41261-0005.xlsx",
+  "sheet_name": "41261-0005",
+  "title": [
+    "Holzeinschlag: Deutschland, Jahre, Stammholzarten (Buche), Waldeigentumsarten",
+    "Holzeinschlagsstatistik (forstl. Erzeugerbetriebe)",
+    "Deutschland",
+    "Holzeinschlag (1000 cbm)",
+    "Jahr Waldeigentumsarten Stammholzarten (Buche)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:45:43"
+  ],
+  "data": {
+    "2024": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 2024,
+        "Buntlaubholz": 2024
+      }
+    },
+    "2024 | Bundeswald": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 12.3,
+        "Buntlaubholz": 6.1
+      }
+    },
+    "2024 | Landeswald": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 568.4,
+        "Buntlaubholz": 48.5
+      }
+    },
+    "2024 | Körperschaftswald": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 518.7,
+        "Buntlaubholz": 110.0
+      }
+    },
+    "2024 | Privatwald": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 606.0,
+        "Buntlaubholz": 189.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": 1705.3,
+        "Buntlaubholz": 353.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stammholzarten (Buche)": {
+        "Rotbuche": "<value>",
+        "Buntlaubholz": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2024",
+        "2024 | Bundeswald",
+        "2024 | Landeswald",
+        "2024 | Körperschaftswald",
+        "2024 | Privatwald",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Stammholzarten (Buche)']['Rotbuche']",
+      "data['2024 | Körperschaftswald']['Stammholzarten (Buche)']['Buntlaubholz']"
+    ]
+  }
+}

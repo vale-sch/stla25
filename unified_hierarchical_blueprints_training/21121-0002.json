@@ -1,0 +1,133 @@
+{
+  "file_name": "21121-0002.xlsx",
+  "sheet_name": "21121-0002",
+  "title": [
+    "Schüler in beruflichen Schulen: Deutschland, Schuljahr, Geschlecht, Schulart",
+    "Statistik der beruflichen Schulen",
+    "Deutschland",
+    "Schüler (Anzahl)",
+    "Geschlecht Schuljahr Schulart"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:31:10"
+  ],
+  "data": {
+    "2023/24 | Teilzeit-Berufsschulen": {
+      "Geschlecht": {
+        "männlich": 841108.0,
+        "weiblich": 449744.0,
+        "Insgesamt": 1290857.0
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ)": {
+      "Geschlecht": {
+        "männlich": 79848.0,
+        "weiblich": 43088.0,
+        "Insgesamt": 122936.0
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form": {
+      "Geschlecht": {
+        "männlich": 3663.0,
+        "weiblich": 1132.0,
+        "Insgesamt": 4795.0
+      }
+    },
+    "2023/24 | Berufsaufbauschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen": {
+      "Geschlecht": {
+        "männlich": 162263.0,
+        "weiblich": 214447.0,
+        "Insgesamt": 376710.0
+      }
+    },
+    "2023/24 | Fachoberschulen": {
+      "Geschlecht": {
+        "männlich": 53044.0,
+        "weiblich": 62927.0,
+        "Insgesamt": 115971.0
+      }
+    },
+    "2023/24 | Fachgymnasien": {
+      "Geschlecht": {
+        "männlich": 72625.0,
+        "weiblich": 89006.0,
+        "Insgesamt": 161631.0
+      }
+    },
+    "2023/24 | Kollegschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen": {
+      "Geschlecht": {
+        "männlich": 4609.0,
+        "weiblich": 3634.0,
+        "Insgesamt": 8243.0
+      }
+    },
+    "2023/24 | Fachschulen": {
+      "Geschlecht": {
+        "männlich": 67625.0,
+        "weiblich": 92133.0,
+        "Insgesamt": 159758.0
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien": {
+      "Geschlecht": {
+        "männlich": 2566.0,
+        "weiblich": 12137.0,
+        "Insgesamt": 14703.0
+      }
+    },
+    "2023/24 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 1287354.0,
+        "weiblich": 968245.0,
+        "Insgesamt": 2255599.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "2023/24 | Teilzeit-Berufsschulen",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ)",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form",
+        "2023/24 | Berufsaufbauschulen",
+        "2023/24 | Berufsfachschulen",
+        "2023/24 | Fachoberschulen",
+        "2023/24 | Fachgymnasien",
+        "2023/24 | Kollegschulen",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen",
+        "2023/24 | Fachschulen",
+        "2023/24 | Fach-/Berufsakademien",
+        "2023/24 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023/24 | Teilzeit-Berufsschulen']['Geschlecht']['männlich']",
+      "data['2023/24 | Fachgymnasien']['Geschlecht']['weiblich']",
+      "data['2023/24 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

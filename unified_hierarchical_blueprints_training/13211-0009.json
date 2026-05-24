@@ -1,0 +1,7425 @@
+{
+  "file_name": "13211-0009.xlsx",
+  "sheet_name": "13211-0009",
+  "title": [
+    "Arbeitslose: Bundesländer, Jahre, Geschlecht",
+    "Arbeitsmarktstatistik der Bundesagentur für Arbeit",
+    "Baden-Württemberg Bayern Berlin Brandenburg Bremen Hamburg Hessen Jahr Mecklenburg-Vorpommern Niedersachsen Nordrhein-Westfalen Rheinland-Pfalz Saarland Sachsen Sachsen-Anhalt Schleswig-Holstein Thüringen",
+    "Arbeitslose Jahr",
+    "Insgesamt Jahr männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Bundesagentur für Arbeit, Nürnberg",
+    "Ab Januar 2005 sind die Daten über registrierte Arbeitslose",
+    "der Bundesagentur für Arbeit auf Grund der Zusammenlegung",
+    "von Arbeitslosen- und Sozialhilfe mit früheren Daten nicht",
+    "mehr vergleichbar. Beachten Sie bitte hierzu die",
+    "Informationen zur Arbeitsmarktstatistik der Bundesagentur",
+    "für Arbeit (Code: 13211).",
+    "Ab September 2005 sind die Angaben der Bundesagentur für",
+    "Arbeit für das Merkmal Geschlecht nicht mehr vollständig,",
+    "d.h über die Ausprägungen \"männlich\" und \"weiblich\" kann",
+    "nicht mehr summiert werden.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:36:35"
+  ],
+  "data": {
+    "1991": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 159318.0
+          },
+          "männlich": {
+            "Anzahl": 78974.0
+          },
+          "weiblich": {
+            "Anzahl": 80344.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 214780.0
+          },
+          "männlich": {
+            "Anzahl": 111069.0
+          },
+          "weiblich": {
+            "Anzahl": 103711.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 179953.0
+          },
+          "männlich": {
+            "Anzahl": 96271.0
+          },
+          "weiblich": {
+            "Anzahl": 83682.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 141172.0
+          },
+          "männlich": {
+            "Anzahl": 61750.0
+          },
+          "weiblich": {
+            "Anzahl": 79422.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 31629.0
+          },
+          "männlich": {
+            "Anzahl": 17963.0
+          },
+          "weiblich": {
+            "Anzahl": 13666.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 63013.0
+          },
+          "männlich": {
+            "Anzahl": 37482.0
+          },
+          "weiblich": {
+            "Anzahl": 25531.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 123264.0
+          },
+          "männlich": {
+            "Anzahl": 62311.0
+          },
+          "weiblich": {
+            "Anzahl": 60953.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 128303.0
+          },
+          "männlich": {
+            "Anzahl": 59564.0
+          },
+          "weiblich": {
+            "Anzahl": 68739.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 244283.0
+          },
+          "männlich": {
+            "Anzahl": 125489.0
+          },
+          "weiblich": {
+            "Anzahl": 118794.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 561331.0
+          },
+          "männlich": {
+            "Anzahl": 300739.0
+          },
+          "weiblich": {
+            "Anzahl": 260592.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 82334.0
+          },
+          "männlich": {
+            "Anzahl": 41970.0
+          },
+          "weiblich": {
+            "Anzahl": 40364.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 35981.0
+          },
+          "männlich": {
+            "Anzahl": 21708.0
+          },
+          "weiblich": {
+            "Anzahl": 14273.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 241227.0
+          },
+          "männlich": {
+            "Anzahl": 93213.0
+          },
+          "weiblich": {
+            "Anzahl": 148014.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 167127.0
+          },
+          "männlich": {
+            "Anzahl": 70899.0
+          },
+          "weiblich": {
+            "Anzahl": 96228.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80524.0
+          },
+          "männlich": {
+            "Anzahl": 45261.0
+          },
+          "weiblich": {
+            "Anzahl": 35263.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 147963.0
+          },
+          "männlich": {
+            "Anzahl": 55891.0
+          },
+          "weiblich": {
+            "Anzahl": 92072.0
+          }
+        }
+      }
+    },
+    "1992": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 191970.0
+          },
+          "männlich": {
+            "Anzahl": 100576.0
+          },
+          "weiblich": {
+            "Anzahl": 91394.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 243224.0
+          },
+          "männlich": {
+            "Anzahl": 126819.0
+          },
+          "weiblich": {
+            "Anzahl": 116405.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 207058.0
+          },
+          "männlich": {
+            "Anzahl": 108408.0
+          },
+          "weiblich": {
+            "Anzahl": 98650.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 182342.0
+          },
+          "männlich": {
+            "Anzahl": 68525.0
+          },
+          "weiblich": {
+            "Anzahl": 113817.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 31532.0
+          },
+          "männlich": {
+            "Anzahl": 18256.0
+          },
+          "weiblich": {
+            "Anzahl": 13276.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 57441.0
+          },
+          "männlich": {
+            "Anzahl": 34504.0
+          },
+          "weiblich": {
+            "Anzahl": 22937.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 136825.0
+          },
+          "männlich": {
+            "Anzahl": 72330.0
+          },
+          "weiblich": {
+            "Anzahl": 64495.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 163163.0
+          },
+          "männlich": {
+            "Anzahl": 67837.0
+          },
+          "weiblich": {
+            "Anzahl": 95326.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 249792.0
+          },
+          "männlich": {
+            "Anzahl": 130619.0
+          },
+          "weiblich": {
+            "Anzahl": 119173.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 580473.0
+          },
+          "männlich": {
+            "Anzahl": 319956.0
+          },
+          "weiblich": {
+            "Anzahl": 260517.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 88985.0
+          },
+          "männlich": {
+            "Anzahl": 47150.0
+          },
+          "weiblich": {
+            "Anzahl": 41835.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 38294.0
+          },
+          "männlich": {
+            "Anzahl": 23462.0
+          },
+          "weiblich": {
+            "Anzahl": 14832.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 316512.0
+          },
+          "männlich": {
+            "Anzahl": 106104.0
+          },
+          "weiblich": {
+            "Anzahl": 210408.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 217474.0
+          },
+          "männlich": {
+            "Anzahl": 76493.0
+          },
+          "weiblich": {
+            "Anzahl": 140981.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80737.0
+          },
+          "männlich": {
+            "Anzahl": 45660.0
+          },
+          "weiblich": {
+            "Anzahl": 35077.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 192748.0
+          },
+          "männlich": {
+            "Anzahl": 65195.0
+          },
+          "weiblich": {
+            "Anzahl": 127553.0
+          }
+        }
+      }
+    },
+    "1993": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 281496.0
+          },
+          "männlich": {
+            "Anzahl": 156783.0
+          },
+          "weiblich": {
+            "Anzahl": 124713.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 322667.0
+          },
+          "männlich": {
+            "Anzahl": 172062.0
+          },
+          "weiblich": {
+            "Anzahl": 150605.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 203924.0
+          },
+          "männlich": {
+            "Anzahl": 107988.0
+          },
+          "weiblich": {
+            "Anzahl": 95936.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 180418.0
+          },
+          "männlich": {
+            "Anzahl": 63820.0
+          },
+          "weiblich": {
+            "Anzahl": 116598.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36638.0
+          },
+          "männlich": {
+            "Anzahl": 21980.0
+          },
+          "weiblich": {
+            "Anzahl": 14658.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 62929.0
+          },
+          "männlich": {
+            "Anzahl": 38286.0
+          },
+          "weiblich": {
+            "Anzahl": 24643.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 177061.0
+          },
+          "männlich": {
+            "Anzahl": 98287.0
+          },
+          "weiblich": {
+            "Anzahl": 78774.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 151996.0
+          },
+          "männlich": {
+            "Anzahl": 61255.0
+          },
+          "weiblich": {
+            "Anzahl": 90741.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 306848.0
+          },
+          "männlich": {
+            "Anzahl": 166327.0
+          },
+          "weiblich": {
+            "Anzahl": 140521.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 703198.0
+          },
+          "männlich": {
+            "Anzahl": 403748.0
+          },
+          "weiblich": {
+            "Anzahl": 299450.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 117703.0
+          },
+          "männlich": {
+            "Anzahl": 65893.0
+          },
+          "weiblich": {
+            "Anzahl": 51810.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 47474.0
+          },
+          "männlich": {
+            "Anzahl": 30095.0
+          },
+          "weiblich": {
+            "Anzahl": 17379.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 315664.0
+          },
+          "männlich": {
+            "Anzahl": 103781.0
+          },
+          "weiblich": {
+            "Anzahl": 211883.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 224735.0
+          },
+          "männlich": {
+            "Anzahl": 81558.0
+          },
+          "weiblich": {
+            "Anzahl": 143177.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 93452.0
+          },
+          "männlich": {
+            "Anzahl": 53381.0
+          },
+          "weiblich": {
+            "Anzahl": 40071.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 192939.0
+          },
+          "männlich": {
+            "Anzahl": 66315.0
+          },
+          "weiblich": {
+            "Anzahl": 126624.0
+          }
+        }
+      }
+    },
+    "1994": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 333416.0
+          },
+          "männlich": {
+            "Anzahl": 188531.0
+          },
+          "weiblich": {
+            "Anzahl": 144885.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 360862.0
+          },
+          "männlich": {
+            "Anzahl": 193467.0
+          },
+          "weiblich": {
+            "Anzahl": 167395.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 210130.0
+          },
+          "männlich": {
+            "Anzahl": 112305.0
+          },
+          "weiblich": {
+            "Anzahl": 97825.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 178842.0
+          },
+          "männlich": {
+            "Anzahl": 61734.0
+          },
+          "weiblich": {
+            "Anzahl": 117108.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 40155.0
+          },
+          "männlich": {
+            "Anzahl": 24196.0
+          },
+          "weiblich": {
+            "Anzahl": 15959.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 71204.0
+          },
+          "männlich": {
+            "Anzahl": 43791.0
+          },
+          "weiblich": {
+            "Anzahl": 27413.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 208675.0
+          },
+          "männlich": {
+            "Anzahl": 118856.0
+          },
+          "weiblich": {
+            "Anzahl": 89819.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 143600.0
+          },
+          "männlich": {
+            "Anzahl": 54627.0
+          },
+          "weiblich": {
+            "Anzahl": 88973.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 340822.0
+          },
+          "männlich": {
+            "Anzahl": 188748.0
+          },
+          "weiblich": {
+            "Anzahl": 152074.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 784510.0
+          },
+          "männlich": {
+            "Anzahl": 461154.0
+          },
+          "weiblich": {
+            "Anzahl": 323356.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 132876.0
+          },
+          "männlich": {
+            "Anzahl": 75533.0
+          },
+          "weiblich": {
+            "Anzahl": 57343.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 51470.0
+          },
+          "männlich": {
+            "Anzahl": 32913.0
+          },
+          "weiblich": {
+            "Anzahl": 18557.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 323370.0
+          },
+          "männlich": {
+            "Anzahl": 102075.0
+          },
+          "weiblich": {
+            "Anzahl": 221295.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 225435.0
+          },
+          "männlich": {
+            "Anzahl": 81212.0
+          },
+          "weiblich": {
+            "Anzahl": 144223.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 102287.0
+          },
+          "männlich": {
+            "Anzahl": 59102.0
+          },
+          "weiblich": {
+            "Anzahl": 43185.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 190405.0
+          },
+          "männlich": {
+            "Anzahl": 64843.0
+          },
+          "weiblich": {
+            "Anzahl": 125562.0
+          }
+        }
+      }
+    },
+    "1995": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 328298.0
+          },
+          "männlich": {
+            "Anzahl": 182777.0
+          },
+          "weiblich": {
+            "Anzahl": 145521.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 355881.0
+          },
+          "männlich": {
+            "Anzahl": 192770.0
+          },
+          "weiblich": {
+            "Anzahl": 163111.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 213383.0
+          },
+          "männlich": {
+            "Anzahl": 116032.0
+          },
+          "weiblich": {
+            "Anzahl": 97351.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 164608.0
+          },
+          "männlich": {
+            "Anzahl": 59318.0
+          },
+          "weiblich": {
+            "Anzahl": 105290.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 40343.0
+          },
+          "männlich": {
+            "Anzahl": 24250.0
+          },
+          "weiblich": {
+            "Anzahl": 16093.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 77773.0
+          },
+          "männlich": {
+            "Anzahl": 47395.0
+          },
+          "weiblich": {
+            "Anzahl": 30378.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 213222.0
+          },
+          "männlich": {
+            "Anzahl": 121945.0
+          },
+          "weiblich": {
+            "Anzahl": 91277.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 132850.0
+          },
+          "männlich": {
+            "Anzahl": 51567.0
+          },
+          "weiblich": {
+            "Anzahl": 81283.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 346948.0
+          },
+          "männlich": {
+            "Anzahl": 192226.0
+          },
+          "weiblich": {
+            "Anzahl": 154722.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 778946.0
+          },
+          "männlich": {
+            "Anzahl": 456036.0
+          },
+          "weiblich": {
+            "Anzahl": 322910.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 134223.0
+          },
+          "männlich": {
+            "Anzahl": 76448.0
+          },
+          "weiblich": {
+            "Anzahl": 57775.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 49257.0
+          },
+          "männlich": {
+            "Anzahl": 30948.0
+          },
+          "weiblich": {
+            "Anzahl": 18309.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 293699.0
+          },
+          "männlich": {
+            "Anzahl": 97858.0
+          },
+          "weiblich": {
+            "Anzahl": 195841.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 208149.0
+          },
+          "männlich": {
+            "Anzahl": 80008.0
+          },
+          "weiblich": {
+            "Anzahl": 128141.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 102193.0
+          },
+          "männlich": {
+            "Anzahl": 58769.0
+          },
+          "weiblich": {
+            "Anzahl": 43424.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 172149.0
+          },
+          "männlich": {
+            "Anzahl": 62262.0
+          },
+          "weiblich": {
+            "Anzahl": 109887.0
+          }
+        }
+      }
+    },
+    "1996": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 353919.0
+          },
+          "männlich": {
+            "Anzahl": 198900.0
+          },
+          "weiblich": {
+            "Anzahl": 155019.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 401991.0
+          },
+          "männlich": {
+            "Anzahl": 224948.0
+          },
+          "weiblich": {
+            "Anzahl": 177043.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 235999.0
+          },
+          "männlich": {
+            "Anzahl": 129868.0
+          },
+          "weiblich": {
+            "Anzahl": 106131.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 187051.0
+          },
+          "männlich": {
+            "Anzahl": 78166.0
+          },
+          "weiblich": {
+            "Anzahl": 108885.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 44374.0
+          },
+          "männlich": {
+            "Anzahl": 26881.0
+          },
+          "weiblich": {
+            "Anzahl": 17493.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 83942.0
+          },
+          "männlich": {
+            "Anzahl": 50957.0
+          },
+          "weiblich": {
+            "Anzahl": 32985.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 234083.0
+          },
+          "männlich": {
+            "Anzahl": 135637.0
+          },
+          "weiblich": {
+            "Anzahl": 98446.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 147786.0
+          },
+          "männlich": {
+            "Anzahl": 64454.0
+          },
+          "weiblich": {
+            "Anzahl": 83332.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 386244.0
+          },
+          "männlich": {
+            "Anzahl": 219416.0
+          },
+          "weiblich": {
+            "Anzahl": 166828.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 826959.0
+          },
+          "männlich": {
+            "Anzahl": 486470.0
+          },
+          "weiblich": {
+            "Anzahl": 340489.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 149782.0
+          },
+          "männlich": {
+            "Anzahl": 87062.0
+          },
+          "weiblich": {
+            "Anzahl": 62720.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 52065.0
+          },
+          "männlich": {
+            "Anzahl": 32723.0
+          },
+          "weiblich": {
+            "Anzahl": 19342.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 322322.0
+          },
+          "männlich": {
+            "Anzahl": 128232.0
+          },
+          "weiblich": {
+            "Anzahl": 194090.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 234451.0
+          },
+          "männlich": {
+            "Anzahl": 100692.0
+          },
+          "weiblich": {
+            "Anzahl": 133759.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 113083.0
+          },
+          "männlich": {
+            "Anzahl": 66417.0
+          },
+          "weiblich": {
+            "Anzahl": 46666.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 191013.0
+          },
+          "männlich": {
+            "Anzahl": 80723.0
+          },
+          "weiblich": {
+            "Anzahl": 110290.0
+          }
+        }
+      }
+    },
+    "1997": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 382008.0
+          },
+          "männlich": {
+            "Anzahl": 212802.0
+          },
+          "weiblich": {
+            "Anzahl": 169206.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 442283.0
+          },
+          "männlich": {
+            "Anzahl": 246260.0
+          },
+          "weiblich": {
+            "Anzahl": 196023.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 265665.0
+          },
+          "männlich": {
+            "Anzahl": 146472.0
+          },
+          "weiblich": {
+            "Anzahl": 119193.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 218148.0
+          },
+          "männlich": {
+            "Anzahl": 93797.0
+          },
+          "weiblich": {
+            "Anzahl": 124351.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 46951.0
+          },
+          "männlich": {
+            "Anzahl": 28222.0
+          },
+          "weiblich": {
+            "Anzahl": 18729.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 92520.0
+          },
+          "männlich": {
+            "Anzahl": 55840.0
+          },
+          "weiblich": {
+            "Anzahl": 36680.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 260796.0
+          },
+          "männlich": {
+            "Anzahl": 151272.0
+          },
+          "weiblich": {
+            "Anzahl": 109524.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 168364.0
+          },
+          "männlich": {
+            "Anzahl": 75503.0
+          },
+          "weiblich": {
+            "Anzahl": 92861.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 413832.0
+          },
+          "männlich": {
+            "Anzahl": 234852.0
+          },
+          "weiblich": {
+            "Anzahl": 178980.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 884479.0
+          },
+          "männlich": {
+            "Anzahl": 520158.0
+          },
+          "weiblich": {
+            "Anzahl": 364321.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 163768.0
+          },
+          "männlich": {
+            "Anzahl": 94978.0
+          },
+          "weiblich": {
+            "Anzahl": 68790.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 56539.0
+          },
+          "männlich": {
+            "Anzahl": 35165.0
+          },
+          "weiblich": {
+            "Anzahl": 21374.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 374139.0
+          },
+          "männlich": {
+            "Anzahl": 158671.0
+          },
+          "weiblich": {
+            "Anzahl": 215468.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 270444.0
+          },
+          "männlich": {
+            "Anzahl": 119023.0
+          },
+          "weiblich": {
+            "Anzahl": 151421.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 126844.0
+          },
+          "männlich": {
+            "Anzahl": 74951.0
+          },
+          "weiblich": {
+            "Anzahl": 51893.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 217675.0
+          },
+          "männlich": {
+            "Anzahl": 94416.0
+          },
+          "weiblich": {
+            "Anzahl": 123259.0
+          }
+        }
+      }
+    },
+    "1998": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 351464.0
+          },
+          "männlich": {
+            "Anzahl": 189194.0
+          },
+          "weiblich": {
+            "Anzahl": 162269.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 415430.0
+          },
+          "männlich": {
+            "Anzahl": 226170.0
+          },
+          "weiblich": {
+            "Anzahl": 189260.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 273118.0
+          },
+          "männlich": {
+            "Anzahl": 153040.0
+          },
+          "weiblich": {
+            "Anzahl": 120078.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 220444.0
+          },
+          "männlich": {
+            "Anzahl": 100721.0
+          },
+          "weiblich": {
+            "Anzahl": 119723.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 46328.0
+          },
+          "männlich": {
+            "Anzahl": 27846.0
+          },
+          "weiblich": {
+            "Anzahl": 18482.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 90516.0
+          },
+          "männlich": {
+            "Anzahl": 54507.0
+          },
+          "weiblich": {
+            "Anzahl": 36009.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 254123.0
+          },
+          "männlich": {
+            "Anzahl": 144838.0
+          },
+          "weiblich": {
+            "Anzahl": 109285.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 171150.0
+          },
+          "männlich": {
+            "Anzahl": 79525.0
+          },
+          "weiblich": {
+            "Anzahl": 91625.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 399572.0
+          },
+          "männlich": {
+            "Anzahl": 221847.0
+          },
+          "weiblich": {
+            "Anzahl": 177725.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 856061.0
+          },
+          "männlich": {
+            "Anzahl": 492845.0
+          },
+          "weiblich": {
+            "Anzahl": 363216.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 156702.0
+          },
+          "männlich": {
+            "Anzahl": 88204.0
+          },
+          "weiblich": {
+            "Anzahl": 68499.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 52905.0
+          },
+          "männlich": {
+            "Anzahl": 32340.0
+          },
+          "weiblich": {
+            "Anzahl": 20565.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 382898.0
+          },
+          "männlich": {
+            "Anzahl": 169503.0
+          },
+          "weiblich": {
+            "Anzahl": 213394.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 272209.0
+          },
+          "männlich": {
+            "Anzahl": 123487.0
+          },
+          "weiblich": {
+            "Anzahl": 148723.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 128434.0
+          },
+          "männlich": {
+            "Anzahl": 75340.0
+          },
+          "weiblich": {
+            "Anzahl": 53094.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 209275.0
+          },
+          "männlich": {
+            "Anzahl": 93962.0
+          },
+          "weiblich": {
+            "Anzahl": 115313.0
+          }
+        }
+      }
+    },
+    "1999": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 324710.0
+          },
+          "männlich": {
+            "Anzahl": 170982.0
+          },
+          "weiblich": {
+            "Anzahl": 153729.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 384587.0
+          },
+          "männlich": {
+            "Anzahl": 205227.0
+          },
+          "weiblich": {
+            "Anzahl": 179359.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 268174.0
+          },
+          "männlich": {
+            "Anzahl": 151918.0
+          },
+          "weiblich": {
+            "Anzahl": 116256.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 223102.0
+          },
+          "männlich": {
+            "Anzahl": 103326.0
+          },
+          "weiblich": {
+            "Anzahl": 119777.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 43867.0
+          },
+          "männlich": {
+            "Anzahl": 26477.0
+          },
+          "weiblich": {
+            "Anzahl": 17390.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 84082.0
+          },
+          "männlich": {
+            "Anzahl": 50753.0
+          },
+          "weiblich": {
+            "Anzahl": 33330.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 239316.0
+          },
+          "männlich": {
+            "Anzahl": 134100.0
+          },
+          "weiblich": {
+            "Anzahl": 105216.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 163100.0
+          },
+          "männlich": {
+            "Anzahl": 77162.0
+          },
+          "weiblich": {
+            "Anzahl": 85938.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 375604.0
+          },
+          "männlich": {
+            "Anzahl": 205192.0
+          },
+          "weiblich": {
+            "Anzahl": 170412.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 830878.0
+          },
+          "männlich": {
+            "Anzahl": 472889.0
+          },
+          "weiblich": {
+            "Anzahl": 357989.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 149412.0
+          },
+          "männlich": {
+            "Anzahl": 82077.0
+          },
+          "weiblich": {
+            "Anzahl": 67335.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 50142.0
+          },
+          "männlich": {
+            "Anzahl": 30105.0
+          },
+          "weiblich": {
+            "Anzahl": 20037.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 379764.0
+          },
+          "männlich": {
+            "Anzahl": 171010.0
+          },
+          "weiblich": {
+            "Anzahl": 208754.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 272203.0
+          },
+          "männlich": {
+            "Anzahl": 124032.0
+          },
+          "weiblich": {
+            "Anzahl": 148172.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 122123.0
+          },
+          "männlich": {
+            "Anzahl": 70740.0
+          },
+          "weiblich": {
+            "Anzahl": 51383.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 189436.0
+          },
+          "männlich": {
+            "Anzahl": 84473.0
+          },
+          "weiblich": {
+            "Anzahl": 104962.0
+          }
+        }
+      }
+    },
+    "2000": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 281500.0
+          },
+          "männlich": {
+            "Anzahl": 144960.0
+          },
+          "weiblich": {
+            "Anzahl": 136540.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 339537.0
+          },
+          "männlich": {
+            "Anzahl": 178183.0
+          },
+          "weiblich": {
+            "Anzahl": 161354.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264819.0
+          },
+          "männlich": {
+            "Anzahl": 151782.0
+          },
+          "weiblich": {
+            "Anzahl": 113037.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 226451.0
+          },
+          "männlich": {
+            "Anzahl": 108477.0
+          },
+          "weiblich": {
+            "Anzahl": 117974.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 41144.0
+          },
+          "männlich": {
+            "Anzahl": 24786.0
+          },
+          "weiblich": {
+            "Anzahl": 16357.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 74681.0
+          },
+          "männlich": {
+            "Anzahl": 45129.0
+          },
+          "weiblich": {
+            "Anzahl": 29552.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 214928.0
+          },
+          "männlich": {
+            "Anzahl": 118382.0
+          },
+          "weiblich": {
+            "Anzahl": 96546.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 163039.0
+          },
+          "männlich": {
+            "Anzahl": 79480.0
+          },
+          "weiblich": {
+            "Anzahl": 83559.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 350932.0
+          },
+          "männlich": {
+            "Anzahl": 191480.0
+          },
+          "weiblich": {
+            "Anzahl": 159452.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 777746.0
+          },
+          "männlich": {
+            "Anzahl": 440404.0
+          },
+          "weiblich": {
+            "Anzahl": 337343.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 138370.0
+          },
+          "männlich": {
+            "Anzahl": 74552.0
+          },
+          "weiblich": {
+            "Anzahl": 63818.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 47778.0
+          },
+          "männlich": {
+            "Anzahl": 28012.0
+          },
+          "weiblich": {
+            "Anzahl": 19765.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 387868.0
+          },
+          "männlich": {
+            "Anzahl": 184134.0
+          },
+          "weiblich": {
+            "Anzahl": 203734.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 272867.0
+          },
+          "männlich": {
+            "Anzahl": 128843.0
+          },
+          "weiblich": {
+            "Anzahl": 144024.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 114372.0
+          },
+          "männlich": {
+            "Anzahl": 66239.0
+          },
+          "weiblich": {
+            "Anzahl": 48134.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 193663.0
+          },
+          "männlich": {
+            "Anzahl": 88534.0
+          },
+          "weiblich": {
+            "Anzahl": 105130.0
+          }
+        }
+      }
+    },
+    "2001": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264301.0
+          },
+          "männlich": {
+            "Anzahl": 136139.0
+          },
+          "weiblich": {
+            "Anzahl": 128162.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 332569.0
+          },
+          "männlich": {
+            "Anzahl": 176519.0
+          },
+          "weiblich": {
+            "Anzahl": 156050.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 272330.0
+          },
+          "männlich": {
+            "Anzahl": 157584.0
+          },
+          "weiblich": {
+            "Anzahl": 114746.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 233650.0
+          },
+          "männlich": {
+            "Anzahl": 116803.0
+          },
+          "weiblich": {
+            "Anzahl": 116847.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 39820.0
+          },
+          "männlich": {
+            "Anzahl": 23769.0
+          },
+          "weiblich": {
+            "Anzahl": 16051.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 70669.0
+          },
+          "männlich": {
+            "Anzahl": 42767.0
+          },
+          "weiblich": {
+            "Anzahl": 27902.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 200588.0
+          },
+          "männlich": {
+            "Anzahl": 110915.0
+          },
+          "weiblich": {
+            "Anzahl": 89673.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 167977.0
+          },
+          "männlich": {
+            "Anzahl": 85280.0
+          },
+          "weiblich": {
+            "Anzahl": 82697.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 350249.0
+          },
+          "männlich": {
+            "Anzahl": 193600.0
+          },
+          "weiblich": {
+            "Anzahl": 156650.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 766351.0
+          },
+          "männlich": {
+            "Anzahl": 436311.0
+          },
+          "weiblich": {
+            "Anzahl": 330040.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 134841.0
+          },
+          "männlich": {
+            "Anzahl": 72930.0
+          },
+          "weiblich": {
+            "Anzahl": 61911.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 44918.0
+          },
+          "männlich": {
+            "Anzahl": 26193.0
+          },
+          "weiblich": {
+            "Anzahl": 18725.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 399420.0
+          },
+          "männlich": {
+            "Anzahl": 196225.0
+          },
+          "weiblich": {
+            "Anzahl": 203196.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264557.0
+          },
+          "männlich": {
+            "Anzahl": 128608.0
+          },
+          "weiblich": {
+            "Anzahl": 135948.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 116194.0
+          },
+          "männlich": {
+            "Anzahl": 68269.0
+          },
+          "weiblich": {
+            "Anzahl": 47925.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 194131.0
+          },
+          "männlich": {
+            "Anzahl": 91940.0
+          },
+          "weiblich": {
+            "Anzahl": 102190.0
+          }
+        }
+      }
+    },
+    "2002": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 295005.0
+          },
+          "männlich": {
+            "Anzahl": 158884.0
+          },
+          "weiblich": {
+            "Anzahl": 136121.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 386696.0
+          },
+          "männlich": {
+            "Anzahl": 212254.0
+          },
+          "weiblich": {
+            "Anzahl": 174442.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 288285.0
+          },
+          "männlich": {
+            "Anzahl": 168668.0
+          },
+          "weiblich": {
+            "Anzahl": 119617.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 237903.0
+          },
+          "männlich": {
+            "Anzahl": 122698.0
+          },
+          "weiblich": {
+            "Anzahl": 115205.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 40452.0
+          },
+          "männlich": {
+            "Anzahl": 24420.0
+          },
+          "weiblich": {
+            "Anzahl": 16031.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 77502.0
+          },
+          "männlich": {
+            "Anzahl": 46850.0
+          },
+          "weiblich": {
+            "Anzahl": 30652.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 213667.0
+          },
+          "männlich": {
+            "Anzahl": 122193.0
+          },
+          "weiblich": {
+            "Anzahl": 91474.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 169794.0
+          },
+          "männlich": {
+            "Anzahl": 88973.0
+          },
+          "weiblich": {
+            "Anzahl": 80821.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 361839.0
+          },
+          "männlich": {
+            "Anzahl": 205661.0
+          },
+          "weiblich": {
+            "Anzahl": 156178.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 812464.0
+          },
+          "männlich": {
+            "Anzahl": 475507.0
+          },
+          "weiblich": {
+            "Anzahl": 336958.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 143708.0
+          },
+          "männlich": {
+            "Anzahl": 80674.0
+          },
+          "weiblich": {
+            "Anzahl": 63034.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 45431.0
+          },
+          "männlich": {
+            "Anzahl": 26923.0
+          },
+          "weiblich": {
+            "Anzahl": 18508.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 405349.0
+          },
+          "männlich": {
+            "Anzahl": 204445.0
+          },
+          "weiblich": {
+            "Anzahl": 200905.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 260465.0
+          },
+          "männlich": {
+            "Anzahl": 129965.0
+          },
+          "weiblich": {
+            "Anzahl": 130500.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 121630.0
+          },
+          "männlich": {
+            "Anzahl": 72391.0
+          },
+          "weiblich": {
+            "Anzahl": 49238.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 201157.0
+          },
+          "männlich": {
+            "Anzahl": 99415.0
+          },
+          "weiblich": {
+            "Anzahl": 101742.0
+          }
+        }
+      }
+    },
+    "2003": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 336881.0
+          },
+          "männlich": {
+            "Anzahl": 184737.0
+          },
+          "weiblich": {
+            "Anzahl": 152144.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 447262.0
+          },
+          "männlich": {
+            "Anzahl": 247759.0
+          },
+          "weiblich": {
+            "Anzahl": 199503.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 306556.0
+          },
+          "männlich": {
+            "Anzahl": 179948.0
+          },
+          "weiblich": {
+            "Anzahl": 126609.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 252967.0
+          },
+          "männlich": {
+            "Anzahl": 132252.0
+          },
+          "weiblich": {
+            "Anzahl": 120715.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 42378.0
+          },
+          "männlich": {
+            "Anzahl": 26239.0
+          },
+          "weiblich": {
+            "Anzahl": 16139.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 86376.0
+          },
+          "männlich": {
+            "Anzahl": 52177.0
+          },
+          "weiblich": {
+            "Anzahl": 34199.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 242043.0
+          },
+          "männlich": {
+            "Anzahl": 139989.0
+          },
+          "weiblich": {
+            "Anzahl": 102054.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 181684.0
+          },
+          "männlich": {
+            "Anzahl": 96736.0
+          },
+          "weiblich": {
+            "Anzahl": 84948.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 379736.0
+          },
+          "männlich": {
+            "Anzahl": 220554.0
+          },
+          "weiblich": {
+            "Anzahl": 159182.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 879964.0
+          },
+          "männlich": {
+            "Anzahl": 524344.0
+          },
+          "weiblich": {
+            "Anzahl": 355620.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 154674.0
+          },
+          "männlich": {
+            "Anzahl": 88613.0
+          },
+          "weiblich": {
+            "Anzahl": 66062.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 47728.0
+          },
+          "männlich": {
+            "Anzahl": 28561.0
+          },
+          "weiblich": {
+            "Anzahl": 19167.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 403480.0
+          },
+          "männlich": {
+            "Anzahl": 202361.0
+          },
+          "weiblich": {
+            "Anzahl": 201119.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 268264.0
+          },
+          "männlich": {
+            "Anzahl": 135094.0
+          },
+          "weiblich": {
+            "Anzahl": 133169.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 136139.0
+          },
+          "männlich": {
+            "Anzahl": 81450.0
+          },
+          "weiblich": {
+            "Anzahl": 54689.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 210664.0
+          },
+          "männlich": {
+            "Anzahl": 105402.0
+          },
+          "weiblich": {
+            "Anzahl": 105262.0
+          }
+        }
+      }
+    },
+    "2004": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 340943.0
+          },
+          "männlich": {
+            "Anzahl": 186142.0
+          },
+          "weiblich": {
+            "Anzahl": 154800.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 449680.0
+          },
+          "männlich": {
+            "Anzahl": 246043.0
+          },
+          "weiblich": {
+            "Anzahl": 203637.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 298661.0
+          },
+          "männlich": {
+            "Anzahl": 174698.0
+          },
+          "weiblich": {
+            "Anzahl": 123963.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 250709.0
+          },
+          "männlich": {
+            "Anzahl": 132248.0
+          },
+          "weiblich": {
+            "Anzahl": 118461.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 42280.0
+          },
+          "männlich": {
+            "Anzahl": 26443.0
+          },
+          "weiblich": {
+            "Anzahl": 15836.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 84258.0
+          },
+          "männlich": {
+            "Anzahl": 50621.0
+          },
+          "weiblich": {
+            "Anzahl": 33638.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 250923.0
+          },
+          "männlich": {
+            "Anzahl": 143522.0
+          },
+          "weiblich": {
+            "Anzahl": 107401.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 182632.0
+          },
+          "männlich": {
+            "Anzahl": 98333.0
+          },
+          "weiblich": {
+            "Anzahl": 84299.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 376657.0
+          },
+          "männlich": {
+            "Anzahl": 220955.0
+          },
+          "weiblich": {
+            "Anzahl": 155702.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 898807.0
+          },
+          "männlich": {
+            "Anzahl": 535794.0
+          },
+          "weiblich": {
+            "Anzahl": 363013.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 155415.0
+          },
+          "männlich": {
+            "Anzahl": 88915.0
+          },
+          "weiblich": {
+            "Anzahl": 66499.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 45990.0
+          },
+          "männlich": {
+            "Anzahl": 27293.0
+          },
+          "weiblich": {
+            "Anzahl": 18697.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 396328.0
+          },
+          "männlich": {
+            "Anzahl": 199324.0
+          },
+          "weiblich": {
+            "Anzahl": 197004.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 262763.0
+          },
+          "männlich": {
+            "Anzahl": 132224.0
+          },
+          "weiblich": {
+            "Anzahl": 130539.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 137808.0
+          },
+          "männlich": {
+            "Anzahl": 82021.0
+          },
+          "weiblich": {
+            "Anzahl": 55787.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 207430.0
+          },
+          "männlich": {
+            "Anzahl": 104143.0
+          },
+          "weiblich": {
+            "Anzahl": 103287.0
+          }
+        }
+      }
+    },
+    "2005": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 385267.0
+          },
+          "männlich": {
+            "Anzahl": 198970.0
+          },
+          "weiblich": {
+            "Anzahl": 186297.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 504980.0
+          },
+          "männlich": {
+            "Anzahl": 262944.0
+          },
+          "weiblich": {
+            "Anzahl": 242036.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 319178.0
+          },
+          "männlich": {
+            "Anzahl": 180825.0
+          },
+          "weiblich": {
+            "Anzahl": 138352.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 243879.0
+          },
+          "männlich": {
+            "Anzahl": 130577.0
+          },
+          "weiblich": {
+            "Anzahl": 113284.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 53223.0
+          },
+          "männlich": {
+            "Anzahl": 30043.0
+          },
+          "weiblich": {
+            "Anzahl": 23180.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 98228.0
+          },
+          "männlich": {
+            "Anzahl": 55242.0
+          },
+          "weiblich": {
+            "Anzahl": 42986.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 296731.0
+          },
+          "männlich": {
+            "Anzahl": 158717.0
+          },
+          "weiblich": {
+            "Anzahl": 137999.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 180361.0
+          },
+          "männlich": {
+            "Anzahl": 97442.0
+          },
+          "weiblich": {
+            "Anzahl": 82920.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 457109.0
+          },
+          "männlich": {
+            "Anzahl": 246130.0
+          },
+          "weiblich": {
+            "Anzahl": 210906.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 1057649.0
+          },
+          "männlich": {
+            "Anzahl": 581847.0
+          },
+          "weiblich": {
+            "Anzahl": 475672.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 178511.0
+          },
+          "männlich": {
+            "Anzahl": 95799.0
+          },
+          "weiblich": {
+            "Anzahl": 82712.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 53533.0
+          },
+          "männlich": {
+            "Anzahl": 28896.0
+          },
+          "weiblich": {
+            "Anzahl": 24636.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 402270.0
+          },
+          "männlich": {
+            "Anzahl": 207565.0
+          },
+          "weiblich": {
+            "Anzahl": 194696.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 258527.0
+          },
+          "männlich": {
+            "Anzahl": 132806.0
+          },
+          "weiblich": {
+            "Anzahl": 125698.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 161524.0
+          },
+          "männlich": {
+            "Anzahl": 88380.0
+          },
+          "weiblich": {
+            "Anzahl": 73144.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 209941.0
+          },
+          "männlich": {
+            "Anzahl": 106821.0
+          },
+          "weiblich": {
+            "Anzahl": 103120.0
+          }
+        }
+      }
+    },
+    "2006": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 348697.0
+          },
+          "männlich": {
+            "Anzahl": 173942.0
+          },
+          "weiblich": {
+            "Anzahl": 174755.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 446461.0
+          },
+          "männlich": {
+            "Anzahl": 224106.0
+          },
+          "weiblich": {
+            "Anzahl": 222355.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 293476.0
+          },
+          "männlich": {
+            "Anzahl": 166054.0
+          },
+          "weiblich": {
+            "Anzahl": 127422.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 226468.0
+          },
+          "männlich": {
+            "Anzahl": 119201.0
+          },
+          "weiblich": {
+            "Anzahl": 107260.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 47719.0
+          },
+          "männlich": {
+            "Anzahl": 26587.0
+          },
+          "weiblich": {
+            "Anzahl": 21133.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 96028.0
+          },
+          "männlich": {
+            "Anzahl": 52999.0
+          },
+          "weiblich": {
+            "Anzahl": 43030.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 284201.0
+          },
+          "männlich": {
+            "Anzahl": 148137.0
+          },
+          "weiblich": {
+            "Anzahl": 136052.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 167908.0
+          },
+          "männlich": {
+            "Anzahl": 88356.0
+          },
+          "weiblich": {
+            "Anzahl": 79552.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 417847.0
+          },
+          "männlich": {
+            "Anzahl": 217163.0
+          },
+          "weiblich": {
+            "Anzahl": 200671.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 1012773.0
+          },
+          "männlich": {
+            "Anzahl": 539572.0
+          },
+          "weiblich": {
+            "Anzahl": 473189.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 162927.0
+          },
+          "männlich": {
+            "Anzahl": 84240.0
+          },
+          "weiblich": {
+            "Anzahl": 78687.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 49681.0
+          },
+          "männlich": {
+            "Anzahl": 25820.0
+          },
+          "weiblich": {
+            "Anzahl": 23861.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 371909.0
+          },
+          "männlich": {
+            "Anzahl": 187373.0
+          },
+          "weiblich": {
+            "Anzahl": 184529.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 231932.0
+          },
+          "männlich": {
+            "Anzahl": 116932.0
+          },
+          "weiblich": {
+            "Anzahl": 114986.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 140824.0
+          },
+          "männlich": {
+            "Anzahl": 74497.0
+          },
+          "weiblich": {
+            "Anzahl": 66327.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 188453.0
+          },
+          "männlich": {
+            "Anzahl": 92532.0
+          },
+          "weiblich": {
+            "Anzahl": 95921.0
+          }
+        }
+      }
+    },
+    "2007": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 271663.0
+          },
+          "männlich": {
+            "Anzahl": 129141.0
+          },
+          "weiblich": {
+            "Anzahl": 142522.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 349826.0
+          },
+          "männlich": {
+            "Anzahl": 166949.0
+          },
+          "weiblich": {
+            "Anzahl": 182876.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 260235.0
+          },
+          "männlich": {
+            "Anzahl": 146863.0
+          },
+          "weiblich": {
+            "Anzahl": 113372.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 198161.0
+          },
+          "männlich": {
+            "Anzahl": 100925.0
+          },
+          "weiblich": {
+            "Anzahl": 97214.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 41006.0
+          },
+          "männlich": {
+            "Anzahl": 22179.0
+          },
+          "weiblich": {
+            "Anzahl": 18827.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 81056.0
+          },
+          "männlich": {
+            "Anzahl": 44260.0
+          },
+          "weiblich": {
+            "Anzahl": 36796.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 234298.0
+          },
+          "männlich": {
+            "Anzahl": 118202.0
+          },
+          "weiblich": {
+            "Anzahl": 116095.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 145692.0
+          },
+          "männlich": {
+            "Anzahl": 75027.0
+          },
+          "weiblich": {
+            "Anzahl": 70665.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 350932.0
+          },
+          "männlich": {
+            "Anzahl": 175541.0
+          },
+          "weiblich": {
+            "Anzahl": 175374.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 851822.0
+          },
+          "männlich": {
+            "Anzahl": 436082.0
+          },
+          "weiblich": {
+            "Anzahl": 415725.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 133401.0
+          },
+          "männlich": {
+            "Anzahl": 66187.0
+          },
+          "weiblich": {
+            "Anzahl": 67215.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 42487.0
+          },
+          "männlich": {
+            "Anzahl": 21292.0
+          },
+          "weiblich": {
+            "Anzahl": 21195.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 321282.0
+          },
+          "männlich": {
+            "Anzahl": 156964.0
+          },
+          "weiblich": {
+            "Anzahl": 164307.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 201190.0
+          },
+          "männlich": {
+            "Anzahl": 98172.0
+          },
+          "weiblich": {
+            "Anzahl": 103018.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 119037.0
+          },
+          "männlich": {
+            "Anzahl": 61029.0
+          },
+          "weiblich": {
+            "Anzahl": 58001.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 158498.0
+          },
+          "männlich": {
+            "Anzahl": 74844.0
+          },
+          "weiblich": {
+            "Anzahl": 83653.0
+          }
+        }
+      }
+    },
+    "2008": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 228646.0
+          },
+          "männlich": {
+            "Anzahl": 110190.0
+          },
+          "weiblich": {
+            "Anzahl": 118456.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 276332.0
+          },
+          "männlich": {
+            "Anzahl": 136895.0
+          },
+          "weiblich": {
+            "Anzahl": 139437.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 233323.0
+          },
+          "männlich": {
+            "Anzahl": 132274.0
+          },
+          "weiblich": {
+            "Anzahl": 101049.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 174587.0
+          },
+          "männlich": {
+            "Anzahl": 90113.0
+          },
+          "weiblich": {
+            "Anzahl": 84475.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36730.0
+          },
+          "männlich": {
+            "Anzahl": 19776.0
+          },
+          "weiblich": {
+            "Anzahl": 16953.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 72847.0
+          },
+          "männlich": {
+            "Anzahl": 39980.0
+          },
+          "weiblich": {
+            "Anzahl": 32867.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 203355.0
+          },
+          "männlich": {
+            "Anzahl": 103450.0
+          },
+          "weiblich": {
+            "Anzahl": 99905.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 124033.0
+          },
+          "männlich": {
+            "Anzahl": 64631.0
+          },
+          "weiblich": {
+            "Anzahl": 59402.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 303269.0
+          },
+          "männlich": {
+            "Anzahl": 153396.0
+          },
+          "weiblich": {
+            "Anzahl": 149865.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 757238.0
+          },
+          "männlich": {
+            "Anzahl": 389452.0
+          },
+          "weiblich": {
+            "Anzahl": 367784.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 116094.0
+          },
+          "männlich": {
+            "Anzahl": 58430.0
+          },
+          "weiblich": {
+            "Anzahl": 57664.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36943.0
+          },
+          "männlich": {
+            "Anzahl": 18777.0
+          },
+          "weiblich": {
+            "Anzahl": 18166.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 278749.0
+          },
+          "männlich": {
+            "Anzahl": 139101.0
+          },
+          "weiblich": {
+            "Anzahl": 139648.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 174600.0
+          },
+          "männlich": {
+            "Anzahl": 86436.0
+          },
+          "weiblich": {
+            "Anzahl": 88163.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 107326.0
+          },
+          "männlich": {
+            "Anzahl": 55651.0
+          },
+          "weiblich": {
+            "Anzahl": 51675.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 134884.0
+          },
+          "männlich": {
+            "Anzahl": 64640.0
+          },
+          "weiblich": {
+            "Anzahl": 70244.0
+          }
+        }
+      }
+    },
+    "2009": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 284168.0
+          },
+          "männlich": {
+            "Anzahl": 153599.0
+          },
+          "weiblich": {
+            "Anzahl": 130569.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 319197.0
+          },
+          "männlich": {
+            "Anzahl": 173683.0
+          },
+          "weiblich": {
+            "Anzahl": 145514.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 236669.0
+          },
+          "männlich": {
+            "Anzahl": 134914.0
+          },
+          "weiblich": {
+            "Anzahl": 101755.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 164673.0
+          },
+          "männlich": {
+            "Anzahl": 89788.0
+          },
+          "weiblich": {
+            "Anzahl": 74885.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 38156.0
+          },
+          "männlich": {
+            "Anzahl": 21442.0
+          },
+          "weiblich": {
+            "Anzahl": 16714.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 78448.0
+          },
+          "männlich": {
+            "Anzahl": 44281.0
+          },
+          "weiblich": {
+            "Anzahl": 34167.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 210015.0
+          },
+          "männlich": {
+            "Anzahl": 113163.0
+          },
+          "weiblich": {
+            "Anzahl": 96852.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 117961.0
+          },
+          "männlich": {
+            "Anzahl": 65721.0
+          },
+          "weiblich": {
+            "Anzahl": 52240.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 307226.0
+          },
+          "männlich": {
+            "Anzahl": 166173.0
+          },
+          "weiblich": {
+            "Anzahl": 141052.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 800404.0
+          },
+          "männlich": {
+            "Anzahl": 438219.0
+          },
+          "weiblich": {
+            "Anzahl": 362185.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 127231.0
+          },
+          "männlich": {
+            "Anzahl": 69496.0
+          },
+          "weiblich": {
+            "Anzahl": 57735.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 38998.0
+          },
+          "männlich": {
+            "Anzahl": 21422.0
+          },
+          "weiblich": {
+            "Anzahl": 17576.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 277757.0
+          },
+          "männlich": {
+            "Anzahl": 149623.0
+          },
+          "weiblich": {
+            "Anzahl": 128135.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 167688.0
+          },
+          "männlich": {
+            "Anzahl": 89600.0
+          },
+          "weiblich": {
+            "Anzahl": 78088.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 110373.0
+          },
+          "männlich": {
+            "Anzahl": 60821.0
+          },
+          "weiblich": {
+            "Anzahl": 49552.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 136029.0
+          },
+          "männlich": {
+            "Anzahl": 71070.0
+          },
+          "weiblich": {
+            "Anzahl": 64959.0
+          }
+        }
+      }
+    },
+    "2010": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 272656.0
+          },
+          "männlich": {
+            "Anzahl": 144731.0
+          },
+          "weiblich": {
+            "Anzahl": 127925.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 299448.0
+          },
+          "männlich": {
+            "Anzahl": 160739.0
+          },
+          "weiblich": {
+            "Anzahl": 138709.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 231221.0
+          },
+          "männlich": {
+            "Anzahl": 131589.0
+          },
+          "weiblich": {
+            "Anzahl": 99632.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 148834.0
+          },
+          "männlich": {
+            "Anzahl": 81505.0
+          },
+          "weiblich": {
+            "Anzahl": 67328.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 38705.0
+          },
+          "männlich": {
+            "Anzahl": 21735.0
+          },
+          "weiblich": {
+            "Anzahl": 16970.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 75486.0
+          },
+          "männlich": {
+            "Anzahl": 42552.0
+          },
+          "weiblich": {
+            "Anzahl": 32934.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 197982.0
+          },
+          "männlich": {
+            "Anzahl": 105067.0
+          },
+          "weiblich": {
+            "Anzahl": 92915.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 109865.0
+          },
+          "männlich": {
+            "Anzahl": 61764.0
+          },
+          "weiblich": {
+            "Anzahl": 48100.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 298652.0
+          },
+          "männlich": {
+            "Anzahl": 161017.0
+          },
+          "weiblich": {
+            "Anzahl": 137635.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 779582.0
+          },
+          "männlich": {
+            "Anzahl": 425051.0
+          },
+          "weiblich": {
+            "Anzahl": 354531.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 119953.0
+          },
+          "männlich": {
+            "Anzahl": 64746.0
+          },
+          "weiblich": {
+            "Anzahl": 55207.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37834.0
+          },
+          "männlich": {
+            "Anzahl": 20599.0
+          },
+          "weiblich": {
+            "Anzahl": 17236.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 253198.0
+          },
+          "männlich": {
+            "Anzahl": 136638.0
+          },
+          "weiblich": {
+            "Anzahl": 116560.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 151305.0
+          },
+          "männlich": {
+            "Anzahl": 81272.0
+          },
+          "weiblich": {
+            "Anzahl": 70033.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 107176.0
+          },
+          "männlich": {
+            "Anzahl": 58986.0
+          },
+          "weiblich": {
+            "Anzahl": 48190.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 117069.0
+          },
+          "männlich": {
+            "Anzahl": 62050.0
+          },
+          "weiblich": {
+            "Anzahl": 55019.0
+          }
+        }
+      }
+    },
+    "2011": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 226918.0
+          },
+          "männlich": {
+            "Anzahl": 115631.0
+          },
+          "weiblich": {
+            "Anzahl": 111286.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 254359.0
+          },
+          "männlich": {
+            "Anzahl": 132034.0
+          },
+          "weiblich": {
+            "Anzahl": 122324.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 228838.0
+          },
+          "männlich": {
+            "Anzahl": 129512.0
+          },
+          "weiblich": {
+            "Anzahl": 99326.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 143190.0
+          },
+          "männlich": {
+            "Anzahl": 77572.0
+          },
+          "weiblich": {
+            "Anzahl": 65618.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37455.0
+          },
+          "männlich": {
+            "Anzahl": 20575.0
+          },
+          "weiblich": {
+            "Anzahl": 16880.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 72448.0
+          },
+          "männlich": {
+            "Anzahl": 40485.0
+          },
+          "weiblich": {
+            "Anzahl": 31963.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 182583.0
+          },
+          "männlich": {
+            "Anzahl": 95134.0
+          },
+          "weiblich": {
+            "Anzahl": 87449.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 107543.0
+          },
+          "männlich": {
+            "Anzahl": 59663.0
+          },
+          "weiblich": {
+            "Anzahl": 47880.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 274707.0
+          },
+          "männlich": {
+            "Anzahl": 144240.0
+          },
+          "weiblich": {
+            "Anzahl": 130468.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 728797.0
+          },
+          "männlich": {
+            "Anzahl": 389408.0
+          },
+          "weiblich": {
+            "Anzahl": 339389.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 111074.0
+          },
+          "männlich": {
+            "Anzahl": 58617.0
+          },
+          "weiblich": {
+            "Anzahl": 52457.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 34491.0
+          },
+          "männlich": {
+            "Anzahl": 18285.0
+          },
+          "weiblich": {
+            "Anzahl": 16206.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 226887.0
+          },
+          "männlich": {
+            "Anzahl": 120517.0
+          },
+          "weiblich": {
+            "Anzahl": 106371.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 139310.0
+          },
+          "männlich": {
+            "Anzahl": 73848.0
+          },
+          "weiblich": {
+            "Anzahl": 65462.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 103714.0
+          },
+          "männlich": {
+            "Anzahl": 56439.0
+          },
+          "weiblich": {
+            "Anzahl": 47276.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 104174.0
+          },
+          "männlich": {
+            "Anzahl": 54401.0
+          },
+          "weiblich": {
+            "Anzahl": 49773.0
+          }
+        }
+      }
+    },
+    "2012": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 222202.0
+          },
+          "männlich": {
+            "Anzahl": 113581.0
+          },
+          "weiblich": {
+            "Anzahl": 108621.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 248860.0
+          },
+          "männlich": {
+            "Anzahl": 130142.0
+          },
+          "weiblich": {
+            "Anzahl": 118718.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 215348.0
+          },
+          "männlich": {
+            "Anzahl": 121402.0
+          },
+          "weiblich": {
+            "Anzahl": 93946.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 136125.0
+          },
+          "männlich": {
+            "Anzahl": 74231.0
+          },
+          "weiblich": {
+            "Anzahl": 61894.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36828.0
+          },
+          "männlich": {
+            "Anzahl": 20044.0
+          },
+          "weiblich": {
+            "Anzahl": 16784.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 70434.0
+          },
+          "männlich": {
+            "Anzahl": 39016.0
+          },
+          "weiblich": {
+            "Anzahl": 31419.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 178329.0
+          },
+          "männlich": {
+            "Anzahl": 93933.0
+          },
+          "weiblich": {
+            "Anzahl": 84396.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 101893.0
+          },
+          "männlich": {
+            "Anzahl": 56556.0
+          },
+          "weiblich": {
+            "Anzahl": 45337.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264543.0
+          },
+          "männlich": {
+            "Anzahl": 138973.0
+          },
+          "weiblich": {
+            "Anzahl": 125570.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 733307.0
+          },
+          "männlich": {
+            "Anzahl": 393349.0
+          },
+          "weiblich": {
+            "Anzahl": 339958.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 111083.0
+          },
+          "männlich": {
+            "Anzahl": 58777.0
+          },
+          "weiblich": {
+            "Anzahl": 52305.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 34282.0
+          },
+          "männlich": {
+            "Anzahl": 18351.0
+          },
+          "weiblich": {
+            "Anzahl": 15931.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 207826.0
+          },
+          "männlich": {
+            "Anzahl": 112070.0
+          },
+          "weiblich": {
+            "Anzahl": 95756.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 136701.0
+          },
+          "männlich": {
+            "Anzahl": 72980.0
+          },
+          "weiblich": {
+            "Anzahl": 63721.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 100051.0
+          },
+          "männlich": {
+            "Anzahl": 54494.0
+          },
+          "weiblich": {
+            "Anzahl": 45557.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 99316.0
+          },
+          "männlich": {
+            "Anzahl": 52502.0
+          },
+          "weiblich": {
+            "Anzahl": 46814.0
+          }
+        }
+      }
+    },
+    "2013": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 233956.0
+          },
+          "männlich": {
+            "Anzahl": 122640.0
+          },
+          "weiblich": {
+            "Anzahl": 111316.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264532.0
+          },
+          "männlich": {
+            "Anzahl": 141038.0
+          },
+          "weiblich": {
+            "Anzahl": 123494.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 210093.0
+          },
+          "männlich": {
+            "Anzahl": 118024.0
+          },
+          "weiblich": {
+            "Anzahl": 92069.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 132329.0
+          },
+          "männlich": {
+            "Anzahl": 73199.0
+          },
+          "weiblich": {
+            "Anzahl": 59130.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37198.0
+          },
+          "männlich": {
+            "Anzahl": 20403.0
+          },
+          "weiblich": {
+            "Anzahl": 16795.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 71560.0
+          },
+          "männlich": {
+            "Anzahl": 39540.0
+          },
+          "weiblich": {
+            "Anzahl": 32019.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 185612.0
+          },
+          "männlich": {
+            "Anzahl": 99137.0
+          },
+          "weiblich": {
+            "Anzahl": 86475.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 98952.0
+          },
+          "männlich": {
+            "Anzahl": 55689.0
+          },
+          "weiblich": {
+            "Anzahl": 43263.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 269207.0
+          },
+          "männlich": {
+            "Anzahl": 143685.0
+          },
+          "weiblich": {
+            "Anzahl": 125522.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 762784.0
+          },
+          "männlich": {
+            "Anzahl": 412902.0
+          },
+          "weiblich": {
+            "Anzahl": 349882.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 116360.0
+          },
+          "männlich": {
+            "Anzahl": 62318.0
+          },
+          "weiblich": {
+            "Anzahl": 54042.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37383.0
+          },
+          "männlich": {
+            "Anzahl": 20268.0
+          },
+          "weiblich": {
+            "Anzahl": 17116.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 200628.0
+          },
+          "männlich": {
+            "Anzahl": 109682.0
+          },
+          "weiblich": {
+            "Anzahl": 90946.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 132134.0
+          },
+          "männlich": {
+            "Anzahl": 71391.0
+          },
+          "weiblich": {
+            "Anzahl": 60743.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 101751.0
+          },
+          "männlich": {
+            "Anzahl": 55807.0
+          },
+          "weiblich": {
+            "Anzahl": 45944.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 95858.0
+          },
+          "männlich": {
+            "Anzahl": 51381.0
+          },
+          "weiblich": {
+            "Anzahl": 44478.0
+          }
+        }
+      }
+    },
+    "2014": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 230372.0
+          },
+          "männlich": {
+            "Anzahl": 120526.0
+          },
+          "weiblich": {
+            "Anzahl": 109846.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 264603.0
+          },
+          "männlich": {
+            "Anzahl": 141389.0
+          },
+          "weiblich": {
+            "Anzahl": 123215.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 202927.0
+          },
+          "männlich": {
+            "Anzahl": 113776.0
+          },
+          "weiblich": {
+            "Anzahl": 89151.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 124628.0
+          },
+          "männlich": {
+            "Anzahl": 68566.0
+          },
+          "weiblich": {
+            "Anzahl": 56062.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37091.0
+          },
+          "männlich": {
+            "Anzahl": 20363.0
+          },
+          "weiblich": {
+            "Anzahl": 16727.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 73663.0
+          },
+          "männlich": {
+            "Anzahl": 40366.0
+          },
+          "weiblich": {
+            "Anzahl": 33297.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 184378.0
+          },
+          "männlich": {
+            "Anzahl": 98132.0
+          },
+          "weiblich": {
+            "Anzahl": 86245.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 93067.0
+          },
+          "männlich": {
+            "Anzahl": 52131.0
+          },
+          "weiblich": {
+            "Anzahl": 40936.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 267624.0
+          },
+          "männlich": {
+            "Anzahl": 143007.0
+          },
+          "weiblich": {
+            "Anzahl": 124617.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 763213.0
+          },
+          "männlich": {
+            "Anzahl": 412016.0
+          },
+          "weiblich": {
+            "Anzahl": 351198.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 115741.0
+          },
+          "männlich": {
+            "Anzahl": 61998.0
+          },
+          "weiblich": {
+            "Anzahl": 53744.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36911.0
+          },
+          "männlich": {
+            "Anzahl": 19884.0
+          },
+          "weiblich": {
+            "Anzahl": 17027.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 187494.0
+          },
+          "männlich": {
+            "Anzahl": 101762.0
+          },
+          "weiblich": {
+            "Anzahl": 85732.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 125559.0
+          },
+          "männlich": {
+            "Anzahl": 67537.0
+          },
+          "weiblich": {
+            "Anzahl": 58023.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 100957.0
+          },
+          "männlich": {
+            "Anzahl": 55377.0
+          },
+          "weiblich": {
+            "Anzahl": 45580.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 90160.0
+          },
+          "männlich": {
+            "Anzahl": 48245.0
+          },
+          "weiblich": {
+            "Anzahl": 41915.0
+          }
+        }
+      }
+    },
+    "2015": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 227098.0
+          },
+          "männlich": {
+            "Anzahl": 120107.0
+          },
+          "weiblich": {
+            "Anzahl": 106992.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 256527.0
+          },
+          "männlich": {
+            "Anzahl": 138845.0
+          },
+          "weiblich": {
+            "Anzahl": 117681.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 194812.0
+          },
+          "männlich": {
+            "Anzahl": 109090.0
+          },
+          "weiblich": {
+            "Anzahl": 85722.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 114873.0
+          },
+          "männlich": {
+            "Anzahl": 63106.0
+          },
+          "weiblich": {
+            "Anzahl": 51766.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37355.0
+          },
+          "männlich": {
+            "Anzahl": 20666.0
+          },
+          "weiblich": {
+            "Anzahl": 16689.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 73291.0
+          },
+          "männlich": {
+            "Anzahl": 40364.0
+          },
+          "weiblich": {
+            "Anzahl": 32927.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 177944.0
+          },
+          "männlich": {
+            "Anzahl": 94780.0
+          },
+          "weiblich": {
+            "Anzahl": 83164.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 86095.0
+          },
+          "männlich": {
+            "Anzahl": 48181.0
+          },
+          "weiblich": {
+            "Anzahl": 37914.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 256434.0
+          },
+          "männlich": {
+            "Anzahl": 138234.0
+          },
+          "weiblich": {
+            "Anzahl": 118200.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 744228.0
+          },
+          "männlich": {
+            "Anzahl": 403829.0
+          },
+          "weiblich": {
+            "Anzahl": 340398.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 112882.0
+          },
+          "männlich": {
+            "Anzahl": 60737.0
+          },
+          "weiblich": {
+            "Anzahl": 52144.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36895.0
+          },
+          "männlich": {
+            "Anzahl": 20260.0
+          },
+          "weiblich": {
+            "Anzahl": 16635.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 174319.0
+          },
+          "männlich": {
+            "Anzahl": 94799.0
+          },
+          "weiblich": {
+            "Anzahl": 79519.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 118852.0
+          },
+          "männlich": {
+            "Anzahl": 64037.0
+          },
+          "weiblich": {
+            "Anzahl": 54815.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 97850.0
+          },
+          "männlich": {
+            "Anzahl": 54259.0
+          },
+          "weiblich": {
+            "Anzahl": 43591.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 85212.0
+          },
+          "männlich": {
+            "Anzahl": 45916.0
+          },
+          "weiblich": {
+            "Anzahl": 39296.0
+          }
+        }
+      }
+    },
+    "2016": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 226421.0
+          },
+          "männlich": {
+            "Anzahl": 122670.0
+          },
+          "weiblich": {
+            "Anzahl": 103750.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 250623.0
+          },
+          "männlich": {
+            "Anzahl": 138617.0
+          },
+          "weiblich": {
+            "Anzahl": 112005.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 181018.0
+          },
+          "männlich": {
+            "Anzahl": 101541.0
+          },
+          "weiblich": {
+            "Anzahl": 79477.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 105555.0
+          },
+          "männlich": {
+            "Anzahl": 58983.0
+          },
+          "weiblich": {
+            "Anzahl": 46572.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36393.0
+          },
+          "männlich": {
+            "Anzahl": 20244.0
+          },
+          "weiblich": {
+            "Anzahl": 16149.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 70666.0
+          },
+          "männlich": {
+            "Anzahl": 39112.0
+          },
+          "weiblich": {
+            "Anzahl": 31554.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 172826.0
+          },
+          "männlich": {
+            "Anzahl": 93033.0
+          },
+          "weiblich": {
+            "Anzahl": 79794.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80389.0
+          },
+          "männlich": {
+            "Anzahl": 45597.0
+          },
+          "weiblich": {
+            "Anzahl": 34792.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 252574.0
+          },
+          "männlich": {
+            "Anzahl": 138936.0
+          },
+          "weiblich": {
+            "Anzahl": 113638.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 725653.0
+          },
+          "männlich": {
+            "Anzahl": 398762.0
+          },
+          "weiblich": {
+            "Anzahl": 326890.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 111436.0
+          },
+          "männlich": {
+            "Anzahl": 60978.0
+          },
+          "weiblich": {
+            "Anzahl": 50458.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37103.0
+          },
+          "männlich": {
+            "Anzahl": 20902.0
+          },
+          "weiblich": {
+            "Anzahl": 16201.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 157862.0
+          },
+          "männlich": {
+            "Anzahl": 87568.0
+          },
+          "weiblich": {
+            "Anzahl": 70297.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 110263.0
+          },
+          "männlich": {
+            "Anzahl": 60401.0
+          },
+          "weiblich": {
+            "Anzahl": 49862.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 94977.0
+          },
+          "männlich": {
+            "Anzahl": 53069.0
+          },
+          "weiblich": {
+            "Anzahl": 41908.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 77215.0
+          },
+          "männlich": {
+            "Anzahl": 42308.0
+          },
+          "weiblich": {
+            "Anzahl": 34907.0
+          }
+        }
+      }
+    },
+    "2017": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 212837.0
+          },
+          "männlich": {
+            "Anzahl": 115764.0
+          },
+          "weiblich": {
+            "Anzahl": 97072.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 231353.0
+          },
+          "männlich": {
+            "Anzahl": 127143.0
+          },
+          "weiblich": {
+            "Anzahl": 104209.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 168991.0
+          },
+          "männlich": {
+            "Anzahl": 95326.0
+          },
+          "weiblich": {
+            "Anzahl": 73665.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 92648.0
+          },
+          "männlich": {
+            "Anzahl": 52018.0
+          },
+          "weiblich": {
+            "Anzahl": 40630.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 35687.0
+          },
+          "männlich": {
+            "Anzahl": 19880.0
+          },
+          "weiblich": {
+            "Anzahl": 15807.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 69248.0
+          },
+          "männlich": {
+            "Anzahl": 38390.0
+          },
+          "weiblich": {
+            "Anzahl": 30858.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 166287.0
+          },
+          "männlich": {
+            "Anzahl": 90225.0
+          },
+          "weiblich": {
+            "Anzahl": 76061.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 70982.0
+          },
+          "männlich": {
+            "Anzahl": 40382.0
+          },
+          "weiblich": {
+            "Anzahl": 30600.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 244260.0
+          },
+          "männlich": {
+            "Anzahl": 134198.0
+          },
+          "weiblich": {
+            "Anzahl": 110061.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 701219.0
+          },
+          "männlich": {
+            "Anzahl": 385707.0
+          },
+          "weiblich": {
+            "Anzahl": 315511.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 106299.0
+          },
+          "männlich": {
+            "Anzahl": 58132.0
+          },
+          "weiblich": {
+            "Anzahl": 48166.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 34672.0
+          },
+          "männlich": {
+            "Anzahl": 19531.0
+          },
+          "weiblich": {
+            "Anzahl": 15142.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 140348.0
+          },
+          "männlich": {
+            "Anzahl": 78430.0
+          },
+          "weiblich": {
+            "Anzahl": 61917.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 96960.0
+          },
+          "männlich": {
+            "Anzahl": 53320.0
+          },
+          "weiblich": {
+            "Anzahl": 43640.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 92434.0
+          },
+          "männlich": {
+            "Anzahl": 51717.0
+          },
+          "weiblich": {
+            "Anzahl": 40716.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 68614.0
+          },
+          "männlich": {
+            "Anzahl": 37947.0
+          },
+          "weiblich": {
+            "Anzahl": 30667.0
+          }
+        }
+      }
+    },
+    "2018": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 195128.0
+          },
+          "männlich": {
+            "Anzahl": 105872.0
+          },
+          "weiblich": {
+            "Anzahl": 89256.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 214017.0
+          },
+          "männlich": {
+            "Anzahl": 117629.0
+          },
+          "weiblich": {
+            "Anzahl": 96387.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 156230.0
+          },
+          "männlich": {
+            "Anzahl": 88385.0
+          },
+          "weiblich": {
+            "Anzahl": 67845.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 83669.0
+          },
+          "männlich": {
+            "Anzahl": 47056.0
+          },
+          "weiblich": {
+            "Anzahl": 36613.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 34904.0
+          },
+          "männlich": {
+            "Anzahl": 19580.0
+          },
+          "weiblich": {
+            "Anzahl": 15324.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 65589.0
+          },
+          "männlich": {
+            "Anzahl": 36434.0
+          },
+          "weiblich": {
+            "Anzahl": 29155.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 154337.0
+          },
+          "männlich": {
+            "Anzahl": 84123.0
+          },
+          "weiblich": {
+            "Anzahl": 70215.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 64993.0
+          },
+          "männlich": {
+            "Anzahl": 36780.0
+          },
+          "weiblich": {
+            "Anzahl": 28213.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 227834.0
+          },
+          "männlich": {
+            "Anzahl": 125445.0
+          },
+          "weiblich": {
+            "Anzahl": 102388.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 650768.0
+          },
+          "männlich": {
+            "Anzahl": 356421.0
+          },
+          "weiblich": {
+            "Anzahl": 294346.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 98764.0
+          },
+          "männlich": {
+            "Anzahl": 54035.0
+          },
+          "weiblich": {
+            "Anzahl": 44729.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 32233.0
+          },
+          "männlich": {
+            "Anzahl": 18236.0
+          },
+          "weiblich": {
+            "Anzahl": 13997.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 126311.0
+          },
+          "männlich": {
+            "Anzahl": 71299.0
+          },
+          "weiblich": {
+            "Anzahl": 55011.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 88106.0
+          },
+          "männlich": {
+            "Anzahl": 48971.0
+          },
+          "weiblich": {
+            "Anzahl": 39135.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 85053.0
+          },
+          "männlich": {
+            "Anzahl": 47380.0
+          },
+          "weiblich": {
+            "Anzahl": 37673.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 62145.0
+          },
+          "männlich": {
+            "Anzahl": 34477.0
+          },
+          "weiblich": {
+            "Anzahl": 27669.0
+          }
+        }
+      }
+    },
+    "2019": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 196950.0
+          },
+          "männlich": {
+            "Anzahl": 108946.0
+          },
+          "weiblich": {
+            "Anzahl": 88003.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 211965.0
+          },
+          "männlich": {
+            "Anzahl": 118211.0
+          },
+          "weiblich": {
+            "Anzahl": 93753.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 152565.0
+          },
+          "männlich": {
+            "Anzahl": 86050.0
+          },
+          "weiblich": {
+            "Anzahl": 66514.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 76888.0
+          },
+          "männlich": {
+            "Anzahl": 43507.0
+          },
+          "weiblich": {
+            "Anzahl": 33380.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 35702.0
+          },
+          "männlich": {
+            "Anzahl": 20196.0
+          },
+          "weiblich": {
+            "Anzahl": 15506.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 64774.0
+          },
+          "männlich": {
+            "Anzahl": 36056.0
+          },
+          "weiblich": {
+            "Anzahl": 28718.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 149812.0
+          },
+          "männlich": {
+            "Anzahl": 82552.0
+          },
+          "weiblich": {
+            "Anzahl": 67260.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 58485.0
+          },
+          "männlich": {
+            "Anzahl": 33243.0
+          },
+          "weiblich": {
+            "Anzahl": 25242.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 218123.0
+          },
+          "männlich": {
+            "Anzahl": 120945.0
+          },
+          "weiblich": {
+            "Anzahl": 97178.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 635486.0
+          },
+          "männlich": {
+            "Anzahl": 350949.0
+          },
+          "weiblich": {
+            "Anzahl": 284536.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 97717.0
+          },
+          "männlich": {
+            "Anzahl": 54010.0
+          },
+          "weiblich": {
+            "Anzahl": 43707.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 32854.0
+          },
+          "männlich": {
+            "Anzahl": 18835.0
+          },
+          "weiblich": {
+            "Anzahl": 14019.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 116051.0
+          },
+          "männlich": {
+            "Anzahl": 66265.0
+          },
+          "weiblich": {
+            "Anzahl": 49786.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80608.0
+          },
+          "männlich": {
+            "Anzahl": 45256.0
+          },
+          "weiblich": {
+            "Anzahl": 35352.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 79678.0
+          },
+          "männlich": {
+            "Anzahl": 44615.0
+          },
+          "weiblich": {
+            "Anzahl": 35062.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 59065.0
+          },
+          "männlich": {
+            "Anzahl": 33250.0
+          },
+          "weiblich": {
+            "Anzahl": 25815.0
+          }
+        }
+      }
+    },
+    "2020": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 259940.0
+          },
+          "männlich": {
+            "Anzahl": 146759.0
+          },
+          "weiblich": {
+            "Anzahl": 113179.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 275075.0
+          },
+          "männlich": {
+            "Anzahl": 155602.0
+          },
+          "weiblich": {
+            "Anzahl": 119474.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 192644.0
+          },
+          "männlich": {
+            "Anzahl": 108274.0
+          },
+          "weiblich": {
+            "Anzahl": 84368.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 82491.0
+          },
+          "männlich": {
+            "Anzahl": 47193.0
+          },
+          "weiblich": {
+            "Anzahl": 35298.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 40822.0
+          },
+          "männlich": {
+            "Anzahl": 23340.0
+          },
+          "weiblich": {
+            "Anzahl": 17482.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80677.0
+          },
+          "männlich": {
+            "Anzahl": 44665.0
+          },
+          "weiblich": {
+            "Anzahl": 36011.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 184955.0
+          },
+          "männlich": {
+            "Anzahl": 103192.0
+          },
+          "weiblich": {
+            "Anzahl": 81762.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 63850.0
+          },
+          "männlich": {
+            "Anzahl": 36631.0
+          },
+          "weiblich": {
+            "Anzahl": 27219.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 251377.0
+          },
+          "männlich": {
+            "Anzahl": 141307.0
+          },
+          "weiblich": {
+            "Anzahl": 110070.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 733740.0
+          },
+          "männlich": {
+            "Anzahl": 411522.0
+          },
+          "weiblich": {
+            "Anzahl": 322216.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 117912.0
+          },
+          "männlich": {
+            "Anzahl": 66055.0
+          },
+          "weiblich": {
+            "Anzahl": 51857.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 38364.0
+          },
+          "männlich": {
+            "Anzahl": 22502.0
+          },
+          "weiblich": {
+            "Anzahl": 15862.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 128669.0
+          },
+          "männlich": {
+            "Anzahl": 74238.0
+          },
+          "weiblich": {
+            "Anzahl": 54431.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 86110.0
+          },
+          "männlich": {
+            "Anzahl": 49254.0
+          },
+          "weiblich": {
+            "Anzahl": 36856.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 92140.0
+          },
+          "männlich": {
+            "Anzahl": 52028.0
+          },
+          "weiblich": {
+            "Anzahl": 40112.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 66678.0
+          },
+          "männlich": {
+            "Anzahl": 38036.0
+          },
+          "weiblich": {
+            "Anzahl": 28642.0
+          }
+        }
+      }
+    },
+    "2021": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 247774.0
+          },
+          "männlich": {
+            "Anzahl": 136937.0
+          },
+          "weiblich": {
+            "Anzahl": 110836.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 262186.0
+          },
+          "männlich": {
+            "Anzahl": 145704.0
+          },
+          "weiblich": {
+            "Anzahl": 116482.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 198401.0
+          },
+          "männlich": {
+            "Anzahl": 111138.0
+          },
+          "weiblich": {
+            "Anzahl": 87259.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 78463.0
+          },
+          "männlich": {
+            "Anzahl": 44775.0
+          },
+          "weiblich": {
+            "Anzahl": 33688.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 39292.0
+          },
+          "männlich": {
+            "Anzahl": 22126.0
+          },
+          "weiblich": {
+            "Anzahl": 17166.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80395.0
+          },
+          "männlich": {
+            "Anzahl": 43751.0
+          },
+          "weiblich": {
+            "Anzahl": 36644.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 178086.0
+          },
+          "männlich": {
+            "Anzahl": 97781.0
+          },
+          "weiblich": {
+            "Anzahl": 80304.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 62410.0
+          },
+          "männlich": {
+            "Anzahl": 35804.0
+          },
+          "weiblich": {
+            "Anzahl": 26605.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 243021.0
+          },
+          "männlich": {
+            "Anzahl": 135204.0
+          },
+          "weiblich": {
+            "Anzahl": 107815.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 718220.0
+          },
+          "männlich": {
+            "Anzahl": 396699.0
+          },
+          "weiblich": {
+            "Anzahl": 321519.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 112137.0
+          },
+          "männlich": {
+            "Anzahl": 61853.0
+          },
+          "weiblich": {
+            "Anzahl": 50284.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 36156.0
+          },
+          "männlich": {
+            "Anzahl": 20791.0
+          },
+          "weiblich": {
+            "Anzahl": 15366.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 124743.0
+          },
+          "männlich": {
+            "Anzahl": 71067.0
+          },
+          "weiblich": {
+            "Anzahl": 53676.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 81093.0
+          },
+          "männlich": {
+            "Anzahl": 46153.0
+          },
+          "weiblich": {
+            "Anzahl": 34940.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 88865.0
+          },
+          "männlich": {
+            "Anzahl": 49693.0
+          },
+          "weiblich": {
+            "Anzahl": 39172.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 62249.0
+          },
+          "männlich": {
+            "Anzahl": 35069.0
+          },
+          "weiblich": {
+            "Anzahl": 27180.0
+          }
+        }
+      }
+    },
+    "2022": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 223119.0
+          },
+          "männlich": {
+            "Anzahl": 118857.0
+          },
+          "weiblich": {
+            "Anzahl": 104261.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 235851.0
+          },
+          "männlich": {
+            "Anzahl": 126155.0
+          },
+          "weiblich": {
+            "Anzahl": 109695.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 179327.0
+          },
+          "männlich": {
+            "Anzahl": 98020.0
+          },
+          "weiblich": {
+            "Anzahl": 81305.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 74242.0
+          },
+          "männlich": {
+            "Anzahl": 41506.0
+          },
+          "weiblich": {
+            "Anzahl": 32736.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37214.0
+          },
+          "männlich": {
+            "Anzahl": 20410.0
+          },
+          "weiblich": {
+            "Anzahl": 16804.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 73800.0
+          },
+          "männlich": {
+            "Anzahl": 39453.0
+          },
+          "weiblich": {
+            "Anzahl": 34346.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 164492.0
+          },
+          "männlich": {
+            "Anzahl": 87414.0
+          },
+          "weiblich": {
+            "Anzahl": 77078.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 59571.0
+          },
+          "männlich": {
+            "Anzahl": 33412.0
+          },
+          "weiblich": {
+            "Anzahl": 26159.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 230553.0
+          },
+          "männlich": {
+            "Anzahl": 125160.0
+          },
+          "weiblich": {
+            "Anzahl": 105392.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 668502.0
+          },
+          "männlich": {
+            "Anzahl": 362081.0
+          },
+          "weiblich": {
+            "Anzahl": 306420.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 102515.0
+          },
+          "männlich": {
+            "Anzahl": 55337.0
+          },
+          "weiblich": {
+            "Anzahl": 47178.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 33017.0
+          },
+          "männlich": {
+            "Anzahl": 18569.0
+          },
+          "weiblich": {
+            "Anzahl": 14449.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 118216.0
+          },
+          "männlich": {
+            "Anzahl": 65331.0
+          },
+          "weiblich": {
+            "Anzahl": 52885.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 77978.0
+          },
+          "männlich": {
+            "Anzahl": 43843.0
+          },
+          "weiblich": {
+            "Anzahl": 34135.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 81564.0
+          },
+          "männlich": {
+            "Anzahl": 44848.0
+          },
+          "weiblich": {
+            "Anzahl": 36716.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 58172.0
+          },
+          "männlich": {
+            "Anzahl": 32190.0
+          },
+          "weiblich": {
+            "Anzahl": 25983.0
+          }
+        }
+      }
+    },
+    "2023": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 245466.0
+          },
+          "männlich": {
+            "Anzahl": 130209.0
+          },
+          "weiblich": {
+            "Anzahl": 115257.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 257096.0
+          },
+          "männlich": {
+            "Anzahl": 138258.0
+          },
+          "weiblich": {
+            "Anzahl": 118838.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 187930.0
+          },
+          "männlich": {
+            "Anzahl": 101632.0
+          },
+          "weiblich": {
+            "Anzahl": 86298.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 78996.0
+          },
+          "männlich": {
+            "Anzahl": 43983.0
+          },
+          "weiblich": {
+            "Anzahl": 35013.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 39050.0
+          },
+          "männlich": {
+            "Anzahl": 21230.0
+          },
+          "weiblich": {
+            "Anzahl": 17820.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 80806.0
+          },
+          "männlich": {
+            "Anzahl": 42734.0
+          },
+          "weiblich": {
+            "Anzahl": 38071.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 181344.0
+          },
+          "männlich": {
+            "Anzahl": 95684.0
+          },
+          "weiblich": {
+            "Anzahl": 85660.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 63191.0
+          },
+          "männlich": {
+            "Anzahl": 35400.0
+          },
+          "weiblich": {
+            "Anzahl": 27792.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 251873.0
+          },
+          "männlich": {
+            "Anzahl": 135944.0
+          },
+          "weiblich": {
+            "Anzahl": 115928.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 710175.0
+          },
+          "männlich": {
+            "Anzahl": 385016.0
+          },
+          "weiblich": {
+            "Anzahl": 325159.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 110716.0
+          },
+          "männlich": {
+            "Anzahl": 59968.0
+          },
+          "weiblich": {
+            "Anzahl": 50748.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 35598.0
+          },
+          "männlich": {
+            "Anzahl": 19689.0
+          },
+          "weiblich": {
+            "Anzahl": 15908.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 131069.0
+          },
+          "männlich": {
+            "Anzahl": 72134.0
+          },
+          "weiblich": {
+            "Anzahl": 58935.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 82627.0
+          },
+          "männlich": {
+            "Anzahl": 46314.0
+          },
+          "weiblich": {
+            "Anzahl": 36313.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 87757.0
+          },
+          "männlich": {
+            "Anzahl": 48300.0
+          },
+          "weiblich": {
+            "Anzahl": 39457.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 64978.0
+          },
+          "männlich": {
+            "Anzahl": 35913.0
+          },
+          "weiblich": {
+            "Anzahl": 29065.0
+          }
+        }
+      }
+    },
+    "2024": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 269990.0
+          },
+          "männlich": {
+            "Anzahl": 146540.0
+          },
+          "weiblich": {
+            "Anzahl": 123450.0
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 285234.0
+          },
+          "männlich": {
+            "Anzahl": 155644.0
+          },
+          "weiblich": {
+            "Anzahl": 129589.0
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 203242.0
+          },
+          "männlich": {
+            "Anzahl": 110524.0
+          },
+          "weiblich": {
+            "Anzahl": 92718.0
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 82795.0
+          },
+          "männlich": {
+            "Anzahl": 46716.0
+          },
+          "weiblich": {
+            "Anzahl": 36079.0
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 41116.0
+          },
+          "männlich": {
+            "Anzahl": 22531.0
+          },
+          "weiblich": {
+            "Anzahl": 18585.0
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 88471.0
+          },
+          "männlich": {
+            "Anzahl": 47058.0
+          },
+          "weiblich": {
+            "Anzahl": 41413.0
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 194912.0
+          },
+          "männlich": {
+            "Anzahl": 104374.0
+          },
+          "weiblich": {
+            "Anzahl": 90539.0
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 64944.0
+          },
+          "männlich": {
+            "Anzahl": 36838.0
+          },
+          "weiblich": {
+            "Anzahl": 28107.0
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 263090.0
+          },
+          "männlich": {
+            "Anzahl": 144731.0
+          },
+          "weiblich": {
+            "Anzahl": 118359.0
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 749712.0
+          },
+          "männlich": {
+            "Anzahl": 411389.0
+          },
+          "weiblich": {
+            "Anzahl": 338323.0
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 120552.0
+          },
+          "männlich": {
+            "Anzahl": 66531.0
+          },
+          "weiblich": {
+            "Anzahl": 54021.0
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 37241.0
+          },
+          "männlich": {
+            "Anzahl": 21080.0
+          },
+          "weiblich": {
+            "Anzahl": 16162.0
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 139751.0
+          },
+          "männlich": {
+            "Anzahl": 78083.0
+          },
+          "weiblich": {
+            "Anzahl": 61669.0
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 84801.0
+          },
+          "männlich": {
+            "Anzahl": 47956.0
+          },
+          "weiblich": {
+            "Anzahl": 36845.0
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 92493.0
+          },
+          "männlich": {
+            "Anzahl": 51442.0
+          },
+          "weiblich": {
+            "Anzahl": 41051.0
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": 68768.0
+          },
+          "männlich": {
+            "Anzahl": 38630.0
+          },
+          "weiblich": {
+            "Anzahl": 30138.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baden-Württemberg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Bayern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Berlin": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Brandenburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Bremen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Hamburg": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Hessen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Mecklenburg-Vorpommern": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Niedersachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Saarland": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Sachsen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Schleswig-Holstein": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Thüringen": {
+        "Arbeitslose": {
+          "Insgesamt": {
+            "Anzahl": "<value>"
+          },
+          "männlich": {
+            "Anzahl": "<value>"
+          },
+          "weiblich": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 34,
+      "total_count": 34,
+      "sampled_headers": [
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['1991']['Baden-Württemberg']['Arbeitslose']['Insgesamt']['Anzahl']",
+      "data['2008']['Niedersachsen']['Arbeitslose']['Insgesamt']['Anzahl']",
+      "data['2024']['Thüringen']['Arbeitslose']['weiblich']['Anzahl']"
+    ]
+  }
+}

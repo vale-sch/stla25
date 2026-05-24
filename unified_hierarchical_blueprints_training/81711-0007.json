@@ -1,0 +1,178 @@
+{
+  "file_name": "81711-0007.xlsx",
+  "sheet_name": "81711-0007",
+  "title": [
+    "Tourismussatellitenkonto - Bruttowertschöpfung je Erwerbstätigen für touristische Zwecke: Deutschland, Jahre, Wirtschaftszweige",
+    "Satellitensysteme",
+    "Deutschland",
+    "Bruttowertschöpfung je Erwerbst. für tourist. Zw. (EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:23"
+  ],
+  "data": {
+    "Beherbergungsgewerbe": {
+      "2015": 31000.0,
+      "2016": 32000.0,
+      "2017": 33000.0,
+      "2018": 34000.0,
+      "2019": 34000.0,
+      "2020": 18000.0,
+      "2021": 17000.0
+    },
+    "Grundstücks- und Wohnungswesen": {
+      "2015": 610000.0,
+      "2016": 628000.0,
+      "2017": 637000.0,
+      "2018": 655000.0,
+      "2019": 673000.0,
+      "2020": 786000.0,
+      "2021": 830000.0
+    },
+    "Gastronomiegewerbe": {
+      "2015": 20000.0,
+      "2016": 21000.0,
+      "2017": 22000.0,
+      "2018": 23000.0,
+      "2019": 24000.0,
+      "2020": 17000.0,
+      "2021": 20000.0
+    },
+    "Eisenbahnverkehr": {
+      "2015": 58000.0,
+      "2016": 48000.0,
+      "2017": 50000.0,
+      "2018": 53000.0,
+      "2019": 60000.0,
+      "2020": 17000.0,
+      "2021": 35000.0
+    },
+    "Straßen- und Nahverkehr": {
+      "2015": 54000.0,
+      "2016": 54000.0,
+      "2017": 54000.0,
+      "2018": 55000.0,
+      "2019": 56000.0,
+      "2020": 51000.0,
+      "2021": 54000.0
+    },
+    "Schiffsverkehr": {
+      "2015": 236000.0,
+      "2016": 146000.0,
+      "2017": 233000.0,
+      "2018": 220000.0,
+      "2019": 228000.0,
+      "2020": 180000.0,
+      "2021": 224000.0
+    },
+    "Luftverkehr": {
+      "2015": 117000.0,
+      "2016": 111000.0,
+      "2017": 104000.0,
+      "2018": 93000.0,
+      "2019": 96000.0,
+      "2020": 67000.0,
+      "2021": 87000.0
+    },
+    "Vermietung von Kraftwagen bis 3,5 t": {
+      "2015": 316000.0,
+      "2016": 335000.0,
+      "2017": 332000.0,
+      "2018": 333000.0,
+      "2019": 343000.0,
+      "2020": 346000.0,
+      "2021": 367000.0
+    },
+    "Reisebüros und Reiseveranstalter": {
+      "2015": 71000.0,
+      "2016": 62000.0,
+      "2017": 66000.0,
+      "2018": 72000.0,
+      "2019": 55000.0,
+      "2020": 18000.0,
+      "2021": 18000.0
+    },
+    "Kultur-, Sport- und Freizeitdienstleister": {
+      "2015": 52000.0,
+      "2016": 53000.0,
+      "2017": 54000.0,
+      "2018": 56000.0,
+      "2019": 58000.0,
+      "2020": 49000.0,
+      "2021": 52000.0
+    },
+    "Erbringung v. sonst. wirtschaftlichen Dienstleist.": {
+      "2015": 46000.0,
+      "2016": 48000.0,
+      "2017": 49000.0,
+      "2018": 57000.0,
+      "2019": 54000.0,
+      "2020": 46000.0,
+      "2021": 53000.0
+    },
+    "Gesundheitswesen": {
+      "2015": 47000.0,
+      "2016": 48000.0,
+      "2017": 49000.0,
+      "2018": 50000.0,
+      "2019": 52000.0,
+      "2020": 54000.0,
+      "2021": 54000.0
+    },
+    "Sonstige Wirtschaftszweige": {
+      "2015": 54000.0,
+      "2016": 56000.0,
+      "2017": 58000.0,
+      "2018": 59000.0,
+      "2019": 59000.0,
+      "2020": 60000.0,
+      "2021": 62000.0
+    },
+    "Insgesamt": {
+      "2015": 40000.0,
+      "2016": 41000.0,
+      "2017": 42000.0,
+      "2018": 43000.0,
+      "2019": 44000.0,
+      "2020": 33000.0,
+      "2021": 36000.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Beherbergungsgewerbe",
+        "Grundstücks- und Wohnungswesen",
+        "Gastronomiegewerbe",
+        "Eisenbahnverkehr",
+        "Straßen- und Nahverkehr",
+        "Schiffsverkehr",
+        "Luftverkehr",
+        "Vermietung von Kraftwagen bis 3,5 t",
+        "Reisebüros und Reiseveranstalter",
+        "Kultur-, Sport- und Freizeitdienstleister",
+        "Erbringung v. sonst. wirtschaftlichen Dienstleist.",
+        "Gesundheitswesen",
+        "Sonstige Wirtschaftszweige",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Beherbergungsgewerbe']['2015']",
+      "data['Vermietung von Kraftwagen bis 3,5 t']['2018']",
+      "data['Insgesamt']['2021']"
+    ]
+  }
+}

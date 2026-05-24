@@ -1,0 +1,127 @@
+{
+  "file_name": "32331-0001.xlsx",
+  "sheet_name": "32331-0001",
+  "title": [
+    "Geprüfte Anlagen zum Umgang mit wassergefährdenden Stoffen: Deutschland, Jahre, Art der Prüfung",
+    "Erh. der Anlagen zum Umgang mit wassergef. Stoffen",
+    "Deutschland",
+    "Geprüfte Anlagen z. Umgang mit wassergef. Stoffen (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:33:39"
+  ],
+  "data": {
+    "Erstprüf. ohne wk.Prüfpflicht vor 1.Inbetriebnahme": {
+      "2018": 8581.0,
+      "2019": 10486.0,
+      "2020": 9974.0,
+      "2021": 8102.0,
+      "2022": 8219.0,
+      "2023": 9066.0
+    },
+    "Erstprüfungen ohne wk. Prüfpflicht nach wes. Änd.": {
+      "2018": 3491.0,
+      "2019": 2409.0,
+      "2020": 2123.0,
+      "2021": 1841.0,
+      "2022": 2266.0,
+      "2023": 2608.0
+    },
+    "Erstprüf. mit wk.Prüfpflicht vor 1.Inbetriebnahme": {
+      "2018": 5993.0,
+      "2019": 8399.0,
+      "2020": 7160.0,
+      "2021": 7671.0,
+      "2022": 7420.0,
+      "2023": 7186.0
+    },
+    "Erstprüfungen mit wk. Prüfpflicht nach wes. Änd.": {
+      "2018": 3599.0,
+      "2019": 3891.0,
+      "2020": 3795.0,
+      "2021": 2910.0,
+      "2022": 3447.0,
+      "2023": 3665.0
+    },
+    "Erstprüfungen mit wk. Prüfpflicht gemäß § 70 AwSV": {
+      "2018": 14.0,
+      "2019": 37.0,
+      "2020": 128.0,
+      "2021": 150.0,
+      "2022": 246.0,
+      "2023": 266.0
+    },
+    "Wiederkehrende Prüfungen": {
+      "2018": 167281.0,
+      "2019": 187448.0,
+      "2020": 180972.0,
+      "2021": 167465.0,
+      "2022": 160235.0,
+      "2023": 161324.0
+    },
+    "Stilllegungsprüfungen": {
+      "2018": 16446.0,
+      "2019": 20427.0,
+      "2020": 24358.0,
+      "2021": 24355.0,
+      "2022": 24461.0,
+      "2023": 22420.0
+    },
+    "Nachprüfungen": {
+      "2018": 14525.0,
+      "2019": 16728.0,
+      "2020": 15855.0,
+      "2021": 14937.0,
+      "2022": 14292.0,
+      "2023": 14403.0
+    },
+    "Prüfung auf Anordnung": {
+      "2018": 7819.0,
+      "2019": 4327.0,
+      "2020": 3705.0,
+      "2021": 5006.0,
+      "2022": 3393.0,
+      "2023": 5679.0
+    },
+    "Insgesamt": {
+      "2018": 227749.0,
+      "2019": 254152.0,
+      "2020": 248070.0,
+      "2021": 232437.0,
+      "2022": 223979.0,
+      "2023": 226617.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "Erstprüf. ohne wk.Prüfpflicht vor 1.Inbetriebnahme",
+        "Erstprüfungen ohne wk. Prüfpflicht nach wes. Änd.",
+        "Erstprüf. mit wk.Prüfpflicht vor 1.Inbetriebnahme",
+        "Erstprüfungen mit wk. Prüfpflicht nach wes. Änd.",
+        "Erstprüfungen mit wk. Prüfpflicht gemäß § 70 AwSV",
+        "Wiederkehrende Prüfungen",
+        "Stilllegungsprüfungen",
+        "Nachprüfungen",
+        "Prüfung auf Anordnung",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Erstprüf. ohne wk.Prüfpflicht vor 1.Inbetriebnahme']['2018']",
+      "data['Wiederkehrende Prüfungen']['2021']",
+      "data['Insgesamt']['2023']"
+    ]
+  }
+}

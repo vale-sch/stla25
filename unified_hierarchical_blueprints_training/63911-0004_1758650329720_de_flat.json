@@ -1,0 +1,213 @@
+{
+  "file_name": "63911-0004_1758650329720_de_flat.csv",
+  "sheet_name": "63911-0004_1758650329720_de_flat",
+  "title": [
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Alleinerziehende": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 795
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1455
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 77
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 173
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 718
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1282
+        }
+      }
+    },
+    "Alleinlebende": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2467
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 16859
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1036
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 8024
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1431
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 8835
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 19526
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 74106
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 9270
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 36427
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 10256
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 37680
+        }
+      }
+    },
+    "Paare mit Kindern": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 5676
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 13166
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2803
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 6679
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2873
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 6486
+        }
+      }
+    },
+    "Paare ohne Kind": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 4125
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 22611
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2075
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 11348
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2050
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 11262
+        }
+      }
+    },
+    "Sonstige Haushalte": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 3600
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 13460
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1815
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 6851
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1785
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 6609
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Alleinerziehende",
+        "Alleinlebende",
+        "Insgesamt",
+        "Paare mit Kindern",
+        "Paare ohne Kind",
+        "Sonstige Haushalte"
+      ]
+    },
+    "example_access_paths": [
+      "data['Alleinerziehende']['Insgesamt']['Erfasste Personen ab 10 Jahren']['Anzahl']",
+      "data['Paare mit Kindern']['männlich']['Hochgerechnete Personen ab 10 Jahren']['1000']",
+      "data['Sonstige Haushalte']['weiblich']['Hochgerechnete Personen ab 10 Jahren']['1000']"
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "file_name": "41313-0001.xlsx",
+  "sheet_name": "41313-0001",
+  "title": [
+    "Betriebe mit Schweinehaltung: Deutschland, Stichmonat, Schweinekategorien",
+    "Viehbestandserhebung Schweine",
+    "Deutschland",
+    "Betriebe mit Schweinehaltung Schweine Stichmonat Schweinekategorien"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:48:51"
+  ],
+  "data": {
+    "05/2025 | 05/2025 | Ferkel": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 5680.0
+      },
+      "Schweine": {
+        "Anzahl": 6509300.0
+      }
+    },
+    "05/2025 | 05/2025 | Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 8340.0
+      },
+      "Schweine": {
+        "Anzahl": 3609900.0
+      }
+    },
+    "05/2025 | 05/2025 | Mastschweine": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 12760.0
+      },
+      "Schweine": {
+        "Anzahl": 9389000.0
+      }
+    },
+    "05/2025 | 05/2025 | Mastschweine 50 bis unter 80 kg Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 10540.0
+      },
+      "Schweine": {
+        "Anzahl": 4396400.0
+      }
+    },
+    "05/2025 | 05/2025 | Mastschweine 80 bis unter 110 kg Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 10710.0
+      },
+      "Schweine": {
+        "Anzahl": 3894000.0
+      }
+    },
+    "05/2025 | 05/2025 | Mastschweine 110 kg und mehr Lebendgewicht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 6330.0
+      },
+      "Schweine": {
+        "Anzahl": 1098600.0
+      }
+    },
+    "05/2025 | 05/2025 | Zuchtschweine": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4900.0
+      },
+      "Schweine": {
+        "Anzahl": 1409100.0
+      }
+    },
+    "05/2025 | 05/2025 | Eber zur Zucht": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 3230.0
+      },
+      "Schweine": {
+        "Anzahl": "/"
+      }
+    },
+    "05/2025 | 05/2025 | Zuchtsauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4890.0
+      },
+      "Schweine": {
+        "Anzahl": 1395700.0
+      }
+    },
+    "05/2025 | 05/2025 | Jungsauen, zum 1. Mal trächtig": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4190.0
+      },
+      "Schweine": {
+        "Anzahl": 168800.0
+      }
+    },
+    "05/2025 | 05/2025 | Andere trächtige Sauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4740.0
+      },
+      "Schweine": {
+        "Anzahl": 842800.0
+      }
+    },
+    "05/2025 | 05/2025 | Jungsauen, noch nicht trächtig": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 3730.0
+      },
+      "Schweine": {
+        "Anzahl": 172800.0
+      }
+    },
+    "05/2025 | SCW-424 | Andere nicht trächtige Sauen": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 4000.0
+      },
+      "Schweine": {
+        "Anzahl": 211200.0
+      }
+    },
+    "05/2025 | SCW-424 | Insgesamt": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": 15250.0
+      },
+      "Schweine": {
+        "Anzahl": 20917300.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Schweinehaltung": {
+        "Anzahl": "<value>"
+      },
+      "Schweine": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "05/2025 | 05/2025 | Ferkel",
+        "05/2025 | 05/2025 | Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel",
+        "05/2025 | 05/2025 | Mastschweine",
+        "05/2025 | 05/2025 | Mastschweine 50 bis unter 80 kg Lebendgewicht",
+        "05/2025 | 05/2025 | Mastschweine 80 bis unter 110 kg Lebendgewicht",
+        "05/2025 | 05/2025 | Mastschweine 110 kg und mehr Lebendgewicht",
+        "05/2025 | 05/2025 | Zuchtschweine",
+        "05/2025 | 05/2025 | Eber zur Zucht",
+        "05/2025 | 05/2025 | Zuchtsauen",
+        "05/2025 | 05/2025 | Jungsauen, zum 1. Mal trächtig",
+        "05/2025 | 05/2025 | Andere trächtige Sauen",
+        "05/2025 | 05/2025 | Jungsauen, noch nicht trächtig",
+        "05/2025 | SCW-424 | Andere nicht trächtige Sauen",
+        "05/2025 | SCW-424 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['05/2025 | 05/2025 | Ferkel']['Betriebe mit Schweinehaltung']['Anzahl']",
+      "data['05/2025 | 05/2025 | Eber zur Zucht']['Schweine']['Anzahl']"
+    ]
+  }
+}

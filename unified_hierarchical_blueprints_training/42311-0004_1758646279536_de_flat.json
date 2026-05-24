@@ -1,0 +1,211 @@
+{
+  "file_name": "42311-0004_1758646279536_de_flat.csv",
+  "sheet_name": "42311-0004_1758646279536_de_flat",
+  "title": [
+    "Eisen- und Stahlstatistik",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2002": {
+      "April": {
+        "Beschäftigte": {
+          "Anzahl": 99603
+        }
+      },
+      "August": {
+        "Beschäftigte": {
+          "Anzahl": 98051
+        }
+      },
+      "Dezember": {
+        "Beschäftigte": {
+          "Anzahl": 97940
+        }
+      },
+      "Februar": {
+        "Beschäftigte": {
+          "Anzahl": 100414
+        }
+      },
+      "Januar": {
+        "Beschäftigte": {
+          "Anzahl": 100777
+        }
+      },
+      "Juli": {
+        "Beschäftigte": {
+          "Anzahl": 98050
+        }
+      },
+      "Juni": {
+        "Beschäftigte": {
+          "Anzahl": 99227
+        }
+      },
+      "Mai": {
+        "Beschäftigte": {
+          "Anzahl": 99385
+        }
+      },
+      "März": {
+        "Beschäftigte": {
+          "Anzahl": 100126
+        }
+      },
+      "November": {
+        "Beschäftigte": {
+          "Anzahl": 98109
+        }
+      },
+      "Oktober": {
+        "Beschäftigte": {
+          "Anzahl": 98264
+        }
+      },
+      "September": {
+        "Beschäftigte": {
+          "Anzahl": 98452
+        }
+      }
+    },
+    "2003": {
+      "April": {
+        "Beschäftigte": {
+          "Anzahl": 96369
+        }
+      },
+      "August": {
+        "Beschäftigte": {
+          "Anzahl": 95505
+        }
+      },
+      "Dezember": {
+        "Beschäftigte": {
+          "Anzahl": 94551
+        }
+      },
+      "Februar": {
+        "Beschäftigte": {
+          "Anzahl": 96719
+        }
+      },
+      "Januar": {
+        "Beschäftigte": {
+          "Anzahl": 97112
+        }
+      },
+      "Juli": {
+        "Beschäftigte": {
+          "Anzahl": 95528
+        }
+      },
+      "Juni": {
+        "Beschäftigte": {
+          "Anzahl": 95863
+        }
+      },
+      "Mai": {
+        "Beschäftigte": {
+          "Anzahl": 95998
+        }
+      },
+      "März": {
+        "Beschäftigte": {
+          "Anzahl": 95260
+        }
+      },
+      "November": {
+        "Beschäftigte": {
+          "Anzahl": 95052
+        }
+      },
+      "Oktober": {
+        "Beschäftigte": {
+          "Anzahl": 95564
+        }
+      },
+      "September": {
+        "Beschäftigte": {
+          "Anzahl": 96071
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "August": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Dezember": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Februar": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Januar": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juli": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Juni": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Mai": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "März": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "November": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Oktober": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "September": {
+        "Beschäftigte": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2002",
+        "2003"
+      ]
+    },
+    "example_access_paths": [
+      "data['2002']['April']['Beschäftigte']['Anzahl']",
+      "data['2003']['Juni']['Beschäftigte']['Anzahl']"
+    ]
+  }
+}

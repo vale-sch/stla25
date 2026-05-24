@@ -1,0 +1,156 @@
+{
+  "file_name": "21431-0002_1758632685319_de_flat.csv",
+  "sheet_name": "21431-0002_1758632685319_de_flat",
+  "title": [
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+        "Stipendiaten": {
+          "Anzahl": 10613
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 33033
+        }
+      },
+      "Kunsthochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 1764
+        }
+      },
+      "Pädagogische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 76
+        }
+      },
+      "Theologische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 111
+        }
+      },
+      "Universitäten": {
+        "Stipendiaten": {
+          "Anzahl": 20469
+        }
+      }
+    },
+    "männlich": {
+      "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+        "Stipendiaten": {
+          "Anzahl": 5160
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 15640
+        }
+      },
+      "Kunsthochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 694
+        }
+      },
+      "Pädagogische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 19
+        }
+      },
+      "Theologische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 54
+        }
+      },
+      "Universitäten": {
+        "Stipendiaten": {
+          "Anzahl": 9713
+        }
+      }
+    },
+    "weiblich": {
+      "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+        "Stipendiaten": {
+          "Anzahl": 5453
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 17393
+        }
+      },
+      "Kunsthochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 1070
+        }
+      },
+      "Pädagogische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 57
+        }
+      },
+      "Theologische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": 57
+        }
+      },
+      "Universitäten": {
+        "Stipendiaten": {
+          "Anzahl": 10756
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Kunsthochschulen": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pädagogische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Theologische Hochschulen": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Universitäten": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Fachhochschulen (ohne Verwaltungsfachhochschulen)']['Stipendiaten']['Anzahl']",
+      "data['männlich']['Pädagogische Hochschulen']['Stipendiaten']['Anzahl']",
+      "data['weiblich']['Universitäten']['Stipendiaten']['Anzahl']"
+    ]
+  }
+}

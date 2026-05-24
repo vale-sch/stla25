@@ -1,0 +1,151 @@
+{
+  "file_name": "32136-0006_1758637413345_de_flat.csv",
+  "sheet_name": "32136-0006_1758637413345_de_flat",
+  "title": [
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Branchenlösungen": {
+      "Andere Formen der stofflichen Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Energetische Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 1.2
+        }
+      },
+      "Insgesamt": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 25.0
+        }
+      },
+      "Sonstiger Verbleib": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Werkstoffliche Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 18.2
+        }
+      }
+    },
+    "Insgesamt": {
+      "Andere Formen der Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Andere Formen der stofflichen Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 95.2
+        }
+      },
+      "Energetische Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 780.7
+        }
+      },
+      "Insgesamt": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 6436.0
+        }
+      },
+      "Sonstiger Verbleib": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Werkstoffliche Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 5098.1
+        }
+      }
+    },
+    "Systembetreiber": {
+      "Andere Formen der Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Andere Formen der stofflichen Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "."
+        }
+      },
+      "Energetische Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 779.5
+        }
+      },
+      "Insgesamt": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 6410.9
+        }
+      },
+      "Sonstiger Verbleib": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 452.1
+        }
+      },
+      "Werkstoffliche Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": 5079.9
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Andere Formen der Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      },
+      "Andere Formen der stofflichen Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      },
+      "Energetische Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      },
+      "Sonstiger Verbleib": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      },
+      "Werkstoffliche Verwertung": {
+        "Verkaufsverpackungen nach der Sortierung": {
+          "1000 t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Branchenlösungen",
+        "Insgesamt",
+        "Systembetreiber"
+      ]
+    },
+    "example_access_paths": [
+      "data['Branchenlösungen']['Andere Formen der Verwertung']['Verkaufsverpackungen nach der Sortierung']['1000 t']",
+      "data['Insgesamt']['Insgesamt']['Verkaufsverpackungen nach der Sortierung']['1000 t']",
+      "data['Systembetreiber']['Werkstoffliche Verwertung']['Verkaufsverpackungen nach der Sortierung']['1000 t']"
+    ]
+  }
+}

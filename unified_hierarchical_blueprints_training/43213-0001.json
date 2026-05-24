@@ -1,0 +1,140 @@
+{
+  "file_name": "43213-0001.xlsx",
+  "sheet_name": "43213-0001",
+  "title": [
+    "Investitionen in die Gasversorgung von Unternehmen der Erdgas- bzw. Erdölgas-Gewinnung und die Erdgas- bzw. Erdöl- gasleitungen erstellen oder betreiben: Deutschland, Jahre",
+    "Invest. d.Erdgas-/Erdölgas-Untern.in Gasversorgung",
+    "Deutschland",
+    "Investitionen in die Gasversorgung Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:50:32"
+  ],
+  "data": {
+    "2006": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 392.8
+      }
+    },
+    "2007": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 399.5
+      }
+    },
+    "2008": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 492.0
+      }
+    },
+    "2009": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 439.1
+      }
+    },
+    "2010": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 368.1
+      }
+    },
+    "2011": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 342.6
+      }
+    },
+    "2012": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 742.1
+      }
+    },
+    "2013": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 753.3
+      }
+    },
+    "2014": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 703.3
+      }
+    },
+    "2015": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 484.5
+      }
+    },
+    "2016": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 338.1
+      }
+    },
+    "2017": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 822.6
+      }
+    },
+    "2018": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 1220.0
+      }
+    },
+    "2019": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 1257.0
+      }
+    },
+    "2020": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 839.0
+      }
+    },
+    "2021": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 685.1
+      }
+    },
+    "2022": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 646.3
+      }
+    },
+    "2023": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": 1446.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Investitionen in die Gasversorgung": {
+        "Mill. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 18,
+      "total_count": 18,
+      "sampled_headers": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2006']['Investitionen in die Gasversorgung']['Mill. EUR']"
+    ]
+  }
+}

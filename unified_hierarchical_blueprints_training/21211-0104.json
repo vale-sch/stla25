@@ -1,0 +1,1379 @@
+{
+  "file_name": "21211-0104.xlsx",
+  "sheet_name": "21211-0104",
+  "title": [
+    "Ausbildungsverträge: Bundesländer, Jahre, Nationalität, Geschlecht, Ausbildungsbereich",
+    "Berufsbildungsstatistik",
+    "Neu abgeschlossene Ausbildungsverträge (Anzahl)",
+    "Bundesländer Jahr Ausbildungsbereich Nationalität Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:38:44"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "Industrie und Handel | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 21933.0,
+        "Bayern": 25695.0,
+        "Berlin": 4521.0,
+        "Brandenburg": 3750.0,
+        "Bremen": 1863.0,
+        "Hamburg": 3771.0,
+        "Hessen": 11139.0,
+        "Mecklenburg-Vorpommern": 2526.0,
+        "Niedersachsen": 14736.0,
+        "Nordrhein-Westfalen": 36195.0,
+        "Rheinland-Pfalz": 7005.0,
+        "Saarland": 1863.0,
+        "Sachsen": 7317.0,
+        "Sachsen-Anhalt": 3633.0,
+        "Schleswig-Holstein": 4827.0,
+        "Thüringen": 3645.0
+      }
+    },
+    "Industrie und Handel | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11370.0,
+        "Bayern": 14370.0,
+        "Berlin": 2151.0,
+        "Brandenburg": 1767.0,
+        "Bremen": 948.0,
+        "Hamburg": 1977.0,
+        "Hessen": 5844.0,
+        "Mecklenburg-Vorpommern": 1422.0,
+        "Niedersachsen": 8061.0,
+        "Nordrhein-Westfalen": 17760.0,
+        "Rheinland-Pfalz": 3735.0,
+        "Saarland": 981.0,
+        "Sachsen": 3624.0,
+        "Sachsen-Anhalt": 1848.0,
+        "Schleswig-Holstein": 2868.0,
+        "Thüringen": 1767.0
+      }
+    },
+    "Industrie und Handel | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 33300.0,
+        "Bayern": 40065.0,
+        "Berlin": 6672.0,
+        "Brandenburg": 5517.0,
+        "Bremen": 2811.0,
+        "Hamburg": 5748.0,
+        "Hessen": 16983.0,
+        "Mecklenburg-Vorpommern": 3948.0,
+        "Niedersachsen": 22797.0,
+        "Nordrhein-Westfalen": 53958.0,
+        "Rheinland-Pfalz": 10740.0,
+        "Saarland": 2844.0,
+        "Sachsen": 10941.0,
+        "Sachsen-Anhalt": 5481.0,
+        "Schleswig-Holstein": 7695.0,
+        "Thüringen": 5412.0
+      }
+    },
+    "Industrie und Handel | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3864.0,
+        "Bayern": 5235.0,
+        "Berlin": 798.0,
+        "Brandenburg": 369.0,
+        "Bremen": 315.0,
+        "Hamburg": 522.0,
+        "Hessen": 1719.0,
+        "Mecklenburg-Vorpommern": 417.0,
+        "Niedersachsen": 1977.0,
+        "Nordrhein-Westfalen": 4122.0,
+        "Rheinland-Pfalz": 966.0,
+        "Saarland": 147.0,
+        "Sachsen": 660.0,
+        "Sachsen-Anhalt": 522.0,
+        "Schleswig-Holstein": 555.0,
+        "Thüringen": 522.0
+      }
+    },
+    "Industrie und Handel | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2211.0,
+        "Bayern": 3000.0,
+        "Berlin": 495.0,
+        "Brandenburg": 204.0,
+        "Bremen": 159.0,
+        "Hamburg": 327.0,
+        "Hessen": 957.0,
+        "Mecklenburg-Vorpommern": 345.0,
+        "Niedersachsen": 1200.0,
+        "Nordrhein-Westfalen": 2139.0,
+        "Rheinland-Pfalz": 564.0,
+        "Saarland": 78.0,
+        "Sachsen": 369.0,
+        "Sachsen-Anhalt": 222.0,
+        "Schleswig-Holstein": 318.0,
+        "Thüringen": 291.0
+      }
+    },
+    "Industrie und Handel | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6072.0,
+        "Bayern": 8238.0,
+        "Berlin": 1296.0,
+        "Brandenburg": 573.0,
+        "Bremen": 474.0,
+        "Hamburg": 849.0,
+        "Hessen": 2676.0,
+        "Mecklenburg-Vorpommern": 762.0,
+        "Niedersachsen": 3177.0,
+        "Nordrhein-Westfalen": 6261.0,
+        "Rheinland-Pfalz": 1530.0,
+        "Saarland": 225.0,
+        "Sachsen": 1029.0,
+        "Sachsen-Anhalt": 744.0,
+        "Schleswig-Holstein": 873.0,
+        "Thüringen": 813.0
+      }
+    },
+    "Industrie und Handel | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 25794.0,
+        "Bayern": 30933.0,
+        "Berlin": 5319.0,
+        "Brandenburg": 4119.0,
+        "Bremen": 2178.0,
+        "Hamburg": 4293.0,
+        "Hessen": 12858.0,
+        "Mecklenburg-Vorpommern": 2943.0,
+        "Niedersachsen": 16713.0,
+        "Nordrhein-Westfalen": 40317.0,
+        "Rheinland-Pfalz": 7971.0,
+        "Saarland": 2010.0,
+        "Sachsen": 7977.0,
+        "Sachsen-Anhalt": 4155.0,
+        "Schleswig-Holstein": 5385.0,
+        "Thüringen": 4167.0
+      }
+    },
+    "Industrie und Handel | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13578.0,
+        "Bayern": 17370.0,
+        "Berlin": 2646.0,
+        "Brandenburg": 1971.0,
+        "Bremen": 1107.0,
+        "Hamburg": 2304.0,
+        "Hessen": 6801.0,
+        "Mecklenburg-Vorpommern": 1767.0,
+        "Niedersachsen": 9261.0,
+        "Nordrhein-Westfalen": 19902.0,
+        "Rheinland-Pfalz": 4299.0,
+        "Saarland": 1059.0,
+        "Sachsen": 3993.0,
+        "Sachsen-Anhalt": 2070.0,
+        "Schleswig-Holstein": 3186.0,
+        "Thüringen": 2058.0
+      }
+    },
+    "Industrie und Handel | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 39375.0,
+        "Bayern": 48303.0,
+        "Berlin": 7965.0,
+        "Brandenburg": 6090.0,
+        "Bremen": 3285.0,
+        "Hamburg": 6597.0,
+        "Hessen": 19659.0,
+        "Mecklenburg-Vorpommern": 4710.0,
+        "Niedersachsen": 25974.0,
+        "Nordrhein-Westfalen": 60219.0,
+        "Rheinland-Pfalz": 12270.0,
+        "Saarland": 3069.0,
+        "Sachsen": 11970.0,
+        "Sachsen-Anhalt": 6225.0,
+        "Schleswig-Holstein": 8571.0,
+        "Thüringen": 6225.0
+      }
+    },
+    "Handwerk | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11685.0,
+        "Bayern": 15111.0,
+        "Berlin": 2322.0,
+        "Brandenburg": 2196.0,
+        "Bremen": 624.0,
+        "Hamburg": 1398.0,
+        "Hessen": 6204.0,
+        "Mecklenburg-Vorpommern": 1593.0,
+        "Niedersachsen": 10173.0,
+        "Nordrhein-Westfalen": 19716.0,
+        "Rheinland-Pfalz": 4812.0,
+        "Saarland": 1188.0,
+        "Sachsen": 3948.0,
+        "Sachsen-Anhalt": 1890.0,
+        "Schleswig-Holstein": 3891.0,
+        "Thüringen": 2034.0
+      }
+    },
+    "Handwerk | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2802.0,
+        "Bayern": 4065.0,
+        "Berlin": 522.0,
+        "Brandenburg": 516.0,
+        "Bremen": 174.0,
+        "Hamburg": 354.0,
+        "Hessen": 1431.0,
+        "Mecklenburg-Vorpommern": 351.0,
+        "Niedersachsen": 2319.0,
+        "Nordrhein-Westfalen": 4092.0,
+        "Rheinland-Pfalz": 1050.0,
+        "Saarland": 252.0,
+        "Sachsen": 1041.0,
+        "Sachsen-Anhalt": 441.0,
+        "Schleswig-Holstein": 939.0,
+        "Thüringen": 465.0
+      }
+    },
+    "Handwerk | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14487.0,
+        "Bayern": 19176.0,
+        "Berlin": 2844.0,
+        "Brandenburg": 2709.0,
+        "Bremen": 795.0,
+        "Hamburg": 1752.0,
+        "Hessen": 7632.0,
+        "Mecklenburg-Vorpommern": 1947.0,
+        "Niedersachsen": 12492.0,
+        "Nordrhein-Westfalen": 23808.0,
+        "Rheinland-Pfalz": 5862.0,
+        "Saarland": 1440.0,
+        "Sachsen": 4992.0,
+        "Sachsen-Anhalt": 2331.0,
+        "Schleswig-Holstein": 4830.0,
+        "Thüringen": 2502.0
+      }
+    },
+    "Handwerk | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2949.0,
+        "Bayern": 3636.0,
+        "Berlin": 528.0,
+        "Brandenburg": 147.0,
+        "Bremen": 186.0,
+        "Hamburg": 450.0,
+        "Hessen": 1413.0,
+        "Mecklenburg-Vorpommern": 93.0,
+        "Niedersachsen": 1773.0,
+        "Nordrhein-Westfalen": 3567.0,
+        "Rheinland-Pfalz": 825.0,
+        "Saarland": 264.0,
+        "Sachsen": 276.0,
+        "Sachsen-Anhalt": 165.0,
+        "Schleswig-Holstein": 609.0,
+        "Thüringen": 165.0
+      }
+    },
+    "Handwerk | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 756.0,
+        "Bayern": 1107.0,
+        "Berlin": 126.0,
+        "Brandenburg": 27.0,
+        "Bremen": 51.0,
+        "Hamburg": 84.0,
+        "Hessen": 276.0,
+        "Mecklenburg-Vorpommern": 27.0,
+        "Niedersachsen": 399.0,
+        "Nordrhein-Westfalen": 717.0,
+        "Rheinland-Pfalz": 195.0,
+        "Saarland": 57.0,
+        "Sachsen": 126.0,
+        "Sachsen-Anhalt": 42.0,
+        "Schleswig-Holstein": 102.0,
+        "Thüringen": 72.0
+      }
+    },
+    "Handwerk | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3705.0,
+        "Bayern": 4743.0,
+        "Berlin": 654.0,
+        "Brandenburg": 174.0,
+        "Bremen": 237.0,
+        "Hamburg": 534.0,
+        "Hessen": 1689.0,
+        "Mecklenburg-Vorpommern": 120.0,
+        "Niedersachsen": 2172.0,
+        "Nordrhein-Westfalen": 4287.0,
+        "Rheinland-Pfalz": 1020.0,
+        "Saarland": 321.0,
+        "Sachsen": 399.0,
+        "Sachsen-Anhalt": 207.0,
+        "Schleswig-Holstein": 711.0,
+        "Thüringen": 237.0
+      }
+    },
+    "Handwerk | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 14634.0,
+        "Bayern": 18747.0,
+        "Berlin": 2853.0,
+        "Brandenburg": 2343.0,
+        "Bremen": 807.0,
+        "Hamburg": 1848.0,
+        "Hessen": 7617.0,
+        "Mecklenburg-Vorpommern": 1686.0,
+        "Niedersachsen": 11946.0,
+        "Nordrhein-Westfalen": 23283.0,
+        "Rheinland-Pfalz": 5637.0,
+        "Saarland": 1452.0,
+        "Sachsen": 4224.0,
+        "Sachsen-Anhalt": 2055.0,
+        "Schleswig-Holstein": 4500.0,
+        "Thüringen": 2202.0
+      }
+    },
+    "Handwerk | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3558.0,
+        "Bayern": 5172.0,
+        "Berlin": 648.0,
+        "Brandenburg": 543.0,
+        "Bremen": 225.0,
+        "Hamburg": 438.0,
+        "Hessen": 1707.0,
+        "Mecklenburg-Vorpommern": 378.0,
+        "Niedersachsen": 2718.0,
+        "Nordrhein-Westfalen": 4809.0,
+        "Rheinland-Pfalz": 1245.0,
+        "Saarland": 309.0,
+        "Sachsen": 1167.0,
+        "Sachsen-Anhalt": 486.0,
+        "Schleswig-Holstein": 1038.0,
+        "Thüringen": 537.0
+      }
+    },
+    "Handwerk | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18192.0,
+        "Bayern": 23919.0,
+        "Berlin": 3498.0,
+        "Brandenburg": 2886.0,
+        "Bremen": 1032.0,
+        "Hamburg": 2286.0,
+        "Hessen": 9324.0,
+        "Mecklenburg-Vorpommern": 2064.0,
+        "Niedersachsen": 14664.0,
+        "Nordrhein-Westfalen": 28092.0,
+        "Rheinland-Pfalz": 6882.0,
+        "Saarland": 1761.0,
+        "Sachsen": 5391.0,
+        "Sachsen-Anhalt": 2541.0,
+        "Schleswig-Holstein": 5541.0,
+        "Thüringen": 2739.0
+      }
+    },
+    "Landwirtschaft | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1017.0,
+        "Bayern": 1383.0,
+        "Berlin": 156.0,
+        "Brandenburg": 315.0,
+        "Bremen": 57.0,
+        "Hamburg": 81.0,
+        "Hessen": 453.0,
+        "Mecklenburg-Vorpommern": 372.0,
+        "Niedersachsen": 1854.0,
+        "Nordrhein-Westfalen": 1629.0,
+        "Rheinland-Pfalz": 432.0,
+        "Saarland": 69.0,
+        "Sachsen": 540.0,
+        "Sachsen-Anhalt": 330.0,
+        "Schleswig-Holstein": 462.0,
+        "Thüringen": 288.0
+      }
+    },
+    "Landwirtschaft | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 411.0,
+        "Bayern": 567.0,
+        "Berlin": 72.0,
+        "Brandenburg": 117.0,
+        "Bremen": 12.0,
+        "Hamburg": 33.0,
+        "Hessen": 186.0,
+        "Mecklenburg-Vorpommern": 93.0,
+        "Niedersachsen": 687.0,
+        "Nordrhein-Westfalen": 519.0,
+        "Rheinland-Pfalz": 141.0,
+        "Saarland": 24.0,
+        "Sachsen": 231.0,
+        "Sachsen-Anhalt": 108.0,
+        "Schleswig-Holstein": 216.0,
+        "Thüringen": 123.0
+      }
+    },
+    "Landwirtschaft | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1428.0,
+        "Bayern": 1950.0,
+        "Berlin": 225.0,
+        "Brandenburg": 435.0,
+        "Bremen": 69.0,
+        "Hamburg": 114.0,
+        "Hessen": 639.0,
+        "Mecklenburg-Vorpommern": 462.0,
+        "Niedersachsen": 2541.0,
+        "Nordrhein-Westfalen": 2148.0,
+        "Rheinland-Pfalz": 573.0,
+        "Saarland": 96.0,
+        "Sachsen": 768.0,
+        "Sachsen-Anhalt": 438.0,
+        "Schleswig-Holstein": 678.0,
+        "Thüringen": 411.0
+      }
+    },
+    "Landwirtschaft | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 45.0,
+        "Bayern": 30.0,
+        "Berlin": 6.0,
+        "Brandenburg": 15.0,
+        "Bremen": 3.0,
+        "Hamburg": 3.0,
+        "Hessen": 15.0,
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 63.0,
+        "Nordrhein-Westfalen": 60.0,
+        "Rheinland-Pfalz": 18.0,
+        "Saarland": 0.0,
+        "Sachsen": 6.0,
+        "Sachsen-Anhalt": 3.0,
+        "Schleswig-Holstein": 15.0,
+        "Thüringen": 12.0
+      }
+    },
+    "Landwirtschaft | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.0,
+        "Bayern": 21.0,
+        "Berlin": 3.0,
+        "Brandenburg": 6.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 18.0,
+        "Nordrhein-Westfalen": 18.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 3.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 0.0
+      }
+    },
+    "Landwirtschaft | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 51.0,
+        "Bayern": 54.0,
+        "Berlin": 9.0,
+        "Brandenburg": 18.0,
+        "Bremen": 3.0,
+        "Hamburg": 6.0,
+        "Hessen": 15.0,
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 81.0,
+        "Nordrhein-Westfalen": 78.0,
+        "Rheinland-Pfalz": 21.0,
+        "Saarland": 0.0,
+        "Sachsen": 6.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 15.0,
+        "Thüringen": 12.0
+      }
+    },
+    "Landwirtschaft | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1062.0,
+        "Bayern": 1413.0,
+        "Berlin": 162.0,
+        "Brandenburg": 330.0,
+        "Bremen": 57.0,
+        "Hamburg": 84.0,
+        "Hessen": 468.0,
+        "Mecklenburg-Vorpommern": 375.0,
+        "Niedersachsen": 1917.0,
+        "Nordrhein-Westfalen": 1686.0,
+        "Rheinland-Pfalz": 450.0,
+        "Saarland": 72.0,
+        "Sachsen": 543.0,
+        "Sachsen-Anhalt": 333.0,
+        "Schleswig-Holstein": 477.0,
+        "Thüringen": 300.0
+      }
+    },
+    "Landwirtschaft | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 417.0,
+        "Bayern": 588.0,
+        "Berlin": 75.0,
+        "Brandenburg": 123.0,
+        "Bremen": 12.0,
+        "Hamburg": 33.0,
+        "Hessen": 186.0,
+        "Mecklenburg-Vorpommern": 93.0,
+        "Niedersachsen": 705.0,
+        "Nordrhein-Westfalen": 537.0,
+        "Rheinland-Pfalz": 144.0,
+        "Saarland": 24.0,
+        "Sachsen": 231.0,
+        "Sachsen-Anhalt": 111.0,
+        "Schleswig-Holstein": 219.0,
+        "Thüringen": 123.0
+      }
+    },
+    "Landwirtschaft | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1479.0,
+        "Bayern": 2004.0,
+        "Berlin": 237.0,
+        "Brandenburg": 453.0,
+        "Bremen": 72.0,
+        "Hamburg": 117.0,
+        "Hessen": 654.0,
+        "Mecklenburg-Vorpommern": 471.0,
+        "Niedersachsen": 2622.0,
+        "Nordrhein-Westfalen": 2223.0,
+        "Rheinland-Pfalz": 594.0,
+        "Saarland": 96.0,
+        "Sachsen": 774.0,
+        "Sachsen-Anhalt": 444.0,
+        "Schleswig-Holstein": 696.0,
+        "Thüringen": 423.0
+      }
+    },
+    "Öffentlicher Dienst | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 594.0,
+        "Bayern": 654.0,
+        "Berlin": 231.0,
+        "Brandenburg": 189.0,
+        "Bremen": 57.0,
+        "Hamburg": 57.0,
+        "Hessen": 366.0,
+        "Mecklenburg-Vorpommern": 138.0,
+        "Niedersachsen": 648.0,
+        "Nordrhein-Westfalen": 1257.0,
+        "Rheinland-Pfalz": 297.0,
+        "Saarland": 84.0,
+        "Sachsen": 210.0,
+        "Sachsen-Anhalt": 207.0,
+        "Schleswig-Holstein": 213.0,
+        "Thüringen": 135.0
+      }
+    },
+    "Öffentlicher Dienst | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1482.0,
+        "Bayern": 1245.0,
+        "Berlin": 480.0,
+        "Brandenburg": 228.0,
+        "Bremen": 129.0,
+        "Hamburg": 126.0,
+        "Hessen": 696.0,
+        "Mecklenburg-Vorpommern": 207.0,
+        "Niedersachsen": 900.0,
+        "Nordrhein-Westfalen": 1791.0,
+        "Rheinland-Pfalz": 414.0,
+        "Saarland": 90.0,
+        "Sachsen": 375.0,
+        "Sachsen-Anhalt": 231.0,
+        "Schleswig-Holstein": 303.0,
+        "Thüringen": 171.0
+      }
+    },
+    "Öffentlicher Dienst | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2076.0,
+        "Bayern": 1899.0,
+        "Berlin": 711.0,
+        "Brandenburg": 417.0,
+        "Bremen": 186.0,
+        "Hamburg": 183.0,
+        "Hessen": 1062.0,
+        "Mecklenburg-Vorpommern": 345.0,
+        "Niedersachsen": 1551.0,
+        "Nordrhein-Westfalen": 3051.0,
+        "Rheinland-Pfalz": 711.0,
+        "Saarland": 174.0,
+        "Sachsen": 582.0,
+        "Sachsen-Anhalt": 438.0,
+        "Schleswig-Holstein": 516.0,
+        "Thüringen": 306.0
+      }
+    },
+    "Öffentlicher Dienst | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 45.0,
+        "Bayern": 51.0,
+        "Berlin": 9.0,
+        "Brandenburg": 3.0,
+        "Bremen": "-",
+        "Hamburg": 6.0,
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 15.0,
+        "Nordrhein-Westfalen": 18.0,
+        "Rheinland-Pfalz": 9.0,
+        "Saarland": 3.0,
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 0.0
+      }
+    },
+    "Öffentlicher Dienst | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 99.0,
+        "Bayern": 123.0,
+        "Berlin": 15.0,
+        "Brandenburg": 9.0,
+        "Bremen": 0.0,
+        "Hamburg": 6.0,
+        "Hessen": 42.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 9.0,
+        "Nordrhein-Westfalen": 60.0,
+        "Rheinland-Pfalz": 18.0,
+        "Saarland": 6.0,
+        "Sachsen": 3.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 3.0
+      }
+    },
+    "Öffentlicher Dienst | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 144.0,
+        "Bayern": 174.0,
+        "Berlin": 27.0,
+        "Brandenburg": 12.0,
+        "Bremen": 0.0,
+        "Hamburg": 12.0,
+        "Hessen": 57.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 24.0,
+        "Nordrhein-Westfalen": 75.0,
+        "Rheinland-Pfalz": 27.0,
+        "Saarland": 9.0,
+        "Sachsen": 6.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 3.0
+      }
+    },
+    "Öffentlicher Dienst | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 636.0,
+        "Bayern": 705.0,
+        "Berlin": 240.0,
+        "Brandenburg": 195.0,
+        "Bremen": 57.0,
+        "Hamburg": 63.0,
+        "Hessen": 384.0,
+        "Mecklenburg-Vorpommern": 138.0,
+        "Niedersachsen": 663.0,
+        "Nordrhein-Westfalen": 1275.0,
+        "Rheinland-Pfalz": 306.0,
+        "Saarland": 87.0,
+        "Sachsen": 210.0,
+        "Sachsen-Anhalt": 210.0,
+        "Schleswig-Holstein": 216.0,
+        "Thüringen": 135.0
+      }
+    },
+    "Öffentlicher Dienst | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1581.0,
+        "Bayern": 1368.0,
+        "Berlin": 495.0,
+        "Brandenburg": 234.0,
+        "Bremen": 129.0,
+        "Hamburg": 132.0,
+        "Hessen": 735.0,
+        "Mecklenburg-Vorpommern": 207.0,
+        "Niedersachsen": 909.0,
+        "Nordrhein-Westfalen": 1851.0,
+        "Rheinland-Pfalz": 432.0,
+        "Saarland": 96.0,
+        "Sachsen": 378.0,
+        "Sachsen-Anhalt": 234.0,
+        "Schleswig-Holstein": 306.0,
+        "Thüringen": 174.0
+      }
+    },
+    "Öffentlicher Dienst | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2220.0,
+        "Bayern": 2073.0,
+        "Berlin": 735.0,
+        "Brandenburg": 429.0,
+        "Bremen": 186.0,
+        "Hamburg": 195.0,
+        "Hessen": 1119.0,
+        "Mecklenburg-Vorpommern": 345.0,
+        "Niedersachsen": 1575.0,
+        "Nordrhein-Westfalen": 3126.0,
+        "Rheinland-Pfalz": 738.0,
+        "Saarland": 183.0,
+        "Sachsen": 588.0,
+        "Sachsen-Anhalt": 444.0,
+        "Schleswig-Holstein": 522.0,
+        "Thüringen": 309.0
+      }
+    },
+    "Freie Berufe | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 336.0,
+        "Bayern": 591.0,
+        "Berlin": 189.0,
+        "Brandenburg": 75.0,
+        "Bremen": 42.0,
+        "Hamburg": 141.0,
+        "Hessen": 240.0,
+        "Mecklenburg-Vorpommern": 69.0,
+        "Niedersachsen": 399.0,
+        "Nordrhein-Westfalen": 942.0,
+        "Rheinland-Pfalz": 150.0,
+        "Saarland": 36.0,
+        "Sachsen": 126.0,
+        "Sachsen-Anhalt": 66.0,
+        "Schleswig-Holstein": 159.0,
+        "Thüringen": 57.0
+      }
+    },
+    "Freie Berufe | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4053.0,
+        "Bayern": 5190.0,
+        "Berlin": 1047.0,
+        "Brandenburg": 501.0,
+        "Bremen": 345.0,
+        "Hamburg": 594.0,
+        "Hessen": 1941.0,
+        "Mecklenburg-Vorpommern": 396.0,
+        "Niedersachsen": 3117.0,
+        "Nordrhein-Westfalen": 7218.0,
+        "Rheinland-Pfalz": 1305.0,
+        "Saarland": 309.0,
+        "Sachsen": 717.0,
+        "Sachsen-Anhalt": 396.0,
+        "Schleswig-Holstein": 1158.0,
+        "Thüringen": 369.0
+      }
+    },
+    "Freie Berufe | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4386.0,
+        "Bayern": 5781.0,
+        "Berlin": 1236.0,
+        "Brandenburg": 576.0,
+        "Bremen": 387.0,
+        "Hamburg": 735.0,
+        "Hessen": 2181.0,
+        "Mecklenburg-Vorpommern": 465.0,
+        "Niedersachsen": 3519.0,
+        "Nordrhein-Westfalen": 8163.0,
+        "Rheinland-Pfalz": 1452.0,
+        "Saarland": 345.0,
+        "Sachsen": 843.0,
+        "Sachsen-Anhalt": 462.0,
+        "Schleswig-Holstein": 1317.0,
+        "Thüringen": 426.0
+      }
+    },
+    "Freie Berufe | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 138.0,
+        "Bayern": 222.0,
+        "Berlin": 84.0,
+        "Brandenburg": 18.0,
+        "Bremen": 6.0,
+        "Hamburg": 57.0,
+        "Hessen": 102.0,
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 111.0,
+        "Nordrhein-Westfalen": 261.0,
+        "Rheinland-Pfalz": 30.0,
+        "Saarland": 9.0,
+        "Sachsen": 21.0,
+        "Sachsen-Anhalt": 9.0,
+        "Schleswig-Holstein": 33.0,
+        "Thüringen": 6.0
+      }
+    },
+    "Freie Berufe | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1848.0,
+        "Bayern": 2253.0,
+        "Berlin": 555.0,
+        "Brandenburg": 93.0,
+        "Bremen": 96.0,
+        "Hamburg": 408.0,
+        "Hessen": 864.0,
+        "Mecklenburg-Vorpommern": 48.0,
+        "Niedersachsen": 1056.0,
+        "Nordrhein-Westfalen": 2580.0,
+        "Rheinland-Pfalz": 462.0,
+        "Saarland": 117.0,
+        "Sachsen": 132.0,
+        "Sachsen-Anhalt": 69.0,
+        "Schleswig-Holstein": 351.0,
+        "Thüringen": 60.0
+      }
+    },
+    "Freie Berufe | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1986.0,
+        "Bayern": 2472.0,
+        "Berlin": 639.0,
+        "Brandenburg": 114.0,
+        "Bremen": 102.0,
+        "Hamburg": 465.0,
+        "Hessen": 966.0,
+        "Mecklenburg-Vorpommern": 54.0,
+        "Niedersachsen": 1167.0,
+        "Nordrhein-Westfalen": 2838.0,
+        "Rheinland-Pfalz": 492.0,
+        "Saarland": 126.0,
+        "Sachsen": 153.0,
+        "Sachsen-Anhalt": 78.0,
+        "Schleswig-Holstein": 384.0,
+        "Thüringen": 66.0
+      }
+    },
+    "Freie Berufe | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 474.0,
+        "Bayern": 810.0,
+        "Berlin": 273.0,
+        "Brandenburg": 93.0,
+        "Bremen": 48.0,
+        "Hamburg": 201.0,
+        "Hessen": 339.0,
+        "Mecklenburg-Vorpommern": 78.0,
+        "Niedersachsen": 513.0,
+        "Nordrhein-Westfalen": 1203.0,
+        "Rheinland-Pfalz": 180.0,
+        "Saarland": 45.0,
+        "Sachsen": 147.0,
+        "Sachsen-Anhalt": 78.0,
+        "Schleswig-Holstein": 192.0,
+        "Thüringen": 63.0
+      }
+    },
+    "Freie Berufe | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5898.0,
+        "Bayern": 7443.0,
+        "Berlin": 1599.0,
+        "Brandenburg": 597.0,
+        "Bremen": 441.0,
+        "Hamburg": 1002.0,
+        "Hessen": 2805.0,
+        "Mecklenburg-Vorpommern": 441.0,
+        "Niedersachsen": 4173.0,
+        "Nordrhein-Westfalen": 9798.0,
+        "Rheinland-Pfalz": 1767.0,
+        "Saarland": 426.0,
+        "Sachsen": 849.0,
+        "Sachsen-Anhalt": 465.0,
+        "Schleswig-Holstein": 1509.0,
+        "Thüringen": 429.0
+      }
+    },
+    "Freie Berufe | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6372.0,
+        "Bayern": 8253.0,
+        "Berlin": 1875.0,
+        "Brandenburg": 690.0,
+        "Bremen": 489.0,
+        "Hamburg": 1203.0,
+        "Hessen": 3147.0,
+        "Mecklenburg-Vorpommern": 519.0,
+        "Niedersachsen": 4686.0,
+        "Nordrhein-Westfalen": 11001.0,
+        "Rheinland-Pfalz": 1947.0,
+        "Saarland": 471.0,
+        "Sachsen": 999.0,
+        "Sachsen-Anhalt": 540.0,
+        "Schleswig-Holstein": 1701.0,
+        "Thüringen": 492.0
+      }
+    },
+    "Hauswirtschaft | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 33.0,
+        "Bayern": 21.0,
+        "Berlin": 6.0,
+        "Brandenburg": 12.0,
+        "Bremen": 6.0,
+        "Hamburg": 6.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 33.0,
+        "Nordrhein-Westfalen": 54.0,
+        "Rheinland-Pfalz": 12.0,
+        "Saarland": 3.0,
+        "Sachsen": 15.0,
+        "Sachsen-Anhalt": 9.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 15.0
+      }
+    },
+    "Hauswirtschaft | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 126.0,
+        "Bayern": 108.0,
+        "Berlin": 6.0,
+        "Brandenburg": 27.0,
+        "Bremen": 24.0,
+        "Hamburg": 9.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 36.0,
+        "Niedersachsen": 120.0,
+        "Nordrhein-Westfalen": 177.0,
+        "Rheinland-Pfalz": 42.0,
+        "Saarland": 24.0,
+        "Sachsen": 87.0,
+        "Sachsen-Anhalt": 36.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 57.0
+      }
+    },
+    "Hauswirtschaft | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 162.0,
+        "Bayern": 132.0,
+        "Berlin": 12.0,
+        "Brandenburg": 39.0,
+        "Bremen": 30.0,
+        "Hamburg": 15.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 42.0,
+        "Niedersachsen": 150.0,
+        "Nordrhein-Westfalen": 228.0,
+        "Rheinland-Pfalz": 54.0,
+        "Saarland": 24.0,
+        "Sachsen": 99.0,
+        "Sachsen-Anhalt": 45.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 72.0
+      }
+    },
+    "Hauswirtschaft | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6.0,
+        "Bayern": 3.0,
+        "Berlin": 0.0,
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 6.0,
+        "Nordrhein-Westfalen": 6.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": "-",
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.0
+      }
+    },
+    "Hauswirtschaft | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 24.0,
+        "Bayern": 9.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 12.0,
+        "Nordrhein-Westfalen": 24.0,
+        "Rheinland-Pfalz": 6.0,
+        "Saarland": 0.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 0.0
+      }
+    },
+    "Hauswirtschaft | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 30.0,
+        "Bayern": 9.0,
+        "Berlin": 3.0,
+        "Brandenburg": 0.0,
+        "Bremen": "-",
+        "Hamburg": 0.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 18.0,
+        "Nordrhein-Westfalen": 30.0,
+        "Rheinland-Pfalz": 9.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 3.0
+      }
+    },
+    "Hauswirtschaft | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 39.0,
+        "Bayern": 24.0,
+        "Berlin": 6.0,
+        "Brandenburg": 12.0,
+        "Bremen": 6.0,
+        "Hamburg": 6.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 39.0,
+        "Nordrhein-Westfalen": 57.0,
+        "Rheinland-Pfalz": 15.0,
+        "Saarland": 3.0,
+        "Sachsen": 15.0,
+        "Sachsen-Anhalt": 9.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 15.0
+      }
+    },
+    "Hauswirtschaft | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150.0,
+        "Bayern": 117.0,
+        "Berlin": 6.0,
+        "Brandenburg": 30.0,
+        "Bremen": 24.0,
+        "Hamburg": 9.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 39.0,
+        "Niedersachsen": 132.0,
+        "Nordrhein-Westfalen": 201.0,
+        "Rheinland-Pfalz": 51.0,
+        "Saarland": 24.0,
+        "Sachsen": 87.0,
+        "Sachsen-Anhalt": 36.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 60.0
+      }
+    },
+    "Hauswirtschaft | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 189.0,
+        "Bayern": 141.0,
+        "Berlin": 12.0,
+        "Brandenburg": 39.0,
+        "Bremen": 30.0,
+        "Hamburg": 15.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": 45.0,
+        "Niedersachsen": 171.0,
+        "Nordrhein-Westfalen": 258.0,
+        "Rheinland-Pfalz": 66.0,
+        "Saarland": 27.0,
+        "Sachsen": 102.0,
+        "Sachsen-Anhalt": 45.0,
+        "Schleswig-Holstein": "-",
+        "Thüringen": 75.0
+      }
+    },
+    "Insgesamt | Deutsche | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 35598.0,
+        "Bayern": 43455.0,
+        "Berlin": 7422.0,
+        "Brandenburg": 6537.0,
+        "Bremen": 2643.0,
+        "Hamburg": 5457.0,
+        "Hessen": 18402.0,
+        "Mecklenburg-Vorpommern": 4704.0,
+        "Niedersachsen": 27846.0,
+        "Nordrhein-Westfalen": 59793.0,
+        "Rheinland-Pfalz": 12708.0,
+        "Saarland": 3246.0,
+        "Sachsen": 12156.0,
+        "Sachsen-Anhalt": 6138.0,
+        "Schleswig-Holstein": 9555.0,
+        "Thüringen": 6174.0
+      }
+    },
+    "Insgesamt | Deutsche | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20244.0,
+        "Bayern": 25545.0,
+        "Berlin": 4275.0,
+        "Brandenburg": 3156.0,
+        "Bremen": 1629.0,
+        "Hamburg": 3093.0,
+        "Hessen": 10095.0,
+        "Mecklenburg-Vorpommern": 2505.0,
+        "Niedersachsen": 15204.0,
+        "Nordrhein-Westfalen": 31557.0,
+        "Rheinland-Pfalz": 6687.0,
+        "Saarland": 1680.0,
+        "Sachsen": 6072.0,
+        "Sachsen-Anhalt": 3060.0,
+        "Schleswig-Holstein": 5484.0,
+        "Thüringen": 2952.0
+      }
+    },
+    "Insgesamt | Deutsche | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 55839.0,
+        "Bayern": 69000.0,
+        "Berlin": 11697.0,
+        "Brandenburg": 9696.0,
+        "Bremen": 4275.0,
+        "Hamburg": 8550.0,
+        "Hessen": 28497.0,
+        "Mecklenburg-Vorpommern": 7206.0,
+        "Niedersachsen": 43050.0,
+        "Nordrhein-Westfalen": 91353.0,
+        "Rheinland-Pfalz": 19395.0,
+        "Saarland": 4926.0,
+        "Sachsen": 18228.0,
+        "Sachsen-Anhalt": 9198.0,
+        "Schleswig-Holstein": 15039.0,
+        "Thüringen": 9126.0
+      }
+    },
+    "Insgesamt | Ausländer | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7044.0,
+        "Bayern": 9177.0,
+        "Berlin": 1431.0,
+        "Brandenburg": 552.0,
+        "Bremen": 507.0,
+        "Hamburg": 1038.0,
+        "Hessen": 3267.0,
+        "Mecklenburg-Vorpommern": 522.0,
+        "Niedersachsen": 3948.0,
+        "Nordrhein-Westfalen": 8031.0,
+        "Rheinland-Pfalz": 1851.0,
+        "Saarland": 423.0,
+        "Sachsen": 963.0,
+        "Sachsen-Anhalt": 702.0,
+        "Schleswig-Holstein": 1215.0,
+        "Thüringen": 708.0
+      }
+    },
+    "Insgesamt | Ausländer | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4944.0,
+        "Bayern": 6513.0,
+        "Berlin": 1197.0,
+        "Brandenburg": 339.0,
+        "Bremen": 309.0,
+        "Hamburg": 825.0,
+        "Hessen": 2139.0,
+        "Mecklenburg-Vorpommern": 426.0,
+        "Niedersachsen": 2694.0,
+        "Nordrhein-Westfalen": 5538.0,
+        "Rheinland-Pfalz": 1251.0,
+        "Saarland": 258.0,
+        "Sachsen": 633.0,
+        "Sachsen-Anhalt": 342.0,
+        "Schleswig-Holstein": 774.0,
+        "Thüringen": 429.0
+      }
+    },
+    "Insgesamt | Ausländer | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11988.0,
+        "Bayern": 15690.0,
+        "Berlin": 2628.0,
+        "Brandenburg": 891.0,
+        "Bremen": 816.0,
+        "Hamburg": 1863.0,
+        "Hessen": 5403.0,
+        "Mecklenburg-Vorpommern": 948.0,
+        "Niedersachsen": 6642.0,
+        "Nordrhein-Westfalen": 13569.0,
+        "Rheinland-Pfalz": 3099.0,
+        "Saarland": 681.0,
+        "Sachsen": 1596.0,
+        "Sachsen-Anhalt": 1041.0,
+        "Schleswig-Holstein": 1989.0,
+        "Thüringen": 1137.0
+      }
+    },
+    "Insgesamt | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 42642.0,
+        "Bayern": 52632.0,
+        "Berlin": 8853.0,
+        "Brandenburg": 7089.0,
+        "Bremen": 3153.0,
+        "Hamburg": 6495.0,
+        "Hessen": 21666.0,
+        "Mecklenburg-Vorpommern": 5226.0,
+        "Niedersachsen": 31791.0,
+        "Nordrhein-Westfalen": 67824.0,
+        "Rheinland-Pfalz": 14559.0,
+        "Saarland": 3669.0,
+        "Sachsen": 13119.0,
+        "Sachsen-Anhalt": 6840.0,
+        "Schleswig-Holstein": 10770.0,
+        "Thüringen": 6882.0
+      }
+    },
+    "Insgesamt | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 25185.0,
+        "Bayern": 32058.0,
+        "Berlin": 5469.0,
+        "Brandenburg": 3498.0,
+        "Bremen": 1938.0,
+        "Hamburg": 3918.0,
+        "Hessen": 12234.0,
+        "Mecklenburg-Vorpommern": 2928.0,
+        "Niedersachsen": 17898.0,
+        "Nordrhein-Westfalen": 37098.0,
+        "Rheinland-Pfalz": 7938.0,
+        "Saarland": 1938.0,
+        "Sachsen": 6705.0,
+        "Sachsen-Anhalt": 3399.0,
+        "Schleswig-Holstein": 6258.0,
+        "Thüringen": 3381.0
+      }
+    },
+    "Insgesamt | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 67827.0,
+        "Bayern": 84690.0,
+        "Berlin": 14325.0,
+        "Brandenburg": 10587.0,
+        "Bremen": 5091.0,
+        "Hamburg": 10413.0,
+        "Hessen": 33900.0,
+        "Mecklenburg-Vorpommern": 8154.0,
+        "Niedersachsen": 49692.0,
+        "Nordrhein-Westfalen": 104922.0,
+        "Rheinland-Pfalz": 22494.0,
+        "Saarland": 5607.0,
+        "Sachsen": 19824.0,
+        "Sachsen-Anhalt": 10239.0,
+        "Schleswig-Holstein": 17028.0,
+        "Thüringen": 10263.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 64,
+      "sampled_headers": [
+        "2024 | 2024",
+        "Industrie und Handel | Deutsche | männlich",
+        "Industrie und Handel | Deutsche | weiblich",
+        "Industrie und Handel | Deutsche | Insgesamt",
+        "Industrie und Handel | Ausländer | männlich",
+        "Industrie und Handel | Ausländer | weiblich",
+        "Industrie und Handel | Ausländer | Insgesamt",
+        "Industrie und Handel | Insgesamt | männlich",
+        "Industrie und Handel | Insgesamt | weiblich",
+        "Industrie und Handel | Insgesamt | Insgesamt",
+        "Handwerk | Deutsche | männlich",
+        "Handwerk | Deutsche | weiblich",
+        "Handwerk | Deutsche | Insgesamt",
+        "Handwerk | Ausländer | männlich",
+        "Handwerk | Ausländer | weiblich",
+        "Handwerk | Ausländer | Insgesamt",
+        "Handwerk | Insgesamt | männlich",
+        "Handwerk | Insgesamt | weiblich",
+        "Handwerk | Insgesamt | Insgesamt",
+        "Landwirtschaft | Deutsche | männlich",
+        "Landwirtschaft | Deutsche | weiblich",
+        "Landwirtschaft | Deutsche | Insgesamt",
+        "Landwirtschaft | Ausländer | männlich",
+        "Landwirtschaft | Ausländer | weiblich",
+        "Landwirtschaft | Ausländer | Insgesamt",
+        "Landwirtschaft | Insgesamt | männlich",
+        "Landwirtschaft | Insgesamt | weiblich",
+        "Landwirtschaft | Insgesamt | Insgesamt",
+        "Öffentlicher Dienst | Deutsche | männlich",
+        "Öffentlicher Dienst | Deutsche | weiblich",
+        "Öffentlicher Dienst | Deutsche | Insgesamt",
+        "Öffentlicher Dienst | Ausländer | männlich",
+        "Öffentlicher Dienst | Ausländer | weiblich",
+        "Öffentlicher Dienst | Ausländer | Insgesamt",
+        "Öffentlicher Dienst | Insgesamt | männlich",
+        "Öffentlicher Dienst | Insgesamt | weiblich",
+        "Öffentlicher Dienst | Insgesamt | Insgesamt",
+        "Freie Berufe | Deutsche | männlich",
+        "Freie Berufe | Deutsche | weiblich",
+        "Freie Berufe | Deutsche | Insgesamt",
+        "Freie Berufe | Ausländer | männlich",
+        "Freie Berufe | Ausländer | weiblich",
+        "Freie Berufe | Ausländer | Insgesamt",
+        "Freie Berufe | Insgesamt | männlich",
+        "Freie Berufe | Insgesamt | weiblich",
+        "Freie Berufe | Insgesamt | Insgesamt",
+        "Hauswirtschaft | Deutsche | männlich",
+        "Hauswirtschaft | Deutsche | weiblich",
+        "Hauswirtschaft | Deutsche | Insgesamt",
+        "Hauswirtschaft | Ausländer | männlich"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Bundesländer']['Baden-Württemberg']",
+      "data['Öffentlicher Dienst | Ausländer | weiblich']['Bundesländer']['Niedersachsen']",
+      "data['Insgesamt | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

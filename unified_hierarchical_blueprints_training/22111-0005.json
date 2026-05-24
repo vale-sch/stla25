@@ -1,0 +1,809 @@
+{
+  "file_name": "22111-0005.xlsx",
+  "sheet_name": "22111-0005",
+  "title": [
+    "Bruttoausgaben der Sozialhilfe: Deutschland, Jahre, Sozialhilfearten, Sozialhilfeträger, Ort der Leistungserbringung",
+    "Statistik d. Ausgaben u. Einnahmen der Sozialhilfe",
+    "Deutschland",
+    "Bruttoausgaben (Tsd. EUR)",
+    "Jahr Sozialhilfearten Sozialhilfeträger",
+    "Insgesamt Jahr Sozialhilfearten Örtliche Träger Überörtliche Träger",
+    "Jahr Sozialhilfearten Ort der Leistungserbringung"
+  ],
+  "footnotes": [
+    "______________",
+    ".",
+    "Grundsicherung im Alter und bei Erwerbsminderung:",
+    "In den Ausgaben für die Grundsicherung im Alter und bei",
+    "Erwerbsminderung sind keine Kosten für abgeschlossene",
+    "Gutachten enthalten.",
+    "Ab 2017:",
+    "Ab 2017 werden die Ausgaben und Einnahmen für die",
+    "Grundsicherung im Alter und bei Erwerbsminderung nicht mehr",
+    "im Rahmen der Statistik der Ausgaben und Einnahmen der",
+    "Sozialhilfe nach dem SGB XII erfasst.",
+    "Ab 2020: ",
+    "Durch die Überführung der Eingliederungshilfe ins SGB IX zum",
+    "01.01.2020 werden die Ausgaben und Einnahmen der",
+    "Eingliederungshilfe nicht mehr in der \"Statistik der",
+    "Ausgaben und Einnahmen der Sozialhilfe\" (22111), sondern",
+    "separat in der \"Statistik der Ausgaben und Einnahmen der",
+    "Eingliederungshilfe nach dem SGB IX\" (22162) erfasst.",
+    "Ab 2005:",
+    "Unter \"Sozialhilfeträger Insgesamt\" ist bei der Aufteilung",
+    "nach außerhalb von und in Einrichtungen die Insgesamt-Summe",
+    "über die Sozialhilfearten ohne Hilfen zur Gesundheit",
+    "berechnet.",
+    "Abweichungen der Summen ergeben sich durch Runden der",
+    "Zahlen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:44:49"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 2024,
+            "in Einrichtungen": 2024,
+            "Insgesamt": 2024
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 2024,
+            "in Einrichtungen": 2024,
+            "Insgesamt": 2024
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 2024,
+            "in Einrichtungen": 2024,
+            "Insgesamt": 2024
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe zum Lebensunterhalt": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 1023163.0,
+            "in Einrichtungen": 222736.0,
+            "Insgesamt": 1245900.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 283569.0,
+            "in Einrichtungen": 219115.0,
+            "Insgesamt": 502684.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 1306732.0,
+            "in Einrichtungen": 441851.0,
+            "Insgesamt": 1748584.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Grundsicherung im Alter und bei Erwerbsminderung": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfen zur Gesundheit (o. Erstattung an Krankenk.)": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 40648.0,
+            "in Einrichtungen": 19809.0,
+            "Insgesamt": 60458.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 3574.0,
+            "in Einrichtungen": 7380.0,
+            "Insgesamt": 10954.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 44222.0,
+            "in Einrichtungen": 27189.0,
+            "Insgesamt": 71411.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Erstattung an Krankenkassen f.d. Krankenbehandlung": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": 772926.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": 337052.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": 1109978.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Eingliederungshilfe für behinderte Menschen": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen zur medizinischen Rehabilitation": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen zur Teilhabe am Arbeitsleben": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen in anerkannten Werkstätten": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen zur Beschäftigung": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen im Arbeitsber. anerkannter Werkstätten": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen bei anderen Leistungsanbietern": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen bei privaten und öffentl. Arbeitgebern": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Leistungen zur Teilhabe am Leben i.d. Gemeinschaft": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfen zu einer angemessenen Schulbildung": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe zur schul. Ausbildung für einen angem. Beruf": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe zur Ausbildung für eine sonst.angem. Tätigk.": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe in vergleichb. sonst. Beschäftigungsstätten": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe bei ärztl.Leist. u. Teilhabe am Arbeitsleben": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Sonstige Leistungen der Eingliederungshilfe": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Hilfe zur Pflege": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 880880.0,
+            "in Einrichtungen": 2237432.0,
+            "Insgesamt": 3118311.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 773490.0,
+            "in Einrichtungen": 2030582.0,
+            "Insgesamt": 2804072.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 1654369.0,
+            "in Einrichtungen": 4268014.0,
+            "Insgesamt": 5922383.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Ausgaben für häusliche Pflege nach § 63 SGB XII": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": "-",
+            "Insgesamt": "-"
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Ausgaben für häusliche Pflege nach § 64b SGB XII": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 707950.0,
+            "in Einrichtungen": "-",
+            "Insgesamt": 707950.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 598109.0,
+            "in Einrichtungen": "-",
+            "Insgesamt": 598109.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 1306059.0,
+            "in Einrichtungen": "-",
+            "Insgesamt": 1306059.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Ausgaben für teilstationäre Pflege": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 17900.0,
+            "Insgesamt": 17900.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 18854.0,
+            "Insgesamt": 18854.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 36754.0,
+            "Insgesamt": 36754.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Ausgaben für Kurzzeitpflege": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 15373.0,
+            "Insgesamt": 15373.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 8026.0,
+            "Insgesamt": 8026.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 23399.0,
+            "Insgesamt": 23399.0
+          }
+        }
+      }
+    },
+    "2024 | 2024 | Ausgaben für stationäre Pflege": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 2202770.0,
+            "Insgesamt": 2202770.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 2003370.0,
+            "Insgesamt": 2003370.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "-",
+            "in Einrichtungen": 4206141.0,
+            "Insgesamt": 4206141.0
+          }
+        }
+      }
+    },
+    "2024 | SOZ-08-09 | Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 239393.0,
+            "in Einrichtungen": 45510.0,
+            "Insgesamt": 284903.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 192295.0,
+            "in Einrichtungen": 274901.0,
+            "Insgesamt": 467195.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 431688.0,
+            "in Einrichtungen": 320410.0,
+            "Insgesamt": 752098.0
+          }
+        }
+      }
+    },
+    "2024 | SOZ-08-09 | Insgesamt": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 2143436.0,
+            "in Einrichtungen": 2505677.0,
+            "Insgesamt": 5482497.0
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 1249353.0,
+            "in Einrichtungen": 2524598.0,
+            "Insgesamt": 4121957.0
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": 3392789.0,
+            "in Einrichtungen": 5030275.0,
+            "Insgesamt": 9604454.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Sozialhilfeträger": {
+        "Örtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "<value>",
+            "in Einrichtungen": "<value>",
+            "Insgesamt": "<value>"
+          }
+        },
+        "Überörtliche Träger": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "<value>",
+            "in Einrichtungen": "<value>",
+            "Insgesamt": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Ort der Leistungserbringung": {
+            "außerhalb von Einrichtungen": "<value>",
+            "in Einrichtungen": "<value>",
+            "Insgesamt": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 28,
+      "total_count": 28,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | 2024 | Hilfe zum Lebensunterhalt",
+        "2024 | 2024 | Grundsicherung im Alter und bei Erwerbsminderung",
+        "2024 | 2024 | Hilfen zur Gesundheit (o. Erstattung an Krankenk.)",
+        "2024 | 2024 | Erstattung an Krankenkassen f.d. Krankenbehandlung",
+        "2024 | 2024 | Eingliederungshilfe für behinderte Menschen",
+        "2024 | 2024 | Leistungen zur medizinischen Rehabilitation",
+        "2024 | 2024 | Leistungen zur Teilhabe am Arbeitsleben",
+        "2024 | 2024 | Leistungen in anerkannten Werkstätten",
+        "2024 | 2024 | Leistungen zur Beschäftigung",
+        "2024 | 2024 | Leistungen im Arbeitsber. anerkannter Werkstätten",
+        "2024 | 2024 | Leistungen bei anderen Leistungsanbietern",
+        "2024 | 2024 | Leistungen bei privaten und öffentl. Arbeitgebern",
+        "2024 | 2024 | Leistungen zur Teilhabe am Leben i.d. Gemeinschaft",
+        "2024 | 2024 | Hilfen zu einer angemessenen Schulbildung",
+        "2024 | 2024 | Hilfe zur schul. Ausbildung für einen angem. Beruf",
+        "2024 | 2024 | Hilfe zur Ausbildung für eine sonst.angem. Tätigk.",
+        "2024 | 2024 | Hilfe in vergleichb. sonst. Beschäftigungsstätten",
+        "2024 | 2024 | Hilfe bei ärztl.Leist. u. Teilhabe am Arbeitsleben",
+        "2024 | 2024 | Sonstige Leistungen der Eingliederungshilfe",
+        "2024 | 2024 | Hilfe zur Pflege",
+        "2024 | 2024 | Ausgaben für häusliche Pflege nach § 63 SGB XII",
+        "2024 | 2024 | Ausgaben für häusliche Pflege nach § 64b SGB XII",
+        "2024 | 2024 | Ausgaben für teilstationäre Pflege",
+        "2024 | 2024 | Ausgaben für Kurzzeitpflege",
+        "2024 | 2024 | Ausgaben für stationäre Pflege",
+        "2024 | SOZ-08-09 | Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen",
+        "2024 | SOZ-08-09 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Sozialhilfeträger']['Örtliche Träger']['Ort der Leistungserbringung']['außerhalb von Einrichtungen']",
+      "data['2024 | 2024 | Hilfen zu einer angemessenen Schulbildung']['Sozialhilfeträger']['Überörtliche Träger']['Ort der Leistungserbringung']['in Einrichtungen']",
+      "data['2024 | SOZ-08-09 | Insgesamt']['Sozialhilfeträger']['Insgesamt']['Ort der Leistungserbringung']['Insgesamt']"
+    ]
+  }
+}

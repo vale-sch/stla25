@@ -1,0 +1,348 @@
+{
+  "file_name": "41322-0005.xlsx",
+  "sheet_name": "41322-0005",
+  "title": [
+    "Schlachtmenge (in Geflügelschlachtereien): Deutschland, Jahre, Geflügelart, Herrichtungsform und Angebotszustand",
+    "Geflügelstatistik: Erh. in Geflügelschlachtereien",
+    "Deutschland",
+    "Geflügelart Schlachtmenge",
+    "Angebotszustand Geflügelart Herrichtungsform",
+    "Frisch abgegeben Ganze Schlachtkörper ohne Innereien Geflügelart Innereien Schlachtkörper zerteilt Sonstiges"
+  ],
+  "footnotes": [
+    "______________",
+    "Schlachtkörper zerteilt:",
+    "Alle Teile von Geflügelschlachtkörpern einschließlich",
+    "entbeintes Fleisch und genusstaugliche Innereien.",
+    "Angebotszustand - sontiges:",
+    "Zum Beispiel: gefroren, tiefgefroren, geräuchert oder",
+    "gekocht.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:47:25"
+  ],
+  "data": {
+    "2024": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 2024
+          },
+          "Innereien": {
+            "kg": 2024
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 2024
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 2024
+          },
+          "Sonstiges": {
+            "kg": 2024
+          }
+        }
+      }
+    },
+    "2024 | Jungmasthühner": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 129919814.0
+          },
+          "Innereien": {
+            "kg": 8779999.0
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 967960594.0
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 900955625.0
+          },
+          "Sonstiges": {
+            "kg": 205704782.0
+          }
+        }
+      }
+    },
+    "2024 | Suppenhühner": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "."
+          },
+          "Innereien": {
+            "kg": "."
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "."
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": "."
+          },
+          "Sonstiges": {
+            "kg": "."
+          }
+        }
+      }
+    },
+    "2024 | Enten": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 16370222.0
+          },
+          "Innereien": {
+            "kg": 795941.0
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 2810610.0
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 6890050.0
+          },
+          "Sonstiges": {
+            "kg": 13086723.0
+          }
+        }
+      }
+    },
+    "2024 | Gänse": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 1458267.0
+          },
+          "Innereien": {
+            "kg": "."
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "."
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 1259979.0
+          },
+          "Sonstiges": {
+            "kg": 824078.0
+          }
+        }
+      }
+    },
+    "2024 | Truthühner": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "."
+          },
+          "Innereien": {
+            "kg": "."
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 343468185.0
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": "."
+          },
+          "Sonstiges": {
+            "kg": "."
+          }
+        }
+      }
+    },
+    "2024 | Perlhühner": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 641.0
+          },
+          "Innereien": {
+            "kg": 35.0
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "-"
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": "."
+          },
+          "Sonstiges": {
+            "kg": "."
+          }
+        }
+      }
+    },
+    "2024 | Strauße": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "-"
+          },
+          "Innereien": {
+            "kg": "-"
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 36412.0
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 32806.0
+          },
+          "Sonstiges": {
+            "kg": 3606.0
+          }
+        }
+      }
+    },
+    "2024 | Fasane": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "-"
+          },
+          "Innereien": {
+            "kg": "-"
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "-"
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": "-"
+          },
+          "Sonstiges": {
+            "kg": "-"
+          }
+        }
+      }
+    },
+    "2024 | Wachteln": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 62.0
+          },
+          "Innereien": {
+            "kg": 4.0
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "-"
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 66.0
+          },
+          "Sonstiges": {
+            "kg": "-"
+          }
+        }
+      }
+    },
+    "2024 | Tauben": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "."
+          },
+          "Innereien": {
+            "kg": "."
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "-"
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 392.0
+          },
+          "Sonstiges": {
+            "kg": "-"
+          }
+        }
+      }
+    },
+    "2024 | Insgesamt": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": 229325314.0
+          },
+          "Innereien": {
+            "kg": 10724968.0
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": 1329698393.0
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": 1327156422.0
+          },
+          "Sonstiges": {
+            "kg": 242592253.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Schlachtmenge": {
+        "Herrichtungsform": {
+          "Ganze Schlachtkörper ohne Innereien": {
+            "kg": "<value>"
+          },
+          "Innereien": {
+            "kg": "<value>"
+          },
+          "Schlachtkörper zerteilt": {
+            "kg": "<value>"
+          }
+        },
+        "Angebotszustand": {
+          "Frisch abgegeben": {
+            "kg": "<value>"
+          },
+          "Sonstiges": {
+            "kg": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "2024",
+        "2024 | Jungmasthühner",
+        "2024 | Suppenhühner",
+        "2024 | Enten",
+        "2024 | Gänse",
+        "2024 | Truthühner",
+        "2024 | Perlhühner",
+        "2024 | Strauße",
+        "2024 | Fasane",
+        "2024 | Wachteln",
+        "2024 | Tauben",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Schlachtmenge']['Herrichtungsform']['Ganze Schlachtkörper ohne Innereien']['kg']",
+      "data['2024 | Perlhühner']['Schlachtmenge']['Herrichtungsform']['Schlachtkörper zerteilt']['kg']",
+      "data['2024 | Insgesamt']['Schlachtmenge']['Angebotszustand']['Sonstiges']['kg']"
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "file_name": "33111-0002.xlsx",
+  "sheet_name": "33111-0002",
+  "title": [
+    "Bodenfläche (tatsächliche Nutzung): Bundesländer, Stichtag (bis 31.12.2015), Nutzungsarten (AdV-Nutzungsartenverzeichnis 1991)",
+    "Flächenerhebung nach Art der tatsächlichen Nutzung",
+    "Bodenfläche (qkm)",
+    "Bundesländer Stichtag Nutzungsarten (AdV-Nutzungsartenverzeichnis 1991)"
+  ],
+  "footnotes": [
+    "______________",
+    "Die Begriffsbestimmungen sind dem \"Verzeichnis der flächen-",
+    "bezogenen Nutzungsarten im Liegenschaftskataster und ihrer",
+    "Begriffsbestimmungen\" (Stand: 1991) der Arbeitsgemeinschaft",
+    "der Vermessungsverwaltungen der Länder der Bundesrepublik",
+    "Deutschland (AdV-Nutzungsartenverzeichnis) entnommen.",
+    "Rheinland-Pfalz: einschließlich des gemeinschaftlichen",
+    "deutsch-luxemburgischen Hoheitsgebietes.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:39:21"
+  ],
+  "data": {
+    "31.12.2015 | Gebäude- und Freifläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2787.77,
+        "Bayern": 4339.968,
+        "Berlin": 370.369,
+        "Brandenburg": 1309.976,
+        "Bremen": 132.007,
+        "Hamburg": 287.618,
+        "Hessen": 1574.501,
+        "Mecklenburg-Vorpommern": 809.764,
+        "Niedersachsen": 3567.488,
+        "Nordrhein-Westfalen": 4377.036,
+        "Rheinland-Pfalz": 1190.155,
+        "Saarland": 322.476,
+        "Sachsen": 1282.19,
+        "Sachsen-Anhalt": 883.933,
+        "Schleswig-Holstein": 1107.093,
+        "Thüringen": 734.299
+      }
+    },
+    "31.12.2015 | Gebäude- und Freifläche Wohnen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1507.57,
+        "Bayern": 2121.97,
+        "Berlin": 214.732,
+        "Brandenburg": 631.16,
+        "Bremen": 71.36,
+        "Hamburg": 164.601,
+        "Hessen": 911.517,
+        "Mecklenburg-Vorpommern": 347.049,
+        "Niedersachsen": 2011.993,
+        "Nordrhein-Westfalen": 2309.134,
+        "Rheinland-Pfalz": 621.085,
+        "Saarland": 118.737,
+        "Sachsen": 858.22,
+        "Sachsen-Anhalt": 363.624,
+        "Schleswig-Holstein": 674.611,
+        "Thüringen": 405.935
+      }
+    },
+    "31.12.2015 | Gebäude- und Freifläche Gewerbe und Industrie": {
+      "Bundesländer": {
+        "Baden-Württemberg": 486.42,
+        "Bayern": 452.658,
+        "Berlin": 34.094,
+        "Brandenburg": 316.147,
+        "Bremen": 25.894,
+        "Hamburg": 45.01,
+        "Hessen": 173.911,
+        "Mecklenburg-Vorpommern": 101.993,
+        "Niedersachsen": 434.219,
+        "Nordrhein-Westfalen": 538.105,
+        "Rheinland-Pfalz": 146.617,
+        "Saarland": 44.119,
+        "Sachsen": 218.35,
+        "Sachsen-Anhalt": 182.216,
+        "Schleswig-Holstein": 109.767,
+        "Thüringen": 133.522
+      }
+    },
+    "31.12.2015 | Betriebsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 112.0,
+        "Bayern": 359.255,
+        "Berlin": 5.312,
+        "Brandenburg": 433.541,
+        "Bremen": 14.201,
+        "Hamburg": 6.33,
+        "Hessen": 116.821,
+        "Mecklenburg-Vorpommern": 98.498,
+        "Niedersachsen": 332.195,
+        "Nordrhein-Westfalen": 402.794,
+        "Rheinland-Pfalz": 109.159,
+        "Saarland": 27.839,
+        "Sachsen": 291.08,
+        "Sachsen-Anhalt": 136.724,
+        "Schleswig-Holstein": 89.289,
+        "Thüringen": 73.28
+      }
+    },
+    "31.12.2015 | Betriebsfläche Abbauland": {
+      "Bundesländer": {
+        "Baden-Württemberg": 67.97,
+        "Bayern": 155.395,
+        "Berlin": 0.039,
+        "Brandenburg": 337.41,
+        "Bremen": 0.066,
+        "Hamburg": 0.221,
+        "Hessen": 42.899,
+        "Mecklenburg-Vorpommern": 45.981,
+        "Niedersachsen": 240.364,
+        "Nordrhein-Westfalen": 196.327,
+        "Rheinland-Pfalz": 46.107,
+        "Saarland": 5.769,
+        "Sachsen": 225.66,
+        "Sachsen-Anhalt": 104.373,
+        "Schleswig-Holstein": 45.19,
+        "Thüringen": 44.938
+      }
+    },
+    "31.12.2015 | Erholungsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 314.74,
+        "Bayern": 510.629,
+        "Berlin": 106.701,
+        "Brandenburg": 268.553,
+        "Bremen": 34.831,
+        "Hamburg": 56.073,
+        "Hessen": 211.268,
+        "Mecklenburg-Vorpommern": 333.974,
+        "Niedersachsen": 471.088,
+        "Nordrhein-Westfalen": 708.273,
+        "Rheinland-Pfalz": 342.23,
+        "Saarland": 25.985,
+        "Sachsen": 259.61,
+        "Sachsen-Anhalt": 520.924,
+        "Schleswig-Holstein": 178.189,
+        "Thüringen": 111.773
+      }
+    },
+    "31.12.2015 | Grünanlage": {
+      "Bundesländer": {
+        "Baden-Württemberg": 162.66,
+        "Bayern": 208.624,
+        "Berlin": 97.2,
+        "Brandenburg": 185.053,
+        "Bremen": 29.275,
+        "Hamburg": 53.569,
+        "Hessen": 123.464,
+        "Mecklenburg-Vorpommern": 298.578,
+        "Niedersachsen": 294.327,
+        "Nordrhein-Westfalen": 490.649,
+        "Rheinland-Pfalz": 265.224,
+        "Saarland": 11.324,
+        "Sachsen": 111.03,
+        "Sachsen-Anhalt": 443.63,
+        "Schleswig-Holstein": 99.302,
+        "Thüringen": 40.916
+      }
+    },
+    "31.12.2015 | Verkehrsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1975.42,
+        "Bayern": 3303.197,
+        "Berlin": 133.058,
+        "Brandenburg": 1101.651,
+        "Bremen": 51.788,
+        "Hamburg": 90.297,
+        "Hessen": 1435.002,
+        "Mecklenburg-Vorpommern": 692.977,
+        "Niedersachsen": 2486.744,
+        "Nordrhein-Westfalen": 2454.76,
+        "Rheinland-Pfalz": 1220.994,
+        "Saarland": 160.542,
+        "Sachsen": 807.66,
+        "Sachsen-Anhalt": 792.656,
+        "Schleswig-Holstein": 699.351,
+        "Thüringen": 701.951
+      }
+    },
+    "31.12.2015 | Straße, Weg, Platz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1835.12,
+        "Bayern": 3085.02,
+        "Berlin": 107.485,
+        "Brandenburg": 940.754,
+        "Bremen": 39.526,
+        "Hamburg": 71.808,
+        "Hessen": 1324.807,
+        "Mecklenburg-Vorpommern": 580.841,
+        "Niedersachsen": 2033.955,
+        "Nordrhein-Westfalen": 1955.549,
+        "Rheinland-Pfalz": 973.866,
+        "Saarland": 143.063,
+        "Sachsen": 684.88,
+        "Sachsen-Anhalt": 701.849,
+        "Schleswig-Holstein": 618.765,
+        "Thüringen": 632.949
+      }
+    },
+    "31.12.2015 | Landwirtschaftsfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 16234.98,
+        "Bayern": 33063.046,
+        "Berlin": 38.319,
+        "Brandenburg": 14606.801,
+        "Bremen": 122.141,
+        "Hamburg": 184.631,
+        "Hessen": 8844.938,
+        "Mecklenburg-Vorpommern": 14441.519,
+        "Niedersachsen": 28459.345,
+        "Nordrhein-Westfalen": 16463.84,
+        "Rheinland-Pfalz": 8242.575,
+        "Saarland": 1100.121,
+        "Sachsen": 10094.78,
+        "Sachsen-Anhalt": 12546.67,
+        "Schleswig-Holstein": 11008.585,
+        "Thüringen": 8880.189
+      }
+    },
+    "31.12.2015 | Moor": {
+      "Bundesländer": {
+        "Baden-Württemberg": 20.07,
+        "Bayern": 129.693,
+        "Berlin": 0.454,
+        "Brandenburg": 1.104,
+        "Bremen": 0.299,
+        "Hamburg": 0.337,
+        "Hessen": 0.714,
+        "Mecklenburg-Vorpommern": 28.626,
+        "Niedersachsen": 549.839,
+        "Nordrhein-Westfalen": 17.084,
+        "Rheinland-Pfalz": 0.711,
+        "Saarland": 0.022,
+        "Sachsen": 0.62,
+        "Sachsen-Anhalt": 1.08,
+        "Schleswig-Holstein": 88.295,
+        "Thüringen": 0.348
+      }
+    },
+    "31.12.2015 | Heide": {
+      "Bundesländer": {
+        "Baden-Württemberg": 12.86,
+        "Bayern": 21.165,
+        "Berlin": 0.037,
+        "Brandenburg": 126.369,
+        "Bremen": 0.66,
+        "Hamburg": 6.671,
+        "Hessen": 1.058,
+        "Mecklenburg-Vorpommern": 16.792,
+        "Niedersachsen": 168.22,
+        "Nordrhein-Westfalen": 51.606,
+        "Rheinland-Pfalz": 1.724,
+        "Saarland": 1.107,
+        "Sachsen": 27.26,
+        "Sachsen-Anhalt": 140.249,
+        "Schleswig-Holstein": 22.827,
+        "Thüringen": 1.943
+      }
+    },
+    "31.12.2015 | Waldfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13699.76,
+        "Bayern": 25720.721,
+        "Berlin": 163.638,
+        "Brandenburg": 10534.049,
+        "Bremen": 8.646,
+        "Hamburg": 56.427,
+        "Hessen": 8488.02,
+        "Mecklenburg-Vorpommern": 5086.419,
+        "Niedersachsen": 10532.35,
+        "Nordrhein-Westfalen": 8877.645,
+        "Rheinland-Pfalz": 8399.015,
+        "Saarland": 873.703,
+        "Sachsen": 5032.6,
+        "Sachsen-Anhalt": 5069.228,
+        "Schleswig-Holstein": 1672.287,
+        "Thüringen": 5300.105
+      }
+    },
+    "31.12.2015 | Wasserfläche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 391.93,
+        "Bayern": 1234.522,
+        "Berlin": 60.002,
+        "Brandenburg": 1021.778,
+        "Bremen": 51.772,
+        "Hamburg": 63.286,
+        "Hessen": 294.705,
+        "Mecklenburg-Vorpommern": 1444.759,
+        "Niedersachsen": 1109.955,
+        "Nordrhein-Westfalen": 661.55,
+        "Rheinland-Pfalz": 276.676,
+        "Saarland": 26.126,
+        "Sachsen": 427.33,
+        "Sachsen-Anhalt": 478.979,
+        "Schleswig-Holstein": 805.927,
+        "Thüringen": 202.836
+      }
+    },
+    "31.12.2015 | Flächen anderer Nutzung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 234.73,
+        "Bayern": 2018.733,
+        "Berlin": 14.279,
+        "Brandenburg": 378.013,
+        "Bremen": 4.452,
+        "Hamburg": 10.537,
+        "Hessen": 149.741,
+        "Mecklenburg-Vorpommern": 304.633,
+        "Niedersachsen": 656.69,
+        "Nordrhein-Westfalen": 166.622,
+        "Rheinland-Pfalz": 73.65,
+        "Saarland": 32.96,
+        "Sachsen": 254.14,
+        "Sachsen-Anhalt": 22.624,
+        "Schleswig-Holstein": 242.278,
+        "Thüringen": 197.949
+      }
+    },
+    "31.12.2015 | Friedhof": {
+      "Bundesländer": {
+        "Baden-Württemberg": 36.88,
+        "Bayern": 41.545,
+        "Berlin": 10.914,
+        "Brandenburg": 23.491,
+        "Bremen": 3.113,
+        "Hamburg": 7.942,
+        "Hessen": 29.408,
+        "Mecklenburg-Vorpommern": 12.824,
+        "Niedersachsen": 42.919,
+        "Nordrhein-Westfalen": 81.55,
+        "Rheinland-Pfalz": 19.512,
+        "Saarland": 6.465,
+        "Sachsen": 17.34,
+        "Sachsen-Anhalt": 18.213,
+        "Schleswig-Holstein": 13.33,
+        "Thüringen": 11.802
+      }
+    },
+    "31.12.2015 | Unland": {
+      "Bundesländer": {
+        "Baden-Württemberg": 191.25,
+        "Bayern": 1977.188,
+        "Berlin": 2.332,
+        "Brandenburg": 351.517,
+        "Bremen": 1.323,
+        "Hamburg": 2.227,
+        "Hessen": 84.646,
+        "Mecklenburg-Vorpommern": 245.006,
+        "Niedersachsen": 606.979,
+        "Nordrhein-Westfalen": 65.446,
+        "Rheinland-Pfalz": 38.638,
+        "Saarland": 17.253,
+        "Sachsen": 236.8,
+        "Sachsen-Anhalt": 4.411,
+        "Schleswig-Holstein": 226.892,
+        "Thüringen": 186.146
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "31.12.2015 | Gebäude- und Freifläche",
+        "31.12.2015 | Gebäude- und Freifläche Wohnen",
+        "31.12.2015 | Gebäude- und Freifläche Gewerbe und Industrie",
+        "31.12.2015 | Betriebsfläche",
+        "31.12.2015 | Betriebsfläche Abbauland",
+        "31.12.2015 | Erholungsfläche",
+        "31.12.2015 | Grünanlage",
+        "31.12.2015 | Verkehrsfläche",
+        "31.12.2015 | Straße, Weg, Platz",
+        "31.12.2015 | Landwirtschaftsfläche",
+        "31.12.2015 | Moor",
+        "31.12.2015 | Heide",
+        "31.12.2015 | Waldfläche",
+        "31.12.2015 | Wasserfläche",
+        "31.12.2015 | Flächen anderer Nutzung",
+        "31.12.2015 | Friedhof",
+        "31.12.2015 | Unland"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2015 | Gebäude- und Freifläche']['Bundesländer']['Baden-Württemberg']",
+      "data['31.12.2015 | Straße, Weg, Platz']['Bundesländer']['Niedersachsen']",
+      "data['31.12.2015 | Unland']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

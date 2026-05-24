@@ -1,0 +1,134 @@
+{
+  "file_name": "31111-0010.xlsx",
+  "sheet_name": "31111-0010",
+  "title": [
+    "Baugenehmigungen von Wohnungen in neuen Gebäuden: Deutschland, Jahre, Gebäudeart, Anzahl der Räume",
+    "Statistik der Baugenehmigungen",
+    "Deutschland",
+    "Wohnungen (Anzahl)",
+    "Anzahl der Räume Jahr Gebäudeart"
+  ],
+  "footnotes": [
+    "______________",
+    "Baugenehmigungen: Einschließlich Fertigteilbau.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:31:14"
+  ],
+  "data": {
+    "2024": {
+      "Anzahl der Räume": {
+        "1 Raum": 2024,
+        "2 Räume": 2024,
+        "3 Räume": 2024,
+        "4 Räume": 2024,
+        "5 Räume": 2024,
+        "6 Räume": 2024,
+        "7 und mehr Räume": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Wohngebäude": {
+      "Anzahl der Räume": {
+        "1 Raum": 17759.0,
+        "2 Räume": 40356.0,
+        "3 Räume": 42878.0,
+        "4 Räume": 28071.0,
+        "5 Räume": 18555.0,
+        "6 Räume": 12932.0,
+        "7 und mehr Räume": 11076.0,
+        "Insgesamt": 171627.0
+      }
+    },
+    "2024 | Wohngebäude mit 1 Wohnung": {
+      "Anzahl der Räume": {
+        "1 Raum": 160.0,
+        "2 Räume": 687.0,
+        "3 Räume": 2001.0,
+        "4 Räume": 5493.0,
+        "5 Räume": 10597.0,
+        "6 Räume": 9931.0,
+        "7 und mehr Räume": 9068.0,
+        "Insgesamt": 37937.0
+      }
+    },
+    "2024 | Wohngebäude mit 2 Wohnungen": {
+      "Anzahl der Räume": {
+        "1 Raum": 520.0,
+        "2 Räume": 1784.0,
+        "3 Räume": 2578.0,
+        "4 Räume": 2713.0,
+        "5 Räume": 2345.0,
+        "6 Räume": 1523.0,
+        "7 und mehr Räume": 1253.0,
+        "Insgesamt": 12716.0
+      }
+    },
+    "2024 | Wohngebäude mit 3 oder mehr Wohnungen": {
+      "Anzahl der Räume": {
+        "1 Raum": 11885.0,
+        "2 Räume": 36933.0,
+        "3 Räume": 37890.0,
+        "4 Räume": 19713.0,
+        "5 Räume": 5586.0,
+        "6 Räume": 1459.0,
+        "7 und mehr Räume": 719.0,
+        "Insgesamt": 114185.0
+      }
+    },
+    "2024 | Wohnheime": {
+      "Anzahl der Räume": {
+        "1 Raum": 5194.0,
+        "2 Räume": 952.0,
+        "3 Räume": 409.0,
+        "4 Räume": 152.0,
+        "5 Räume": 27.0,
+        "6 Räume": 19.0,
+        "7 und mehr Räume": 36.0,
+        "Insgesamt": 6789.0
+      }
+    },
+    "2024 | Wohngebäude mit Eigentumswohnungen": {
+      "Anzahl der Räume": {
+        "1 Raum": 3886.0,
+        "2 Räume": 13996.0,
+        "3 Räume": 16009.0,
+        "4 Räume": 7896.0,
+        "5 Räume": 2132.0,
+        "6 Räume": 641.0,
+        "7 und mehr Räume": 277.0,
+        "Insgesamt": 44837.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anzahl der Räume": {
+        "1 Raum": "<value>",
+        "2 Räume": "<value>",
+        "3 Räume": "<value>",
+        "4 Räume": "<value>",
+        "5 Räume": "<value>",
+        "6 Räume": "<value>",
+        "7 und mehr Räume": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2024",
+        "2024 | Wohngebäude",
+        "2024 | Wohngebäude mit 1 Wohnung",
+        "2024 | Wohngebäude mit 2 Wohnungen",
+        "2024 | Wohngebäude mit 3 oder mehr Wohnungen",
+        "2024 | Wohnheime",
+        "2024 | Wohngebäude mit Eigentumswohnungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Anzahl der Räume']['1 Raum']",
+      "data['2024 | Wohngebäude mit 2 Wohnungen']['Anzahl der Räume']['5 Räume']",
+      "data['2024 | Wohngebäude mit Eigentumswohnungen']['Anzahl der Räume']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "file_name": "41232-0010.xlsx",
+  "sheet_name": "41232-0010",
+  "title": [
+    "Betriebe mit Strauchbeerenanbau, Anbaufläche, Erntemenge: Bundesländer, Jahre",
+    "Erhebung über Strauchbeeren",
+    "Anbaufläche Betriebe mit Strauchbeerenanbau Erntemenge Jahr Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:43:58"
+  ],
+  "data": {
+    "2024": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 2024
+      },
+      "Anbaufläche": {
+        "ha": 2024
+      },
+      "Erntemenge": {
+        "t": 2024
+      }
+    },
+    "2024 | Baden-Württemberg": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 374.0
+      },
+      "Anbaufläche": {
+        "ha": 1443.28
+      },
+      "Erntemenge": {
+        "t": 6875.7
+      }
+    },
+    "2024 | Bayern": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 168.0
+      },
+      "Anbaufläche": {
+        "ha": 1222.54
+      },
+      "Erntemenge": {
+        "t": 4198.9
+      }
+    },
+    "2024 | Berlin": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": "-"
+      },
+      "Anbaufläche": {
+        "ha": "-"
+      },
+      "Erntemenge": {
+        "t": "-"
+      }
+    },
+    "2024 | Brandenburg": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 50.0
+      },
+      "Anbaufläche": {
+        "ha": 1092.94
+      },
+      "Erntemenge": {
+        "t": 2409.6
+      }
+    },
+    "2024 | Bremen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": "-"
+      },
+      "Anbaufläche": {
+        "ha": "-"
+      },
+      "Erntemenge": {
+        "t": "-"
+      }
+    },
+    "2024 | Hamburg": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1.0
+      },
+      "Anbaufläche": {
+        "ha": "."
+      },
+      "Erntemenge": {
+        "t": "."
+      }
+    },
+    "2024 | Hessen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 43.0
+      },
+      "Anbaufläche": {
+        "ha": 185.32
+      },
+      "Erntemenge": {
+        "t": 476.1
+      }
+    },
+    "2024 | Mecklenburg-Vorpommern": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 26.0
+      },
+      "Anbaufläche": {
+        "ha": 189.9
+      },
+      "Erntemenge": {
+        "t": 155.3
+      }
+    },
+    "2024 | Niedersachsen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 223.0
+      },
+      "Anbaufläche": {
+        "ha": 2638.32
+      },
+      "Erntemenge": {
+        "t": 11774.3
+      }
+    },
+    "2024 | Nordrhein-Westfalen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 149.0
+      },
+      "Anbaufläche": {
+        "ha": 1076.34
+      },
+      "Erntemenge": {
+        "t": 7596.0
+      }
+    },
+    "2024 | Rheinland-Pfalz": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 52.0
+      },
+      "Anbaufläche": {
+        "ha": 444.37
+      },
+      "Erntemenge": {
+        "t": 2271.3
+      }
+    },
+    "2024 | Saarland": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1.0
+      },
+      "Anbaufläche": {
+        "ha": "."
+      },
+      "Erntemenge": {
+        "t": "."
+      }
+    },
+    "2024 | Sachsen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 36.0
+      },
+      "Anbaufläche": {
+        "ha": 365.77
+      },
+      "Erntemenge": {
+        "t": 193.2
+      }
+    },
+    "2024 | Sachsen-Anhalt": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 20.0
+      },
+      "Anbaufläche": {
+        "ha": 306.55
+      },
+      "Erntemenge": {
+        "t": 264.8
+      }
+    },
+    "2024 | Schleswig-Holstein": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 45.0
+      },
+      "Anbaufläche": {
+        "ha": 179.97
+      },
+      "Erntemenge": {
+        "t": 708.3
+      }
+    },
+    "2024 | Thüringen": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 16.0
+      },
+      "Anbaufläche": {
+        "ha": 47.5
+      },
+      "Erntemenge": {
+        "t": 109.9
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": "<value>"
+      },
+      "Anbaufläche": {
+        "ha": "<value>"
+      },
+      "Erntemenge": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2024",
+        "2024 | Baden-Württemberg",
+        "2024 | Bayern",
+        "2024 | Berlin",
+        "2024 | Brandenburg",
+        "2024 | Bremen",
+        "2024 | Hamburg",
+        "2024 | Hessen",
+        "2024 | Mecklenburg-Vorpommern",
+        "2024 | Niedersachsen",
+        "2024 | Nordrhein-Westfalen",
+        "2024 | Rheinland-Pfalz",
+        "2024 | Saarland",
+        "2024 | Sachsen",
+        "2024 | Sachsen-Anhalt",
+        "2024 | Schleswig-Holstein",
+        "2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Betriebe mit Strauchbeerenanbau']['Anzahl']",
+      "data['2024 | Mecklenburg-Vorpommern']['Anbaufläche']['ha']",
+      "data['2024 | Thüringen']['Erntemenge']['t']"
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "file_name": "52311-0083.xlsx",
+  "sheet_name": "52311-0083",
+  "title": [
+    "Gewerbetreibende aus vollständigen Aufgaben: Deutschland, Jahre, Geschlecht",
+    "Gewerbeanzeigenstatistik",
+    "Deutschland",
+    "Gewerbetreibende aus vollständigen Aufgaben (Anzahl)",
+    "Geschlecht Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:42:41"
+  ],
+  "data": {
+    "2003": {
+      "Geschlecht": {
+        "männlich": 392947.0,
+        "weiblich": 161417.0,
+        "Insgesamt": 554364.0
+      }
+    },
+    "2004": {
+      "Geschlecht": {
+        "männlich": 403070.0,
+        "weiblich": 169074.0,
+        "Insgesamt": 572144.0
+      }
+    },
+    "2005": {
+      "Geschlecht": {
+        "männlich": 421802.0,
+        "weiblich": 181741.0,
+        "Insgesamt": 603543.0
+      }
+    },
+    "2006": {
+      "Geschlecht": {
+        "männlich": 422147.0,
+        "weiblich": 188698.0,
+        "Insgesamt": 610845.0
+      }
+    },
+    "2007": {
+      "Geschlecht": {
+        "männlich": 413928.0,
+        "weiblich": 190943.0,
+        "Insgesamt": 604871.0
+      }
+    },
+    "2008": {
+      "Geschlecht": {
+        "männlich": 432282.0,
+        "weiblich": 198610.0,
+        "Insgesamt": 630892.0
+      }
+    },
+    "2009": {
+      "Geschlecht": {
+        "männlich": 430507.0,
+        "weiblich": 194898.0,
+        "Insgesamt": 625405.0
+      }
+    },
+    "2010": {
+      "Geschlecht": {
+        "männlich": 423435.0,
+        "weiblich": 190554.0,
+        "Insgesamt": 613989.0
+      }
+    },
+    "2011": {
+      "Geschlecht": {
+        "männlich": 426346.0,
+        "weiblich": 190930.0,
+        "Insgesamt": 617276.0
+      }
+    },
+    "2012": {
+      "Geschlecht": {
+        "männlich": 428406.0,
+        "weiblich": 188178.0,
+        "Insgesamt": 616584.0
+      }
+    },
+    "2013": {
+      "Geschlecht": {
+        "männlich": 418385.0,
+        "weiblich": 183638.0,
+        "Insgesamt": 602023.0
+      }
+    },
+    "2014": {
+      "Geschlecht": {
+        "männlich": 415946.0,
+        "weiblich": 181047.0,
+        "Insgesamt": 596993.0
+      }
+    },
+    "2015": {
+      "Geschlecht": {
+        "männlich": 400299.0,
+        "weiblich": 177915.0,
+        "Insgesamt": 578214.0
+      }
+    },
+    "2016": {
+      "Geschlecht": {
+        "männlich": 384305.0,
+        "weiblich": 172752.0,
+        "Insgesamt": 557057.0
+      }
+    },
+    "2017": {
+      "Geschlecht": {
+        "männlich": 377360.0,
+        "weiblich": 170504.0,
+        "Insgesamt": 547864.0
+      }
+    },
+    "2018": {
+      "Geschlecht": {
+        "männlich": 376716.0,
+        "weiblich": 173595.0,
+        "Insgesamt": 550311.0
+      }
+    },
+    "2019": {
+      "Geschlecht": {
+        "männlich": 365156.0,
+        "weiblich": 168060.0,
+        "Insgesamt": 533216.0
+      }
+    },
+    "2020": {
+      "Geschlecht": {
+        "männlich": 316615.0,
+        "weiblich": 151994.0,
+        "Insgesamt": 468609.0
+      }
+    },
+    "2021": {
+      "Geschlecht": {
+        "männlich": 312759.0,
+        "weiblich": 146268.0,
+        "Insgesamt": 459027.0
+      }
+    },
+    "2022": {
+      "Geschlecht": {
+        "männlich": 327586.0,
+        "weiblich": 158099.0,
+        "Insgesamt": 485685.0
+      }
+    },
+    "2023": {
+      "Geschlecht": {
+        "männlich": 355545.0,
+        "weiblich": 170487.0,
+        "Insgesamt": 526032.0
+      }
+    },
+    "2024": {
+      "Geschlecht": {
+        "männlich": 366520.0,
+        "weiblich": 177102.0,
+        "Insgesamt": 543622.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2003']['Geschlecht']['männlich']",
+      "data['2014']['Geschlecht']['weiblich']",
+      "data['2024']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

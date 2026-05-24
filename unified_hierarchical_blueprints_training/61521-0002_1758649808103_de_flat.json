@@ -1,0 +1,121 @@
+{
+  "file_name": "61521-0002_1758649808103_de_flat.csv",
+  "sheet_name": "61521-0002_1758649808103_de_flat",
+  "title": [
+    "Kaufwerte für landwirtschaftliche Grundstücke",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2019": {
+      "30 bis unter 40": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 20683
+        }
+      },
+      "40 bis unter 50": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 27499
+        }
+      },
+      "50 bis unter 60": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 35234
+        }
+      },
+      "60 und mehr": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 36217
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 26439
+        }
+      },
+      "unter 30": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 20732
+        }
+      }
+    },
+    "2020": {
+      "30 bis unter 40": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 21371
+        }
+      },
+      "40 bis unter 50": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 27033
+        }
+      },
+      "50 bis unter 60": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 34899
+        }
+      },
+      "60 und mehr": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 36872
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 26777
+        }
+      },
+      "unter 30": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 22054
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "30 bis unter 40": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      },
+      "40 bis unter 50": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      },
+      "50 bis unter 60": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      },
+      "60 und mehr": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      },
+      "unter 30": {
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2019",
+        "2020"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['30 bis unter 40']['Durchschnittlicher Kaufwert']['EUR/ha']",
+      "data['2020']['60 und mehr']['Durchschnittlicher Kaufwert']['EUR/ha']"
+    ]
+  }
+}

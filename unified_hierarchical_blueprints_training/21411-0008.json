@@ -1,0 +1,836 @@
+{
+  "file_name": "21411-0008.xlsx",
+  "sheet_name": "21411-0008",
+  "title": [
+    "BAföG - Geförderte Personen: Deutschland, Jahre, Ausbildungsstätte, Geschlecht, Familienstand",
+    "Statistik der Bundesausbildungsförderung (BAföG)",
+    "Deutschland",
+    "Geförderte Personen (Anzahl)",
+    "Geschlecht Jahr Ausbildungsstätte",
+    "Insgesamt Jahr Ausbildungsstätte männlich weiblich",
+    "Familienstand Jahr Ausbildungsstätte"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:41:00"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 2024,
+            "verheiratet zusammen lebend": 2024,
+            "verheiratet getrennt lebend": 2024,
+            "verwitwet": 2024,
+            "geschieden": 2024,
+            "Insgesamt": 2024
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 2024,
+            "verheiratet zusammen lebend": 2024,
+            "verheiratet getrennt lebend": 2024,
+            "verwitwet": 2024,
+            "geschieden": 2024,
+            "Insgesamt": 2024
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 2024,
+            "verheiratet zusammen lebend": 2024,
+            "verheiratet getrennt lebend": 2024,
+            "verwitwet": 2024,
+            "geschieden": 2024,
+            "Insgesamt": 2024
+          }
+        }
+      }
+    },
+    "2024 | Hauptschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 372.0,
+            "verheiratet zusammen lebend": "-",
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 372.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 224.0,
+            "verheiratet zusammen lebend": 2.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 227.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 596.0,
+            "verheiratet zusammen lebend": 2.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 599.0
+          }
+        }
+      }
+    },
+    "2024 | Realschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 675.0,
+            "verheiratet zusammen lebend": 4.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 679.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 689.0,
+            "verheiratet zusammen lebend": 4.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 2.0,
+            "Insgesamt": 695.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 1364.0,
+            "verheiratet zusammen lebend": 8.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 2.0,
+            "Insgesamt": 1374.0
+          }
+        }
+      }
+    },
+    "2024 | Schularten mit drei Bildungsgängen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 435.0,
+            "verheiratet zusammen lebend": "-",
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 435.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 485.0,
+            "verheiratet zusammen lebend": 1.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 486.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 920.0,
+            "verheiratet zusammen lebend": 1.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 921.0
+          }
+        }
+      }
+    },
+    "2024 | Gymnasien": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 2811.0,
+            "verheiratet zusammen lebend": 20.0,
+            "verheiratet getrennt lebend": 1.0,
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 2832.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 4063.0,
+            "verheiratet zusammen lebend": 72.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 7.0,
+            "Insgesamt": 4144.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 6874.0,
+            "verheiratet zusammen lebend": 92.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 7.0,
+            "Insgesamt": 6976.0
+          }
+        }
+      }
+    },
+    "2024 | Berufsfachschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 27782.0,
+            "verheiratet zusammen lebend": 473.0,
+            "verheiratet getrennt lebend": 32.0,
+            "verwitwet": 2.0,
+            "geschieden": 38.0,
+            "Insgesamt": 28327.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 55308.0,
+            "verheiratet zusammen lebend": 3697.0,
+            "verheiratet getrennt lebend": 380.0,
+            "verwitwet": 38.0,
+            "geschieden": 733.0,
+            "Insgesamt": 60156.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 83090.0,
+            "verheiratet zusammen lebend": 4170.0,
+            "verheiratet getrennt lebend": 412.0,
+            "verwitwet": 40.0,
+            "geschieden": 771.0,
+            "Insgesamt": 88483.0
+          }
+        }
+      }
+    },
+    "2024 | Fachschulklassen, abg. Berufsausb.nicht vorausges.": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 1123.0,
+            "verheiratet zusammen lebend": 65.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 1192.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 1925.0,
+            "verheiratet zusammen lebend": 316.0,
+            "verheiratet getrennt lebend": 42.0,
+            "verwitwet": 4.0,
+            "geschieden": 77.0,
+            "Insgesamt": 2364.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 3048.0,
+            "verheiratet zusammen lebend": 381.0,
+            "verheiratet getrennt lebend": 45.0,
+            "verwitwet": 4.0,
+            "geschieden": 78.0,
+            "Insgesamt": 3556.0
+          }
+        }
+      }
+    },
+    "2024 | Fachoberschulklassen,abg.Berufsausb.nicht vorausg.": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 1038.0,
+            "verheiratet zusammen lebend": 19.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 1061.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 1635.0,
+            "verheiratet zusammen lebend": 59.0,
+            "verheiratet getrennt lebend": 7.0,
+            "verwitwet": 1.0,
+            "geschieden": 7.0,
+            "Insgesamt": 1709.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 2673.0,
+            "verheiratet zusammen lebend": 78.0,
+            "verheiratet getrennt lebend": 10.0,
+            "verwitwet": 1.0,
+            "geschieden": 8.0,
+            "Insgesamt": 2770.0
+          }
+        }
+      }
+    },
+    "2024 | Abendhauptschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 98.0,
+            "verheiratet zusammen lebend": 6.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 104.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 84.0,
+            "verheiratet zusammen lebend": 22.0,
+            "verheiratet getrennt lebend": 1.0,
+            "verwitwet": "-",
+            "geschieden": 6.0,
+            "Insgesamt": 113.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 182.0,
+            "verheiratet zusammen lebend": 28.0,
+            "verheiratet getrennt lebend": 1.0,
+            "verwitwet": "-",
+            "geschieden": 6.0,
+            "Insgesamt": 217.0
+          }
+        }
+      }
+    },
+    "2024 | Abendrealschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 911.0,
+            "verheiratet zusammen lebend": 17.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 5.0,
+            "Insgesamt": 935.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 769.0,
+            "verheiratet zusammen lebend": 93.0,
+            "verheiratet getrennt lebend": 6.0,
+            "verwitwet": 1.0,
+            "geschieden": 24.0,
+            "Insgesamt": 893.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 1680.0,
+            "verheiratet zusammen lebend": 110.0,
+            "verheiratet getrennt lebend": 8.0,
+            "verwitwet": 1.0,
+            "geschieden": 29.0,
+            "Insgesamt": 1828.0
+          }
+        }
+      }
+    },
+    "2024 | Berufsaufbauschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 463.0,
+            "verheiratet zusammen lebend": 25.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 489.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 459.0,
+            "verheiratet zusammen lebend": 10.0,
+            "verheiratet getrennt lebend": 5.0,
+            "verwitwet": "-",
+            "geschieden": 4.0,
+            "Insgesamt": 478.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 922.0,
+            "verheiratet zusammen lebend": 35.0,
+            "verheiratet getrennt lebend": 5.0,
+            "verwitwet": "-",
+            "geschieden": 5.0,
+            "Insgesamt": 967.0
+          }
+        }
+      }
+    },
+    "2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 1464.0,
+            "verheiratet zusammen lebend": 21.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 3.0,
+            "Insgesamt": 1490.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 1150.0,
+            "verheiratet zusammen lebend": 32.0,
+            "verheiratet getrennt lebend": 5.0,
+            "verwitwet": 1.0,
+            "geschieden": 10.0,
+            "Insgesamt": 1198.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 2614.0,
+            "verheiratet zusammen lebend": 53.0,
+            "verheiratet getrennt lebend": 7.0,
+            "verwitwet": 1.0,
+            "geschieden": 13.0,
+            "Insgesamt": 2688.0
+          }
+        }
+      }
+    },
+    "2024 | Abendgymnasien": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 560.0,
+            "verheiratet zusammen lebend": 13.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 576.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 566.0,
+            "verheiratet zusammen lebend": 55.0,
+            "verheiratet getrennt lebend": 8.0,
+            "verwitwet": "-",
+            "geschieden": 13.0,
+            "Insgesamt": 642.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 1126.0,
+            "verheiratet zusammen lebend": 68.0,
+            "verheiratet getrennt lebend": 10.0,
+            "verwitwet": "-",
+            "geschieden": 14.0,
+            "Insgesamt": 1218.0
+          }
+        }
+      }
+    },
+    "2024 | Kollegs": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 7786.0,
+            "verheiratet zusammen lebend": 97.0,
+            "verheiratet getrennt lebend": 10.0,
+            "verwitwet": "-",
+            "geschieden": 13.0,
+            "Insgesamt": 7906.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 6651.0,
+            "verheiratet zusammen lebend": 208.0,
+            "verheiratet getrennt lebend": 31.0,
+            "verwitwet": 1.0,
+            "geschieden": 62.0,
+            "Insgesamt": 6953.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 14437.0,
+            "verheiratet zusammen lebend": 305.0,
+            "verheiratet getrennt lebend": 41.0,
+            "verwitwet": 1.0,
+            "geschieden": 75.0,
+            "Insgesamt": 14859.0
+          }
+        }
+      }
+    },
+    "2024 | Fachschulklassen, abgeschl. Berufsausb. vorausges.": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 554.0,
+            "verheiratet zusammen lebend": 30.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 3.0,
+            "Insgesamt": 589.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 1697.0,
+            "verheiratet zusammen lebend": 177.0,
+            "verheiratet getrennt lebend": 16.0,
+            "verwitwet": 1.0,
+            "geschieden": 33.0,
+            "Insgesamt": 1924.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 2251.0,
+            "verheiratet zusammen lebend": 207.0,
+            "verheiratet getrennt lebend": 18.0,
+            "verwitwet": 1.0,
+            "geschieden": 36.0,
+            "Insgesamt": 2513.0
+          }
+        }
+      }
+    },
+    "2024 | Höhere Fachschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 54.0,
+            "verheiratet zusammen lebend": 10.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 2.0,
+            "Insgesamt": 66.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 49.0,
+            "verheiratet zusammen lebend": 5.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": "-",
+            "Insgesamt": 54.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 103.0,
+            "verheiratet zusammen lebend": 15.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 2.0,
+            "Insgesamt": 120.0
+          }
+        }
+      }
+    },
+    "2024 | Akademien (Hochschulabschl. n. gleichgest.Abschl.)": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 85.0,
+            "verheiratet zusammen lebend": 3.0,
+            "verheiratet getrennt lebend": "-",
+            "verwitwet": "-",
+            "geschieden": 2.0,
+            "Insgesamt": 90.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 134.0,
+            "verheiratet zusammen lebend": 9.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 3.0,
+            "Insgesamt": 148.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 219.0,
+            "verheiratet zusammen lebend": 12.0,
+            "verheiratet getrennt lebend": 2.0,
+            "verwitwet": "-",
+            "geschieden": 5.0,
+            "Insgesamt": 238.0
+          }
+        }
+      }
+    },
+    "2024 | Akademien (Hochschulabschl. gleichgest.Abschlüsse)": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 304.0,
+            "verheiratet zusammen lebend": 17.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 1.0,
+            "Insgesamt": 325.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 724.0,
+            "verheiratet zusammen lebend": 16.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 6.0,
+            "Insgesamt": 749.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 1028.0,
+            "verheiratet zusammen lebend": 33.0,
+            "verheiratet getrennt lebend": 6.0,
+            "verwitwet": "-",
+            "geschieden": 7.0,
+            "Insgesamt": 1074.0
+          }
+        }
+      }
+    },
+    "2024 | Fachhochschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 71418.0,
+            "verheiratet zusammen lebend": 2357.0,
+            "verheiratet getrennt lebend": 125.0,
+            "verwitwet": 4.0,
+            "geschieden": 145.0,
+            "Insgesamt": 74049.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 79237.0,
+            "verheiratet zusammen lebend": 3725.0,
+            "verheiratet getrennt lebend": 338.0,
+            "verwitwet": 16.0,
+            "geschieden": 556.0,
+            "Insgesamt": 83872.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 150655.0,
+            "verheiratet zusammen lebend": 6082.0,
+            "verheiratet getrennt lebend": 463.0,
+            "verwitwet": 20.0,
+            "geschieden": 701.0,
+            "Insgesamt": 157921.0
+          }
+        }
+      }
+    },
+    "2024 | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 1328.0,
+            "verheiratet zusammen lebend": 34.0,
+            "verheiratet getrennt lebend": 3.0,
+            "verwitwet": "-",
+            "geschieden": 6.0,
+            "Insgesamt": 1371.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 2164.0,
+            "verheiratet zusammen lebend": 62.0,
+            "verheiratet getrennt lebend": 8.0,
+            "verwitwet": "-",
+            "geschieden": 12.0,
+            "Insgesamt": 2246.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 3492.0,
+            "verheiratet zusammen lebend": 96.0,
+            "verheiratet getrennt lebend": 11.0,
+            "verwitwet": "-",
+            "geschieden": 18.0,
+            "Insgesamt": 3617.0
+          }
+        }
+      }
+    },
+    "2024 | Universitäten": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 125581.0,
+            "verheiratet zusammen lebend": 3432.0,
+            "verheiratet getrennt lebend": 163.0,
+            "verwitwet": 11.0,
+            "geschieden": 217.0,
+            "Insgesamt": 129404.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 183552.0,
+            "verheiratet zusammen lebend": 6645.0,
+            "verheiratet getrennt lebend": 483.0,
+            "verwitwet": 30.0,
+            "geschieden": 730.0,
+            "Insgesamt": 191440.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 309133.0,
+            "verheiratet zusammen lebend": 10077.0,
+            "verheiratet getrennt lebend": 646.0,
+            "verwitwet": 41.0,
+            "geschieden": 947.0,
+            "Insgesamt": 320844.0
+          }
+        }
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": 244842.0,
+            "verheiratet zusammen lebend": 6643.0,
+            "verheiratet getrennt lebend": 351.0,
+            "verwitwet": 17.0,
+            "geschieden": 439.0,
+            "Insgesamt": 252292.0
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": 341565.0,
+            "verheiratet zusammen lebend": 15210.0,
+            "verheiratet getrennt lebend": 1337.0,
+            "verwitwet": 93.0,
+            "geschieden": 2286.0,
+            "Insgesamt": 360491.0
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": 586407.0,
+            "verheiratet zusammen lebend": 21853.0,
+            "verheiratet getrennt lebend": 1688.0,
+            "verwitwet": 110.0,
+            "geschieden": 2725.0,
+            "Insgesamt": 612783.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": {
+          "Familienstand": {
+            "ledig": "<value>",
+            "verheiratet zusammen lebend": "<value>",
+            "verheiratet getrennt lebend": "<value>",
+            "verwitwet": "<value>",
+            "geschieden": "<value>",
+            "Insgesamt": "<value>"
+          }
+        },
+        "weiblich": {
+          "Familienstand": {
+            "ledig": "<value>",
+            "verheiratet zusammen lebend": "<value>",
+            "verheiratet getrennt lebend": "<value>",
+            "verwitwet": "<value>",
+            "geschieden": "<value>",
+            "Insgesamt": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Familienstand": {
+            "ledig": "<value>",
+            "verheiratet zusammen lebend": "<value>",
+            "verheiratet getrennt lebend": "<value>",
+            "verwitwet": "<value>",
+            "geschieden": "<value>",
+            "Insgesamt": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2024",
+        "2024 | Hauptschulen",
+        "2024 | Realschulen",
+        "2024 | Schularten mit drei Bildungsgängen",
+        "2024 | Gymnasien",
+        "2024 | Berufsfachschulen",
+        "2024 | Fachschulklassen, abg. Berufsausb.nicht vorausges.",
+        "2024 | Fachoberschulklassen,abg.Berufsausb.nicht vorausg.",
+        "2024 | Abendhauptschulen",
+        "2024 | Abendrealschulen",
+        "2024 | Berufsaufbauschulen",
+        "2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.",
+        "2024 | Abendgymnasien",
+        "2024 | Kollegs",
+        "2024 | Fachschulklassen, abgeschl. Berufsausb. vorausges.",
+        "2024 | Höhere Fachschulen",
+        "2024 | Akademien (Hochschulabschl. n. gleichgest.Abschl.)",
+        "2024 | Akademien (Hochschulabschl. gleichgest.Abschlüsse)",
+        "2024 | Fachhochschulen",
+        "2024 | Kunsthochschulen",
+        "2024 | Universitäten",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']['Familienstand']['ledig']",
+      "data['2024 | Fachoberschulklassen, abg. Berufsausb. vorausges.']['Geschlecht']['weiblich']['Familienstand']['verwitwet']",
+      "data['2024 | Insgesamt']['Geschlecht']['Insgesamt']['Familienstand']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "file_name": "21381-0004.xlsx",
+  "sheet_name": "21381-0004",
+  "title": [
+    "Studienberechtigtenquote: Deutschland, Jahre, Schulabschluss",
+    "Hochschulstatistische Kennzahlen",
+    "Deutschland",
+    "Studienberechtigtenquote (Prozent)",
+    "Jahr Schulabschluss"
+  ],
+  "footnotes": [
+    "______________",
+    "Studienberechtigtenquote:",
+    "Ohne Studienberechtigte mit Externenprüfungen.",
+    "Fachhochschulreife:",
+    "Ab 2013 ohne schulischen Teil der Fachhochschulreife.",
+    "Für Sachsen-Anhalt bereits ab 2012.",
+    "Allgemeine Hochschulreife:",
+    "Einschließlich fachgebundener Hochschulreife.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:22:17"
+  ],
+  "data": {
+    "2006": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 13.4,
+        "Allgemeine Hochschulreife": 29.6,
+        "Insgesamt": 43.0
+      }
+    },
+    "2007": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 13.5,
+        "Allgemeine Hochschulreife": 30.9,
+        "Insgesamt": 44.4
+      }
+    },
+    "2008": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 13.5,
+        "Allgemeine Hochschulreife": 31.7,
+        "Insgesamt": 45.2
+      }
+    },
+    "2009": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 14.0,
+        "Allgemeine Hochschulreife": 32.5,
+        "Insgesamt": 46.5
+      }
+    },
+    "2010": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 15.2,
+        "Allgemeine Hochschulreife": 33.9,
+        "Insgesamt": 49.0
+      }
+    },
+    "2011": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 16.0,
+        "Allgemeine Hochschulreife": 41.0,
+        "Insgesamt": 57.0
+      }
+    },
+    "2012": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 16.5,
+        "Allgemeine Hochschulreife": 43.1,
+        "Insgesamt": 59.6
+      }
+    },
+    "2013": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 12.1,
+        "Allgemeine Hochschulreife": 45.8,
+        "Insgesamt": 57.8
+      }
+    },
+    "2014": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 11.8,
+        "Allgemeine Hochschulreife": 41.0,
+        "Insgesamt": 52.8
+      }
+    },
+    "2015": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 11.8,
+        "Allgemeine Hochschulreife": 41.2,
+        "Insgesamt": 53.0
+      }
+    },
+    "2016": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 11.1,
+        "Allgemeine Hochschulreife": 41.1,
+        "Insgesamt": 52.1
+      }
+    },
+    "2017": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 10.7,
+        "Allgemeine Hochschulreife": 40.3,
+        "Insgesamt": 51.0
+      }
+    },
+    "2018": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 10.6,
+        "Allgemeine Hochschulreife": 40.1,
+        "Insgesamt": 50.6
+      }
+    },
+    "2019": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 10.4,
+        "Allgemeine Hochschulreife": 40.2,
+        "Insgesamt": 50.6
+      }
+    },
+    "2020": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 9.6,
+        "Allgemeine Hochschulreife": 37.2,
+        "Insgesamt": 46.8
+      }
+    },
+    "2021": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 9.3,
+        "Allgemeine Hochschulreife": 39.1,
+        "Insgesamt": 48.4
+      }
+    },
+    "2022": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 9.1,
+        "Allgemeine Hochschulreife": 39.3,
+        "Insgesamt": 48.4
+      }
+    },
+    "2023": {
+      "Schulabschluss": {
+        "Fachhochschulreife": 8.6,
+        "Allgemeine Hochschulreife": 38.5,
+        "Insgesamt": 47.1
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Schulabschluss": {
+        "Fachhochschulreife": "<value>",
+        "Allgemeine Hochschulreife": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 18,
+      "total_count": 18,
+      "sampled_headers": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2006']['Schulabschluss']['Fachhochschulreife']",
+      "data['2015']['Schulabschluss']['Allgemeine Hochschulreife']",
+      "data['2023']['Schulabschluss']['Insgesamt']"
+    ]
+  }
+}

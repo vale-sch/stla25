@@ -1,0 +1,92 @@
+{
+  "file_name": "22411-0002.xlsx",
+  "sheet_name": "22411-0002",
+  "title": [
+    "Pflegebedürftige (ambulant): Deutschland, Stichtag, Pflegestufe/Pflegegrad",
+    "Statistik über ambulante Pflegeeinrichtungen",
+    "Deutschland",
+    "Pflegebedürftige (Anzahl)",
+    "Pflegegrad Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:33:47"
+  ],
+  "data": {
+    "Pflegegrad 1": {
+      "Stichtag": {
+        "15.12.2017": 37414.0,
+        "15.12.2019": 81363.0,
+        "15.12.2021": 94754.0,
+        "15.12.2023": 96275.0
+      }
+    },
+    "Pflegegrad 2": {
+      "Stichtag": {
+        "15.12.2017": 396299.0,
+        "15.12.2019": 451432.0,
+        "15.12.2021": 456986.0,
+        "15.12.2023": 454696.0
+      }
+    },
+    "Pflegegrad 3": {
+      "Stichtag": {
+        "15.12.2017": 244571.0,
+        "15.12.2019": 289492.0,
+        "15.12.2021": 322233.0,
+        "15.12.2023": 363755.0
+      }
+    },
+    "Pflegegrad 4": {
+      "Stichtag": {
+        "15.12.2017": 109788.0,
+        "15.12.2019": 115886.0,
+        "15.12.2021": 125962.0,
+        "15.12.2023": 137535.0
+      }
+    },
+    "Pflegegrad 5": {
+      "Stichtag": {
+        "15.12.2017": 41886.0,
+        "15.12.2019": 44431.0,
+        "15.12.2021": 46863.0,
+        "15.12.2023": 48411.0
+      }
+    },
+    "Insgesamt": {
+      "Stichtag": {
+        "15.12.2017": 829958.0,
+        "15.12.2019": 982604.0,
+        "15.12.2021": 1046798.0,
+        "15.12.2023": 1100672.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag": {
+        "15.12.2017": "<value>",
+        "15.12.2019": "<value>",
+        "15.12.2021": "<value>",
+        "15.12.2023": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Pflegegrad 1",
+        "Pflegegrad 2",
+        "Pflegegrad 3",
+        "Pflegegrad 4",
+        "Pflegegrad 5",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Pflegegrad 1']['Stichtag']['15.12.2017']",
+      "data['Pflegegrad 4']['Stichtag']['15.12.2021']",
+      "data['Insgesamt']['Stichtag']['15.12.2023']"
+    ]
+  }
+}

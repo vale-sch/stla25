@@ -1,0 +1,947 @@
+{
+  "file_name": "61511-0011.xlsx",
+  "sheet_name": "61511-0011",
+  "title": [
+    "Kauffälle, Veräußerte Fläche, Kaufsumme, Durchschnittlicher Kaufwert für Bauland: Deutschland, Jahre, Gemeindegrößenklassen, Art des Grundstücks",
+    "Statistik der Kaufwerte für Bauland",
+    "Deutschland",
+    "Durchschnittlicher Kaufwert Jahr Gemeindegrößenklassen Art des Grundstücks Kauffälle Kaufsumme Veräußerte Fläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:53:41"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Kauffälle": {
+        "Anzahl": 2024
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2024
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 2024
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 2024
+      }
+    },
+    "2024 | unter 2000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 4559.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4268.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 399588.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 93.62
+      }
+    },
+    "2024 | unter 2000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 4358.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3899.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 388213.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 99.57
+      }
+    },
+    "2024 | unter 2000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 201.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 369.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 11375.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 30.79
+      }
+    },
+    "2024 | unter 2000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 218.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1285.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 57440.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 44.7
+      }
+    },
+    "2024 | unter 2000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 445.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 990.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 35450.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 35.81
+      }
+    },
+    "2024 | unter 2000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 5222.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6543.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 492478.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 75.26
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 5644.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5001.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 749053.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 149.78
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 5489.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4532.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 721795.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 159.28
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 155.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 469.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 27258.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 58.09
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 551.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 3571.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 236944.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 66.36
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 401.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1184.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 54225.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 45.81
+      }
+    },
+    "2024 | 2000 bis unter 5000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 6596.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 9755.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1040223.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 106.63
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 6142.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5683.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 908777.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 159.9
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 5950.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4933.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 861001.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 174.54
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 192.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 750.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 47776.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 63.68
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 650.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 9470.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 341074.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 36.02
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 413.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1788.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 72360.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 40.47
+      }
+    },
+    "2024 | 5000 bis unter 10 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 7205.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 16941.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1322211.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 78.05
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 6247.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6551.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1145347.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 174.83
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 6067.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5464.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1089608.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 199.43
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 180.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1088.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 55739.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 51.24
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 696.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5252.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 331027.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 63.03
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 577.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1444.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 83987.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 58.18
+      }
+    },
+    "2024 | 10 000 bis unter 20 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 7520.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 13247.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1560361.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 117.79
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 5804.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 6031.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1312661.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 217.64
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 5649.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5032.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1215744.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 241.58
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 155.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 999.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 96917.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 97.02
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 681.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5359.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 289477.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 54.01
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 446.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1875.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 102471.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 54.66
+      }
+    },
+    "2024 | 20 000 bis unter 50 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 6931.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 13266.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1704609.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 128.5
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 1651.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1912.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 373178.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 195.18
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 1595.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1594.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 345099.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 216.48
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 56.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 318.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 28079.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 88.34
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 193.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1858.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 162159.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 87.29
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 191.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1361.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 126781.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 93.19
+      }
+    },
+    "2024 | 50 000 bis unter 100 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 2035.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 5130.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 662118.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 129.07
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 867.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1051.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 466576.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 443.79
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 853.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 950.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 441676.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 464.72
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 14.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 101.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 24900.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 246.7
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 87.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 417.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 50188.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 120.36
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 87.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 369.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 60049.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 162.81
+      }
+    },
+    "2024 | 100 000 bis unter 200 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 1041.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1837.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 576812.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 313.97
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 1047.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 996.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 493151.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 495.27
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 1014.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 854.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 473281.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 553.9
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 33.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 141.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 19870.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 140.66
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 106.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 636.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 177939.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 279.83
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 87.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 485.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 102576.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 211.57
+      }
+    },
+    "2024 | 200 000 bis unter 500 000 Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 1240.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2116.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 773666.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 365.55
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 1253.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1572.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1686143.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1072.55
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 1239.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 1498.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1659551.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 1107.91
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 14.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 74.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 26592.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 358.48
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 90.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 535.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 202619.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 378.77
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 102.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 266.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 121597.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 456.54
+      }
+    },
+    "2024 | 500 000 und mehr Einwohner | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 1445.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 2373.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 2010359.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 847.04
+      }
+    },
+    "2024 | Insgesamt | Wohnbauland": {
+      "Kauffälle": {
+        "Anzahl": 33214.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 33066.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 7534474.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 227.86
+      }
+    },
+    "2024 | Insgesamt | Baureifes Land": {
+      "Kauffälle": {
+        "Anzahl": 32214.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 28757.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 7195967.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 250.24
+      }
+    },
+    "2024 | Insgesamt | Rohbauland": {
+      "Kauffälle": {
+        "Anzahl": 1000.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 4310.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 338507.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 78.54
+      }
+    },
+    "2024 | Insgesamt | Wirtschaftlich genutztes Bauland": {
+      "Kauffälle": {
+        "Anzahl": 3272.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 28382.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 1848867.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 65.14
+      }
+    },
+    "2024 | Insgesamt | Sonstiges Bauland": {
+      "Kauffälle": {
+        "Anzahl": 2749.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 9761.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 759497.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 77.81
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Kauffälle": {
+        "Anzahl": 39235.0
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": 71209.0
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": 10142837.0
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": 142.44
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Kauffälle": {
+        "Anzahl": "<value>"
+      },
+      "Veräußerte Fläche": {
+        "1000 qm": "<value>"
+      },
+      "Kaufsumme": {
+        "Tsd. EUR": "<value>"
+      },
+      "Durchschnittlicher Kaufwert": {
+        "EUR/qm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 61,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | unter 2000 Einwohner | Wohnbauland",
+        "2024 | unter 2000 Einwohner | Baureifes Land",
+        "2024 | unter 2000 Einwohner | Rohbauland",
+        "2024 | unter 2000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | unter 2000 Einwohner | Sonstiges Bauland",
+        "2024 | unter 2000 Einwohner | Insgesamt",
+        "2024 | 2000 bis unter 5000 Einwohner | Wohnbauland",
+        "2024 | 2000 bis unter 5000 Einwohner | Baureifes Land",
+        "2024 | 2000 bis unter 5000 Einwohner | Rohbauland",
+        "2024 | 2000 bis unter 5000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 2000 bis unter 5000 Einwohner | Sonstiges Bauland",
+        "2024 | 2000 bis unter 5000 Einwohner | Insgesamt",
+        "2024 | 5000 bis unter 10 000 Einwohner | Wohnbauland",
+        "2024 | 5000 bis unter 10 000 Einwohner | Baureifes Land",
+        "2024 | 5000 bis unter 10 000 Einwohner | Rohbauland",
+        "2024 | 5000 bis unter 10 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 5000 bis unter 10 000 Einwohner | Sonstiges Bauland",
+        "2024 | 5000 bis unter 10 000 Einwohner | Insgesamt",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Wohnbauland",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Baureifes Land",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Rohbauland",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Sonstiges Bauland",
+        "2024 | 10 000 bis unter 20 000 Einwohner | Insgesamt",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Wohnbauland",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Baureifes Land",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Rohbauland",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Sonstiges Bauland",
+        "2024 | 20 000 bis unter 50 000 Einwohner | Insgesamt",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Wohnbauland",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Baureifes Land",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Rohbauland",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Sonstiges Bauland",
+        "2024 | 50 000 bis unter 100 000 Einwohner | Insgesamt",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Wohnbauland",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Baureifes Land",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Rohbauland",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Sonstiges Bauland",
+        "2024 | 100 000 bis unter 200 000 Einwohner | Insgesamt",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Wohnbauland",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Baureifes Land",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Rohbauland",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Wirtschaftlich genutztes Bauland",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Sonstiges Bauland",
+        "2024 | 200 000 bis unter 500 000 Einwohner | Insgesamt",
+        "2024 | 500 000 und mehr Einwohner | Wohnbauland"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Kauffälle']['Anzahl']",
+      "data['2024 | 20 000 bis unter 50 000 Einwohner | Insgesamt']['Kaufsumme']['Tsd. EUR']",
+      "data['2024 | Insgesamt | Insgesamt']['Durchschnittlicher Kaufwert']['EUR/qm']"
+    ]
+  }
+}

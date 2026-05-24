@@ -1,0 +1,110 @@
+{
+  "file_name": "22631-0002.xlsx",
+  "sheet_name": "22631-0002",
+  "title": [
+    "Einnahmen, Ausgaben und Vermögen der gesetzlichen Unfallversicherung: Deutschland, Jahre",
+    "Statistik der gesetzlichen Unfallversicherung",
+    "Deutschland"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Bundesministerium für Arbeit und Soziales, Bonn",
+    "Einnahmen, Ausgaben, Vermögen:",
+    "Ohne Schülerunfallversicherung.",
+    "Sonstige Ausgaben:",
+    "Einschließlich Verwaltungs- und Verfahrenskosten.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:34:56"
+  ],
+  "data": {
+    "Mill. EUR": {
+      "2008": 14723.0,
+      "2009": 13924.0,
+      "2010": 14498.0,
+      "2011": 14362.0,
+      "2012": 14605.0,
+      "2013": 14652.0,
+      "2014": 14776.0,
+      "2015": 14976.0,
+      "2016": 15568.0,
+      "2017": 16079.0
+    },
+    "Mill. EUR | Mill. EUR": {
+      "2008": 14657.0,
+      "2009": 14027.0,
+      "2010": 14401.0,
+      "2011": 14323.0,
+      "2012": 14564.0,
+      "2013": 14675.0,
+      "2014": 14758.0,
+      "2015": 14989.0,
+      "2016": 15479.0,
+      "2017": 16142.0
+    },
+    "Aufwendungen für Leistungen | Mill. EUR": {
+      "2008": 10533.0,
+      "2009": 10225.0,
+      "2010": 10472.0,
+      "2011": 10590.0,
+      "2012": 10723.0,
+      "2013": 10884.0,
+      "2014": 11082.0,
+      "2015": 11293.0,
+      "2016": 11633.0,
+      "2017": 11888.0
+    },
+    "Sonstige Ausgaben | Mill. EUR": {
+      "2008": 4125.0,
+      "2009": 3802.0,
+      "2010": 3929.0,
+      "2011": 3733.0,
+      "2012": 3841.0,
+      "2013": 3791.0,
+      "2014": 3676.0,
+      "2015": 3696.0,
+      "2016": 3846.0,
+      "2017": 4254.0
+    },
+    "Vermögen am Jahresende | Mill. EUR": {
+      "2008": 18360.0,
+      "2009": 18267.0,
+      "2010": 18547.0,
+      "2011": 19109.0,
+      "2012": 19542.0,
+      "2013": 19830.0,
+      "2014": 20278.0,
+      "2015": 20572.0,
+      "2016": 20842.0,
+      "2017": 20879.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2008": "<value>",
+      "2009": "<value>",
+      "2010": "<value>",
+      "2011": "<value>",
+      "2012": "<value>",
+      "2013": "<value>",
+      "2014": "<value>",
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Mill. EUR",
+        "Mill. EUR | Mill. EUR",
+        "Aufwendungen für Leistungen | Mill. EUR",
+        "Sonstige Ausgaben | Mill. EUR",
+        "Vermögen am Jahresende | Mill. EUR"
+      ]
+    },
+    "example_access_paths": [
+      "data['Mill. EUR']['2008']",
+      "data['Aufwendungen für Leistungen | Mill. EUR']['2013']",
+      "data['Vermögen am Jahresende | Mill. EUR']['2017']"
+    ]
+  }
+}

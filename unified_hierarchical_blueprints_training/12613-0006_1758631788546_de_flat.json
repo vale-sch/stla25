@@ -1,0 +1,415 @@
+{
+  "file_name": "12613-0006_1758631788546_de_flat.csv",
+  "sheet_name": "12613-0006_1758631788546_de_flat",
+  "title": [
+    "Statistik der Sterbefälle",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2024": {
+      "April": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39929.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39927.0
+          }
+        }
+      },
+      "August": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39441.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39302.0
+          }
+        }
+      },
+      "Dezember": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 45408.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 46209.0
+          }
+        }
+      },
+      "Februar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 43461.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 44255.0
+          }
+        }
+      },
+      "Januar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 48262.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 48307.0
+          }
+        }
+      },
+      "Juli": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39094.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39060.0
+          }
+        }
+      },
+      "Juni": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 38988.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 38532.0
+          }
+        }
+      },
+      "Mai": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 40078.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 40625.0
+          }
+        }
+      },
+      "März": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 42213.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 42616.0
+          }
+        }
+      },
+      "November": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 43449.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 42810.0
+          }
+        }
+      },
+      "Oktober": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 43298.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 43587.0
+          }
+        }
+      },
+      "September": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39175.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39732.0
+          }
+        }
+      }
+    },
+    "2025": {
+      "April": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 40549.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 41579.0
+          }
+        }
+      },
+      "August": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39254.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39355.0
+          }
+        }
+      },
+      "Februar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 44815.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 46586.0
+          }
+        }
+      },
+      "Januar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 48740.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 49660.0
+          }
+        }
+      },
+      "Juli": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 38215.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 38184.0
+          }
+        }
+      },
+      "Juni": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 37647.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 37361.0
+          }
+        }
+      },
+      "Mai": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 39547.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 39767.0
+          }
+        }
+      },
+      "März": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": 46260.0
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": 48065.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "April": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "August": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Dezember": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Februar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Januar": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Juli": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Juni": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Mai": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "März": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "November": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Oktober": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "September": {
+        "männlich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Gestorbene": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['April']['männlich']['Gestorbene']['Anzahl']",
+      "data['2025']['Juni']['männlich']['Gestorbene']['Anzahl']"
+    ]
+  }
+}

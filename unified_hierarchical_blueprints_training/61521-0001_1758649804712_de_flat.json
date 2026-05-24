@@ -1,0 +1,654 @@
+{
+  "file_name": "61521-0001_1758649804712_de_flat.csv",
+  "sheet_name": "61521-0001_1758649804712_de_flat",
+  "title": [
+    "Kaufwerte für landwirtschaftliche Grundstücke",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Ackerland": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.17
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 27933.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 16717.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 598.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 3487.0
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.54
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 35711.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 147841.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 4140.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 7668.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.41
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 44489.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 212382.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 4774.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 3382.0
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 3.12
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 45537.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 410834.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 9022.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 2894.0
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 10.95
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 38328.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 698752.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 18231.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 1665.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.93
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 40433.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 1486526.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 36765.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 19096.0
+        }
+      }
+    },
+    "Grünland": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.17
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 21537.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 11160.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 518.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 3108.0
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.52
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 23445.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 55063.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 2349.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 4514.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.4
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25442.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 53581.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 2106.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 1504.0
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 3.01
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 27009.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 78166.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 2894.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 960.0
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 9.24
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25271.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 80316.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 3178.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 344.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.06
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25196.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 278286.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 11045.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 10430.0
+        }
+      }
+    },
+    "Insgesamt": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.17
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25915.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 33464.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 1291.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 7645.0
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.53
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 30358.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 226799.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 7471.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 14013.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.41
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 36446.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 294591.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 8083.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 5719.0
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 3.1
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 37736.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 551119.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 14605.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 4716.0
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 11.15
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 31725.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 965624.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 30437.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 2730.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.78
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 33474.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 2071596.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 61887.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 34823.0
+        }
+      }
+    },
+    "Landwirtschaftliche Fläche": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.17
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25382.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 30301.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 1194.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 7050.0
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.54
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 30578.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 218254.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 7138.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 13339.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.41
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 36542.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 286531.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 7841.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 5546.0
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 3.1
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 37969.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 545210.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 14360.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 4634.0
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 11.12
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 31706.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 946143.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 29841.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 2684.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.82
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 33565.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 2026438.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 60373.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 33253.0
+        }
+      }
+    },
+    "Sonstige landwirtschaftliche Fläche": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.16
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 39235.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 1894.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 48.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 296.0
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 0.53
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 39994.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 8710.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 218.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 411.0
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.41
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 44681.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 7677.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 172.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 122.0
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 2.88
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 46403.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 14838.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 320.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 111.0
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 8.79
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 25401.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 6921.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 272.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 31.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": 1.06
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": 38870.0
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": 40039.0
+        },
+        "Veräußerte Fläche": {
+          "ha": 1030.0
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": 971.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "0,1 bis unter 0,25 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      },
+      "0,25 bis unter 1 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      },
+      "2 bis unter 5 ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      },
+      "5 und mehr ha": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliche Fläche je Veräußerungsfall": {
+          "ha": "<value>"
+        },
+        "Durchschnittlicher Kaufwert": {
+          "EUR/ha": "<value>"
+        },
+        "Kaufsumme": {
+          "Tsd. EUR": "<value>"
+        },
+        "Veräußerte Fläche": {
+          "ha": "<value>"
+        },
+        "Veräußerungsfälle": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Ackerland",
+        "Grünland",
+        "Insgesamt",
+        "Landwirtschaftliche Fläche",
+        "Sonstige landwirtschaftliche Fläche"
+      ]
+    },
+    "example_access_paths": [
+      "data['Ackerland']['0,1 bis unter 0,25 ha']['Durchschnittliche Fläche je Veräußerungsfall']['ha']",
+      "data['Insgesamt']['2 bis unter 5 ha']['Durchschnittliche Fläche je Veräußerungsfall']['ha']",
+      "data['Sonstige landwirtschaftliche Fläche']['Insgesamt']['Veräußerungsfälle']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "file_name": "61243-0012.xlsx",
+  "sheet_name": "61243-0012",
+  "title": [
+    "Netzkosten für den Erdgasverbrauch von Haushalten: Deutschland, Jahre, Art der Netzkosten",
+    "Durchschnittspreise für Strom und Gas",
+    "Deutschland",
+    "Jahr Netzkosten für den Erdgasverbrauch von Haushalten",
+    "Jahr Vertriebskosten Übertragungskosten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:49:58"
+  ],
+  "data": {
+    "2019": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 15.14
+        },
+        "Vertriebskosten": {
+          "Prozent": 84.86
+        }
+      }
+    },
+    "2020": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 15.85
+        },
+        "Vertriebskosten": {
+          "Prozent": 84.15
+        }
+      }
+    },
+    "2021": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 13.5
+        },
+        "Vertriebskosten": {
+          "Prozent": 86.5
+        }
+      }
+    },
+    "2022": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 21.6
+        },
+        "Vertriebskosten": {
+          "Prozent": 78.4
+        }
+      }
+    },
+    "2023": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 17.71
+        },
+        "Vertriebskosten": {
+          "Prozent": 82.29
+        }
+      }
+    },
+    "2024": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 17.56
+        },
+        "Vertriebskosten": {
+          "Prozent": 82.44
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Netzkosten für den Erdgasverbrauch von Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": "<value>"
+        },
+        "Vertriebskosten": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Netzkosten für den Erdgasverbrauch von Haushalten']['Übertragungskosten']['Prozent']",
+      "data['2022']['Netzkosten für den Erdgasverbrauch von Haushalten']['Vertriebskosten']['Prozent']"
+    ]
+  }
+}

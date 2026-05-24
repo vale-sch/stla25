@@ -1,0 +1,122 @@
+{
+  "file_name": "46331-0101_1758647383160_de_flat.csv",
+  "sheet_name": "46331-0101_1758647383160_de_flat",
+  "title": [
+    "Seeverkehrsstatistik",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2010"
+  ],
+  "footnotes": [],
+  "data": {
+    "Andere Nahrungs- und Futtermittel": {
+      "Empfang von Gütern": {
+        "t": 14485871
+      },
+      "Versand von Gütern": {
+        "t": 8777299
+      }
+    },
+    "Chemische Erzeugnisse": {
+      "Empfang von Gütern": {
+        "t": 9308970
+      },
+      "Versand von Gütern": {
+        "t": 12994118
+      }
+    },
+    "Düngemittel": {
+      "Empfang von Gütern": {
+        "t": 1685385
+      },
+      "Versand von Gütern": {
+        "t": 3184411
+      }
+    },
+    "Eisen, Stahl und NE-Metalle (einschl. Halbzeug)": {
+      "Empfang von Gütern": {
+        "t": 3619237
+      },
+      "Versand von Gütern": {
+        "t": 6740189
+      }
+    },
+    "Erdöl, Mineralölerzeugnisse, Gase": {
+      "Empfang von Gütern": {
+        "t": 39068480
+      },
+      "Versand von Gütern": {
+        "t": 4198605
+      }
+    },
+    "Erze und Metallabfälle": {
+      "Empfang von Gütern": {
+        "t": 18303158
+      },
+      "Versand von Gütern": {
+        "t": 2158245
+      }
+    },
+    "Fahrzeuge, Maschinen, sonst. Halb- und Fertigwaren": {
+      "Empfang von Gütern": {
+        "t": 49420770
+      },
+      "Versand von Gütern": {
+        "t": 52186757
+      }
+    },
+    "Feste mineralische Brennstoffe": {
+      "Empfang von Gütern": {
+        "t": 14133142
+      },
+      "Versand von Gütern": {
+        "t": 216378
+      }
+    },
+    "Land-, forstwirtschaftliche und verw. Erzeugnisse": {
+      "Empfang von Gütern": {
+        "t": 10351731
+      },
+      "Versand von Gütern": {
+        "t": 10749750
+      }
+    },
+    "Steine und Erden (einschließlich Baustoffe)": {
+      "Empfang von Gütern": {
+        "t": 9569413
+      },
+      "Versand von Gütern": {
+        "t": 4801564
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfang von Gütern": {
+        "t": "<value>"
+      },
+      "Versand von Gütern": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "Andere Nahrungs- und Futtermittel",
+        "Chemische Erzeugnisse",
+        "Düngemittel",
+        "Eisen, Stahl und NE-Metalle (einschl. Halbzeug)",
+        "Erdöl, Mineralölerzeugnisse, Gase",
+        "Erze und Metallabfälle",
+        "Fahrzeuge, Maschinen, sonst. Halb- und Fertigwaren",
+        "Feste mineralische Brennstoffe",
+        "Land-, forstwirtschaftliche und verw. Erzeugnisse",
+        "Steine und Erden (einschließlich Baustoffe)"
+      ]
+    },
+    "example_access_paths": [
+      "data['Andere Nahrungs- und Futtermittel']['Empfang von Gütern']['t']",
+      "data['Erze und Metallabfälle']['Versand von Gütern']['t']"
+    ]
+  }
+}

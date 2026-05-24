@@ -1,0 +1,2264 @@
+{
+  "file_name": "21121-0013.xlsx",
+  "sheet_name": "21121-0013",
+  "title": [
+    "Schüler mit Fremdsprachen-Unterricht: Bundesländer, Schuljahr, Schulart, Fremdsprachen",
+    "Statistik der beruflichen Schulen",
+    "Schüler mit Fremdsprachen-Unterricht (Anzahl)",
+    "Bundesländer Schuljahr Schulart Fremdsprachen"
+  ],
+  "footnotes": [
+    "______________",
+    "Schüler mit Fremdsprachen-Unterricht:",
+    "Mehrfachzählungen möglich; Schüler wurden entsprechend den",
+    "belegten Fremdsprachen gezählt.",
+    "Sonstige Sprachen:",
+    "Einschließlich ohne Angabe.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:38:14"
+  ],
+  "data": {
+    "2023/24 | Teilzeit-Berufsschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 100081.0,
+        "Bayern": 128076.0,
+        "Berlin": 25380.0,
+        "Brandenburg": 24893.0,
+        "Bremen": 7346.0,
+        "Hamburg": 30238.0,
+        "Hessen": 43497.0,
+        "Mecklenburg-Vorpommern": 20091.0,
+        "Niedersachsen": 55421.0,
+        "Nordrhein-Westfalen": 86095.0,
+        "Rheinland-Pfalz": 39262.0,
+        "Saarland": 2977.0,
+        "Sachsen": 46073.0,
+        "Sachsen-Anhalt": 10548.0,
+        "Schleswig-Holstein": 31024.0,
+        "Thüringen": 10221.0
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 384.0,
+        "Bayern": 182.0,
+        "Berlin": 14.0,
+        "Brandenburg": 284.0,
+        "Bremen": 50.0,
+        "Hamburg": 18.0,
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 7.0,
+        "Nordrhein-Westfalen": 670.0,
+        "Rheinland-Pfalz": 1729.0,
+        "Saarland": 679.0,
+        "Sachsen": 59.0,
+        "Sachsen-Anhalt": 42.0,
+        "Schleswig-Holstein": 54.0,
+        "Thüringen": 536.0
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 10.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 206.0,
+        "Bayern": 375.0,
+        "Berlin": 61.0,
+        "Brandenburg": "-",
+        "Bremen": 284.0,
+        "Hamburg": 515.0,
+        "Hessen": 1011.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 274.0,
+        "Nordrhein-Westfalen": 590.0,
+        "Rheinland-Pfalz": 920.0,
+        "Saarland": "-",
+        "Sachsen": 86.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 33.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 54.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 10.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 1680.0,
+        "Rheinland-Pfalz": 3.0,
+        "Saarland": "-",
+        "Sachsen": 30.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 5.0,
+        "Brandenburg": 84.0,
+        "Bremen": 6.0,
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 305.0,
+        "Nordrhein-Westfalen": 1135.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 28.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 120.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11465.0,
+        "Bayern": 453.0,
+        "Berlin": 5331.0,
+        "Brandenburg": "-",
+        "Bremen": 640.0,
+        "Hamburg": 3979.0,
+        "Hessen": 1854.0,
+        "Mecklenburg-Vorpommern": 1175.0,
+        "Niedersachsen": 5850.0,
+        "Nordrhein-Westfalen": 22045.0,
+        "Rheinland-Pfalz": 3405.0,
+        "Saarland": 953.0,
+        "Sachsen": 2010.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 288.0
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 80.0,
+        "Rheinland-Pfalz": 7.0,
+        "Saarland": 77.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 375.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 51.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 54.0,
+        "Hamburg": 3.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 10.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 80.0,
+        "Bayern": 104.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 655.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 42.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 87506.0,
+        "Bayern": 11582.0,
+        "Berlin": 7635.0,
+        "Brandenburg": 3610.0,
+        "Bremen": 2083.0,
+        "Hamburg": 4251.0,
+        "Hessen": 16440.0,
+        "Mecklenburg-Vorpommern": 3282.0,
+        "Niedersachsen": 31127.0,
+        "Nordrhein-Westfalen": 107930.0,
+        "Rheinland-Pfalz": 16017.0,
+        "Saarland": 3157.0,
+        "Sachsen": 12349.0,
+        "Sachsen-Anhalt": 5370.0,
+        "Schleswig-Holstein": 10607.0,
+        "Thüringen": 4782.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1106.0,
+        "Bayern": 409.0,
+        "Berlin": 77.0,
+        "Brandenburg": 25.0,
+        "Bremen": 23.0,
+        "Hamburg": 24.0,
+        "Hessen": 151.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 2.0,
+        "Nordrhein-Westfalen": 2380.0,
+        "Rheinland-Pfalz": 1156.0,
+        "Saarland": 572.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 345.0,
+        "Thüringen": 13.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": 4.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 16.0,
+        "Saarland": "-",
+        "Sachsen": 205.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": 1.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3754.0,
+        "Bayern": 1176.0,
+        "Berlin": 141.0,
+        "Brandenburg": "-",
+        "Bremen": 99.0,
+        "Hamburg": 278.0,
+        "Hessen": 398.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 267.0,
+        "Nordrhein-Westfalen": 13745.0,
+        "Rheinland-Pfalz": 466.0,
+        "Saarland": 1.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": 27.0,
+        "Schleswig-Holstein": 1024.0,
+        "Thüringen": 13.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 61.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 32.0,
+        "Nordrhein-Westfalen": 55.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5.0,
+        "Bayern": 28.0,
+        "Berlin": 1.0,
+        "Brandenburg": "-",
+        "Bremen": 3.0,
+        "Hamburg": 2.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 1430.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 120.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 44.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 163.0,
+        "Bayern": 157.0,
+        "Berlin": 51.0,
+        "Brandenburg": "-",
+        "Bremen": 9.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 36.0,
+        "Nordrhein-Westfalen": 1700.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 13.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 26.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 47273.0,
+        "Berlin": 3171.0,
+        "Brandenburg": 2770.0,
+        "Bremen": 840.0,
+        "Hamburg": 288.0,
+        "Hessen": 16056.0,
+        "Mecklenburg-Vorpommern": 12.0,
+        "Niedersachsen": 15156.0,
+        "Nordrhein-Westfalen": 16635.0,
+        "Rheinland-Pfalz": 1996.0,
+        "Saarland": 3077.0,
+        "Sachsen": 6005.0,
+        "Sachsen-Anhalt": 2343.0,
+        "Schleswig-Holstein": 298.0,
+        "Thüringen": 1468.0
+      }
+    },
+    "2023/24 | Fachoberschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 935.0,
+        "Berlin": 34.0,
+        "Brandenburg": "-",
+        "Bremen": 9.0,
+        "Hamburg": "-",
+        "Hessen": 148.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 375.0,
+        "Rheinland-Pfalz": 278.0,
+        "Saarland": 428.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 51.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 48.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 17.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 5470.0,
+        "Berlin": 46.0,
+        "Brandenburg": "-",
+        "Bremen": 20.0,
+        "Hamburg": "-",
+        "Hessen": 301.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1.0,
+        "Nordrhein-Westfalen": 1355.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": 108.0,
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 105.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 485.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": 7.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 5.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 58.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 135.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachoberschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": 1.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 50.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 22.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachgymnasien | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 54773.0,
+        "Bayern": "-",
+        "Berlin": 4468.0,
+        "Brandenburg": 4066.0,
+        "Bremen": 800.0,
+        "Hamburg": 881.0,
+        "Hessen": 14561.0,
+        "Mecklenburg-Vorpommern": 2070.0,
+        "Niedersachsen": 17574.0,
+        "Nordrhein-Westfalen": 36680.0,
+        "Rheinland-Pfalz": 8016.0,
+        "Saarland": 985.0,
+        "Sachsen": 8857.0,
+        "Sachsen-Anhalt": 1827.0,
+        "Schleswig-Holstein": 6674.0,
+        "Thüringen": 2902.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9985.0,
+        "Bayern": "-",
+        "Berlin": 388.0,
+        "Brandenburg": 825.0,
+        "Bremen": 18.0,
+        "Hamburg": 151.0,
+        "Hessen": 803.0,
+        "Mecklenburg-Vorpommern": 1417.0,
+        "Niedersachsen": 392.0,
+        "Nordrhein-Westfalen": 6570.0,
+        "Rheinland-Pfalz": 4320.0,
+        "Saarland": 264.0,
+        "Sachsen": 2687.0,
+        "Sachsen-Anhalt": 261.0,
+        "Schleswig-Holstein": 1007.0,
+        "Thüringen": 1336.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1029.0,
+        "Bayern": "-",
+        "Berlin": 137.0,
+        "Brandenburg": "-",
+        "Bremen": 9.0,
+        "Hamburg": "-",
+        "Hessen": 305.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 90.0,
+        "Rheinland-Pfalz": 273.0,
+        "Saarland": "-",
+        "Sachsen": 172.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 35.0,
+        "Thüringen": 215.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachgymnasien | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 23101.0,
+        "Bayern": "-",
+        "Berlin": 1667.0,
+        "Brandenburg": 662.0,
+        "Bremen": 233.0,
+        "Hamburg": 480.0,
+        "Hessen": 3916.0,
+        "Mecklenburg-Vorpommern": 186.0,
+        "Niedersachsen": 7609.0,
+        "Nordrhein-Westfalen": 21260.0,
+        "Rheinland-Pfalz": 3666.0,
+        "Saarland": 310.0,
+        "Sachsen": 1783.0,
+        "Sachsen-Anhalt": 357.0,
+        "Schleswig-Holstein": 4781.0,
+        "Thüringen": 321.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1687.0,
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": 8.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 129.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 36.0,
+        "Nordrhein-Westfalen": 580.0,
+        "Rheinland-Pfalz": 45.0,
+        "Saarland": "-",
+        "Sachsen": 37.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachgymnasien | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 269.0,
+        "Bayern": "-",
+        "Berlin": 46.0,
+        "Brandenburg": 712.0,
+        "Bremen": 2.0,
+        "Hamburg": 1.0,
+        "Hessen": 19.0,
+        "Mecklenburg-Vorpommern": 356.0,
+        "Niedersachsen": 38.0,
+        "Nordrhein-Westfalen": 350.0,
+        "Rheinland-Pfalz": 5.0,
+        "Saarland": "-",
+        "Sachsen": 1395.0,
+        "Sachsen-Anhalt": 66.0,
+        "Schleswig-Holstein": 71.0,
+        "Thüringen": 701.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 6.0,
+        "Brandenburg": "-",
+        "Bremen": 6.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 47.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachgymnasien | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 261.0,
+        "Bayern": "-",
+        "Berlin": 13.0,
+        "Brandenburg": "-",
+        "Bremen": 5.0,
+        "Hamburg": 3.0,
+        "Hessen": 23.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 680.0,
+        "Nordrhein-Westfalen": 2470.0,
+        "Rheinland-Pfalz": 1.0,
+        "Saarland": "-",
+        "Sachsen": 163.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 704.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 741.0,
+        "Bayern": 5269.0,
+        "Berlin": 355.0,
+        "Brandenburg": "-",
+        "Bremen": 36.0,
+        "Hamburg": 199.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 26.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 1045.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 446.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 43.0,
+        "Bayern": 74.0,
+        "Berlin": 12.0,
+        "Brandenburg": "-",
+        "Bremen": 3.0,
+        "Hamburg": 6.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 446.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 72.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 9.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 2.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 384.0,
+        "Bayern": 456.0,
+        "Berlin": 68.0,
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": 54.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 95.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 141.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 62.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 12.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 1.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 28.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6541.0,
+        "Bayern": 7870.0,
+        "Berlin": 1245.0,
+        "Brandenburg": 5319.0,
+        "Bremen": 543.0,
+        "Hamburg": 2921.0,
+        "Hessen": 12741.0,
+        "Mecklenburg-Vorpommern": 1676.0,
+        "Niedersachsen": 10831.0,
+        "Nordrhein-Westfalen": 19330.0,
+        "Rheinland-Pfalz": 8289.0,
+        "Saarland": 1653.0,
+        "Sachsen": 8795.0,
+        "Sachsen-Anhalt": 4275.0,
+        "Schleswig-Holstein": 1101.0,
+        "Thüringen": 3777.0
+      }
+    },
+    "2023/24 | Fachschulen | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 7.0,
+        "Berlin": 71.0,
+        "Brandenburg": "-",
+        "Bremen": 5.0,
+        "Hamburg": 8.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 44.0,
+        "Nordrhein-Westfalen": 25.0,
+        "Rheinland-Pfalz": 218.0,
+        "Saarland": 158.0,
+        "Sachsen": 17.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 34.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 3.0,
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 12.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 47.0,
+        "Berlin": 160.0,
+        "Brandenburg": "-",
+        "Bremen": 32.0,
+        "Hamburg": 9.0,
+        "Hessen": 24.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 140.0,
+        "Rheinland-Pfalz": 62.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": 1.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8.0,
+        "Bayern": "-",
+        "Berlin": 190.0,
+        "Brandenburg": 4.0,
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 115.0,
+        "Rheinland-Pfalz": 16.0,
+        "Saarland": "-",
+        "Sachsen": 133.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 16.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 13701.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 200.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 448.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 51.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 51.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 23.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Englisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 261187.0,
+        "Bayern": 214328.0,
+        "Berlin": 47585.0,
+        "Brandenburg": 40658.0,
+        "Bremen": 12288.0,
+        "Hamburg": 42757.0,
+        "Hessen": 105149.0,
+        "Mecklenburg-Vorpommern": 28306.0,
+        "Niedersachsen": 135985.0,
+        "Nordrhein-Westfalen": 288715.0,
+        "Rheinland-Pfalz": 78030.0,
+        "Saarland": 12802.0,
+        "Sachsen": 84744.0,
+        "Sachsen-Anhalt": 24366.0,
+        "Schleswig-Holstein": 50150.0,
+        "Thüringen": 23438.0
+      }
+    },
+    "2023/24 | Insgesamt | Französisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11518.0,
+        "Bayern": 1807.0,
+        "Berlin": 596.0,
+        "Brandenburg": 1134.0,
+        "Bremen": 109.0,
+        "Hamburg": 207.0,
+        "Hessen": 1120.0,
+        "Mecklenburg-Vorpommern": 1417.0,
+        "Niedersachsen": 445.0,
+        "Nordrhein-Westfalen": 10100.0,
+        "Rheinland-Pfalz": 8154.0,
+        "Saarland": 2178.0,
+        "Sachsen": 2763.0,
+        "Sachsen-Anhalt": 303.0,
+        "Schleswig-Holstein": 1563.0,
+        "Thüringen": 1885.0
+      }
+    },
+    "2023/24 | Insgesamt | Latein": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1029.0,
+        "Bayern": 57.0,
+        "Berlin": 137.0,
+        "Brandenburg": "-",
+        "Bremen": 24.0,
+        "Hamburg": 1.0,
+        "Hessen": 326.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 90.0,
+        "Rheinland-Pfalz": 303.0,
+        "Saarland": "-",
+        "Sachsen": 377.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 35.0,
+        "Thüringen": 216.0
+      }
+    },
+    "2023/24 | Insgesamt | Altgriechisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": 2.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Spanisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 27445.0,
+        "Bayern": 7972.0,
+        "Berlin": 2143.0,
+        "Brandenburg": 662.0,
+        "Bremen": 671.0,
+        "Hamburg": 1336.0,
+        "Hessen": 5650.0,
+        "Mecklenburg-Vorpommern": 186.0,
+        "Niedersachsen": 8151.0,
+        "Nordrhein-Westfalen": 37090.0,
+        "Rheinland-Pfalz": 5209.0,
+        "Saarland": 419.0,
+        "Sachsen": 1869.0,
+        "Sachsen-Anhalt": 384.0,
+        "Schleswig-Holstein": 6084.0,
+        "Thüringen": 334.0
+      }
+    },
+    "2023/24 | Insgesamt | Italienisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1687.0,
+        "Bayern": 659.0,
+        "Berlin": "-",
+        "Brandenburg": 8.0,
+        "Bremen": 4.0,
+        "Hamburg": "-",
+        "Hessen": 136.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 68.0,
+        "Nordrhein-Westfalen": 640.0,
+        "Rheinland-Pfalz": 99.0,
+        "Saarland": "-",
+        "Sachsen": 37.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Russisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": 279.0,
+        "Bayern": 149.0,
+        "Berlin": 47.0,
+        "Brandenburg": 712.0,
+        "Bremen": 17.0,
+        "Hamburg": 4.0,
+        "Hessen": 20.0,
+        "Mecklenburg-Vorpommern": 356.0,
+        "Niedersachsen": 38.0,
+        "Nordrhein-Westfalen": 3965.0,
+        "Rheinland-Pfalz": 8.0,
+        "Saarland": "-",
+        "Sachsen": 1425.0,
+        "Sachsen-Anhalt": 66.0,
+        "Schleswig-Holstein": 71.0,
+        "Thüringen": 701.0
+      }
+    },
+    "2023/24 | Insgesamt | Türkisch": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": 6.0,
+        "Brandenburg": "-",
+        "Bremen": 6.0,
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": 120.0,
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 94.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | Sonstige Sprachen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 483.0,
+        "Bayern": 222.0,
+        "Berlin": 259.0,
+        "Brandenburg": 88.0,
+        "Bremen": 79.0,
+        "Hamburg": 7.0,
+        "Hessen": 24.0,
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 1021.0,
+        "Nordrhein-Westfalen": 5475.0,
+        "Rheinland-Pfalz": 17.0,
+        "Saarland": "-",
+        "Sachsen": 337.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 916.0,
+        "Thüringen": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 108,
+      "sampled_headers": [
+        "2023/24 | Teilzeit-Berufsschulen | Englisch",
+        "2023/24 | Teilzeit-Berufsschulen | Französisch",
+        "2023/24 | Teilzeit-Berufsschulen | Altgriechisch",
+        "2023/24 | Teilzeit-Berufsschulen | Italienisch",
+        "2023/24 | Teilzeit-Berufsschulen | Türkisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Englisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Französisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Latein",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Altgriechisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Spanisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Italienisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Russisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Türkisch",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Sonstige Sprachen",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Englisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Französisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Latein",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Altgriechisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Spanisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Italienisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Russisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Türkisch",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Sonstige Sprachen",
+        "2023/24 | Berufsaufbauschulen | Englisch",
+        "2023/24 | Berufsaufbauschulen | Latein",
+        "2023/24 | Berufsaufbauschulen | Spanisch",
+        "2023/24 | Berufsaufbauschulen | Russisch",
+        "2023/24 | Berufsaufbauschulen | Sonstige Sprachen",
+        "2023/24 | Berufsfachschulen | Französisch",
+        "2023/24 | Berufsfachschulen | Altgriechisch",
+        "2023/24 | Berufsfachschulen | Italienisch",
+        "2023/24 | Berufsfachschulen | Türkisch",
+        "2023/24 | Fachoberschulen | Englisch",
+        "2023/24 | Fachoberschulen | Latein",
+        "2023/24 | Fachoberschulen | Spanisch",
+        "2023/24 | Fachoberschulen | Russisch",
+        "2023/24 | Fachoberschulen | Sonstige Sprachen",
+        "2023/24 | Fachgymnasien | Französisch",
+        "2023/24 | Fachgymnasien | Altgriechisch",
+        "2023/24 | Fachgymnasien | Italienisch",
+        "2023/24 | Fachgymnasien | Türkisch",
+        "2023/24 | Kollegschulen | Englisch",
+        "2023/24 | Kollegschulen | Latein",
+        "2023/24 | Kollegschulen | Spanisch",
+        "2023/24 | Kollegschulen | Russisch",
+        "2023/24 | Kollegschulen | Sonstige Sprachen",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | Französisch",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | Altgriechisch",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | Italienisch",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | Türkisch"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023/24 | Teilzeit-Berufsschulen | Englisch']['Bundesländer']['Baden-Württemberg']",
+      "data['2023/24 | Fachgymnasien | Englisch']['Bundesländer']['Niedersachsen']",
+      "data['2023/24 | Insgesamt | Sonstige Sprachen']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

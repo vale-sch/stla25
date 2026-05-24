@@ -1,0 +1,186 @@
+{
+  "file_name": "47415-0043_1758647683973_de_flat.csv",
+  "sheet_name": "47415-0043_1758647683973_de_flat",
+  "title": [
+    "Strukturerhebung im Dienstleistungsbereich",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Freiberufliche, wiss. u. techn. Dienstleistungen": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": 4194163934
+        },
+        "Subventionen": {
+          "EUR": 4649126283
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": 723403816
+        },
+        "Subventionen": {
+          "EUR": 534540531
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": 781438610
+        },
+        "Subventionen": {
+          "EUR": 858153304
+        }
+      }
+    },
+    "Grundstücks- und Wohnungswesen": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": 2563036476
+        },
+        "Subventionen": {
+          "EUR": 182429365
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": 734126813
+        },
+        "Subventionen": {
+          "EUR": 77129102
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": 460272755
+        },
+        "Subventionen": {
+          "EUR": 108387573
+        }
+      }
+    },
+    "Information und Kommunikation": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": 2128642260
+        },
+        "Subventionen": {
+          "EUR": 8373739199
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": 221574634
+        },
+        "Subventionen": {
+          "EUR": 361223054
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": 210223615
+        },
+        "Subventionen": {
+          "EUR": 199632665
+        }
+      }
+    },
+    "Sonstige wirtschaftliche Dienstleistungen": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": 1653256239
+        },
+        "Subventionen": {
+          "EUR": 630492287
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": 361875577
+        },
+        "Subventionen": {
+          "EUR": 304234726
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": 411076608
+        },
+        "Subventionen": {
+          "EUR": 479007084
+        }
+      }
+    },
+    "Verkehr und Lagerei": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": 1865674761
+        },
+        "Subventionen": {
+          "EUR": 1640544768
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": 219182107
+        },
+        "Subventionen": {
+          "EUR": 162902897
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": 143071934
+        },
+        "Subventionen": {
+          "EUR": 171325280
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1 Mill. EUR und mehr": {
+        "Steuern": {
+          "EUR": "<value>"
+        },
+        "Subventionen": {
+          "EUR": "<value>"
+        }
+      },
+      "250 000 bis unter 1 Mill. EUR": {
+        "Steuern": {
+          "EUR": "<value>"
+        },
+        "Subventionen": {
+          "EUR": "<value>"
+        }
+      },
+      "unter 250 000 EUR": {
+        "Steuern": {
+          "EUR": "<value>"
+        },
+        "Subventionen": {
+          "EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Freiberufliche, wiss. u. techn. Dienstleistungen",
+        "Grundstücks- und Wohnungswesen",
+        "Information und Kommunikation",
+        "Sonstige wirtschaftliche Dienstleistungen",
+        "Verkehr und Lagerei"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freiberufliche, wiss. u. techn. Dienstleistungen']['1 Mill. EUR und mehr']['Steuern']['EUR']",
+      "data['Information und Kommunikation']['250 000 bis unter 1 Mill. EUR']['Subventionen']['EUR']",
+      "data['Verkehr und Lagerei']['unter 250 000 EUR']['Subventionen']['EUR']"
+    ]
+  }
+}

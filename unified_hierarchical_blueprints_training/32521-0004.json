@@ -1,0 +1,119 @@
+{
+  "file_name": "32521-0004.xlsx",
+  "sheet_name": "32521-0004",
+  "title": [
+    "Laufende Aufwendungen für den Umweltschutz im Produzierenden Gewerbe (ohne Baugewerbe): Deutschland, Jahre, Art der Umweltschutzaufwendungen",
+    "Erh. d. laufenden Aufwendungen f. d. Umweltschutz",
+    "Deutschland",
+    "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew. (Tsd. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 14:50:34"
+  ],
+  "data": {
+    "Betrieb von Umweltschutzanlagen": {
+      "2013": 20350004.0,
+      "2016": 24904368.0,
+      "2019": 29237081.0,
+      "2022": 33869284.0
+    },
+    "Abschreibungen": {
+      "2013": 3832371.0,
+      "2016": 4502368.0,
+      "2019": 5061503.0,
+      "2022": 5338815.0
+    },
+    "Fremdkapitalzinsen": {
+      "2013": 1237646.0,
+      "2016": 1435622.0,
+      "2019": 1150416.0,
+      "2022": 1004577.0
+    },
+    "Personalkosten": {
+      "2013": 2948771.0,
+      "2016": 5044102.0,
+      "2019": 6531330.0,
+      "2022": 6957514.0
+    },
+    "Aufw. f. Hilfs- und Betriebsstoffe ohne Energie": {
+      "2013": 1434570.0,
+      "2016": 3008317.0,
+      "2019": 3107030.0,
+      "2022": 3047443.0
+    },
+    "Aufwendungen für Energie": {
+      "2013": 1650511.0,
+      "2016": 2433354.0,
+      "2019": 2421641.0,
+      "2022": 5044203.0
+    },
+    "Aufwendungen für weitere Leistungen": {
+      "2013": 3264547.0,
+      "2016": 4114490.0,
+      "2019": 5631347.0,
+      "2022": 5785678.0
+    },
+    "Kosten für Personal, Betriebsstoffe, Energie etc.": {
+      "2013": 5981589.0,
+      "2016": 4366114.0,
+      "2019": 5333813.0,
+      "2022": 6691055.0
+    },
+    "Sonstige Umweltschutzaufwendungen": {
+      "2013": 5674528.0,
+      "2016": 6923499.0,
+      "2019": 12043172.0,
+      "2022": 9956183.0
+    },
+    "Kommunale Gebühren und Beiträge": {
+      "2013": 1521387.0,
+      "2016": 1633590.0,
+      "2019": 6418805.0,
+      "2022": 4498442.0
+    },
+    "Andere laufende Aufwendungen": {
+      "2013": 4153139.0,
+      "2016": 5289909.0,
+      "2019": 5624367.0,
+      "2022": 5457741.0
+    },
+    "Insgesamt": {
+      "2013": 26024531.0,
+      "2016": 31827867.0,
+      "2019": 41280253.0,
+      "2022": 43825467.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2013": "<value>",
+      "2016": "<value>",
+      "2019": "<value>",
+      "2022": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Betrieb von Umweltschutzanlagen",
+        "Abschreibungen",
+        "Fremdkapitalzinsen",
+        "Personalkosten",
+        "Aufw. f. Hilfs- und Betriebsstoffe ohne Energie",
+        "Aufwendungen für Energie",
+        "Aufwendungen für weitere Leistungen",
+        "Kosten für Personal, Betriebsstoffe, Energie etc.",
+        "Sonstige Umweltschutzaufwendungen",
+        "Kommunale Gebühren und Beiträge",
+        "Andere laufende Aufwendungen",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Betrieb von Umweltschutzanlagen']['2013']",
+      "data['Aufwendungen für weitere Leistungen']['2019']",
+      "data['Insgesamt']['2022']"
+    ]
+  }
+}

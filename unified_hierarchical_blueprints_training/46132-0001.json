@@ -1,0 +1,136 @@
+{
+  "file_name": "46132-0001.xlsx",
+  "sheet_name": "46132-0001",
+  "title": [
+    "Beförderte Güter, Beförderungsleistung (Eisenbahngüterverkehr): Deutschland, Jahre",
+    "Jährliche Güterverkehrsstatistik der Eisenbahn",
+    "Deutschland",
+    "Beförderte Güter Beförderungsleistung Jahr Veränderung zum Vorjahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:38:02"
+  ],
+  "data": {
+    "2016": {
+      "Beförderte Güter": {
+        "t": 396015268.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": "."
+      },
+      "Beförderungsleistung": {
+        "tkm": 138361350903.0
+      }
+    },
+    "2017": {
+      "Beförderte Güter": {
+        "t": 400247486.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 1.7
+      },
+      "Beförderungsleistung": {
+        "tkm": 140716041101.0
+      }
+    },
+    "2018": {
+      "Beförderte Güter": {
+        "t": 402269114.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": -0.7
+      },
+      "Beförderungsleistung": {
+        "tkm": 139663984148.0
+      }
+    },
+    "2019": {
+      "Beförderte Güter": {
+        "t": 390752037.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": -1.0
+      },
+      "Beförderungsleistung": {
+        "tkm": 138246590889.0
+      }
+    },
+    "2020": {
+      "Beförderte Güter": {
+        "t": 358783090.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": -7.4
+      },
+      "Beförderungsleistung": {
+        "tkm": 128017550969.0
+      }
+    },
+    "2021": {
+      "Beförderte Güter": {
+        "t": 387702721.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 10.2
+      },
+      "Beförderungsleistung": {
+        "tkm": 141033469070.0
+      }
+    },
+    "2022": {
+      "Beförderte Güter": {
+        "t": 386217443.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": 2.3
+      },
+      "Beförderungsleistung": {
+        "tkm": 144336125741.0
+      }
+    },
+    "2023": {
+      "Beförderte Güter": {
+        "t": 366946555.0
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": -6.9
+      },
+      "Beförderungsleistung": {
+        "tkm": 134432686131.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beförderte Güter": {
+        "t": "<value>"
+      },
+      "Veränderung zum Vorjahr": {
+        "in (%)": "<value>"
+      },
+      "Beförderungsleistung": {
+        "tkm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2016']['Beförderte Güter']['t']",
+      "data['2020']['Beförderungsleistung']['tkm']",
+      "data['2023']['Veränderung zum Vorjahr']['in (%)']"
+    ]
+  }
+}

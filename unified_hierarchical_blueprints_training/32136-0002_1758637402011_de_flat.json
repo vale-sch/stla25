@@ -1,0 +1,90 @@
+{
+  "file_name": "32136-0002_1758637402011_de_flat.csv",
+  "sheet_name": "32136-0002_1758637402011_de_flat",
+  "title": [
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Branchenlösungen": {
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 2.3
+      },
+      "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+        "1000 t": 25.3
+      },
+      "Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 25.0
+      }
+    },
+    "Insgesamt": {
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 568.5
+      },
+      "Erf. Verkaufsverpack. v. priv. Endverbr. je Einw.": {
+        "kg": 78.0
+      },
+      "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+        "1000 t": 6503.0
+      },
+      "Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 6436.0
+      }
+    },
+    "Systembetreiber": {
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": 566.1
+      },
+      "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+        "1000 t": 6477.7
+      },
+      "Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": 6410.9
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland": {
+        "1000 t": "<value>"
+      },
+      "Erf. Verkaufsverpack. v. priv. Endverbr. je Einw.": {
+        "kg": "<value>"
+      },
+      "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+        "1000 t": "<value>"
+      },
+      "Unternehmen": {
+        "Anzahl": "<value>"
+      },
+      "Verkaufsverpackungen nach der Sortierung": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Branchenlösungen",
+        "Insgesamt",
+        "Systembetreiber"
+      ]
+    },
+    "example_access_paths": [
+      "data['Branchenlösungen']['Abgabe von Verkaufsverp. n.d. Sort. an das Ausland']['1000 t']",
+      "data['Insgesamt']['Erfasste Verkaufsverpack. v. priv. Endverbrauchern']['1000 t']",
+      "data['Systembetreiber']['Verkaufsverpackungen nach der Sortierung']['1000 t']"
+    ]
+  }
+}

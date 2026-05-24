@@ -1,0 +1,84 @@
+{
+  "file_name": "32136-0002.xlsx",
+  "sheet_name": "32136-0002",
+  "title": [
+    "Unternehmen, Erfasste Verkaufsverpackungen von privaten Endverbrauchern, Verkaufsverpackungen nach der Sortierung: Deutschland, Jahre, Rücknahmearten",
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland",
+    "Einheit Gegenstand der Nachweisung Rücknahmearten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:37:56"
+  ],
+  "data": {
+    "2020 | 2020": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 2020,
+        "Systembetreiber": 2020,
+        "Insgesamt": 2020
+      }
+    },
+    "2020 | 2020 | Anzahl": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 7.0,
+        "Systembetreiber": 9.0,
+        "Insgesamt": 16.0
+      }
+    },
+    "2020 | Erfasste Verkaufsverpack. v. priv. Endverbrauchern | 1000 t": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 25.3,
+        "Systembetreiber": 6477.7,
+        "Insgesamt": 6503.0
+      }
+    },
+    "2020 | Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "x",
+        "Systembetreiber": "x",
+        "Insgesamt": 78.0
+      }
+    },
+    "2020 | Verkaufsverpackungen nach der Sortierung | 1000 t": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 25.0,
+        "Systembetreiber": 6410.9,
+        "Insgesamt": 6436.0
+      }
+    },
+    "2020 | Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 2.3,
+        "Systembetreiber": 566.1,
+        "Insgesamt": 568.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "<value>",
+        "Systembetreiber": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2020 | 2020",
+        "2020 | 2020 | Anzahl",
+        "2020 | Erfasste Verkaufsverpack. v. priv. Endverbrauchern | 1000 t",
+        "2020 | Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg",
+        "2020 | Verkaufsverpackungen nach der Sortierung | 1000 t",
+        "2020 | Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020 | 2020']['Rücknahmearten']['Branchenlösungen']",
+      "data['2020 | Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg']['Rücknahmearten']['Systembetreiber']",
+      "data['2020 | Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t']['Rücknahmearten']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "file_name": "41362-0001_1758638798311_de_flat.csv",
+  "sheet_name": "41362-0001_1758638798311_de_flat",
+  "title": [
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Algen und sonstige aquatische Organismen": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 10
+      },
+      "Erzeugte Menge": {
+        "kg": 26669
+      }
+    },
+    "Fische": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1948
+      },
+      "Erzeugte Menge": {
+        "kg": 16746578
+      }
+    },
+    "Insgesamt": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1978
+      },
+      "Erzeugte Menge": {
+        "kg": 32785549
+      }
+    },
+    "Krebstiere": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 22
+      },
+      "Erzeugte Menge": {
+        "kg": 35042
+      }
+    },
+    "Rogen/Kaviar": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 33
+      },
+      "Erzeugte Menge": {
+        "kg": 97449
+      }
+    },
+    "Weichtiere": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 10
+      },
+      "Erzeugte Menge": {
+        "kg": 15879811
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": "<value>"
+      },
+      "Erzeugte Menge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Algen und sonstige aquatische Organismen",
+        "Fische",
+        "Insgesamt",
+        "Krebstiere",
+        "Rogen/Kaviar",
+        "Weichtiere"
+      ]
+    },
+    "example_access_paths": [
+      "data['Algen und sonstige aquatische Organismen']['Betriebe mit Erzeugung in Aquakultur']['Anzahl']",
+      "data['Krebstiere']['Erzeugte Menge']['kg']"
+    ]
+  }
+}

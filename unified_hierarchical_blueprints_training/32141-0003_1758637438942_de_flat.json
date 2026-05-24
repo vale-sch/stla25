@@ -1,0 +1,50 @@
+{
+  "file_name": "32141-0003_1758637438942_de_flat.csv",
+  "sheet_name": "32141-0003_1758637438942_de_flat",
+  "title": [
+    "Aufbereitung,Verwertung v. Bau- u. Abbruchabfällen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Bitumengemische (ohne 170301)": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 150.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 4347.3
+      }
+    },
+    "Erzeugnisse für Verwendung in Asphaltmischanlagen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 335.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 10159.6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Asphaltmischanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Bitumengemische (ohne 170301)",
+        "Erzeugnisse für Verwendung in Asphaltmischanlagen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bitumengemische (ohne 170301)']['Asphaltmischanlagen']['Anzahl']",
+      "data['Erzeugnisse für Verwendung in Asphaltmischanlagen']['Input von Asphaltmischanlagen']['1000 t']"
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "file_name": "22162-0001.xlsx",
+  "sheet_name": "22162-0001",
+  "title": [
+    "Bruttoausgaben der Eingliederungshilfe: Deutschland, Jahre, Leistungsarten",
+    "Stat.d.Ausg.u.Einn.d.Eingliederungshilfe (SGB IX)",
+    "Deutschland",
+    "Bruttoausgaben der Eingliederungshilfe (Tsd. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:27:53"
+  ],
+  "data": {
+    "Leistungen zur medizinischen Rehabilitation": {
+      "2020": 47563.0,
+      "2021": 84141.0,
+      "2022": 106246.0,
+      "2023": 130920.0
+    },
+    "Leistung zur Teilhabe am Arbeitsleben": {
+      "2020": 5060668.0,
+      "2021": 5110779.0,
+      "2022": 5219610.0,
+      "2023": 5706744.0
+    },
+    "Lst.z.Beschäftigung i.Werkstätten f.beh. Menschen": {
+      "2020": 5021786.0,
+      "2021": 5064003.0,
+      "2022": 5165325.0,
+      "2023": 5627808.0
+    },
+    "Lst.z.Beschäftigung bei and. Leistungsanbietern": {
+      "2020": 9134.0,
+      "2021": 12095.0,
+      "2022": 13657.0,
+      "2023": 17423.0
+    },
+    "Leistung z.Beschäftigung b.priv./öff.Arbeitgebern": {
+      "2020": 29748.0,
+      "2021": 34681.0,
+      "2022": 40628.0,
+      "2023": 61513.0
+    },
+    "Leistungen zur Teilhabe an Bildung": {
+      "2020": 1841071.0,
+      "2021": 2002743.0,
+      "2022": 2302223.0,
+      "2023": 2583142.0
+    },
+    "Leistungen zur sozialen Teilhabe": {
+      "2020": 14279052.0,
+      "2021": 15268107.0,
+      "2022": 16000754.0,
+      "2023": 17251885.0
+    },
+    "Leistung für Wohnraum": {
+      "2020": 220986.0,
+      "2021": 137642.0,
+      "2022": 145856.0,
+      "2023": 163137.0
+    },
+    "Leistung für eigene Wohnung ohne weitere erw.Pers.": {
+      "2020": 22185.0,
+      "2021": 20491.0,
+      "2022": 8859.0,
+      "2023": 13813.0
+    },
+    "Leistung für Wohnraum in einer besonderen Wohnform": {
+      "2020": 183874.0,
+      "2021": 112534.0,
+      "2022": 132051.0,
+      "2023": 143666.0
+    },
+    "Leistung f.Whg.i.Wohngemeinsch.,Ehe o. Partnersch.": {
+      "2020": 6997.0,
+      "2021": 4450.0,
+      "2022": 4799.0,
+      "2023": 5470.0
+    },
+    "Assistenzleistungen": {
+      "2020": 11146414.0,
+      "2021": 11776678.0,
+      "2022": 12189822.0,
+      "2023": 13110435.0
+    },
+    "Assistenzlst.§113 Abs.2 Nr.2/§78 Abs.2 Nr.1 SGB IX": {
+      "2020": 4102665.0,
+      "2021": 4262794.0,
+      "2022": 4515359.0,
+      "2023": 5016147.0
+    },
+    "Assistenzlst.§113 Abs.2 Nr.2/§78 Abs.2 Nr.2 SGB IX": {
+      "2020": 7043749.0,
+      "2021": 7513884.0,
+      "2022": 7674463.0,
+      "2023": 8094288.0
+    },
+    "Heilpädagogische Leistung": {
+      "2020": 1363223.0,
+      "2021": 1603613.0,
+      "2022": 1681582.0,
+      "2023": 1901235.0
+    },
+    "Leistung z.Erwerb u.Erhalt prakt.Kenntn.u.Fähigk.": {
+      "2020": 1473583.0,
+      "2021": 1668294.0,
+      "2022": 1829120.0,
+      "2023": 1966633.0
+    },
+    "Leistung zur Förderung der Verständigung": {
+      "2020": 7993.0,
+      "2021": 9132.0,
+      "2022": 13022.0,
+      "2023": 12076.0
+    },
+    "Leistung für ein Kraftfahrzeug": {
+      "2020": 6097.0,
+      "2021": 7533.0,
+      "2022": 7106.0,
+      "2023": 8866.0
+    },
+    "Leistung zur Beförderung (Beförderungsdienst)": {
+      "2020": 45419.0,
+      "2021": 46401.0,
+      "2022": 112893.0,
+      "2023": 65028.0
+    },
+    "Hilfsmittel im Rahmen der Sozialen Teilhabe": {
+      "2020": 6373.0,
+      "2021": 6273.0,
+      "2022": 6858.0,
+      "2023": 8479.0
+    },
+    "Besuchsbeihilfe": {
+      "2020": 8964.0,
+      "2021": 12541.0,
+      "2022": 14497.0,
+      "2023": 15994.0
+    },
+    "Sonstige Leistungen der Eingliederungshilfe": {
+      "2020": 402334.0,
+      "2021": 404330.0,
+      "2022": 423114.0,
+      "2023": 539496.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "Leistungen zur medizinischen Rehabilitation",
+        "Leistung zur Teilhabe am Arbeitsleben",
+        "Lst.z.Beschäftigung i.Werkstätten f.beh. Menschen",
+        "Lst.z.Beschäftigung bei and. Leistungsanbietern",
+        "Leistung z.Beschäftigung b.priv./öff.Arbeitgebern",
+        "Leistungen zur Teilhabe an Bildung",
+        "Leistungen zur sozialen Teilhabe",
+        "Leistung für Wohnraum",
+        "Leistung für eigene Wohnung ohne weitere erw.Pers.",
+        "Leistung für Wohnraum in einer besonderen Wohnform",
+        "Leistung f.Whg.i.Wohngemeinsch.,Ehe o. Partnersch.",
+        "Assistenzleistungen",
+        "Assistenzlst.§113 Abs.2 Nr.2/§78 Abs.2 Nr.1 SGB IX",
+        "Assistenzlst.§113 Abs.2 Nr.2/§78 Abs.2 Nr.2 SGB IX",
+        "Heilpädagogische Leistung",
+        "Leistung z.Erwerb u.Erhalt prakt.Kenntn.u.Fähigk.",
+        "Leistung zur Förderung der Verständigung",
+        "Leistung für ein Kraftfahrzeug",
+        "Leistung zur Beförderung (Beförderungsdienst)",
+        "Hilfsmittel im Rahmen der Sozialen Teilhabe",
+        "Besuchsbeihilfe",
+        "Sonstige Leistungen der Eingliederungshilfe"
+      ]
+    },
+    "example_access_paths": [
+      "data['Leistungen zur medizinischen Rehabilitation']['2020']",
+      "data['Assistenzleistungen']['2022']",
+      "data['Sonstige Leistungen der Eingliederungshilfe']['2023']"
+    ]
+  }
+}

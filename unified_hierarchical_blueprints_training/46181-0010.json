@@ -1,0 +1,1744 @@
+{
+  "file_name": "46181-0010.xlsx",
+  "sheet_name": "46181-0010",
+  "title": [
+    "Unternehmen, Beförderte Personen, Beförderungsleistung, Fahrleistung, Beförderungsangebot (Personenverkehr mit Bussen und Bahnen): Bundesländer, Jahre, Verkehrsart",
+    "Personenverkehr mit Bussen und Bahnen",
+    "Beförderte Personen Beförderungsangebot Beförderungsleistung Fahrleistung Jahr Verkehrsart Bundesländer Unternehmen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:23:02"
+  ],
+  "data": {
+    "2023": {
+      "Unternehmen": {
+        "Anzahl": 2023
+      },
+      "Beförderte Personen": {
+        "Anzahl": 2023
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2023
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 2023
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2023
+      }
+    },
+    "Liniennahverkehr | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 221.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1066207041.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 8514511837.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 438103775.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 53074430054.0
+      }
+    },
+    "Liniennahverkehr | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 723.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1323318710.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 11010314747.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 501890945.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 64937680063.0
+      }
+    },
+    "Liniennahverkehr | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 13.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1549942746.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 9462019914.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 180042437.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 36932996901.0
+      }
+    },
+    "Liniennahverkehr | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 39.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 149383225.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1857693521.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 99411459.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 7700656757.0
+      }
+    },
+    "Liniennahverkehr | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 112863079.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 544018258.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 25744320.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 3324806713.0
+      }
+    },
+    "Liniennahverkehr | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 802887070.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5402714258.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 212634836.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 27135601068.0
+      }
+    },
+    "Liniennahverkehr | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 125.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1871573276.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 34928945464.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 562379911.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 140164694422.0
+      }
+    },
+    "Liniennahverkehr | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 145512997.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2303933701.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 82131957.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 11855188655.0
+      }
+    },
+    "Liniennahverkehr | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 112.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 530576811.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 6289074448.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 254718573.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 30348438192.0
+      }
+    },
+    "Liniennahverkehr | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 238.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 2025034193.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 17485002768.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 673676959.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 77433105652.0
+      }
+    },
+    "Liniennahverkehr | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 88.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 263916308.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 3332335607.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 209452748.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 15769859797.0
+      }
+    },
+    "Liniennahverkehr | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 15.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 65117480.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 495991643.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 32311836.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2817303979.0
+      }
+    },
+    "Liniennahverkehr | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 53.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 438468693.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2973772471.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 167689577.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 16957047952.0
+      }
+    },
+    "Liniennahverkehr | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 178610395.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2413899140.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 103906217.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 8839564917.0
+      }
+    },
+    "Liniennahverkehr | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 110103838.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1166573619.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 62250092.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 7467895662.0
+      }
+    },
+    "Liniennahverkehr | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 37.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 168138239.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1223180038.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 90488167.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 7824070090.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 161443983.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2585125769.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 45840812.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 13306586097.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 73772695.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2949897762.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 46513259.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 15986548346.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 479194908.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 4846782850.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 38940807.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 11165202253.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 170000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2760000.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 750000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 45000000.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 204678000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1863516000.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 13013000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 5027832000.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1309774926.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 31954862375.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 384940368.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 122761834246.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 30411976.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1369486482.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 18940948.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 6575893798.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 75552481.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 3128527211.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 34530808.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 9132806605.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 159657034.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5350741813.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 68676552.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 14222860619.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 26140107.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 747046054.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 12132094.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 3118119759.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 8971539.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 210520360.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 4961980.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 997787140.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 22514878.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 895906900.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 19394966.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2789450859.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 19791188.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 321296030.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 8161623.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2648600668.0
+      }
+    },
+    "Liniennahverkehr mit Eisenbahnen | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 12448375.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 351741143.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 10744564.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1129936122.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 371115466.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1456000432.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 40678337.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 10035538490.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 735013330.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2778559878.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 34440036.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 16974843263.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 730405000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 3027551000.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 43287964.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 17073878157.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 47887491.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 160915605.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 5916515.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 943715666.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 55477474.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 277387368.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 7375538.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1621177939.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 244540815.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1278324084.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 12519589.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 8608176395.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 263877662.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1091834811.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 22636383.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 6533753755.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 41569269.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 162253673.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 4749061.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 825703380.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 160341408.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 610293500.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 15040671.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4657877001.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 615395170.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2914585286.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 66891335.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 18531346314.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 10793872.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 55702533.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 2241357.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 360336451.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 10620000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 73057658.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 1936710.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 470691000.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 275857421.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1059263616.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 28730226.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 6014439599.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 91396540.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 488679419.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 11356654.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1504909711.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Liniennahverkehr mit Straßenbahnen | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 74859833.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 211696722.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 8114224.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1464086982.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 212.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 566026330.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 4473385636.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 351584626.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 29732305467.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 714.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 707749189.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5281857107.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 420937650.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 31976288454.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 465095838.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1587686064.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 97813666.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 8693916491.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 36.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 109196079.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1694017916.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 92744944.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 6711941091.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 57385606.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 266630890.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 18368782.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1703628774.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 15.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 423879083.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2260874174.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 187102247.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 13499592673.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 117.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 307674588.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1882248278.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 154803160.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 10869106421.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 80963268.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 772193546.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 58441948.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4453591477.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 107.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 333934226.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2550253737.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 205147094.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 16557754586.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 230.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1315800643.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 9219675669.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 538109072.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 44678898719.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 85.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 226982330.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2529587020.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 195079297.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 12291403587.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 15.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 56621603.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 422933985.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 30375126.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2346612979.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 46.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 212778051.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1703988495.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 133997371.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 9944821213.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 29.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 77319022.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1029312821.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 73154597.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4545204347.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 30.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 90312681.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 845277589.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 54088469.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4819294994.0
+      }
+    },
+    "Liniennahverkehr mit Omnibussen | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 34.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 91935888.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 659742173.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 71629379.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 5230046986.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 9750.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 18525000.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 685858.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 34467795.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 435904.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 46753806.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 2315993.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 128696079.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 9776200.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 3416967509.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 96299333.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 6072635900.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 9415.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 729154.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 180110.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 8457689.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 8000.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2142000.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 437000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 7862000.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 17238.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 3840381.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 218746.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 9312143.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 337546.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 32903691.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 1147991.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 68385415.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 6300.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 15856545.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 779000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 45961000.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 3437.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 568928.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 94759.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 3021469.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 1.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 87667.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5228112.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 2649615.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 185473050.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Linienfernverkehr mit Omnibussen | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 0.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 0.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 0.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 0.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 0.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Baden-Württemberg": {
+      "Unternehmen": {
+        "Anzahl": 414.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 4189168.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1406955203.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 45494619.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2145159309.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Bayern": {
+      "Unternehmen": {
+        "Anzahl": 730.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 10549567.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 2772786727.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 84984282.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4077845419.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Berlin": {
+      "Unternehmen": {
+        "Anzahl": 38.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 490573.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 204764603.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 8949091.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 445028867.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Brandenburg": {
+      "Unternehmen": {
+        "Anzahl": 101.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 630928.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 204365760.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 7149237.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 291245895.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Bremen": {
+      "Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 15781.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 5195368.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 179899.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 8403392.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Hamburg": {
+      "Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1495484.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 126427047.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 4796262.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 235334147.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Hessen": {
+      "Unternehmen": {
+        "Anzahl": 178.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 2638766.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 636994620.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 21197305.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1031116520.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Mecklenburg-Vorpommern": {
+      "Unternehmen": {
+        "Anzahl": 45.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 514735.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 163323486.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 4646898.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 216428088.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Niedersachsen": {
+      "Unternehmen": {
+        "Anzahl": 154.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 3422039.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 681860399.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 32339379.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1268101642.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Nordrhein-Westfalen": {
+      "Unternehmen": {
+        "Anzahl": 460.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 5644988.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 1602965364.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 67994133.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2848931685.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Rheinland-Pfalz": {
+      "Unternehmen": {
+        "Anzahl": 95.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1804492.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 325479390.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 25641598.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1146594378.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Saarland": {
+      "Unternehmen": {
+        "Anzahl": 21.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 228938.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 87090045.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 3099529.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 153584479.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Sachsen": {
+      "Unternehmen": {
+        "Anzahl": 157.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1453454.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 537721575.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 15702329.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 764663580.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Sachsen-Anhalt": {
+      "Unternehmen": {
+        "Anzahl": 73.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 393968.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 105531148.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 3202135.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 150039425.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Schleswig-Holstein": {
+      "Unternehmen": {
+        "Anzahl": 82.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1716941.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 366642410.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 18465401.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 680923607.0
+      }
+    },
+    "Gelegenheitsverkehr mit Omnibussen | Thüringen": {
+      "Unternehmen": {
+        "Anzahl": 82.0
+      },
+      "Beförderte Personen": {
+        "Anzahl": 1407172.0
+      },
+      "Beförderungsleistung": {
+        "Person-km": 232001770.0
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": 8572369.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 371941399.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Unternehmen": {
+        "Anzahl": "<value>"
+      },
+      "Beförderte Personen": {
+        "Anzahl": "<value>"
+      },
+      "Beförderungsleistung": {
+        "Person-km": "<value>"
+      },
+      "Fahrleistung": {
+        "Fahrzg-km": "<value>"
+      },
+      "Beförderungsangebot": {
+        "Platz-km": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 97,
+      "sampled_headers": [
+        "2023",
+        "Liniennahverkehr | Baden-Württemberg",
+        "Liniennahverkehr | Bayern",
+        "Liniennahverkehr | Berlin",
+        "Liniennahverkehr | Brandenburg",
+        "Liniennahverkehr | Bremen",
+        "Liniennahverkehr | Hamburg",
+        "Liniennahverkehr | Hessen",
+        "Liniennahverkehr | Mecklenburg-Vorpommern",
+        "Liniennahverkehr | Niedersachsen",
+        "Liniennahverkehr | Nordrhein-Westfalen",
+        "Liniennahverkehr | Rheinland-Pfalz",
+        "Liniennahverkehr | Saarland",
+        "Liniennahverkehr | Sachsen",
+        "Liniennahverkehr | Sachsen-Anhalt",
+        "Liniennahverkehr | Schleswig-Holstein",
+        "Liniennahverkehr | Thüringen",
+        "Liniennahverkehr mit Eisenbahnen | Baden-Württemberg",
+        "Liniennahverkehr mit Eisenbahnen | Bayern",
+        "Liniennahverkehr mit Eisenbahnen | Berlin",
+        "Liniennahverkehr mit Eisenbahnen | Brandenburg",
+        "Liniennahverkehr mit Eisenbahnen | Bremen",
+        "Liniennahverkehr mit Eisenbahnen | Hamburg",
+        "Liniennahverkehr mit Eisenbahnen | Hessen",
+        "Liniennahverkehr mit Eisenbahnen | Mecklenburg-Vorpommern",
+        "Liniennahverkehr mit Eisenbahnen | Niedersachsen",
+        "Liniennahverkehr mit Eisenbahnen | Nordrhein-Westfalen",
+        "Liniennahverkehr mit Eisenbahnen | Rheinland-Pfalz",
+        "Liniennahverkehr mit Eisenbahnen | Saarland",
+        "Liniennahverkehr mit Eisenbahnen | Sachsen",
+        "Liniennahverkehr mit Eisenbahnen | Sachsen-Anhalt",
+        "Liniennahverkehr mit Eisenbahnen | Schleswig-Holstein",
+        "Liniennahverkehr mit Eisenbahnen | Thüringen",
+        "Liniennahverkehr mit Straßenbahnen | Baden-Württemberg",
+        "Liniennahverkehr mit Straßenbahnen | Bayern",
+        "Liniennahverkehr mit Straßenbahnen | Berlin",
+        "Liniennahverkehr mit Straßenbahnen | Brandenburg",
+        "Liniennahverkehr mit Straßenbahnen | Bremen",
+        "Liniennahverkehr mit Straßenbahnen | Hamburg",
+        "Liniennahverkehr mit Straßenbahnen | Hessen",
+        "Liniennahverkehr mit Straßenbahnen | Mecklenburg-Vorpommern",
+        "Liniennahverkehr mit Straßenbahnen | Niedersachsen",
+        "Liniennahverkehr mit Straßenbahnen | Nordrhein-Westfalen",
+        "Liniennahverkehr mit Straßenbahnen | Rheinland-Pfalz",
+        "Liniennahverkehr mit Straßenbahnen | Saarland",
+        "Liniennahverkehr mit Straßenbahnen | Sachsen",
+        "Liniennahverkehr mit Straßenbahnen | Sachsen-Anhalt",
+        "Liniennahverkehr mit Straßenbahnen | Schleswig-Holstein",
+        "Liniennahverkehr mit Straßenbahnen | Thüringen",
+        "Liniennahverkehr mit Omnibussen | Baden-Württemberg"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Unternehmen']['Anzahl']",
+      "data['Liniennahverkehr mit Straßenbahnen | Thüringen']['Beförderungsleistung']['Person-km']",
+      "data['Gelegenheitsverkehr mit Omnibussen | Thüringen']['Beförderungsangebot']['Platz-km']"
+    ]
+  }
+}

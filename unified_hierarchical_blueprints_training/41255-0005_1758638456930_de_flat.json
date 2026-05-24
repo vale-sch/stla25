@@ -1,0 +1,96 @@
+{
+  "file_name": "41255-0005_1758638456930_de_flat.csv",
+  "sheet_name": "41255-0005_1758638456930_de_flat",
+  "title": [
+    "Erhebung der Weinbestände",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Drittländer": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Schaumwein": {
+          "hl": 9
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Schaumwein": {
+          "hl": 721
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Schaumwein": {
+          "hl": 731
+        }
+      }
+    },
+    "Europäische Union": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Schaumwein": {
+          "hl": 166607
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Schaumwein": {
+          "hl": 2135843
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Schaumwein": {
+          "hl": 2302451
+        }
+      }
+    },
+    "Insgesamt": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Schaumwein": {
+          "hl": 166617
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Schaumwein": {
+          "hl": 2136564
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Schaumwein": {
+          "hl": 2303182
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Schaumwein": {
+          "hl": "<value>"
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Schaumwein": {
+          "hl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Schaumwein": {
+          "hl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Drittländer",
+        "Europäische Union",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Drittländer']['Bestand beim Erzeuger']['Bestand an Schaumwein']['hl']",
+      "data['Europäische Union']['Bestand beim Handel']['Bestand an Schaumwein']['hl']",
+      "data['Insgesamt']['Insgesamt']['Bestand an Schaumwein']['hl']"
+    ]
+  }
+}

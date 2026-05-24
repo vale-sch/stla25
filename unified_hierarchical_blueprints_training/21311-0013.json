@@ -1,0 +1,1814 @@
+{
+  "file_name": "21311-0013.xlsx",
+  "sheet_name": "21311-0013",
+  "title": [
+    "Studienanfänger: Deutschland, Semester, Nationalität, Geschlecht, Angestrebte Abschlussprüfung",
+    "Statistik der Studenten",
+    "Deutschland",
+    "Studienanfänger (Anzahl)",
+    "Ausländer Deutsche Insgesamt Semester Angestrebte Abschlussprüfung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:39:56"
+  ],
+  "data": {
+    "WS 2024/25 | Magister": {
+      "Deutsche": {
+        "männlich": 70.0,
+        "weiblich": 65.0,
+        "Insgesamt": 135.0
+      },
+      "Ausländer": {
+        "männlich": 14.0,
+        "weiblich": 27.0,
+        "Insgesamt": 41.0
+      },
+      "Insgesamt": {
+        "männlich": 84.0,
+        "weiblich": 92.0,
+        "Insgesamt": 176.0
+      }
+    },
+    "WS 2024/25 | Lizentiat": {
+      "Deutsche": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      },
+      "Ausländer": {
+        "männlich": 4.0,
+        "weiblich": 1.0,
+        "Insgesamt": 5.0
+      },
+      "Insgesamt": {
+        "männlich": 5.0,
+        "weiblich": 2.0,
+        "Insgesamt": 7.0
+      }
+    },
+    "WS 2024/25 | Kirchliche Prüfung": {
+      "Deutsche": {
+        "männlich": 62.0,
+        "weiblich": 86.0,
+        "Insgesamt": 148.0
+      },
+      "Ausländer": {
+        "männlich": 11.0,
+        "weiblich": 2.0,
+        "Insgesamt": 13.0
+      },
+      "Insgesamt": {
+        "männlich": 73.0,
+        "weiblich": 88.0,
+        "Insgesamt": 161.0
+      }
+    },
+    "WS 2024/25 | Staatsexamen/1. Staatsprüfung": {
+      "Deutsche": {
+        "männlich": 7109.0,
+        "weiblich": 14959.0,
+        "Insgesamt": 22068.0
+      },
+      "Ausländer": {
+        "männlich": 695.0,
+        "weiblich": 1549.0,
+        "Insgesamt": 2244.0
+      },
+      "Insgesamt": {
+        "männlich": 7804.0,
+        "weiblich": 16508.0,
+        "Insgesamt": 24312.0
+      }
+    },
+    "WS 2024/25 | Staatsexamen (einphasige Ausbildung)": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Fakultätsprüfung": {
+      "Deutsche": {
+        "männlich": 23.0,
+        "weiblich": 23.0,
+        "Insgesamt": 46.0
+      },
+      "Ausländer": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "männlich": 24.0,
+        "weiblich": 24.0,
+        "Insgesamt": 48.0
+      }
+    },
+    "WS 2024/25 | Diplom (U)": {
+      "Deutsche": {
+        "männlich": 570.0,
+        "weiblich": 236.0,
+        "Insgesamt": 806.0
+      },
+      "Ausländer": {
+        "männlich": 71.0,
+        "weiblich": 36.0,
+        "Insgesamt": 107.0
+      },
+      "Insgesamt": {
+        "männlich": 641.0,
+        "weiblich": 272.0,
+        "Insgesamt": 913.0
+      }
+    },
+    "WS 2024/25 | Diplom I (U-GesamtH)": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Diplom (U) - Dolmetscher": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Diplom (U) - Übersetzer": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Akademisch geprüfter Übersetzer": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Diplom (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Abschlussprüfung ohne akademischen Grad": {
+      "Deutsche": {
+        "männlich": 12.0,
+        "weiblich": 13.0,
+        "Insgesamt": 25.0
+      },
+      "Ausländer": {
+        "männlich": 15.0,
+        "weiblich": 13.0,
+        "Insgesamt": 28.0
+      },
+      "Insgesamt": {
+        "männlich": 27.0,
+        "weiblich": 26.0,
+        "Insgesamt": 53.0
+      }
+    },
+    "WS 2024/25 | Promotion (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": 85.0,
+        "weiblich": 77.0,
+        "Insgesamt": 162.0
+      },
+      "Ausländer": {
+        "männlich": 880.0,
+        "weiblich": 777.0,
+        "Insgesamt": 1657.0
+      },
+      "Insgesamt": {
+        "männlich": 965.0,
+        "weiblich": 854.0,
+        "Insgesamt": 1819.0
+      }
+    },
+    "WS 2024/25 | Promotion nach FH-Abschluss/wiss. Kurzstudium": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Strukturiertes Promotionsstudium": {
+      "Deutsche": {
+        "männlich": 8.0,
+        "weiblich": 7.0,
+        "Insgesamt": 15.0
+      },
+      "Ausländer": {
+        "männlich": 211.0,
+        "weiblich": 242.0,
+        "Insgesamt": 453.0
+      },
+      "Insgesamt": {
+        "männlich": 219.0,
+        "weiblich": 249.0,
+        "Insgesamt": 468.0
+      }
+    },
+    "WS 2024/25 | Promotion ohne vorausgesetzte Abschlussprüfung": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Bachelor Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Master Grund- und Hauptschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Grundschulen": {
+      "Deutsche": {
+        "männlich": 437.0,
+        "weiblich": 2699.0,
+        "Insgesamt": 3136.0
+      },
+      "Ausländer": {
+        "männlich": 6.0,
+        "weiblich": 56.0,
+        "Insgesamt": 62.0
+      },
+      "Insgesamt": {
+        "männlich": 443.0,
+        "weiblich": 2755.0,
+        "Insgesamt": 3198.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Grundschulen": {
+      "Deutsche": {
+        "männlich": 568.0,
+        "weiblich": 3310.0,
+        "Insgesamt": 3878.0
+      },
+      "Ausländer": {
+        "männlich": 13.0,
+        "weiblich": 95.0,
+        "Insgesamt": 108.0
+      },
+      "Insgesamt": {
+        "männlich": 581.0,
+        "weiblich": 3405.0,
+        "Insgesamt": 3986.0
+      }
+    },
+    "WS 2024/25 | LA Master Grundschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": 5.0,
+        "Insgesamt": 5.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 3.0,
+        "Insgesamt": 3.0
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": 8.0,
+        "Insgesamt": 8.0
+      }
+    },
+    "WS 2024/25 | LA Hauptschulen": {
+      "Deutsche": {
+        "männlich": 67.0,
+        "weiblich": 92.0,
+        "Insgesamt": 159.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 6.0,
+        "Insgesamt": 6.0
+      },
+      "Insgesamt": {
+        "männlich": 67.0,
+        "weiblich": 98.0,
+        "Insgesamt": 165.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Hauptschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Master Hauptschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": 7.0,
+        "weiblich": 42.0,
+        "Insgesamt": 49.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": 7.0,
+        "weiblich": 42.0,
+        "Insgesamt": 49.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": 84.0,
+        "weiblich": 321.0,
+        "Insgesamt": 405.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 9.0,
+        "Insgesamt": 9.0
+      },
+      "Insgesamt": {
+        "männlich": 84.0,
+        "weiblich": 330.0,
+        "Insgesamt": 414.0
+      }
+    },
+    "WS 2024/25 | LA Master Grundstufe/Primarstufe": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Sekundarstufe I/Primarstufe": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Bachelor Sekundarstufe I/Primarstufe": {
+      "Deutsche": {
+        "männlich": 229.0,
+        "weiblich": 399.0,
+        "Insgesamt": 628.0
+      },
+      "Ausländer": {
+        "männlich": 10.0,
+        "weiblich": 39.0,
+        "Insgesamt": 49.0
+      },
+      "Insgesamt": {
+        "männlich": 239.0,
+        "weiblich": 438.0,
+        "Insgesamt": 677.0
+      }
+    },
+    "WS 2024/25 | LA Master Sekundarstufe I /Primarstufe": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      }
+    },
+    "WS 2024/25 | LA Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Bachelor Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": 93.0,
+        "weiblich": 397.0,
+        "Insgesamt": 490.0
+      },
+      "Ausländer": {
+        "männlich": 3.0,
+        "weiblich": 12.0,
+        "Insgesamt": 15.0
+      },
+      "Insgesamt": {
+        "männlich": 96.0,
+        "weiblich": 409.0,
+        "Insgesamt": 505.0
+      }
+    },
+    "WS 2024/25 | LA Master Grundschulen/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Realschulen": {
+      "Deutsche": {
+        "männlich": 195.0,
+        "weiblich": 311.0,
+        "Insgesamt": 506.0
+      },
+      "Ausländer": {
+        "männlich": 4.0,
+        "weiblich": 11.0,
+        "Insgesamt": 15.0
+      },
+      "Insgesamt": {
+        "männlich": 199.0,
+        "weiblich": 322.0,
+        "Insgesamt": 521.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Realschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Master Realschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Haupt-, Realschulen/Unter-, Mittelstufe Gymnas.": {
+      "Deutsche": {
+        "männlich": 110.0,
+        "weiblich": 243.0,
+        "Insgesamt": 353.0
+      },
+      "Ausländer": {
+        "männlich": 7.0,
+        "weiblich": 21.0,
+        "Insgesamt": 28.0
+      },
+      "Insgesamt": {
+        "männlich": 117.0,
+        "weiblich": 264.0,
+        "Insgesamt": 381.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Haupt-,Realsch./Unterst.,Mittelst.Gym.": {
+      "Deutsche": {
+        "männlich": 353.0,
+        "weiblich": 630.0,
+        "Insgesamt": 983.0
+      },
+      "Ausländer": {
+        "männlich": 16.0,
+        "weiblich": 38.0,
+        "Insgesamt": 54.0
+      },
+      "Insgesamt": {
+        "männlich": 369.0,
+        "weiblich": 668.0,
+        "Insgesamt": 1037.0
+      }
+    },
+    "WS 2024/25 | LA Master Haupt-,Realsch./Unterst.,Mittelst.Gymn.": {
+      "Deutsche": {
+        "männlich": 1.0,
+        "weiblich": "-",
+        "Insgesamt": 1.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 2.0,
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "männlich": 1.0,
+        "weiblich": 2.0,
+        "Insgesamt": 3.0
+      }
+    },
+    "WS 2024/25 | LA Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": 154.0,
+        "weiblich": 213.0,
+        "Insgesamt": 367.0
+      },
+      "Ausländer": {
+        "männlich": 3.0,
+        "weiblich": 3.0,
+        "Insgesamt": 6.0
+      },
+      "Insgesamt": {
+        "männlich": 157.0,
+        "weiblich": 216.0,
+        "Insgesamt": 373.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Master Mittelstufe/Sekundarstufe I": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": 63.0,
+        "weiblich": 110.0,
+        "Insgesamt": 173.0
+      },
+      "Ausländer": {
+        "männlich": 4.0,
+        "weiblich": 5.0,
+        "Insgesamt": 9.0
+      },
+      "Insgesamt": {
+        "männlich": 67.0,
+        "weiblich": 115.0,
+        "Insgesamt": 182.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": 791.0,
+        "weiblich": 1171.0,
+        "Insgesamt": 1962.0
+      },
+      "Ausländer": {
+        "männlich": 40.0,
+        "weiblich": 90.0,
+        "Insgesamt": 130.0
+      },
+      "Insgesamt": {
+        "männlich": 831.0,
+        "weiblich": 1261.0,
+        "Insgesamt": 2092.0
+      }
+    },
+    "WS 2024/25 | LA Master Sekundarstufe II und I": {
+      "Deutsche": {
+        "männlich": 3.0,
+        "weiblich": 3.0,
+        "Insgesamt": 6.0
+      },
+      "Ausländer": {
+        "männlich": 1.0,
+        "weiblich": 4.0,
+        "Insgesamt": 5.0
+      },
+      "Insgesamt": {
+        "männlich": 4.0,
+        "weiblich": 7.0,
+        "Insgesamt": 11.0
+      }
+    },
+    "WS 2024/25 | LA Gymnasien": {
+      "Deutsche": {
+        "männlich": 1806.0,
+        "weiblich": 2437.0,
+        "Insgesamt": 4243.0
+      },
+      "Ausländer": {
+        "männlich": 40.0,
+        "weiblich": 111.0,
+        "Insgesamt": 151.0
+      },
+      "Insgesamt": {
+        "männlich": 1846.0,
+        "weiblich": 2548.0,
+        "Insgesamt": 4394.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Gymnasien": {
+      "Deutsche": {
+        "männlich": 1974.0,
+        "weiblich": 3243.0,
+        "Insgesamt": 5217.0
+      },
+      "Ausländer": {
+        "männlich": 77.0,
+        "weiblich": 177.0,
+        "Insgesamt": 254.0
+      },
+      "Insgesamt": {
+        "männlich": 2051.0,
+        "weiblich": 3420.0,
+        "Insgesamt": 5471.0
+      }
+    },
+    "WS 2024/25 | LA Master Gymnasien": {
+      "Deutsche": {
+        "männlich": 2.0,
+        "weiblich": "-",
+        "Insgesamt": 2.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 3.0,
+        "Insgesamt": 3.0
+      },
+      "Insgesamt": {
+        "männlich": 2.0,
+        "weiblich": 3.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "WS 2024/25 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Bachelor Oberstufe/Sekundarst.II, allg. Schulen": {
+      "Deutsche": {
+        "männlich": 66.0,
+        "weiblich": 102.0,
+        "Insgesamt": 168.0
+      },
+      "Ausländer": {
+        "männlich": 3.0,
+        "weiblich": 6.0,
+        "Insgesamt": 9.0
+      },
+      "Insgesamt": {
+        "männlich": 69.0,
+        "weiblich": 108.0,
+        "Insgesamt": 177.0
+      }
+    },
+    "WS 2024/25 | LA Master Oberstufe/Sekundarst. II,allgem. Schulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": 110.0,
+        "weiblich": 533.0,
+        "Insgesamt": 643.0
+      },
+      "Ausländer": {
+        "männlich": 1.0,
+        "weiblich": 7.0,
+        "Insgesamt": 8.0
+      },
+      "Insgesamt": {
+        "männlich": 111.0,
+        "weiblich": 540.0,
+        "Insgesamt": 651.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": 241.0,
+        "weiblich": 1219.0,
+        "Insgesamt": 1460.0
+      },
+      "Ausländer": {
+        "männlich": 5.0,
+        "weiblich": 24.0,
+        "Insgesamt": 29.0
+      },
+      "Insgesamt": {
+        "männlich": 246.0,
+        "weiblich": 1243.0,
+        "Insgesamt": 1489.0
+      }
+    },
+    "WS 2024/25 | LA Master Sonderschulen/Förderschulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": 1.0,
+        "Insgesamt": 1.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": 1.0,
+        "Insgesamt": 1.0
+      }
+    },
+    "WS 2024/25 | LA Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": 28.0,
+        "weiblich": 88.0,
+        "Insgesamt": 116.0
+      },
+      "Ausländer": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "männlich": 29.0,
+        "weiblich": 89.0,
+        "Insgesamt": 118.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": 440.0,
+        "weiblich": 717.0,
+        "Insgesamt": 1157.0
+      },
+      "Ausländer": {
+        "männlich": 19.0,
+        "weiblich": 41.0,
+        "Insgesamt": 60.0
+      },
+      "Insgesamt": {
+        "männlich": 459.0,
+        "weiblich": 758.0,
+        "Insgesamt": 1217.0
+      }
+    },
+    "WS 2024/25 | LA Master Berufliche Schulen": {
+      "Deutsche": {
+        "männlich": 2.0,
+        "weiblich": 5.0,
+        "Insgesamt": 7.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": 2.0,
+        "weiblich": 5.0,
+        "Insgesamt": 7.0
+      }
+    },
+    "WS 2024/25 | LA Oberstufe/Sekundarstufe II, berufliche Schulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Bachelor Oberstufe/Sekundarst. II, ber. Schulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | LA Master Oberstufe/Sekundarst. II,berufl. Schulen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": 1.0,
+        "Insgesamt": 1.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": 1.0,
+        "Insgesamt": 1.0
+      }
+    },
+    "WS 2024/25 | LA Bachelor": {
+      "Deutsche": {
+        "männlich": 527.0,
+        "weiblich": 1074.0,
+        "Insgesamt": 1601.0
+      },
+      "Ausländer": {
+        "männlich": 11.0,
+        "weiblich": 34.0,
+        "Insgesamt": 45.0
+      },
+      "Insgesamt": {
+        "männlich": 538.0,
+        "weiblich": 1108.0,
+        "Insgesamt": 1646.0
+      }
+    },
+    "WS 2024/25 | LA Master": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Sonst. Staatsprüfungen nach Schularten/Schulstufen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Diplom (KunstH)": {
+      "Deutsche": {
+        "männlich": 74.0,
+        "weiblich": 133.0,
+        "Insgesamt": 207.0
+      },
+      "Ausländer": {
+        "männlich": 46.0,
+        "weiblich": 110.0,
+        "Insgesamt": 156.0
+      },
+      "Insgesamt": {
+        "männlich": 120.0,
+        "weiblich": 243.0,
+        "Insgesamt": 363.0
+      }
+    },
+    "WS 2024/25 | Akademiebrief (KunstH)": {
+      "Deutsche": {
+        "männlich": 10.0,
+        "weiblich": 7.0,
+        "Insgesamt": 17.0
+      },
+      "Ausländer": {
+        "männlich": 11.0,
+        "weiblich": 15.0,
+        "Insgesamt": 26.0
+      },
+      "Insgesamt": {
+        "männlich": 21.0,
+        "weiblich": 22.0,
+        "Insgesamt": 43.0
+      }
+    },
+    "WS 2024/25 | Bühnenreife-/Konzert-/Opernreifeprüfung": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": 7.0,
+        "weiblich": 6.0,
+        "Insgesamt": 13.0
+      },
+      "Insgesamt": {
+        "männlich": 7.0,
+        "weiblich": 6.0,
+        "Insgesamt": 13.0
+      }
+    },
+    "WS 2024/25 | Privatmusiklehrerprüfung": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Kirchenmusikprüfung A": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Kirchenmusikprüfung B": {
+      "Deutsche": {
+        "männlich": 4.0,
+        "weiblich": "-",
+        "Insgesamt": 4.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": 4.0,
+        "weiblich": "-",
+        "Insgesamt": 4.0
+      }
+    },
+    "WS 2024/25 | Solistenprüfung": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": 6.0,
+        "weiblich": 8.0,
+        "Insgesamt": 14.0
+      },
+      "Insgesamt": {
+        "männlich": 6.0,
+        "weiblich": 8.0,
+        "Insgesamt": 14.0
+      }
+    },
+    "WS 2024/25 | Staatliche Prüfung für künstlerische Abschlüsse": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Meisterschüler": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": 4.0,
+        "weiblich": 6.0,
+        "Insgesamt": 10.0
+      },
+      "Insgesamt": {
+        "männlich": 4.0,
+        "weiblich": 6.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "WS 2024/25 | Kunstpädagogische Prüfung": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Sonstiger künstlerischer Abschluss": {
+      "Deutsche": {
+        "männlich": 26.0,
+        "weiblich": 31.0,
+        "Insgesamt": 57.0
+      },
+      "Ausländer": {
+        "männlich": 21.0,
+        "weiblich": 40.0,
+        "Insgesamt": 61.0
+      },
+      "Insgesamt": {
+        "männlich": 47.0,
+        "weiblich": 71.0,
+        "Insgesamt": 118.0
+      }
+    },
+    "WS 2024/25 | Diplom (FH)": {
+      "Deutsche": {
+        "männlich": 1847.0,
+        "weiblich": 1876.0,
+        "Insgesamt": 3723.0
+      },
+      "Ausländer": {
+        "männlich": 218.0,
+        "weiblich": 46.0,
+        "Insgesamt": 264.0
+      },
+      "Insgesamt": {
+        "männlich": 2065.0,
+        "weiblich": 1922.0,
+        "Insgesamt": 3987.0
+      }
+    },
+    "WS 2024/25 | Diplom (FH) - Dolmetscher": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Diplom (FH) - Übersetzer": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Staatliche Laufbahnprüfung (Verwaltung - FH)": {
+      "Deutsche": {
+        "männlich": 1043.0,
+        "weiblich": 1443.0,
+        "Insgesamt": 2486.0
+      },
+      "Ausländer": {
+        "männlich": 6.0,
+        "weiblich": 4.0,
+        "Insgesamt": 10.0
+      },
+      "Insgesamt": {
+        "männlich": 1049.0,
+        "weiblich": 1447.0,
+        "Insgesamt": 2496.0
+      }
+    },
+    "WS 2024/25 | Sonstiger FH-Abschluss": {
+      "Deutsche": {
+        "männlich": 2.0,
+        "weiblich": "-",
+        "Insgesamt": 2.0
+      },
+      "Ausländer": {
+        "männlich": 20.0,
+        "weiblich": 7.0,
+        "Insgesamt": 27.0
+      },
+      "Insgesamt": {
+        "männlich": 22.0,
+        "weiblich": 7.0,
+        "Insgesamt": 29.0
+      }
+    },
+    "WS 2024/25 | Mehr-Fächer-Bachelor mit Lehramtsoption": {
+      "Deutsche": {
+        "männlich": 1152.0,
+        "weiblich": 2423.0,
+        "Insgesamt": 3575.0
+      },
+      "Ausländer": {
+        "männlich": 26.0,
+        "weiblich": 55.0,
+        "Insgesamt": 81.0
+      },
+      "Insgesamt": {
+        "männlich": 1178.0,
+        "weiblich": 2478.0,
+        "Insgesamt": 3656.0
+      }
+    },
+    "WS 2024/25 | Mehr-Fächer-Bachelor ohne Lehramtsoption": {
+      "Deutsche": {
+        "männlich": 5194.0,
+        "weiblich": 10806.0,
+        "Insgesamt": 16000.0
+      },
+      "Ausländer": {
+        "männlich": 456.0,
+        "weiblich": 968.0,
+        "Insgesamt": 1424.0
+      },
+      "Insgesamt": {
+        "männlich": 5650.0,
+        "weiblich": 11774.0,
+        "Insgesamt": 17424.0
+      }
+    },
+    "WS 2024/25 | Bachelor (U)": {
+      "Deutsche": {
+        "männlich": 46178.0,
+        "weiblich": 43950.0,
+        "Insgesamt": 90128.0
+      },
+      "Ausländer": {
+        "männlich": 8748.0,
+        "weiblich": 7251.0,
+        "Insgesamt": 15999.0
+      },
+      "Insgesamt": {
+        "männlich": 54926.0,
+        "weiblich": 51201.0,
+        "Insgesamt": 106127.0
+      }
+    },
+    "WS 2024/25 | Bachelor (KunstH)": {
+      "Deutsche": {
+        "männlich": 481.0,
+        "weiblich": 544.0,
+        "Insgesamt": 1025.0
+      },
+      "Ausländer": {
+        "männlich": 332.0,
+        "weiblich": 462.0,
+        "Insgesamt": 794.0
+      },
+      "Insgesamt": {
+        "männlich": 813.0,
+        "weiblich": 1006.0,
+        "Insgesamt": 1819.0
+      }
+    },
+    "WS 2024/25 | Bachelor (FH)": {
+      "Deutsche": {
+        "männlich": 66425.0,
+        "weiblich": 65591.0,
+        "Insgesamt": 132016.0
+      },
+      "Ausländer": {
+        "männlich": 10766.0,
+        "weiblich": 9012.0,
+        "Insgesamt": 19778.0
+      },
+      "Insgesamt": {
+        "männlich": 77191.0,
+        "weiblich": 74603.0,
+        "Insgesamt": 151794.0
+      }
+    },
+    "WS 2024/25 | Bachelor (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": 17.0,
+        "weiblich": 32.0,
+        "Insgesamt": 49.0
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": 2.0,
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "männlich": 17.0,
+        "weiblich": 34.0,
+        "Insgesamt": 51.0
+      }
+    },
+    "WS 2024/25 | Mehr-Fächer-Master": {
+      "Deutsche": {
+        "männlich": 1.0,
+        "weiblich": 1.0,
+        "Insgesamt": 2.0
+      },
+      "Ausländer": {
+        "männlich": 5.0,
+        "weiblich": 10.0,
+        "Insgesamt": 15.0
+      },
+      "Insgesamt": {
+        "männlich": 6.0,
+        "weiblich": 11.0,
+        "Insgesamt": 17.0
+      }
+    },
+    "WS 2024/25 | Master an U (o. vorausges. Abschluss) (bis 2009)": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Master (U) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": 752.0,
+        "weiblich": 906.0,
+        "Insgesamt": 1658.0
+      },
+      "Ausländer": {
+        "männlich": 14529.0,
+        "weiblich": 11422.0,
+        "Insgesamt": 25951.0
+      },
+      "Insgesamt": {
+        "männlich": 15281.0,
+        "weiblich": 12328.0,
+        "Insgesamt": 27609.0
+      }
+    },
+    "WS 2024/25 | Master a. KunstH (o.vorausges.Abschluss) (b. 2009)": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Master (KunstH) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": 28.0,
+        "weiblich": 41.0,
+        "Insgesamt": 69.0
+      },
+      "Ausländer": {
+        "männlich": 397.0,
+        "weiblich": 471.0,
+        "Insgesamt": 868.0
+      },
+      "Insgesamt": {
+        "männlich": 425.0,
+        "weiblich": 512.0,
+        "Insgesamt": 937.0
+      }
+    },
+    "WS 2024/25 | Master an FH (o. vorausges. Abschluss) (bis 2009)": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Master (FH) (Abschlussprüfung vorausgesetzt)": {
+      "Deutsche": {
+        "männlich": 554.0,
+        "weiblich": 615.0,
+        "Insgesamt": 1169.0
+      },
+      "Ausländer": {
+        "männlich": 7523.0,
+        "weiblich": 4427.0,
+        "Insgesamt": 11950.0
+      },
+      "Insgesamt": {
+        "männlich": 8077.0,
+        "weiblich": 5042.0,
+        "Insgesamt": 13119.0
+      }
+    },
+    "WS 2024/25 | Master (U) - Lehrer": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Abschlusszeugnis/Zertifikat": {
+      "Deutsche": {
+        "männlich": 483.0,
+        "weiblich": 546.0,
+        "Insgesamt": 1029.0
+      },
+      "Ausländer": {
+        "männlich": 194.0,
+        "weiblich": 195.0,
+        "Insgesamt": 389.0
+      },
+      "Insgesamt": {
+        "männlich": 677.0,
+        "weiblich": 741.0,
+        "Insgesamt": 1418.0
+      }
+    },
+    "WS 2024/25 | Sonstiger Abschluss in Deutschland": {
+      "Deutsche": {
+        "männlich": 13.0,
+        "weiblich": 6.0,
+        "Insgesamt": 19.0
+      },
+      "Ausländer": {
+        "männlich": 16.0,
+        "weiblich": 54.0,
+        "Insgesamt": 70.0
+      },
+      "Insgesamt": {
+        "männlich": 29.0,
+        "weiblich": 60.0,
+        "Insgesamt": 89.0
+      }
+    },
+    "WS 2024/25 | Abschlüsse von Berufsakademien": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Abschlussprüfung im Ausland": {
+      "Deutsche": {
+        "männlich": 145.0,
+        "weiblich": 212.0,
+        "Insgesamt": 357.0
+      },
+      "Ausländer": {
+        "männlich": 9014.0,
+        "weiblich": 11605.0,
+        "Insgesamt": 20619.0
+      },
+      "Insgesamt": {
+        "männlich": 9159.0,
+        "weiblich": 11817.0,
+        "Insgesamt": 20976.0
+      }
+    },
+    "WS 2024/25 | Bachelor o. Ä. noch nicht abgeschlossen": {
+      "Deutsche": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Ausländer": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "WS 2024/25 | Keine Abschlussprüfung möglich bzw. angestrebt": {
+      "Deutsche": {
+        "männlich": 596.0,
+        "weiblich": 851.0,
+        "Insgesamt": 1447.0
+      },
+      "Ausländer": {
+        "männlich": 377.0,
+        "weiblich": 449.0,
+        "Insgesamt": 826.0
+      },
+      "Insgesamt": {
+        "männlich": 973.0,
+        "weiblich": 1300.0,
+        "Insgesamt": 2273.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Deutsche": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Ausländer": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Insgesamt": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 101,
+      "sampled_headers": [
+        "WS 2024/25 | Magister",
+        "WS 2024/25 | Lizentiat",
+        "WS 2024/25 | Staatsexamen (einphasige Ausbildung)",
+        "WS 2024/25 | Fakultätsprüfung",
+        "WS 2024/25 | Diplom (U)",
+        "WS 2024/25 | Diplom I (U-GesamtH)",
+        "WS 2024/25 | Diplom (U) - Dolmetscher",
+        "WS 2024/25 | Diplom (U) - Übersetzer",
+        "WS 2024/25 | Diplom (U) - Lehrer",
+        "WS 2024/25 | Promotion (Abschlussprüfung vorausgesetzt)",
+        "WS 2024/25 | Promotion nach FH-Abschluss/wiss. Kurzstudium",
+        "WS 2024/25 | LA Grund- und Hauptschulen",
+        "WS 2024/25 | LA Grundschulen",
+        "WS 2024/25 | LA Hauptschulen",
+        "WS 2024/25 | LA Grundstufe/Primarstufe",
+        "WS 2024/25 | LA Sekundarstufe I/Primarstufe",
+        "WS 2024/25 | LA Grundschulen/Sekundarstufe I",
+        "WS 2024/25 | LA Realschulen",
+        "WS 2024/25 | LA Haupt-, Realschulen/Unter-, Mittelstufe Gymnas.",
+        "WS 2024/25 | LA Bachelor Haupt-,Realsch./Unterst.,Mittelst.Gym.",
+        "WS 2024/25 | LA Master Haupt-,Realsch./Unterst.,Mittelst.Gymn.",
+        "WS 2024/25 | LA Mittelstufe/Sekundarstufe I",
+        "WS 2024/25 | LA Sekundarstufe II und I",
+        "WS 2024/25 | LA Gymnasien",
+        "WS 2024/25 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen",
+        "WS 2024/25 | LA Bachelor Oberstufe/Sekundarst.II, allg. Schulen",
+        "WS 2024/25 | LA Master Oberstufe/Sekundarst. II,allgem. Schulen",
+        "WS 2024/25 | LA Sonderschulen/Förderschulen",
+        "WS 2024/25 | LA Berufliche Schulen",
+        "WS 2024/25 | LA Oberstufe/Sekundarstufe II, berufliche Schulen",
+        "WS 2024/25 | LA Bachelor Oberstufe/Sekundarst. II, ber. Schulen",
+        "WS 2024/25 | LA Master Oberstufe/Sekundarst. II,berufl. Schulen",
+        "WS 2024/25 | LA Bachelor",
+        "WS 2024/25 | Diplom (KunstH)",
+        "WS 2024/25 | Akademiebrief (KunstH)",
+        "WS 2024/25 | Kirchenmusikprüfung A",
+        "WS 2024/25 | Staatliche Prüfung für künstlerische Abschlüsse",
+        "WS 2024/25 | Sonstiger künstlerischer Abschluss",
+        "WS 2024/25 | Diplom (FH)",
+        "WS 2024/25 | Diplom (FH) - Dolmetscher",
+        "WS 2024/25 | Diplom (FH) - Übersetzer",
+        "WS 2024/25 | Staatliche Laufbahnprüfung (Verwaltung - FH)",
+        "WS 2024/25 | Mehr-Fächer-Bachelor ohne Lehramtsoption",
+        "WS 2024/25 | Bachelor (FH)",
+        "WS 2024/25 | Master an U (o. vorausges. Abschluss) (bis 2009)",
+        "WS 2024/25 | Master (U) (Abschlussprüfung vorausgesetzt)",
+        "WS 2024/25 | Master a. KunstH (o.vorausges.Abschluss) (b. 2009)",
+        "WS 2024/25 | Master (KunstH) (Abschlussprüfung vorausgesetzt)",
+        "WS 2024/25 | Master an FH (o. vorausges. Abschluss) (bis 2009)",
+        "WS 2024/25 | Master (FH) (Abschlussprüfung vorausgesetzt)"
+      ]
+    },
+    "example_access_paths": [
+      "data['WS 2024/25 | Magister']['Deutsche']['männlich']",
+      "data['WS 2024/25 | LA Oberstufe/Sekundarstufe II, allgemeinb. Schulen']['Ausländer']['weiblich']",
+      "data['WS 2024/25 | Keine Abschlussprüfung möglich bzw. angestrebt']['Insgesamt']['Insgesamt']"
+    ]
+  }
+}

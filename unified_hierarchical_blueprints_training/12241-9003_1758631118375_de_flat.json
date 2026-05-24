@@ -1,0 +1,99 @@
+{
+  "file_name": "12241-9003_1758631118375_de_flat.csv",
+  "sheet_name": "12241-9003_1758631118375_de_flat",
+  "title": [
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2019"
+  ],
+  "footnotes": [],
+  "data": {
+    "Hoher Bildungsabschluss": {
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 8.6
+      },
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 7147.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 18162.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 27824.0
+      }
+    },
+    "Insgesamt": {
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 15.3
+      },
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 20899.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 69509.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 22913.0
+      }
+    },
+    "Mittlerer Bildungsabschluss": {
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 15.2
+      },
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 11422.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 38704.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 22397.0
+      }
+    },
+    "Niedriger Bildungsabschluss": {
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": 25.2
+      },
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": 2330.0
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": 12642.0
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": 18760.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Armutsgefährdungsquote von Personen ab 16 Jahren": {
+        "Prozent": "<value>"
+      },
+      "Erfasste Personen ab 16 Jahren": {
+        "Anzahl": "<value>"
+      },
+      "Hochgerechnete Personen ab 16 Jahren": {
+        "1000": "<value>"
+      },
+      "Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.": {
+        "EUR/Jahr": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Hoher Bildungsabschluss",
+        "Insgesamt",
+        "Mittlerer Bildungsabschluss",
+        "Niedriger Bildungsabschluss"
+      ]
+    },
+    "example_access_paths": [
+      "data['Hoher Bildungsabschluss']['Armutsgefährdungsquote von Personen ab 16 Jahren']['Prozent']",
+      "data['Mittlerer Bildungsabschluss']['Hochgerechnete Personen ab 16 Jahren']['1000']",
+      "data['Niedriger Bildungsabschluss']['Nettoäquivalenzeinkommen (Median) v.Pers. ab 16 J.']['EUR/Jahr']"
+    ]
+  }
+}

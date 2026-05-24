@@ -1,0 +1,128 @@
+{
+  "file_name": "47415-0037.xlsx",
+  "sheet_name": "47415-0037",
+  "title": [
+    "Investitionen von Unternehmen: Deutschland, Jahre, Wirtschaftsabschnitte, Größenklassen (Umsatz / tätige Personen)",
+    "Strukturerhebung im Dienstleistungsbereich",
+    "Deutschland",
+    "Investitionen WZ2008 (Abschnitte): Dienstleistungen Umsatzgrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:30:48"
+  ],
+  "data": {
+    "2020 | 2020 | 2020": {
+      "Investitionen": {
+        "EUR": 2020
+      }
+    },
+    "2020 | WZ08-H | Verkehr und Lagerei | unter 250 000 EUR": {
+      "Investitionen": {
+        "EUR": 364617906.0
+      }
+    },
+    "2020 | WZ08-H | Verkehr und Lagerei | 250 000 bis unter 1 Mill. EUR": {
+      "Investitionen": {
+        "EUR": 883529307.0
+      }
+    },
+    "2020 | WZ08-H | Verkehr und Lagerei | 1 Mill. EUR und mehr": {
+      "Investitionen": {
+        "EUR": 28783296047.0
+      }
+    },
+    "2020 | WZ08-J | Information und Kommunikation | unter 250 000 EUR": {
+      "Investitionen": {
+        "EUR": 389322791.0
+      }
+    },
+    "2020 | WZ08-J | Information und Kommunikation | 250 000 bis unter 1 Mill. EUR": {
+      "Investitionen": {
+        "EUR": 876930326.0
+      }
+    },
+    "2020 | WZ08-J | Information und Kommunikation | 1 Mill. EUR und mehr": {
+      "Investitionen": {
+        "EUR": 21510027514.0
+      }
+    },
+    "2020 | WZ08-L | Grundstücks- und Wohnungswesen | unter 250 000 EUR": {
+      "Investitionen": {
+        "EUR": 6377985759.0
+      }
+    },
+    "2020 | WZ08-L | Grundstücks- und Wohnungswesen | 250 000 bis unter 1 Mill. EUR": {
+      "Investitionen": {
+        "EUR": 12882107840.0
+      }
+    },
+    "2020 | WZ08-L | Grundstücks- und Wohnungswesen | 1 Mill. EUR und mehr": {
+      "Investitionen": {
+        "EUR": 36186192696.0
+      }
+    },
+    "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | unter 250 000 EUR": {
+      "Investitionen": {
+        "EUR": 1775736063.0
+      }
+    },
+    "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | 250 000 bis unter 1 Mill. EUR": {
+      "Investitionen": {
+        "EUR": 2956115630.0
+      }
+    },
+    "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | 1 Mill. EUR und mehr": {
+      "Investitionen": {
+        "EUR": 13939809822.0
+      }
+    },
+    "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | unter 250 000 EUR": {
+      "Investitionen": {
+        "EUR": 1206194343.0
+      }
+    },
+    "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | 250 000 bis unter 1 Mill. EUR": {
+      "Investitionen": {
+        "EUR": 1375307056.0
+      }
+    },
+    "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | 1 Mill. EUR und mehr": {
+      "Investitionen": {
+        "EUR": 30272529109.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Investitionen": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "2020 | 2020 | 2020",
+        "2020 | WZ08-H | Verkehr und Lagerei | unter 250 000 EUR",
+        "2020 | WZ08-H | Verkehr und Lagerei | 250 000 bis unter 1 Mill. EUR",
+        "2020 | WZ08-H | Verkehr und Lagerei | 1 Mill. EUR und mehr",
+        "2020 | WZ08-J | Information und Kommunikation | unter 250 000 EUR",
+        "2020 | WZ08-J | Information und Kommunikation | 250 000 bis unter 1 Mill. EUR",
+        "2020 | WZ08-J | Information und Kommunikation | 1 Mill. EUR und mehr",
+        "2020 | WZ08-L | Grundstücks- und Wohnungswesen | unter 250 000 EUR",
+        "2020 | WZ08-L | Grundstücks- und Wohnungswesen | 250 000 bis unter 1 Mill. EUR",
+        "2020 | WZ08-L | Grundstücks- und Wohnungswesen | 1 Mill. EUR und mehr",
+        "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | unter 250 000 EUR",
+        "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | 250 000 bis unter 1 Mill. EUR",
+        "2020 | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | 1 Mill. EUR und mehr",
+        "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | unter 250 000 EUR",
+        "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | 250 000 bis unter 1 Mill. EUR",
+        "2020 | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | 1 Mill. EUR und mehr"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020 | 2020 | 2020']['Investitionen']['EUR']"
+    ]
+  }
+}

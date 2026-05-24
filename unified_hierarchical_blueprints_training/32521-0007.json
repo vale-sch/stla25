@@ -1,0 +1,64 @@
+{
+  "file_name": "32521-0007.xlsx",
+  "sheet_name": "32521-0007",
+  "title": [
+    "Laufende Aufwendungen für den Umweltschutz im Produzierenden Gewerbe (ohne Baugewerbe): Deutschland, Jahre (bis 2019), Güterproduzenten",
+    "Erh. d. laufenden Aufwendungen f. d. Umweltschutz",
+    "Deutschland",
+    "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew. (Tsd. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:37:38"
+  ],
+  "data": {
+    "Vorleistungsgüterproduzenten": {
+      "2013": 5563717.0,
+      "2016": 5708423.0,
+      "2019": 8637850.0
+    },
+    "Investitionsgüterproduzenten": {
+      "2013": 1447010.0,
+      "2016": 1859943.0,
+      "2019": 3313321.0
+    },
+    "Gebrauchsgüterproduzenten": {
+      "2013": 67691.0,
+      "2016": 83371.0,
+      "2019": 178896.0
+    },
+    "Verbrauchsgüterproduzenten": {
+      "2013": 1259512.0,
+      "2016": 1309385.0,
+      "2019": 2469486.0
+    },
+    "Energiegüterproduzenten": {
+      "2013": 5386807.0,
+      "2016": 6476307.0,
+      "2019": 7609597.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2013": "<value>",
+      "2016": "<value>",
+      "2019": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Vorleistungsgüterproduzenten",
+        "Investitionsgüterproduzenten",
+        "Gebrauchsgüterproduzenten",
+        "Verbrauchsgüterproduzenten",
+        "Energiegüterproduzenten"
+      ]
+    },
+    "example_access_paths": [
+      "data['Vorleistungsgüterproduzenten']['2013']",
+      "data['Gebrauchsgüterproduzenten']['2016']",
+      "data['Energiegüterproduzenten']['2019']"
+    ]
+  }
+}

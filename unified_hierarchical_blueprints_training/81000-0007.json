@@ -1,0 +1,157 @@
+{
+  "file_name": "81000-0007.xlsx",
+  "sheet_name": "81000-0007",
+  "title": [
+    "VGR des Bundes - Arbeitnehmerentgelt, Löhne und Gehälter (Inländerkonzept): Deutschland, Jahre",
+    "Volkswirtschaftliche Gesamtrechnungen des Bundes",
+    "Deutschland"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 19:14:45"
+  ],
+  "data": {
+    "Arbeitnehmerentgelt (Inländer) | Mrd. EUR": {
+      "2015": 1598.56,
+      "2016": 1661.627,
+      "2017": 1737.198,
+      "2018": 1820.719,
+      "2019": 1903.786,
+      "2020": 1899.786,
+      "2021": 1968.243,
+      "2022": 2086.449,
+      "2023": 2235.611,
+      "2024": 2357.849
+    },
+    "- Sozialbeiträge der Arbeitgeber | Mrd. EUR": {
+      "2015": 280.047,
+      "2016": 288.371,
+      "2017": 301.522,
+      "2018": 313.792,
+      "2019": 330.796,
+      "2020": 337.553,
+      "2021": 347.704,
+      "2022": 368.168,
+      "2023": 389.944,
+      "2024": 410.613
+    },
+    "= Bruttolöhne und -gehälter (Inländer) | Mrd. EUR": {
+      "2015": 1318.513,
+      "2016": 1373.256,
+      "2017": 1435.676,
+      "2018": 1506.927,
+      "2019": 1572.99,
+      "2020": 1562.233,
+      "2021": 1620.539,
+      "2022": 1718.281,
+      "2023": 1845.667,
+      "2024": 1947.236
+    },
+    "- Abzüge der Arbeitnehmer | Mrd. EUR": {
+      "2015": 422.49,
+      "2016": 441.518,
+      "2017": 463.467,
+      "2018": 486.974,
+      "2019": 503.137,
+      "2020": 495.646,
+      "2021": 509.428,
+      "2022": 543.979,
+      "2023": 560.964,
+      "2024": 591.76
+    },
+    "Sozialbeiträge der Arbeitnehmer | Mrd. EUR": {
+      "2015": 206.398,
+      "2016": 214.397,
+      "2017": 224.838,
+      "2018": 237.574,
+      "2019": 249.43,
+      "2020": 243.946,
+      "2021": 244.628,
+      "2022": 261.354,
+      "2023": 261.646,
+      "2024": 274.505
+    },
+    "= Nettolöhne u. -gehälter (Inländer) | Mrd. EUR": {
+      "2015": 896.023,
+      "2016": 931.738,
+      "2017": 972.209,
+      "2018": 1019.953,
+      "2019": 1069.853,
+      "2020": 1066.587,
+      "2021": 1111.111,
+      "2022": 1174.302,
+      "2023": 1284.703,
+      "2024": 1355.476
+    },
+    "nachrichtl.: Arbeitnehmerentgelt mtl. je Arbeitn. | EUR": {
+      "2015": 3445.0,
+      "2016": 3528.0,
+      "2017": 3629.0,
+      "2018": 3744.0,
+      "2019": 3869.0,
+      "2020": 3879.0,
+      "2021": 4004.0,
+      "2022": 4179.0,
+      "2023": 4436.0,
+      "2024": 4664.0
+    },
+    "Bruttolöhne u. -geh. mtl. je Arbeitn. | EUR": {
+      "2015": 2841.0,
+      "2016": 2915.0,
+      "2017": 2999.0,
+      "2018": 3099.0,
+      "2019": 3196.0,
+      "2020": 3190.0,
+      "2021": 3297.0,
+      "2022": 3441.0,
+      "2023": 3662.0,
+      "2024": 3852.0
+    },
+    "Nettolöhne u. -geh. mtl. je Arbeitn. | EUR": {
+      "2015": 1931.0,
+      "2016": 1978.0,
+      "2017": 2031.0,
+      "2018": 2097.0,
+      "2019": 2174.0,
+      "2020": 2178.0,
+      "2021": 2260.0,
+      "2022": 2352.0,
+      "2023": 2549.0,
+      "2024": 2681.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "Arbeitnehmerentgelt (Inländer) | Mrd. EUR",
+        "- Sozialbeiträge der Arbeitgeber | Mrd. EUR",
+        "= Bruttolöhne und -gehälter (Inländer) | Mrd. EUR",
+        "- Abzüge der Arbeitnehmer | Mrd. EUR",
+        "Sozialbeiträge der Arbeitnehmer | Mrd. EUR",
+        "= Nettolöhne u. -gehälter (Inländer) | Mrd. EUR",
+        "nachrichtl.: Arbeitnehmerentgelt mtl. je Arbeitn. | EUR",
+        "Bruttolöhne u. -geh. mtl. je Arbeitn. | EUR",
+        "Nettolöhne u. -geh. mtl. je Arbeitn. | EUR"
+      ]
+    },
+    "example_access_paths": [
+      "data['Arbeitnehmerentgelt (Inländer) | Mrd. EUR']['2015']",
+      "data['Sozialbeiträge der Arbeitnehmer | Mrd. EUR']['2020']",
+      "data['Nettolöhne u. -geh. mtl. je Arbeitn. | EUR']['2024']"
+    ]
+  }
+}

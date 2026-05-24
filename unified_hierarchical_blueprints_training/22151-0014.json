@@ -1,0 +1,771 @@
+{
+  "file_name": "22151-0014.xlsx",
+  "sheet_name": "22151-0014",
+  "title": [
+    "Empfänger v. Grundsicherung und and. Leistungen aus SGB XII: Deutschland,Berichtsmon.im Quartal,Geschlecht/Altersgruppen/ Ort der Leistungserbringung, Leistungsarten nach dem SGB XII",
+    "Grundsicherung im Alter und bei Erwerbsminderung",
+    "Deutschland",
+    "Empfänger v.Grundsicherung u.and.Leist.aus SGB XII (Anzahl)",
+    "2021 2022 2023 2024 2025 Geschlecht Leistungsarten nach dem SGB XII"
+  ],
+  "footnotes": [
+    "______________",
+    "März 2015:",
+    "Untererfassungen in verschiedenen Ländern, insbesondere in",
+    "Berlin. Für Deutschland beträgt die Untererfassung",
+    "schätzungsweise 10 000 - 15 000 Empfänger von Grundsicherung",
+    "im Alter und bei Erwerbsminderung.",
+    "Juni 2015:",
+    "Untererfassungen in Berlin, Bremen und insbesondere Hessen.",
+    "Für Deutschland beträgt die Untererfassung ca. 900 Empfänger",
+    "von Grundsicherung im Alter und bei Erwerbsminderung.",
+    "März 2017:",
+    "Untererfassungen in verschiedenen Ländern, insbesondere in",
+    "Hessen. Für Deutschland beträgt die Untererfassung ca. 1500",
+    "Empfänger von Grundsicherung im Alter und bei",
+    "Erwerbsminderung.",
+    "Leistungsarten nach dem SGB XII:",
+    "Mehrfachzählungen möglich.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:46:26"
+  ],
+  "data": {
+    "männlich | SOZ-03 | Hilfe zum Lebensunterhalt": {
+      "2021": {
+        "März": 33050.0,
+        "Juni": 33325.0,
+        "September": 33435.0,
+        "Dezember": 34790.0
+      },
+      "2022": {
+        "März": 35580.0,
+        "Juni": 35730.0,
+        "September": 34450.0,
+        "Dezember": 34030.0
+      },
+      "2023": {
+        "März": 36340.0,
+        "Juni": 36190.0,
+        "September": 34745.0,
+        "Dezember": 34510.0
+      },
+      "2024": {
+        "März": 37035.0,
+        "Juni": 37315.0,
+        "September": 36705.0,
+        "Dezember": 36660.0
+      },
+      "2025": {
+        "März": 37400.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-05 | Hilfen zur Gesundheit": {
+      "2021": {
+        "März": 16870.0,
+        "Juni": 16545.0,
+        "September": 16235.0,
+        "Dezember": 15915.0
+      },
+      "2022": {
+        "März": 15495.0,
+        "Juni": 18205.0,
+        "September": 21425.0,
+        "Dezember": 22560.0
+      },
+      "2023": {
+        "März": 23610.0,
+        "Juni": 24085.0,
+        "September": 24290.0,
+        "Dezember": 24210.0
+      },
+      "2024": {
+        "März": 24820.0,
+        "Juni": 24895.0,
+        "September": 25125.0,
+        "Dezember": 25375.0
+      },
+      "2025": {
+        "März": 25685.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-06 | Eingliederungshilfe für behinderte Menschen": {
+      "2021": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2022": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2023": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2024": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2025": {
+        "März": "-",
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-07 | Hilfe zur Pflege": {
+      "2021": {
+        "März": 43425.0,
+        "Juni": 44060.0,
+        "September": 43385.0,
+        "Dezember": 43880.0
+      },
+      "2022": {
+        "März": 44160.0,
+        "Juni": 43910.0,
+        "September": 42440.0,
+        "Dezember": 42170.0
+      },
+      "2023": {
+        "März": 44935.0,
+        "Juni": 44835.0,
+        "September": 43525.0,
+        "Dezember": 43415.0
+      },
+      "2024": {
+        "März": 45525.0,
+        "Juni": 46365.0,
+        "September": 45850.0,
+        "Dezember": 45775.0
+      },
+      "2025": {
+        "März": 46305.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten": {
+      "2021": {
+        "März": 1650.0,
+        "Juni": 1600.0,
+        "September": 1585.0,
+        "Dezember": 1680.0
+      },
+      "2022": {
+        "März": 1630.0,
+        "Juni": 1605.0,
+        "September": 1580.0,
+        "Dezember": 1510.0
+      },
+      "2023": {
+        "März": 1605.0,
+        "Juni": 1595.0,
+        "September": 1555.0,
+        "Dezember": 1485.0
+      },
+      "2024": {
+        "März": 1560.0,
+        "Juni": 1580.0,
+        "September": 1490.0,
+        "Dezember": 1540.0
+      },
+      "2025": {
+        "März": 1500.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-09 | Hilfe in anderen Lebenslagen": {
+      "2021": {
+        "März": 9120.0,
+        "Juni": 9190.0,
+        "September": 8840.0,
+        "Dezember": 9015.0
+      },
+      "2022": {
+        "März": 8950.0,
+        "Juni": 9145.0,
+        "September": 9145.0,
+        "Dezember": 9170.0
+      },
+      "2023": {
+        "März": 8930.0,
+        "Juni": 8940.0,
+        "September": 8900.0,
+        "Dezember": 8935.0
+      },
+      "2024": {
+        "März": 8920.0,
+        "Juni": 8980.0,
+        "September": 8880.0,
+        "Dezember": 8820.0
+      },
+      "2025": {
+        "März": 8835.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "männlich | SOZ-09 | Insgesamt": {
+      "2021": {
+        "März": 65790.0,
+        "Juni": 66195.0,
+        "September": 65060.0,
+        "Dezember": 65610.0
+      },
+      "2022": {
+        "März": 65595.0,
+        "Juni": 68270.0,
+        "September": 69970.0,
+        "Dezember": 70860.0
+      },
+      "2023": {
+        "März": 74520.0,
+        "Juni": 74905.0,
+        "September": 73800.0,
+        "Dezember": 73845.0
+      },
+      "2024": {
+        "März": 76805.0,
+        "Juni": 77715.0,
+        "September": 77180.0,
+        "Dezember": 77375.0
+      },
+      "2025": {
+        "März": 78335.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-03 | Hilfe zum Lebensunterhalt": {
+      "2021": {
+        "März": 32850.0,
+        "Juni": 33065.0,
+        "September": 33210.0,
+        "Dezember": 35530.0
+      },
+      "2022": {
+        "März": 37140.0,
+        "Juni": 37320.0,
+        "September": 34910.0,
+        "Dezember": 34515.0
+      },
+      "2023": {
+        "März": 38445.0,
+        "Juni": 38185.0,
+        "September": 35830.0,
+        "Dezember": 35215.0
+      },
+      "2024": {
+        "März": 39760.0,
+        "Juni": 39980.0,
+        "September": 38645.0,
+        "Dezember": 38560.0
+      },
+      "2025": {
+        "März": 39600.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-05 | Hilfen zur Gesundheit": {
+      "2021": {
+        "März": 23690.0,
+        "Juni": 23250.0,
+        "September": 22875.0,
+        "Dezember": 22445.0
+      },
+      "2022": {
+        "März": 21950.0,
+        "Juni": 30565.0,
+        "September": 40385.0,
+        "Dezember": 43915.0
+      },
+      "2023": {
+        "März": 47030.0,
+        "Juni": 48270.0,
+        "September": 48915.0,
+        "Dezember": 49145.0
+      },
+      "2024": {
+        "März": 51265.0,
+        "Juni": 51670.0,
+        "September": 52465.0,
+        "Dezember": 53630.0
+      },
+      "2025": {
+        "März": 54835.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-06 | Eingliederungshilfe für behinderte Menschen": {
+      "2021": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2022": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2023": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2024": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2025": {
+        "März": "-",
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-07 | Hilfe zur Pflege": {
+      "2021": {
+        "März": 51510.0,
+        "Juni": 52420.0,
+        "September": 51150.0,
+        "Dezember": 52420.0
+      },
+      "2022": {
+        "März": 53485.0,
+        "Juni": 53330.0,
+        "September": 50695.0,
+        "Dezember": 50430.0
+      },
+      "2023": {
+        "März": 54865.0,
+        "Juni": 54730.0,
+        "September": 52435.0,
+        "Dezember": 51985.0
+      },
+      "2024": {
+        "März": 56335.0,
+        "Juni": 56915.0,
+        "September": 55740.0,
+        "Dezember": 55625.0
+      },
+      "2025": {
+        "März": 56645.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten": {
+      "2021": {
+        "März": 350.0,
+        "Juni": 345.0,
+        "September": 345.0,
+        "Dezember": 360.0
+      },
+      "2022": {
+        "März": 360.0,
+        "Juni": 335.0,
+        "September": 340.0,
+        "Dezember": 340.0
+      },
+      "2023": {
+        "März": 380.0,
+        "Juni": 365.0,
+        "September": 350.0,
+        "Dezember": 340.0
+      },
+      "2024": {
+        "März": 370.0,
+        "Juni": 375.0,
+        "September": 375.0,
+        "Dezember": 380.0
+      },
+      "2025": {
+        "März": 380.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-09 | Hilfe in anderen Lebenslagen": {
+      "2021": {
+        "März": 10575.0,
+        "Juni": 10565.0,
+        "September": 10245.0,
+        "Dezember": 10300.0
+      },
+      "2022": {
+        "März": 10320.0,
+        "Juni": 10685.0,
+        "September": 10725.0,
+        "Dezember": 10800.0
+      },
+      "2023": {
+        "März": 10515.0,
+        "Juni": 10590.0,
+        "September": 10620.0,
+        "Dezember": 10520.0
+      },
+      "2024": {
+        "März": 10700.0,
+        "Juni": 10715.0,
+        "September": 10675.0,
+        "Dezember": 10575.0
+      },
+      "2025": {
+        "März": 10690.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "weiblich | SOZ-09 | Insgesamt": {
+      "2021": {
+        "März": 76420.0,
+        "Juni": 77030.0,
+        "September": 75345.0,
+        "Dezember": 76415.0
+      },
+      "2022": {
+        "März": 77255.0,
+        "Juni": 86050.0,
+        "September": 93220.0,
+        "Dezember": 96430.0
+      },
+      "2023": {
+        "März": 103840.0,
+        "Juni": 104990.0,
+        "September": 103345.0,
+        "Dezember": 103610.0
+      },
+      "2024": {
+        "März": 110330.0,
+        "Juni": 111140.0,
+        "September": 110700.0,
+        "Dezember": 111670.0
+      },
+      "2025": {
+        "März": 114035.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-03 | Hilfe zum Lebensunterhalt": {
+      "2021": {
+        "März": 65900.0,
+        "Juni": 66390.0,
+        "September": 66645.0,
+        "Dezember": 70320.0
+      },
+      "2022": {
+        "März": 72720.0,
+        "Juni": 73055.0,
+        "September": 69360.0,
+        "Dezember": 68540.0
+      },
+      "2023": {
+        "März": 74780.0,
+        "Juni": 74380.0,
+        "September": 70575.0,
+        "Dezember": 69725.0
+      },
+      "2024": {
+        "März": 76795.0,
+        "Juni": 77295.0,
+        "September": 75350.0,
+        "Dezember": 75220.0
+      },
+      "2025": {
+        "März": 77000.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-05 | Hilfen zur Gesundheit": {
+      "2021": {
+        "März": 40560.0,
+        "Juni": 39790.0,
+        "September": 39105.0,
+        "Dezember": 38360.0
+      },
+      "2022": {
+        "März": 37445.0,
+        "Juni": 48770.0,
+        "September": 61810.0,
+        "Dezember": 66475.0
+      },
+      "2023": {
+        "März": 70640.0,
+        "Juni": 72355.0,
+        "September": 73205.0,
+        "Dezember": 73355.0
+      },
+      "2024": {
+        "März": 76080.0,
+        "Juni": 76565.0,
+        "September": 77590.0,
+        "Dezember": 79005.0
+      },
+      "2025": {
+        "März": 80520.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-06 | Eingliederungshilfe für behinderte Menschen": {
+      "2021": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2022": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2023": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2024": {
+        "März": "-",
+        "Juni": "-",
+        "September": "-",
+        "Dezember": "-"
+      },
+      "2025": {
+        "März": "-",
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-07 | Hilfe zur Pflege": {
+      "2021": {
+        "März": 94930.0,
+        "Juni": 96480.0,
+        "September": 94535.0,
+        "Dezember": 96300.0
+      },
+      "2022": {
+        "März": 97645.0,
+        "Juni": 97240.0,
+        "September": 93135.0,
+        "Dezember": 92600.0
+      },
+      "2023": {
+        "März": 99800.0,
+        "Juni": 99565.0,
+        "September": 95955.0,
+        "Dezember": 95400.0
+      },
+      "2024": {
+        "März": 101860.0,
+        "Juni": 103280.0,
+        "September": 101595.0,
+        "Dezember": 101400.0
+      },
+      "2025": {
+        "März": 102955.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten": {
+      "2021": {
+        "März": 2000.0,
+        "Juni": 1945.0,
+        "September": 1925.0,
+        "Dezember": 2040.0
+      },
+      "2022": {
+        "März": 1990.0,
+        "Juni": 1940.0,
+        "September": 1920.0,
+        "Dezember": 1850.0
+      },
+      "2023": {
+        "März": 1985.0,
+        "Juni": 1960.0,
+        "September": 1905.0,
+        "Dezember": 1825.0
+      },
+      "2024": {
+        "März": 1930.0,
+        "Juni": 1955.0,
+        "September": 1865.0,
+        "Dezember": 1920.0
+      },
+      "2025": {
+        "März": 1880.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-09 | Hilfe in anderen Lebenslagen": {
+      "2021": {
+        "März": 19695.0,
+        "Juni": 19755.0,
+        "September": 19085.0,
+        "Dezember": 19310.0
+      },
+      "2022": {
+        "März": 19270.0,
+        "Juni": 19835.0,
+        "September": 19870.0,
+        "Dezember": 19970.0
+      },
+      "2023": {
+        "März": 19445.0,
+        "Juni": 19530.0,
+        "September": 19520.0,
+        "Dezember": 19455.0
+      },
+      "2024": {
+        "März": 19620.0,
+        "Juni": 19695.0,
+        "September": 19555.0,
+        "Dezember": 19395.0
+      },
+      "2025": {
+        "März": 19525.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | SOZ-09 | Insgesamt": {
+      "2021": {
+        "März": 142210.0,
+        "Juni": 143220.0,
+        "September": 140405.0,
+        "Dezember": 142025.0
+      },
+      "2022": {
+        "März": 142845.0,
+        "Juni": 154320.0,
+        "September": 163190.0,
+        "Dezember": 167290.0
+      },
+      "2023": {
+        "März": 178355.0,
+        "Juni": 179895.0,
+        "September": 177145.0,
+        "Dezember": 177455.0
+      },
+      "2024": {
+        "März": 187135.0,
+        "Juni": 188860.0,
+        "September": 187880.0,
+        "Dezember": 189050.0
+      },
+      "2025": {
+        "März": 192375.0,
+        "Juni": "...",
+        "September": "...",
+        "Dezember": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2021": {
+        "März": "<value>",
+        "Juni": "<value>",
+        "September": "<value>",
+        "Dezember": "<value>"
+      },
+      "2022": {
+        "März": "<value>",
+        "Juni": "<value>",
+        "September": "<value>",
+        "Dezember": "<value>"
+      },
+      "2023": {
+        "März": "<value>",
+        "Juni": "<value>",
+        "September": "<value>",
+        "Dezember": "<value>"
+      },
+      "2024": {
+        "März": "<value>",
+        "Juni": "<value>",
+        "September": "<value>",
+        "Dezember": "<value>"
+      },
+      "2025": {
+        "März": "<value>",
+        "Juni": "<value>",
+        "September": "<value>",
+        "Dezember": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 21,
+      "total_count": 21,
+      "sampled_headers": [
+        "männlich | SOZ-03 | Hilfe zum Lebensunterhalt",
+        "männlich | SOZ-05 | Hilfen zur Gesundheit",
+        "männlich | SOZ-06 | Eingliederungshilfe für behinderte Menschen",
+        "männlich | SOZ-07 | Hilfe zur Pflege",
+        "männlich | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten",
+        "männlich | SOZ-09 | Hilfe in anderen Lebenslagen",
+        "männlich | SOZ-09 | Insgesamt",
+        "weiblich | SOZ-03 | Hilfe zum Lebensunterhalt",
+        "weiblich | SOZ-05 | Hilfen zur Gesundheit",
+        "weiblich | SOZ-06 | Eingliederungshilfe für behinderte Menschen",
+        "weiblich | SOZ-07 | Hilfe zur Pflege",
+        "weiblich | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten",
+        "weiblich | SOZ-09 | Hilfe in anderen Lebenslagen",
+        "weiblich | SOZ-09 | Insgesamt",
+        "Insgesamt | SOZ-03 | Hilfe zum Lebensunterhalt",
+        "Insgesamt | SOZ-05 | Hilfen zur Gesundheit",
+        "Insgesamt | SOZ-06 | Eingliederungshilfe für behinderte Menschen",
+        "Insgesamt | SOZ-07 | Hilfe zur Pflege",
+        "Insgesamt | SOZ-08 | Hilfe bei der Überwindung bes.soz. Schwierigkeiten",
+        "Insgesamt | SOZ-09 | Hilfe in anderen Lebenslagen",
+        "Insgesamt | SOZ-09 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['männlich | SOZ-03 | Hilfe zum Lebensunterhalt']['2021']['März']",
+      "data['weiblich | SOZ-07 | Hilfe zur Pflege']['2023']['September']",
+      "data['Insgesamt | SOZ-09 | Insgesamt']['2025']['Dezember']"
+    ]
+  }
+}

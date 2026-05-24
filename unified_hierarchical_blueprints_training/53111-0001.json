@@ -1,0 +1,7180 @@
+{
+  "file_name": "53111-0001.xlsx",
+  "sheet_name": "53111-0001",
+  "title": [
+    "Handwerksunternehmen, Tätige Personen, Umsatz: Deutschland, Jahre (bis 2019), Handwerksarten, Gewerbegruppen und Gewerbezweige",
+    "Handwerkszählung",
+    "Deutschland",
+    "Geringfügig entlohnte Beschäftigte Handwerksunternehmen Jahr Handwerksarten Gewerbegruppen und Gewerbezweige Sozialversicherungspflichtig Beschäftigte Tätige Personen Tätige Personen je Unternehmen Umsatz Umsatz je tätige Person"
+  ],
+  "footnotes": [
+    "______________",
+    "Handwerksunternehmen:",
+    "Nur Unternehmen (einschließlich der inzwischen inaktiven",
+    "Unternehmen) mit steuerbarem Umsatz aus Lieferungen und",
+    "Leistungen und/oder mit sozialversicherungspflichtig",
+    "Beschäftigten im Berichtsjahr.",
+    "Ab dem Berichtsjahr 2015 werden zusätzlich auch Unternehmen",
+    "mit nur geringfügig entlohnten Beschäftigten einbezogen.",
+    "Tätige Personen:",
+    "Bis 2013: Stand am 31.12. des Berichtsjahres,",
+    "ab 2014: Jahresdurchschnitt;",
+    "einschließlich tätiger Unternehmer (geschätzt).",
+    "Umsatz:",
+    "Mit geschätzten Umsätzen bei Organschaftsmitgliedern;",
+    "ohne Umsatzsteuer.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:16:53"
+  ],
+  "data": {
+    "2019 | 2019": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2019
+      },
+      "Tätige Personen": {
+        "Anzahl": 2019
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2019
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2019
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2019
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2019
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 2019
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Insgesamt": {
+      "Handwerksunternehmen": {
+        "Anzahl": 439061.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4300229.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3413297.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 430241.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 10.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 577632938.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 134326.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | und zwar:": {},
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Bauhauptgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 70870.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 767588.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 648653.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 45675.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 117057572.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 152501.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Maurer und Betonbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 32812.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 391433.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 335405.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 22122.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 67369583.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 172110.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Zimmerer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 13851.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 93226.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 71849.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 7009.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12058356.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 129345.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Dachdecker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 13654.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 96743.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 76088.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6569.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10552874.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109082.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Straßenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 5977.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 135790.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 123174.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6488.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 23.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21297976.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 156845.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Wärme-, Kälte- und Schallschutzisolierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1271.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13811.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 11573.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 919.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1882451.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 136301.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Brunnenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 463.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5318.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4434.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 404.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 831332.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 156324.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Gerüstbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2842.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31267.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 26130.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2164.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3065000.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 98027.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Betonstein- und Terrazzohersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Ausbaugewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 164121.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1314204.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1040613.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 103732.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 152671886.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 116171.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Ofen- und Luftheizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1853.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7653.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4824.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 920.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 936466.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122366.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Stuckateure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4694.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31664.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 24426.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2337.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3283003.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 103683.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Maler und Lackierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 34035.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 212916.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 160702.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 16808.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17357919.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81525.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Klempner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3533.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 23186.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 17520.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2045.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2694051.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 116193.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Installateur und Heizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 42960.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 341239.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 269539.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 27370.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 43020238.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 126071.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Elektrotechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 44218.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 468098.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 388387.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 34191.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 58106771.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 124134.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Tischler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 29527.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 205621.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 157172.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 17719.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24621374.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 119742.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glaser": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3301.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 23827.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 18043.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2342.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2652064.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111305.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Fliesen-, Platten- und Mosaikleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Estrichleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Parkettleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Rollladen- und Sonnenschutztechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Raumausstatter": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Handwerke für den gewerblichen Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 45091.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 619547.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 524101.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 48915.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 92266870.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 148926.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metallbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 20979.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 243967.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 202076.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 20217.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32200042.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 131985.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Chirurgiemechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 186.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7025.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 6428.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 406.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 38.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1571718.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 223732.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Feinwerkmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 12009.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 232044.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 201974.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 17708.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 19.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32118117.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 138414.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kälteanlagenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38508.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 33949.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2116.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6472012.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 168069.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Informationstechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4486.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 35498.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 27619.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3232.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6086006.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 171446.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Land- und Baumaschinenmechatroniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3651.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 42355.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 35014.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3560.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10791469.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 254786.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Büchsenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 284.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1938.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1428.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 218.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 400504.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 206658.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Elektromaschinenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 888.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15427.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13358.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1159.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2197395.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 142438.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Seiler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 62.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1954.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1722.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 170.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 345820.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 176981.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glasbläser und Glasapparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 164.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 831.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 533.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 129.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 83787.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 100827.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Behälter- und Apparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metallbildner": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Galvaniseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metall- und Glockengießer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Präzisionswerkzeugmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Modellbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Böttcher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Gebäudereiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glasveredler": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Feinoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glas- und Porzellanmaler": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Edelsteinschleifer und -graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Buchbinder": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Print- und Medientechnologen": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Siebdrucker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Flexografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Schilder- und Lichtreklamehersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kraftfahrzeuggewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 52311.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 589997.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 478683.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 56113.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 148639348.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 251932.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Karosserie- und Fahrzeugbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3681.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 40270.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 33274.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3132.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6648160.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 165090.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Zweiradmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2674.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 20198.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 14782.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2619.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3745375.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 185433.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kraftfahrzeugtechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 45514.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 523391.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 425552.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 49755.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 137322100.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 262370.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Mechaniker für Reifen- und Vulkanisationstechnik": {
+      "Handwerksunternehmen": {
+        "Anzahl": 442.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6138.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5075.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 607.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 923713.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 150491.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Lebensmittelgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 20270.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 513131.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 384962.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 106862.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 25.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 38509310.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 75048.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Bäcker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 9183.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 323100.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 245797.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 67723.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 35.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16565863.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 51272.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Konditoren": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2081.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38598.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 25343.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 11041.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 19.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1826333.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 47317.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Fleischer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 9006.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 151433.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 113822.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 28098.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 20117114.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 132845.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Müller": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Brauer und Mälzer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Weinküfer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Gesundheitsgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 19659.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 207389.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 161190.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 24997.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17476204.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 84268.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Augenoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7930.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 63975.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 48177.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6978.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5759810.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 90032.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Hörakustiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1275.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 17857.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 15384.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1088.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2000846.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112048.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Orthopädietechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1436.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 46465.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 41559.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3406.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4695658.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 101058.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Orthopädieschuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1911.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15176.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 10781.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2390.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1077748.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 71017.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Zahntechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7107.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 63916.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 45289.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 11135.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3942142.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 61677.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Handwerke für den privaten Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 66739.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 288373.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 175095.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 43947.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 11011748.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 38186.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Steinmetzen und Steinbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4324.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 21796.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 14005.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3239.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1921616.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 88164.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Schornsteinfeger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7571.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 21531.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 11348.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2592.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1557426.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 72334.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Boots- und Schiffbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 376.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4007.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3382.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 232.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 632064.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 157740.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Friseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 54468.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 241039.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 146360.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 37884.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6900642.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 28629.0
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Uhrmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Gold- und Silberschmiede": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Drechsler (Elfenbeinschn.) und Holzspielzeugmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Holzbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Korb- und Flechtwerkgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Maßschneider": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Textilgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Modisten": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Weber": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Segelmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kürschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Schuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Sattler und Feintäschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Textilreiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Wachszieher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Fotografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Keramiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Orgel- und Harmoniumbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Klavier- und Cembalobauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Handzuginstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Geigenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Bogenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metallblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Holzblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Zupfinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Vergolder": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Insgesamt": {
+      "Handwerksunternehmen": {
+        "Anzahl": 121235.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1090487.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 693988.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 271364.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 56418353.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 51737.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | und zwar:": {},
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Bauhauptgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 526.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 3547.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2635.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 370.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 418210.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 117905.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Maurer und Betonbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Zimmerer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Dachdecker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Straßenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Wärme-, Kälte- und Schallschutzisolierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Brunnenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Gerüstbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Betonstein- und Terrazzohersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 526.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 3547.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2635.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 370.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 418210.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 117905.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Ausbaugewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 66298.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 214632.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 123765.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 22636.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19520657.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 90949.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Ofen- und Luftheizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Stuckateure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Maler und Lackierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Klempner": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Installateur und Heizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Elektrotechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Tischler": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Glaser": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Fliesen-, Platten- und Mosaikleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 38703.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 108604.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 58865.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 9945.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9045466.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 83289.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Estrichleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3860.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 18967.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13098.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1907.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2315768.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122095.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Parkettleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4675.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15757.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9485.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1460.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1565925.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 99380.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Rollladen- und Sonnenschutztechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3173.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 19221.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13824.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2088.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2465241.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 128258.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Raumausstatter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 15887.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 52083.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 28493.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 7236.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4128257.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 79263.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Handwerke für den gewerblichen Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 32731.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 759765.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 496441.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 229606.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 23.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26062389.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 34303.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Metallbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Chirurgiemechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Feinwerkmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Kälteanlagenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Informationstechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Land- und Baumaschinenmechatroniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Büchsenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Elektromaschinenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Seiler": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Glasbläser und Glasapparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Behälter- und Apparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 971.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7071.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5583.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 483.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 841062.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 118945.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Metallbildner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1962.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1407.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 162.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 199670.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 101769.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Galvaniseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 379.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 10039.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 8992.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 661.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 26.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1046242.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 104218.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Metall- und Glockengießer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 120.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2022.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1773.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 125.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 248275.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122787.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Präzisionswerkzeugmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 404.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4023.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3213.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 392.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 10.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 450865.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112072.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Modellbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 698.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 10324.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9027.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 573.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 15.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1170808.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 113406.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Böttcher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 253.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 182.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 31.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26836.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 106071.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Gebäudereiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 25706.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 694605.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 445984.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 222235.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 27.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19454938.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 28009.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Glasveredler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 146.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 972.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 682.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 137.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 90763.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 93378.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Feinoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 36.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 404.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 347.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 21.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 48718.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 120589.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Glas- und Porzellanmaler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 57.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 256.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 159.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17434.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 68102.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Edelsteinschleifer und -graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 52.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 117.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 48.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 14.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4973.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 42504.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Buchbinder": {
+      "Handwerksunternehmen": {
+        "Anzahl": 425.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2090.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1210.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 441.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 104226.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 49869.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Print- und Medientechnologen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 733.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 8862.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5684.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2407.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 922290.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 104072.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Siebdrucker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 266.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2852.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2196.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 378.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 256218.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 89838.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Flexografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 73.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 391.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 243.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 70.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 29970.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 76650.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Schilder- und Lichtreklamehersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2246.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13522.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9711.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1439.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1149101.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 84980.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Kraftfahrzeuggewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Karosserie- und Fahrzeugbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Zweiradmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Kraftfahrzeugtechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Mechaniker für Reifen- und Vulkanisationstechnik": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Lebensmittelgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1216.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 16995.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 11580.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 4113.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3209237.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 188834.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Bäcker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Konditoren": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Fleischer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Müller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 422.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4687.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3393.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 846.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1843438.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 393309.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Brauer und Mälzer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 709.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 11719.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 7826.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3133.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1288277.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109931.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Weinküfer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 85.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 589.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 361.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 134.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 77522.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 131616.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Gesundheitsgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Augenoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Hörakustiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Orthopädietechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Orthopädieschuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Zahntechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Handwerke für den privaten Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 20464.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 95548.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 59567.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 14639.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7207860.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 75437.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Steinmetzen und Steinbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Schornsteinfeger": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Boots- und Schiffbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Friseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Uhrmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1617.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7443.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4662.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1098.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1230808.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 165365.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 417.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2201.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1467.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 309.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 171553.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 77943.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Gold- und Silberschmiede": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2872.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 9904.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5510.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1346.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1158734.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 116997.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Drechsler (Elfenbeinschn.) und Holzspielzeugmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 523.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1903.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1089.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 269.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 109587.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 57586.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Holzbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 210.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 452.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 191.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 47.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 27120.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 60000.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Korb- und Flechtwerkgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 74.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 216.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 97.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 44.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13313.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 61634.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Maßschneider": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2016.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7756.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4354.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1311.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 459167.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 59202.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Textilgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 329.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1458.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 781.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 328.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 108648.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74519.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Modisten": {
+      "Handwerksunternehmen": {
+        "Anzahl": 87.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 292.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 149.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 53.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19644.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 67274.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Weber": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Segelmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 190.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1054.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 744.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 114.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 127457.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 120927.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Kürschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 189.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 677.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 330.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 152.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 37107.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 54811.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Schuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1070.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4259.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2514.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 642.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 281257.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 66038.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Sattler und Feintäschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1277.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5506.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3574.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 594.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 446687.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81127.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Textilreiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1743.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31057.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 23462.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 5776.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 18.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1652470.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 53208.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Wachszieher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 32.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 390.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 309.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 48.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 36567.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 93762.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Fotografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 5646.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 14010.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 6549.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1587.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 828361.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 59126.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Keramiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 411.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1464.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 780.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 253.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 65517.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 44752.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Orgel- und Harmoniumbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 298.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1315.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 822.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 185.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 85194.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 64786.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Klavier- und Cembalobauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 403.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1149.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 579.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 155.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 115896.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 100867.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Handzuginstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 197.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 130.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 30.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21940.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111371.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Geigenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 737.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 263.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 71.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 52870.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 71737.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Bogenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 31.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 128.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 81.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 16.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7126.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 55672.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Metallblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 152.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 654.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 421.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 76.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 61695.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 94335.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Holzblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 155.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 554.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 324.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 68.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 44102.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 79606.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Zupfinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 165.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 378.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 179.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 27.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21156.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 55968.0
+      }
+    },
+    "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Vergolder": {
+      "Handwerksunternehmen": {
+        "Anzahl": 138.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 394.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 206.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 40.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23884.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 60619.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Insgesamt": {
+      "Handwerksunternehmen": {
+        "Anzahl": 560296.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5390716.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4107285.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 701605.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 10.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 634051291.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 117619.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | und zwar:": {},
+    "Handwerk insgesamt | Handwerk insgesamt | Bauhauptgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 71396.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 771135.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 651288.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 46045.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 117475782.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 152341.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Maurer und Betonbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 32812.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 391433.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 335405.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 22122.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 67369583.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 172110.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Zimmerer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 13851.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 93226.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 71849.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 7009.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 12058356.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 129345.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Dachdecker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 13654.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 96743.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 76088.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6569.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10552874.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109082.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Straßenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 5977.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 135790.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 123174.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6488.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 23.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21297976.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 156845.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Wärme-, Kälte- und Schallschutzisolierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1271.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13811.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 11573.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 919.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1882451.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 136301.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Brunnenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 463.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5318.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4434.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 404.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 831332.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 156324.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Gerüstbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2842.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31267.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 26130.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2164.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3065000.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 98027.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Betonstein- und Terrazzohersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 526.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 3547.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2635.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 370.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 418210.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 117905.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Ausbaugewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 230419.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1528836.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1164378.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 126368.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 172192543.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112630.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Ofen- und Luftheizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1853.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7653.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4824.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 920.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 936466.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122366.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Stuckateure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4694.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31664.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 24426.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2337.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3283003.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 103683.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Maler und Lackierer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 34035.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 212916.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 160702.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 16808.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17357919.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81525.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Klempner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3533.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 23186.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 17520.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2045.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2694051.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 116193.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Installateur und Heizungsbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 42960.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 341239.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 269539.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 27370.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 43020238.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 126071.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Elektrotechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 44218.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 468098.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 388387.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 34191.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 58106771.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 124134.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Tischler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 29527.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 205621.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 157172.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 17719.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 24621374.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 119742.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Glaser": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3301.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 23827.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 18043.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2342.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2652064.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111305.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Fliesen-, Platten- und Mosaikleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 38703.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 108604.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 58865.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 9945.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 9045466.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 83289.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Estrichleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3860.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 18967.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13098.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1907.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2315768.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122095.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Parkettleger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4675.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15757.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9485.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1460.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1565925.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 99380.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Rollladen- und Sonnenschutztechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3173.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 19221.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13824.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2088.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2465241.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 128258.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Raumausstatter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 15887.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 52083.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 28493.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 7236.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4128257.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 79263.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Handwerke für den gewerblichen Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 77822.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1379312.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1020542.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 278521.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 18.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 118329259.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 85789.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Metallbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 20979.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 243967.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 202076.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 20217.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32200042.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 131985.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Chirurgiemechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 186.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7025.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 6428.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 406.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 38.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1571718.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 223732.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Feinwerkmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 12009.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 232044.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 201974.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 17708.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 19.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 32118117.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 138414.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Kälteanlagenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38508.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 33949.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2116.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 16.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6472012.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 168069.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Informationstechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4486.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 35498.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 27619.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3232.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6086006.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 171446.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Land- und Baumaschinenmechatroniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3651.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 42355.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 35014.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3560.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 10791469.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 254786.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Büchsenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 284.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1938.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1428.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 218.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 400504.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 206658.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Elektromaschinenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 888.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15427.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 13358.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1159.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2197395.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 142438.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Seiler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 62.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1954.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1722.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 170.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 345820.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 176981.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Glasbläser und Glasapparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 164.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 831.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 533.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 129.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 83787.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 100827.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Behälter- und Apparatebauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 971.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7071.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5583.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 483.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 841062.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 118945.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Metallbildner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1962.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1407.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 162.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 199670.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 101769.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Galvaniseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 379.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 10039.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 8992.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 661.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 26.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1046242.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 104218.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Metall- und Glockengießer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 120.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2022.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1773.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 125.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 248275.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 122787.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Präzisionswerkzeugmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 404.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4023.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3213.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 392.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 10.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 450865.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112072.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Modellbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 698.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 10324.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9027.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 573.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 15.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1170808.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 113406.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Böttcher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 253.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 182.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 31.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 26836.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 106071.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Gebäudereiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 25706.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 694605.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 445984.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 222235.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 27.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19454938.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 28009.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Glasveredler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 146.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 972.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 682.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 137.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 90763.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 93378.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Feinoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 36.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 404.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 347.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 21.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 48718.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 120589.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Glas- und Porzellanmaler": {
+      "Handwerksunternehmen": {
+        "Anzahl": 57.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 256.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 159.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17434.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 68102.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Edelsteinschleifer und -graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 52.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 117.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 48.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 14.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4973.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 42504.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Buchbinder": {
+      "Handwerksunternehmen": {
+        "Anzahl": 425.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2090.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1210.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 441.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 104226.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 49869.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Print- und Medientechnologen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 733.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 8862.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5684.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2407.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 922290.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 104072.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Siebdrucker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 266.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2852.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2196.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 378.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 256218.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 89838.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Flexografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 73.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 391.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 243.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 70.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 29970.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 76650.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Schilder- und Lichtreklamehersteller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2246.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 13522.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 9711.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1439.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1149101.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 84980.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Kraftfahrzeuggewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 52311.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 589997.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 478683.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 56113.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 148639348.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 251932.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Karosserie- und Fahrzeugbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 3681.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 40270.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 33274.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3132.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6648160.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 165090.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Zweiradmechaniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2674.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 20198.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 14782.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2619.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3745375.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 185433.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Kraftfahrzeugtechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 45514.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 523391.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 425552.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 49755.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 137322100.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 262370.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Mechaniker für Reifen- und Vulkanisationstechnik": {
+      "Handwerksunternehmen": {
+        "Anzahl": 442.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 6138.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5075.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 607.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 923713.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 150491.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Lebensmittelgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 21486.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 530126.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 396542.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 110975.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 25.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 41718547.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 78696.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Bäcker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 9183.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 323100.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 245797.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 67723.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 35.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 16565863.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 51272.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Konditoren": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2081.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 38598.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 25343.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 11041.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 19.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1826333.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 47317.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Fleischer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 9006.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 151433.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 113822.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 28098.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 20117114.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 132845.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Müller": {
+      "Handwerksunternehmen": {
+        "Anzahl": 422.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4687.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3393.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 846.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1843438.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 393309.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Brauer und Mälzer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 709.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 11719.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 7826.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3133.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 17.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1288277.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 109931.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Weinküfer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 85.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 589.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 361.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 134.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 7.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 77522.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 131616.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Gesundheitsgewerbe": {
+      "Handwerksunternehmen": {
+        "Anzahl": 19659.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 207389.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 161190.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 24997.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 17476204.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 84268.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Augenoptiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7930.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 63975.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 48177.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 6978.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 5759810.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 90032.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Hörakustiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1275.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 17857.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 15384.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1088.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 14.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 2000846.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 112048.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Orthopädietechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1436.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 46465.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 41559.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3406.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 32.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 4695658.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 101058.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Orthopädieschuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1911.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 15176.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 10781.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2390.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 8.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1077748.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 71017.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Zahntechniker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7107.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 63916.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 45289.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 11135.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 9.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 3942142.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 61677.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Handwerke für den privaten Bedarf": {
+      "Handwerksunternehmen": {
+        "Anzahl": 87203.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 383921.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 234662.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 58586.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 18219608.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 47457.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Steinmetzen und Steinbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 4324.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 21796.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 14005.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 3239.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1921616.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 88164.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Schornsteinfeger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 7571.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 21531.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 11348.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 2592.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1557426.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 72334.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Boots- und Schiffbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 376.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4007.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3382.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 232.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 11.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 632064.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 157740.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Friseure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 54468.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 241039.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 146360.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 37884.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 6900642.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 28629.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Uhrmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1617.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7443.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4662.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1098.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1230808.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 165365.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Graveure": {
+      "Handwerksunternehmen": {
+        "Anzahl": 417.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 2201.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1467.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 309.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 171553.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 77943.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Gold- und Silberschmiede": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2872.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 9904.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 5510.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1346.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1158734.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 116997.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Drechsler (Elfenbeinschn.) und Holzspielzeugmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 523.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1903.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 1089.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 269.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 109587.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 57586.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Holzbildhauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 210.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 452.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 191.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 47.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 27120.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 60000.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Korb- und Flechtwerkgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 74.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 216.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 97.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 44.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 13313.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 61634.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Maßschneider": {
+      "Handwerksunternehmen": {
+        "Anzahl": 2016.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 7756.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 4354.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1311.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 459167.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 59202.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Textilgestalter": {
+      "Handwerksunternehmen": {
+        "Anzahl": 329.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1458.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 781.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 328.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 108648.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 74519.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Modisten": {
+      "Handwerksunternehmen": {
+        "Anzahl": 87.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 292.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 149.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 53.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 19644.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 67274.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Weber": {
+      "Handwerksunternehmen": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen": {
+        "Anzahl": "-"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "-"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "-"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "-"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "-"
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Segelmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 190.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1054.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 744.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 114.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 6.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 127457.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 120927.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Kürschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 189.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 677.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 330.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 152.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 37107.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 54811.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Schuhmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1070.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 4259.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 2514.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 642.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 281257.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 66038.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Sattler und Feintäschner": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1277.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 5506.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 3574.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 594.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 446687.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 81127.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Textilreiniger": {
+      "Handwerksunternehmen": {
+        "Anzahl": 1743.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 31057.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 23462.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 5776.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 18.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 1652470.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 53208.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Wachszieher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 32.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 390.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 309.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 48.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 12.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 36567.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 93762.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Fotografen": {
+      "Handwerksunternehmen": {
+        "Anzahl": 5646.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 14010.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 6549.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 1587.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 828361.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 59126.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Keramiker": {
+      "Handwerksunternehmen": {
+        "Anzahl": 411.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1464.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 780.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 253.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 65517.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 44752.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Orgel- und Harmoniumbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 298.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1315.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 822.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 185.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 85194.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 64786.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Klavier- und Cembalobauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 403.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 1149.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 579.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 155.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 115896.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 100867.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Handzuginstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 37.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 197.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 130.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 30.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 5.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21940.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 111371.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Geigenbauer": {
+      "Handwerksunternehmen": {
+        "Anzahl": 382.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 737.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 263.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 71.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 52870.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 71737.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Bogenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 31.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 128.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 81.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 16.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 7126.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 55672.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Metallblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 152.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 654.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 421.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 76.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 61695.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 94335.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Holzblasinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 155.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 554.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 324.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 68.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 4.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 44102.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 79606.0
+      }
+    },
+    "Handwerk insgesamt | Handwerk insgesamt | Zupfinstrumentenmacher": {
+      "Handwerksunternehmen": {
+        "Anzahl": 165.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 378.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 179.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 27.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 2.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 21156.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 55968.0
+      }
+    },
+    "Handwerk insgesamt | HWO-B1-52 | Vergolder": {
+      "Handwerksunternehmen": {
+        "Anzahl": 138.0
+      },
+      "Tätige Personen": {
+        "Anzahl": 394.0
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": 206.0
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": 40.0
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": 3.0
+      },
+      "Umsatz": {
+        "Tsd. EUR": 23884.0
+      },
+      "Umsatz je tätige Person": {
+        "EUR": 60619.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Handwerksunternehmen": {
+        "Anzahl": "<value>"
+      },
+      "Tätige Personen": {
+        "Anzahl": "<value>"
+      },
+      "Sozialversicherungspflichtig Beschäftigte": {
+        "Anzahl": "<value>"
+      },
+      "Geringfügig entlohnte Beschäftigte": {
+        "Anzahl": "<value>"
+      },
+      "Tätige Personen je Unternehmen": {
+        "Anzahl": "<value>"
+      },
+      "Umsatz": {
+        "Tsd. EUR": "<value>"
+      },
+      "Umsatz je tätige Person": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 310,
+      "sampled_headers": [
+        "2019 | 2019",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Insgesamt",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Straßenbauer",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Wärme-, Kälte- und Schallschutzisolierer",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Stuckateure",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glaser",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Fliesen-, Platten- und Mosaikleger",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metallbauer",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Büchsenmacher",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Galvaniseure",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Glasveredler",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Siebdrucker",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kraftfahrzeugtechniker",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Müller",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Orthopädietechniker",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Boots- und Schiffbauer",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Drechsler (Elfenbeinschn.) und Holzspielzeugmacher",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Korb- und Flechtwerkgestalter",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Kürschner",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Keramiker",
+        "Zulassungspflichtiges Handwerk | Zulassungspflichtiges Handwerk | Metallblasinstrumentenmacher",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Bauhauptgewerbe",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Brunnenbauer",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Maler und Lackierer",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Fliesen-, Platten- und Mosaikleger",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Metallbauer",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Büchsenmacher",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Galvaniseure",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Glasveredler",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Siebdrucker",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Kraftfahrzeugtechniker",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Müller",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Orthopädietechniker",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Boots- und Schiffbauer",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Holzbildhauer",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Segelmacher",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Fotografen",
+        "Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Bogenmacher",
+        "Handwerk insgesamt | Handwerk insgesamt | und zwar:",
+        "Handwerk insgesamt | Handwerk insgesamt | Wärme-, Kälte- und Schallschutzisolierer",
+        "Handwerk insgesamt | Handwerk insgesamt | Stuckateure",
+        "Handwerk insgesamt | Handwerk insgesamt | Glaser",
+        "Handwerk insgesamt | Handwerk insgesamt | Handwerke für den gewerblichen Bedarf",
+        "Handwerk insgesamt | Handwerk insgesamt | Land- und Baumaschinenmechatroniker",
+        "Handwerk insgesamt | Handwerk insgesamt | Metallbildner",
+        "Handwerk insgesamt | Handwerk insgesamt | Gebäudereiniger",
+        "Handwerk insgesamt | Handwerk insgesamt | Print- und Medientechnologen",
+        "Handwerk insgesamt | Handwerk insgesamt | Zweiradmechaniker",
+        "Handwerk insgesamt | Handwerk insgesamt | Fleischer",
+        "Handwerk insgesamt | Handwerk insgesamt | Hörakustiker"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019 | 2019']['Handwerksunternehmen']['Anzahl']",
+      "data['Zulassungsfreies Handwerk | Zulassungsfreies Handwerk | Flexografen']['Geringfügig entlohnte Beschäftigte']['Anzahl']",
+      "data['Handwerk insgesamt | HWO-B1-52 | Vergolder']['Umsatz je tätige Person']['EUR']"
+    ]
+  }
+}

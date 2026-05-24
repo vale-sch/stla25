@@ -1,0 +1,680 @@
+{
+  "file_name": "46241-0002.xlsx",
+  "sheet_name": "46241-0002",
+  "title": [
+    "Unfälle (polizeilich erfasste): Deutschland, Monate, Unfallkategorie, Ortslage",
+    "Statistik der Straßenverkehrsunfälle",
+    "Deutschland",
+    "Unfälle (polizeilich erfasste) (Anzahl)",
+    "2024 2025 Unfallkategorie Ortslage"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:46:32"
+  ],
+  "data": {
+    "Unfälle mit Personenschaden | innerorts": {
+      "2024": {
+        "Januar": 11647.0,
+        "Februar": 11846.0,
+        "März": 14188.0,
+        "April": 16859.0,
+        "Mai": 20297.0,
+        "Juni": 20552.0,
+        "Juli": 20542.0,
+        "August": 20189.0,
+        "September": 19772.0,
+        "Oktober": 17192.0,
+        "November": 15448.0,
+        "Dezember": 12783.0
+      },
+      "2025": {
+        "Januar": 12902.0,
+        "Februar": 10884.0,
+        "März": 15360.0,
+        "April": 16666.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Unfälle mit Personenschaden | außerorts (ohne Autobahnen)": {
+      "2024": {
+        "Januar": 4967.0,
+        "Februar": 3741.0,
+        "März": 5026.0,
+        "April": 5729.0,
+        "Mai": 6725.0,
+        "Juni": 6625.0,
+        "Juli": 7074.0,
+        "August": 6980.0,
+        "September": 6580.0,
+        "Oktober": 5750.0,
+        "November": 4990.0,
+        "Dezember": 4472.0
+      },
+      "2025": {
+        "Januar": 4533.0,
+        "Februar": 3712.0,
+        "März": 4980.0,
+        "April": 5508.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Unfälle mit Personenschaden | auf Autobahnen": {
+      "2024": {
+        "Januar": 1498.0,
+        "Februar": 1178.0,
+        "März": 1438.0,
+        "April": 1609.0,
+        "Mai": 1758.0,
+        "Juni": 1640.0,
+        "Juli": 1829.0,
+        "August": 1797.0,
+        "September": 1763.0,
+        "Oktober": 1696.0,
+        "November": 1627.0,
+        "Dezember": 1527.0
+      },
+      "2025": {
+        "Januar": 1354.0,
+        "Februar": 1239.0,
+        "März": 1406.0,
+        "April": 1527.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Unfälle mit Personenschaden | Insgesamt": {
+      "2024": {
+        "Januar": 18112.0,
+        "Februar": 16765.0,
+        "März": 20652.0,
+        "April": 24197.0,
+        "Mai": 28780.0,
+        "Juni": 28817.0,
+        "Juli": 29445.0,
+        "August": 28966.0,
+        "September": 28115.0,
+        "Oktober": 24638.0,
+        "November": 22065.0,
+        "Dezember": 18782.0
+      },
+      "2025": {
+        "Januar": 18789.0,
+        "Februar": 15835.0,
+        "März": 21746.0,
+        "April": 23701.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Schwerwiegende Unfälle mit Sachschaden i.e.S | innerorts": {
+      "2024": {
+        "Januar": 3618.0,
+        "Februar": 2819.0,
+        "März": 2920.0,
+        "April": 3097.0,
+        "Mai": 2955.0,
+        "Juni": 2808.0,
+        "Juli": 2812.0,
+        "August": 2591.0,
+        "September": 2916.0,
+        "Oktober": 3257.0,
+        "November": 3541.0,
+        "Dezember": 3285.0
+      },
+      "2025": {
+        "Januar": 3506.0,
+        "Februar": 2895.0,
+        "März": 2952.0,
+        "April": 2576.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Schwerwiegende Unfälle mit Sachschaden i.e.S | außerorts (ohne Autobahnen)": {
+      "2024": {
+        "Januar": 2073.0,
+        "Februar": 1178.0,
+        "März": 1292.0,
+        "April": 1293.0,
+        "Mai": 1224.0,
+        "Juni": 1181.0,
+        "Juli": 1252.0,
+        "August": 1141.0,
+        "September": 1313.0,
+        "Oktober": 1454.0,
+        "November": 1695.0,
+        "Dezember": 1633.0
+      },
+      "2025": {
+        "Januar": 1818.0,
+        "Februar": 1349.0,
+        "März": 1161.0,
+        "April": 1109.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Schwerwiegende Unfälle mit Sachschaden i.e.S | auf Autobahnen": {
+      "2024": {
+        "Januar": 1192.0,
+        "Februar": 675.0,
+        "März": 693.0,
+        "April": 903.0,
+        "Mai": 972.0,
+        "Juni": 841.0,
+        "Juli": 977.0,
+        "August": 787.0,
+        "September": 953.0,
+        "Oktober": 781.0,
+        "November": 851.0,
+        "Dezember": 774.0
+      },
+      "2025": {
+        "Januar": 1022.0,
+        "Februar": 645.0,
+        "März": 574.0,
+        "April": 572.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Schwerwiegende Unfälle mit Sachschaden i.e.S | Insgesamt": {
+      "2024": {
+        "Januar": 6883.0,
+        "Februar": 4672.0,
+        "März": 4905.0,
+        "April": 5293.0,
+        "Mai": 5151.0,
+        "Juni": 4830.0,
+        "Juli": 5041.0,
+        "August": 4519.0,
+        "September": 5182.0,
+        "Oktober": 5492.0,
+        "November": 6087.0,
+        "Dezember": 5692.0
+      },
+      "2025": {
+        "Januar": 6346.0,
+        "Februar": 4889.0,
+        "März": 4687.0,
+        "April": 4257.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Sonst. Unfälle unter dem Einfluss berausch. Mittel | innerorts": {
+      "2024": {
+        "Januar": 854.0,
+        "Februar": 852.0,
+        "März": 900.0,
+        "April": 998.0,
+        "Mai": 1006.0,
+        "Juni": 969.0,
+        "Juli": 1055.0,
+        "August": 993.0,
+        "September": 992.0,
+        "Oktober": 1050.0,
+        "November": 964.0,
+        "Dezember": 964.0
+      },
+      "2025": {
+        "Januar": 817.0,
+        "Februar": 782.0,
+        "März": 931.0,
+        "April": 804.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Sonst. Unfälle unter dem Einfluss berausch. Mittel | außerorts (ohne Autobahnen)": {
+      "2024": {
+        "Januar": 166.0,
+        "Februar": 186.0,
+        "März": 194.0,
+        "April": 157.0,
+        "Mai": 165.0,
+        "Juni": 168.0,
+        "Juli": 167.0,
+        "August": 167.0,
+        "September": 171.0,
+        "Oktober": 176.0,
+        "November": 196.0,
+        "Dezember": 203.0
+      },
+      "2025": {
+        "Januar": 201.0,
+        "Februar": 162.0,
+        "März": 163.0,
+        "April": 139.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Sonst. Unfälle unter dem Einfluss berausch. Mittel | auf Autobahnen": {
+      "2024": {
+        "Januar": 64.0,
+        "Februar": 71.0,
+        "März": 77.0,
+        "April": 68.0,
+        "Mai": 76.0,
+        "Juni": 85.0,
+        "Juli": 72.0,
+        "August": 85.0,
+        "September": 79.0,
+        "Oktober": 77.0,
+        "November": 101.0,
+        "Dezember": 59.0
+      },
+      "2025": {
+        "Januar": 63.0,
+        "Februar": 65.0,
+        "März": 65.0,
+        "April": 63.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Sonst. Unfälle unter dem Einfluss berausch. Mittel | Insgesamt": {
+      "2024": {
+        "Januar": 1084.0,
+        "Februar": 1109.0,
+        "März": 1171.0,
+        "April": 1223.0,
+        "Mai": 1247.0,
+        "Juni": 1222.0,
+        "Juli": 1294.0,
+        "August": 1245.0,
+        "September": 1242.0,
+        "Oktober": 1303.0,
+        "November": 1261.0,
+        "Dezember": 1226.0
+      },
+      "2025": {
+        "Januar": 1081.0,
+        "Februar": 1009.0,
+        "März": 1159.0,
+        "April": 1006.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Übrige Sachschadensunfälle | innerorts": {
+      "2024": {
+        "Januar": 129732.0,
+        "Februar": 119321.0,
+        "März": 131195.0,
+        "April": 137631.0,
+        "Mai": 137563.0,
+        "Juni": 136829.0,
+        "Juli": 135902.0,
+        "August": 127112.0,
+        "September": 134947.0,
+        "Oktober": 139469.0,
+        "November": 141755.0,
+        "Dezember": 130077.0
+      },
+      "2025": {
+        "Januar": 130425.0,
+        "Februar": 116010.0,
+        "März": 136646.0,
+        "April": 133814.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Übrige Sachschadensunfälle | außerorts (ohne Autobahnen)": {
+      "2024": {
+        "Januar": 36454.0,
+        "Februar": 28377.0,
+        "März": 30077.0,
+        "April": 37511.0,
+        "Mai": 34341.0,
+        "Juni": 32462.0,
+        "Juli": 33584.0,
+        "August": 30832.0,
+        "September": 33922.0,
+        "Oktober": 36519.0,
+        "November": 37167.0,
+        "Dezember": 33092.0
+      },
+      "2025": {
+        "Januar": 33537.0,
+        "Februar": 26944.0,
+        "März": 30750.0,
+        "April": 36325.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Übrige Sachschadensunfälle | auf Autobahnen": {
+      "2024": {
+        "Januar": 11696.0,
+        "Februar": 8925.0,
+        "März": 10280.0,
+        "April": 11474.0,
+        "Mai": 11659.0,
+        "Juni": 11164.0,
+        "Juli": 11839.0,
+        "August": 11259.0,
+        "September": 11581.0,
+        "Oktober": 12725.0,
+        "November": 11386.0,
+        "Dezember": 10223.0
+      },
+      "2025": {
+        "Januar": 10454.0,
+        "Februar": 8783.0,
+        "März": 10440.0,
+        "April": 11642.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Übrige Sachschadensunfälle | Insgesamt": {
+      "2024": {
+        "Januar": 177882.0,
+        "Februar": 156623.0,
+        "März": 171552.0,
+        "April": 186616.0,
+        "Mai": 183563.0,
+        "Juni": 180455.0,
+        "Juli": 181325.0,
+        "August": 169203.0,
+        "September": 180450.0,
+        "Oktober": 188713.0,
+        "November": 190308.0,
+        "Dezember": 173392.0
+      },
+      "2025": {
+        "Januar": 174416.0,
+        "Februar": 151737.0,
+        "März": 177836.0,
+        "April": 181781.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | innerorts": {
+      "2024": {
+        "Januar": 145851.0,
+        "Februar": 134838.0,
+        "März": 149203.0,
+        "April": 158585.0,
+        "Mai": 161821.0,
+        "Juni": 161158.0,
+        "Juli": 160311.0,
+        "August": 150885.0,
+        "September": 158627.0,
+        "Oktober": 160968.0,
+        "November": 161708.0,
+        "Dezember": 147109.0
+      },
+      "2025": {
+        "Januar": 147650.0,
+        "Februar": 130571.0,
+        "März": 155889.0,
+        "April": 153860.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | außerorts (ohne Autobahnen)": {
+      "2024": {
+        "Januar": 43660.0,
+        "Februar": 33482.0,
+        "März": 36589.0,
+        "April": 44690.0,
+        "Mai": 42455.0,
+        "Juni": 40436.0,
+        "Juli": 42077.0,
+        "August": 39120.0,
+        "September": 41986.0,
+        "Oktober": 43899.0,
+        "November": 44048.0,
+        "Dezember": 39400.0
+      },
+      "2025": {
+        "Januar": 40089.0,
+        "Februar": 32167.0,
+        "März": 37054.0,
+        "April": 43081.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | auf Autobahnen": {
+      "2024": {
+        "Januar": 14450.0,
+        "Februar": 10849.0,
+        "März": 12488.0,
+        "April": 14054.0,
+        "Mai": 14465.0,
+        "Juni": 13730.0,
+        "Juli": 14717.0,
+        "August": 13928.0,
+        "September": 14376.0,
+        "Oktober": 15279.0,
+        "November": 13965.0,
+        "Dezember": 12583.0
+      },
+      "2025": {
+        "Januar": 12893.0,
+        "Februar": 10732.0,
+        "März": 12485.0,
+        "April": 13804.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Insgesamt | Insgesamt": {
+      "2024": {
+        "Januar": 203961.0,
+        "Februar": 179169.0,
+        "März": 198280.0,
+        "April": 217329.0,
+        "Mai": 218741.0,
+        "Juni": 215324.0,
+        "Juli": 217105.0,
+        "August": 203933.0,
+        "September": 214989.0,
+        "Oktober": 220146.0,
+        "November": 219721.0,
+        "Dezember": 199092.0
+      },
+      "2025": {
+        "Januar": 200632.0,
+        "Februar": 173470.0,
+        "März": 205428.0,
+        "April": 210745.0,
+        "Mai": "...",
+        "Juni": "...",
+        "Juli": "...",
+        "August": "...",
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2024": {
+        "Januar": "<value>",
+        "Februar": "<value>",
+        "März": "<value>",
+        "April": "<value>",
+        "Mai": "<value>",
+        "Juni": "<value>",
+        "Juli": "<value>",
+        "August": "<value>",
+        "September": "<value>",
+        "Oktober": "<value>",
+        "November": "<value>",
+        "Dezember": "<value>"
+      },
+      "2025": {
+        "Januar": "<value>",
+        "Februar": "<value>",
+        "März": "<value>",
+        "April": "<value>",
+        "Mai": "<value>",
+        "Juni": "<value>",
+        "Juli": "<value>",
+        "August": "<value>",
+        "September": "<value>",
+        "Oktober": "<value>",
+        "November": "<value>",
+        "Dezember": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "Unfälle mit Personenschaden | innerorts",
+        "Unfälle mit Personenschaden | außerorts (ohne Autobahnen)",
+        "Unfälle mit Personenschaden | auf Autobahnen",
+        "Unfälle mit Personenschaden | Insgesamt",
+        "Schwerwiegende Unfälle mit Sachschaden i.e.S | innerorts",
+        "Schwerwiegende Unfälle mit Sachschaden i.e.S | außerorts (ohne Autobahnen)",
+        "Schwerwiegende Unfälle mit Sachschaden i.e.S | auf Autobahnen",
+        "Schwerwiegende Unfälle mit Sachschaden i.e.S | Insgesamt",
+        "Sonst. Unfälle unter dem Einfluss berausch. Mittel | innerorts",
+        "Sonst. Unfälle unter dem Einfluss berausch. Mittel | außerorts (ohne Autobahnen)",
+        "Sonst. Unfälle unter dem Einfluss berausch. Mittel | auf Autobahnen",
+        "Sonst. Unfälle unter dem Einfluss berausch. Mittel | Insgesamt",
+        "Übrige Sachschadensunfälle | innerorts",
+        "Übrige Sachschadensunfälle | außerorts (ohne Autobahnen)",
+        "Übrige Sachschadensunfälle | auf Autobahnen",
+        "Übrige Sachschadensunfälle | Insgesamt",
+        "Insgesamt | innerorts",
+        "Insgesamt | außerorts (ohne Autobahnen)",
+        "Insgesamt | auf Autobahnen",
+        "Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Unfälle mit Personenschaden | innerorts']['2024']['Januar']",
+      "data['Sonst. Unfälle unter dem Einfluss berausch. Mittel | auf Autobahnen']['2025']['Januar']",
+      "data['Insgesamt | Insgesamt']['2025']['Dezember']"
+    ]
+  }
+}

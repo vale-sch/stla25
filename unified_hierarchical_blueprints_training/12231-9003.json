@@ -1,0 +1,124 @@
+{
+  "file_name": "12231-9003.xlsx",
+  "sheet_name": "12231-9003",
+  "title": [
+    "Personen, die den Computer im 1. Quartal genutzt haben: Deutschland, Jahre (bis 2020), Geschlecht, Häufigkeit und Ort der Computernutzung",
+    "IKT-Nutzung in privaten Haushalten",
+    "Deutschland",
+    "Einheit Erfasste Personen, die den Computer nutzen ---------- Hochgerechnete Personen, die den Computer nutzen ---------- Personen, die den Computer nutzen Häufigkeit und Ort der Computernutzung Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:25:42"
+  ],
+  "data": {
+    "2017 | 2017 | 2017": {
+      "Geschlecht": {
+        "männlich": 2017,
+        "weiblich": 2017,
+        "Insgesamt": 2017
+      }
+    },
+    "2017 | Erfasste Personen, die den Computer nutzen | Anzahl": {
+      "Geschlecht": {
+        "männlich": 10103.0,
+        "weiblich": 11005.0,
+        "Insgesamt": 21108.0
+      }
+    },
+    "2017 | Hochgerechnete Personen, die den Computer nutzen | 1000": {
+      "Geschlecht": {
+        "männlich": 33593.0,
+        "weiblich": 32319.0,
+        "Insgesamt": 65912.0
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Jeden Tag oder fast jeden Tag | Prozent": {
+      "Geschlecht": {
+        "männlich": 83.6,
+        "weiblich": 76.0,
+        "Insgesamt": 79.9
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Mindestens einmal in der Woche | Prozent": {
+      "Geschlecht": {
+        "männlich": 10.3,
+        "weiblich": 15.3,
+        "Insgesamt": 12.7
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent": {
+      "Geschlecht": {
+        "männlich": 4.4,
+        "weiblich": 6.9,
+        "Insgesamt": 5.6
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Zu Hause | Prozent": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Am Arbeitsplatz | Prozent": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Ort der Ausbildung/Schule/Universität | Prozent": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | In der Wohnung einer anderen Person | Prozent": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2017 | 2017 | 2017",
+        "2017 | Erfasste Personen, die den Computer nutzen | Anzahl",
+        "2017 | Hochgerechnete Personen, die den Computer nutzen | 1000",
+        "2017 | Personen, die den Computer nutzen | Jeden Tag oder fast jeden Tag | Prozent",
+        "2017 | Personen, die den Computer nutzen | Mindestens einmal in der Woche | Prozent",
+        "2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent",
+        "2017 | Personen, die den Computer nutzen | Zu Hause | Prozent",
+        "2017 | Personen, die den Computer nutzen | Am Arbeitsplatz | Prozent",
+        "2017 | Personen, die den Computer nutzen | Ort der Ausbildung/Schule/Universität | Prozent",
+        "2017 | Personen, die den Computer nutzen | In der Wohnung einer anderen Person | Prozent",
+        "2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent"
+      ]
+    },
+    "example_access_paths": [
+      "data['2017 | 2017 | 2017']['Geschlecht']['männlich']",
+      "data['2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent']['Geschlecht']['weiblich']",
+      "data['2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

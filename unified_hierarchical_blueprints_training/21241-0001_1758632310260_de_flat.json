@@ -1,0 +1,57 @@
+{
+  "file_name": "21241-0001_1758632310260_de_flat.csv",
+  "sheet_name": "21241-0001_1758632310260_de_flat",
+  "title": [
+    "Pflegeausbildungsstatistik",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2020": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 53610
+      }
+    },
+    "31.12.2021": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 56259
+      }
+    },
+    "31.12.2022": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 52134
+      }
+    },
+    "31.12.2023": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 54360
+      }
+    },
+    "31.12.2024": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 59394
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Auszubildende m.neu abgeschloss.Ausbildungsvertrag']['Anzahl']"
+    ]
+  }
+}

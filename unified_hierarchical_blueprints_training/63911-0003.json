@@ -1,0 +1,180 @@
+{
+  "file_name": "63911-0003.xlsx",
+  "sheet_name": "63911-0003",
+  "title": [
+    "Erfasste und hochgerechnete Personen ab 10 Jahren (ZVE): Deutschland, Jahre, Geschlecht, Soziale Stellung",
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland",
+    "Erfasste Personen ab 10 Jahren Hochgerechnete Personen ab 10 Jahren Jahr Soziale Stellung Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:16:19"
+  ],
+  "data": {
+    "2022 | 2022": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2022
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 2022
+      }
+    },
+    "2022 | Schüler, Studierende | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1883.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 4415.0
+      }
+    },
+    "2022 | Schüler, Studierende | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1875.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 4415.0
+      }
+    },
+    "2022 | Schüler, Studierende | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 3758.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 8829.0
+      }
+    },
+    "2022 | Erwerbstätige | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 5357.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 21251.0
+      }
+    },
+    "2022 | Erwerbstätige | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 5623.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 18663.0
+      }
+    },
+    "2022 | Erwerbstätige | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 10980.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 39914.0
+      }
+    },
+    "2022 | Personen im Ruhestand | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1586.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 8257.0
+      }
+    },
+    "2022 | Personen im Ruhestand | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1624.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 10225.0
+      }
+    },
+    "2022 | Personen im Ruhestand | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 3210.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 18481.0
+      }
+    },
+    "2022 | Arbeitslose und sonstige Nichterwerbstätige | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 444.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 2504.0
+      }
+    },
+    "2022 | Arbeitslose und sonstige Nichterwerbstätige | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1134.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 4377.0
+      }
+    },
+    "2022 | Arbeitslose und sonstige Nichterwerbstätige | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1578.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 6881.0
+      }
+    },
+    "2022 | Insgesamt | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 9270.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 36427.0
+      }
+    },
+    "2022 | Insgesamt | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 10256.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 37680.0
+      }
+    },
+    "2022 | Insgesamt | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 19526.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 74106.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": "<value>"
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "2022 | 2022",
+        "2022 | Schüler, Studierende | männlich",
+        "2022 | Schüler, Studierende | weiblich",
+        "2022 | Schüler, Studierende | Insgesamt",
+        "2022 | Erwerbstätige | männlich",
+        "2022 | Erwerbstätige | weiblich",
+        "2022 | Erwerbstätige | Insgesamt",
+        "2022 | Personen im Ruhestand | männlich",
+        "2022 | Personen im Ruhestand | weiblich",
+        "2022 | Personen im Ruhestand | Insgesamt",
+        "2022 | Arbeitslose und sonstige Nichterwerbstätige | männlich",
+        "2022 | Arbeitslose und sonstige Nichterwerbstätige | weiblich",
+        "2022 | Arbeitslose und sonstige Nichterwerbstätige | Insgesamt",
+        "2022 | Insgesamt | männlich",
+        "2022 | Insgesamt | weiblich",
+        "2022 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022 | 2022']['Erfasste Personen ab 10 Jahren']['Anzahl']",
+      "data['2022 | Personen im Ruhestand | weiblich']['Hochgerechnete Personen ab 10 Jahren']['1000']"
+    ]
+  }
+}

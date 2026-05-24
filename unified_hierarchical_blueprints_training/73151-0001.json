@@ -1,0 +1,615 @@
+{
+  "file_name": "73151-0001.xlsx",
+  "sheet_name": "73151-0001",
+  "title": [
+    "Lohnsteueranmeldungen der Arbeitgeber: Deutschland, Jahre, Betriebsgrößenklassen",
+    "Lohnsteuerstatistik (Anmeldungen)",
+    "Deutschland",
+    "Betriebsgrößenklassen Jahr Komponenten der Lohnsteueranmeldung",
+    "11 bis 50 Arbeitnehmer 251 und mehr Arbeitnehmer 51 bis 250 Arbeitnehmer Insgesamt Jahr Komponenten der Lohnsteueranmeldung bis 10 Arbeitnehmer",
+    "Angemeldete Beträge Arbeitgeber Jahr Komponenten der Lohnsteueranmeldung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:19:06"
+  ],
+  "data": {
+    "2024": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 2024
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2024
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 2024
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2024
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 2024
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2024
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 2024
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2024
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 2024
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2024
+          }
+        }
+      }
+    },
+    "2024 | Einzubehaltende Lohnsteuer nach §§ 39b u. 39c EStG": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 1296057.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 17120924.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 484565.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 38317019.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 101205.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 51215785.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 23768.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 194995901.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 1905595.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 301649629.0
+          }
+        }
+      }
+    },
+    "2024 | Pauschale Lohnsteuer (ohne § 37b EStG)": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 316728.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 111472.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 279299.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 283756.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 82118.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 330272.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 21744.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 778610.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 699889.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 1504109.0
+          }
+        }
+      }
+    },
+    "2024 | Pauschale Lohnsteuer nach § 37b EStG": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 42744.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 21987.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 51256.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 60966.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 25783.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 129137.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 10389.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 396940.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 130172.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 609030.0
+          }
+        }
+      }
+    },
+    "2024 | Lohnsteuer insgesamt": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 1332293.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 17254383.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 488528.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 38661741.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 101440.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 51675194.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 23783.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 196171451.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 1946044.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 303762768.0
+          }
+        }
+      }
+    },
+    "2024 | An Arbeitnehmer ausgezahltes Kindergeld": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "-"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "-"
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "-"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "-"
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "-"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "-"
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "-"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "-"
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": "-"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "-"
+          }
+        }
+      }
+    },
+    "2024 | Kürzungsbetrag f. Besatzungsmgl. v.Handelsschiffen": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 47.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 880.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 56.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 4941.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 19.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 5756.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 8.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 23612.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 130.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 35190.0
+          }
+        }
+      }
+    },
+    "2024 | BAV-Förderbetrag (betriebliche Altersversorgung)": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 45905.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 8759.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 29385.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 15331.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 8769.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 33087.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 3650.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 128075.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 87709.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 185252.0
+          }
+        }
+      }
+    },
+    "2024 | Lohnsteuer nach Abzügen": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 1334301.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 17244744.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 488530.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 38641469.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 101445.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 51636350.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 23783.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 196019763.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 1948059.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 303542326.0
+          }
+        }
+      }
+    },
+    "2024 | Solidaritätszuschlag": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 406640.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 289915.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 323275.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 571776.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 91137.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 715106.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 23202.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 2473698.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 844254.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 4050495.0
+          }
+        }
+      }
+    },
+    "2024 | Kirchensteuer und Beiträge zu Kammern": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 840493.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 459283.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 449244.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 1117978.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 100870.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 1490497.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 24150.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 6298581.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 1414757.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 9366339.0
+          }
+        }
+      }
+    },
+    "2024 | An die Finanzverwaltung abzuführender Betrag": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 1338586.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 17993941.0
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 489480.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 40331223.0
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 101992.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 53841953.0
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": 24187.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 204792043.0
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": 1954245.0
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": 316959160.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "<value>"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "11 bis 50 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "<value>"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "51 bis 250 Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "<value>"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "251 und mehr Arbeitnehmer": {
+          "Arbeitgeber": {
+            "Anzahl": "<value>"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Arbeitgeber": {
+            "Anzahl": "<value>"
+          },
+          "Angemeldete Beträge": {
+            "Tsd. EUR": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "2024",
+        "2024 | Einzubehaltende Lohnsteuer nach §§ 39b u. 39c EStG",
+        "2024 | Pauschale Lohnsteuer (ohne § 37b EStG)",
+        "2024 | Pauschale Lohnsteuer nach § 37b EStG",
+        "2024 | Lohnsteuer insgesamt",
+        "2024 | An Arbeitnehmer ausgezahltes Kindergeld",
+        "2024 | Kürzungsbetrag f. Besatzungsmgl. v.Handelsschiffen",
+        "2024 | BAV-Förderbetrag (betriebliche Altersversorgung)",
+        "2024 | Lohnsteuer nach Abzügen",
+        "2024 | Solidaritätszuschlag",
+        "2024 | Kirchensteuer und Beiträge zu Kammern",
+        "2024 | An die Finanzverwaltung abzuführender Betrag"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Betriebsgrößenklassen']['bis 10 Arbeitnehmer']['Arbeitgeber']['Anzahl']",
+      "data['2024 | Kürzungsbetrag f. Besatzungsmgl. v.Handelsschiffen']['Betriebsgrößenklassen']['51 bis 250 Arbeitnehmer']['Angemeldete Beträge']['Tsd. EUR']",
+      "data['2024 | An die Finanzverwaltung abzuführender Betrag']['Betriebsgrößenklassen']['Insgesamt']['Angemeldete Beträge']['Tsd. EUR']"
+    ]
+  }
+}

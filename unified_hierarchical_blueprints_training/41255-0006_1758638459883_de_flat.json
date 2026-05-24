@@ -1,0 +1,96 @@
+{
+  "file_name": "41255-0006_1758638459883_de_flat.csv",
+  "sheet_name": "41255-0006_1758638459883_de_flat",
+  "title": [
+    "Erhebung der Weinbestände",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Traubenmost": {
+          "hl": 5299
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Traubenmost": {
+          "hl": 14679
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Traubenmost": {
+          "hl": 19979
+        }
+      }
+    },
+    "Rotwein": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Traubenmost": {
+          "hl": 1225
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Traubenmost": {
+          "hl": 2615
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Traubenmost": {
+          "hl": 3841
+        }
+      }
+    },
+    "Weißwein": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Traubenmost": {
+          "hl": 4073
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Traubenmost": {
+          "hl": 12064
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Traubenmost": {
+          "hl": 16137
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bestand beim Erzeuger": {
+        "Bestand an Traubenmost": {
+          "hl": "<value>"
+        }
+      },
+      "Bestand beim Handel": {
+        "Bestand an Traubenmost": {
+          "hl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Bestand an Traubenmost": {
+          "hl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "Rotwein",
+        "Weißwein"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Bestand beim Erzeuger']['Bestand an Traubenmost']['hl']",
+      "data['Rotwein']['Bestand beim Handel']['Bestand an Traubenmost']['hl']",
+      "data['Weißwein']['Insgesamt']['Bestand an Traubenmost']['hl']"
+    ]
+  }
+}

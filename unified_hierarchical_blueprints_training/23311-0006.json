@@ -1,0 +1,190 @@
+{
+  "file_name": "23311-0006.xlsx",
+  "sheet_name": "23311-0006",
+  "title": [
+    "Schwangerschaftsabbrüche: Bundesländer, Jahre, Familienstand/Herkunfts-Bundesland oder Ausland",
+    "Statistik der Schwangerschaftsabbrüche",
+    "Schwangerschaftsabbrüche (Anzahl)",
+    "Familienstand Jahr Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:29:07"
+  ],
+  "data": {
+    "2024": {
+      "Familienstand": {
+        "ledig": 2024,
+        "verheiratet": 2024,
+        "verwitwet": 2024,
+        "geschieden": 2024
+      }
+    },
+    "2024 | Baden-Württemberg": {
+      "Familienstand": {
+        "ledig": 6400.0,
+        "verheiratet": 4240.0,
+        "verwitwet": 20.0,
+        "geschieden": 415.0
+      }
+    },
+    "2024 | Bayern": {
+      "Familienstand": {
+        "ledig": 6830.0,
+        "verheiratet": 4925.0,
+        "verwitwet": 30.0,
+        "geschieden": 450.0
+      }
+    },
+    "2024 | Berlin": {
+      "Familienstand": {
+        "ledig": 6750.0,
+        "verheiratet": 3235.0,
+        "verwitwet": 15.0,
+        "geschieden": 280.0
+      }
+    },
+    "2024 | Brandenburg": {
+      "Familienstand": {
+        "ledig": 1970.0,
+        "verheiratet": 1040.0,
+        "verwitwet": "/",
+        "geschieden": 100.0
+      }
+    },
+    "2024 | Bremen": {
+      "Familienstand": {
+        "ledig": 1375.0,
+        "verheiratet": 950.0,
+        "verwitwet": "/",
+        "geschieden": 25.0
+      }
+    },
+    "2024 | Hamburg": {
+      "Familienstand": {
+        "ledig": 2365.0,
+        "verheiratet": 1695.0,
+        "verwitwet": 5.0,
+        "geschieden": 95.0
+      }
+    },
+    "2024 | Hessen": {
+      "Familienstand": {
+        "ledig": 5020.0,
+        "verheiratet": 3705.0,
+        "verwitwet": 20.0,
+        "geschieden": 350.0
+      }
+    },
+    "2024 | Mecklenburg-Vorpommern": {
+      "Familienstand": {
+        "ledig": 1515.0,
+        "verheiratet": 595.0,
+        "verwitwet": "/",
+        "geschieden": 70.0
+      }
+    },
+    "2024 | Niedersachsen": {
+      "Familienstand": {
+        "ledig": 4260.0,
+        "verheiratet": 3100.0,
+        "verwitwet": 15.0,
+        "geschieden": 210.0
+      }
+    },
+    "2024 | Nordrhein-Westfalen": {
+      "Familienstand": {
+        "ledig": 13375.0,
+        "verheiratet": 9560.0,
+        "verwitwet": 45.0,
+        "geschieden": 840.0
+      }
+    },
+    "2024 | Rheinland-Pfalz": {
+      "Familienstand": {
+        "ledig": 1860.0,
+        "verheiratet": 1240.0,
+        "verwitwet": 15.0,
+        "geschieden": 155.0
+      }
+    },
+    "2024 | Saarland": {
+      "Familienstand": {
+        "ledig": 1000.0,
+        "verheiratet": 1110.0,
+        "verwitwet": "/",
+        "geschieden": 55.0
+      }
+    },
+    "2024 | Sachsen": {
+      "Familienstand": {
+        "ledig": 3820.0,
+        "verheiratet": 1550.0,
+        "verwitwet": 5.0,
+        "geschieden": 195.0
+      }
+    },
+    "2024 | Sachsen-Anhalt": {
+      "Familienstand": {
+        "ledig": 2080.0,
+        "verheiratet": 915.0,
+        "verwitwet": 5.0,
+        "geschieden": 100.0
+      }
+    },
+    "2024 | Schleswig-Holstein": {
+      "Familienstand": {
+        "ledig": 2070.0,
+        "verheiratet": 1230.0,
+        "verwitwet": 10.0,
+        "geschieden": 85.0
+      }
+    },
+    "2024 | Thüringen": {
+      "Familienstand": {
+        "ledig": 2095.0,
+        "verheiratet": 900.0,
+        "verwitwet": 5.0,
+        "geschieden": 65.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Familienstand": {
+        "ledig": "<value>",
+        "verheiratet": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2024",
+        "2024 | Baden-Württemberg",
+        "2024 | Bayern",
+        "2024 | Berlin",
+        "2024 | Brandenburg",
+        "2024 | Bremen",
+        "2024 | Hamburg",
+        "2024 | Hessen",
+        "2024 | Mecklenburg-Vorpommern",
+        "2024 | Niedersachsen",
+        "2024 | Nordrhein-Westfalen",
+        "2024 | Rheinland-Pfalz",
+        "2024 | Saarland",
+        "2024 | Sachsen",
+        "2024 | Sachsen-Anhalt",
+        "2024 | Schleswig-Holstein",
+        "2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Familienstand']['ledig']",
+      "data['2024 | Mecklenburg-Vorpommern']['Familienstand']['verwitwet']",
+      "data['2024 | Thüringen']['Familienstand']['geschieden']"
+    ]
+  }
+}

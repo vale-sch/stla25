@@ -1,0 +1,131 @@
+{
+  "file_name": "46132-0001_1758647002503_de_flat.csv",
+  "sheet_name": "46132-0001_1758647002503_de_flat",
+  "title": [
+    "Jährliche Güterverkehrsstatistik der Eisenbahn",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2016": {
+      "Beförderte Güter": {
+        "t": 396015268
+      },
+      "Beförderungsleistung": {
+        "tkm": 138361350903
+      },
+      "in": {
+        "%": "."
+      }
+    },
+    "2017": {
+      "Beförderte Güter": {
+        "t": 400247486
+      },
+      "Beförderungsleistung": {
+        "tkm": 140716041101
+      },
+      "in": {
+        "%": 1.1
+      }
+    },
+    "2018": {
+      "Beförderte Güter": {
+        "t": 402269114
+      },
+      "Beförderungsleistung": {
+        "tkm": 139663984148
+      },
+      "in": {
+        "%": 0.5
+      }
+    },
+    "2019": {
+      "Beförderte Güter": {
+        "t": 390752037
+      },
+      "Beförderungsleistung": {
+        "tkm": 138246590889
+      },
+      "in": {
+        "%": -2.9
+      }
+    },
+    "2020": {
+      "Beförderte Güter": {
+        "t": 358783090
+      },
+      "Beförderungsleistung": {
+        "tkm": 128017550969
+      },
+      "in": {
+        "%": -8.2
+      }
+    },
+    "2021": {
+      "Beförderte Güter": {
+        "t": 387702721
+      },
+      "Beförderungsleistung": {
+        "tkm": 141033469070
+      },
+      "in": {
+        "%": 8.1
+      }
+    },
+    "2022": {
+      "Beförderte Güter": {
+        "t": 386217443
+      },
+      "Beförderungsleistung": {
+        "tkm": 144336125741
+      },
+      "in": {
+        "%": -0.4
+      }
+    },
+    "2023": {
+      "Beförderte Güter": {
+        "t": 366946555
+      },
+      "Beförderungsleistung": {
+        "tkm": 134432686131
+      },
+      "in": {
+        "%": -5.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beförderte Güter": {
+        "t": "<value>"
+      },
+      "Beförderungsleistung": {
+        "tkm": "<value>"
+      },
+      "in": {
+        "%": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2016']['Beförderte Güter']['t']",
+      "data['2020']['Beförderungsleistung']['tkm']",
+      "data['2023']['in']['%']"
+    ]
+  }
+}

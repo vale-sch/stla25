@@ -1,0 +1,159 @@
+{
+  "file_name": "22512-0001.xlsx",
+  "sheet_name": "22512-0001",
+  "title": [
+    "Bestehende Hilfen für junge Menschen: Deutschland, Stichtag (bis 31.12.2007), Geschlecht, Altersgruppen, Art der Hilfe",
+    "Statistik der Betreuung einzelner junger Menschen",
+    "Deutschland",
+    "Bestehende Hilfen für junge Menschen (Anzahl)",
+    "Art der Hilfe Geschlecht Altersgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "Hinweis: Die Statistik der Betreuung einzelner junger",
+    "         Menschen wurde zum 1.7.2009 stillgelegt.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:28:30"
+  ],
+  "data": {
+    "31.12.2007 | männlich | unter 12 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 2213.0,
+        "Unterstützung durch Betreuungshelfer": 317.0,
+        "Soziale Gruppenarbeit": 2452.0
+      }
+    },
+    "31.12.2007 | männlich | 12 bis unter 15 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 2981.0,
+        "Unterstützung durch Betreuungshelfer": 449.0,
+        "Soziale Gruppenarbeit": 1560.0
+      }
+    },
+    "31.12.2007 | männlich | 15 bis unter 18 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 3903.0,
+        "Unterstützung durch Betreuungshelfer": 1039.0,
+        "Soziale Gruppenarbeit": 764.0
+      }
+    },
+    "31.12.2007 | männlich | 18 bis unter 21 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 1006.0,
+        "Unterstützung durch Betreuungshelfer": 831.0,
+        "Soziale Gruppenarbeit": 199.0
+      }
+    },
+    "31.12.2007 | männlich | 21 Jahre und mehr": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 44.0,
+        "Unterstützung durch Betreuungshelfer": 93.0,
+        "Soziale Gruppenarbeit": 46.0
+      }
+    },
+    "31.12.2007 | weiblich | unter 12 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 1156.0,
+        "Unterstützung durch Betreuungshelfer": 141.0,
+        "Soziale Gruppenarbeit": 1255.0
+      }
+    },
+    "31.12.2007 | weiblich | 12 bis unter 15 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 1398.0,
+        "Unterstützung durch Betreuungshelfer": 197.0,
+        "Soziale Gruppenarbeit": 694.0
+      }
+    },
+    "31.12.2007 | weiblich | 15 bis unter 18 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 2511.0,
+        "Unterstützung durch Betreuungshelfer": 524.0,
+        "Soziale Gruppenarbeit": 320.0
+      }
+    },
+    "31.12.2007 | weiblich | 18 bis unter 21 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 900.0,
+        "Unterstützung durch Betreuungshelfer": 503.0,
+        "Soziale Gruppenarbeit": 41.0
+      }
+    },
+    "31.12.2007 | weiblich | 21 Jahre und mehr": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 48.0,
+        "Unterstützung durch Betreuungshelfer": 48.0,
+        "Soziale Gruppenarbeit": 5.0
+      }
+    },
+    "31.12.2007 | Insgesamt | unter 12 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 3369.0,
+        "Unterstützung durch Betreuungshelfer": 458.0,
+        "Soziale Gruppenarbeit": 3707.0
+      }
+    },
+    "31.12.2007 | Insgesamt | 12 bis unter 15 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 4379.0,
+        "Unterstützung durch Betreuungshelfer": 646.0,
+        "Soziale Gruppenarbeit": 2254.0
+      }
+    },
+    "31.12.2007 | Insgesamt | 15 bis unter 18 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 6414.0,
+        "Unterstützung durch Betreuungshelfer": 1563.0,
+        "Soziale Gruppenarbeit": 1084.0
+      }
+    },
+    "31.12.2007 | Insgesamt | 18 bis unter 21 Jahre": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 1906.0,
+        "Unterstützung durch Betreuungshelfer": 1334.0,
+        "Soziale Gruppenarbeit": 240.0
+      }
+    },
+    "31.12.2007 | Insgesamt | 21 Jahre und mehr": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": 92.0,
+        "Unterstützung durch Betreuungshelfer": 141.0,
+        "Soziale Gruppenarbeit": 51.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Hilfe": {
+        "Unterstützung durch Erziehungsbeistand": "<value>",
+        "Unterstützung durch Betreuungshelfer": "<value>",
+        "Soziale Gruppenarbeit": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "31.12.2007 | männlich | unter 12 Jahre",
+        "31.12.2007 | männlich | 12 bis unter 15 Jahre",
+        "31.12.2007 | männlich | 15 bis unter 18 Jahre",
+        "31.12.2007 | männlich | 18 bis unter 21 Jahre",
+        "31.12.2007 | männlich | 21 Jahre und mehr",
+        "31.12.2007 | weiblich | unter 12 Jahre",
+        "31.12.2007 | weiblich | 12 bis unter 15 Jahre",
+        "31.12.2007 | weiblich | 15 bis unter 18 Jahre",
+        "31.12.2007 | weiblich | 18 bis unter 21 Jahre",
+        "31.12.2007 | weiblich | 21 Jahre und mehr",
+        "31.12.2007 | Insgesamt | unter 12 Jahre",
+        "31.12.2007 | Insgesamt | 12 bis unter 15 Jahre",
+        "31.12.2007 | Insgesamt | 15 bis unter 18 Jahre",
+        "31.12.2007 | Insgesamt | 18 bis unter 21 Jahre",
+        "31.12.2007 | Insgesamt | 21 Jahre und mehr"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2007 | männlich | unter 12 Jahre']['Art der Hilfe']['Unterstützung durch Erziehungsbeistand']",
+      "data['31.12.2007 | weiblich | 15 bis unter 18 Jahre']['Art der Hilfe']['Unterstützung durch Betreuungshelfer']",
+      "data['31.12.2007 | Insgesamt | 21 Jahre und mehr']['Art der Hilfe']['Soziale Gruppenarbeit']"
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "file_name": "71329-0001_1758650457421_de_flat.csv",
+  "sheet_name": "71329-0001_1758650457421_de_flat",
+  "title": [
+    "Jährl. Schulden der sonst. öff. Fonds, Einr., Unt.",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 31.12.2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Bund": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 532295.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 6374.0
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 10186.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 122.0
+        }
+      },
+      "Kredite und Wertpapierschulden bis einschl. 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 38711.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 464.0
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 483399.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 5788.0
+        }
+      }
+    },
+    "Gemeinden / Gemeindeverbände": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 199139.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 2577.0
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 5044.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 65.0
+        }
+      },
+      "Kredite und Wertpapierschulden bis einschl. 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 5419.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 70.0
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 188677.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 2442.0
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 796873.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 9542.0
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 18630.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 223.0
+        }
+      },
+      "Kredite und Wertpapierschulden bis einschl. 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 44813.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 537.0
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 733430.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 8782.0
+        }
+      }
+    },
+    "Länder": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 65298.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 782.0
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 3396.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 41.0
+        }
+      },
+      "Kredite und Wertpapierschulden bis einschl. 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 684.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 8.0
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 61219.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 733.0
+        }
+      }
+    },
+    "Sozialversicherung": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 141.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 2.0
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 5.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 0.0
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": 136.0
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": 2.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": "<value>"
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": "<value>"
+        }
+      },
+      "Kassenkredite": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": "<value>"
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": "<value>"
+        }
+      },
+      "Kredite und Wertpapierschulden bis einschl. 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": "<value>"
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": "<value>"
+        }
+      },
+      "Kredite und Wertpapierschulden über 1 Jahr": {
+        "Schulden beim nicht-öffentlichen Bereich": {
+          "Mill. EUR": "<value>"
+        },
+        "Schulden beim nicht-öffentlichen Bereich je Einw.": {
+          "EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Bund",
+        "Gemeinden / Gemeindeverbände",
+        "Insgesamt",
+        "Länder",
+        "Sozialversicherung"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bund']['Insgesamt']['Schulden beim nicht-öffentlichen Bereich']['Mill. EUR']",
+      "data['Insgesamt']['Kredite und Wertpapierschulden bis einschl. 1 Jahr']['Schulden beim nicht-öffentlichen Bereich']['Mill. EUR']",
+      "data['Sozialversicherung']['Kredite und Wertpapierschulden über 1 Jahr']['Schulden beim nicht-öffentlichen Bereich je Einw.']['EUR']"
+    ]
+  }
+}

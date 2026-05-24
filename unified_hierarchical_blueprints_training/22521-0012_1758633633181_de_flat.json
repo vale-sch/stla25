@@ -1,0 +1,130 @@
+{
+  "file_name": "22521-0012_1758633633181_de_flat.csv",
+  "sheet_name": "22521-0012_1758633633181_de_flat",
+  "title": [
+    "Statistik der Adoptionen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2023": {
+      "Anerkannte Adoptionsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": 124
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 339
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": 44
+        }
+      },
+      "Anerkannte Auslandsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": 0
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 310
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": 0
+        }
+      },
+      "Träger der öffentlichen Jugendhilfe": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": 1203
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 3358
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": 858
+        }
+      }
+    },
+    "31.12.2024": {
+      "Anerkannte Adoptionsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": 93
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 292
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": 26
+        }
+      },
+      "Anerkannte Auslandsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": "."
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 246
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": "."
+        }
+      },
+      "Träger der öffentlichen Jugendhilfe": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": 1110
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": 2902
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": 639
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anerkannte Adoptionsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": "<value>"
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": "<value>"
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Anerkannte Auslandsvermittlungsstellen": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": "<value>"
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": "<value>"
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Träger der öffentlichen Jugendhilfe": {
+        "In Adoptionspflege untergebrachte Kinder/Jugendl.": {
+          "Anzahl": "<value>"
+        },
+        "Vorgemerkte Adoptionsbewerbungen": {
+          "Anzahl": "<value>"
+        },
+        "Zur Adoption vorgemerkte Kinder und Jugendliche": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2023']['Anerkannte Adoptionsvermittlungsstellen']['In Adoptionspflege untergebrachte Kinder/Jugendl.']['Anzahl']",
+      "data['31.12.2024']['Anerkannte Auslandsvermittlungsstellen']['Vorgemerkte Adoptionsbewerbungen']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,5191 @@
+{
+  "file_name": "12621-0001.xlsx",
+  "sheet_name": "12621-0001",
+  "title": [
+    "Sterbetafel (Periodensterbetafel): Deutschland, Jahre, Geschlecht, Vollendetes Alter",
+    "Sterbetafeln",
+    "Deutschland",
+    "Geschlecht Vollendetes Alter",
+    "Vollendetes Alter männlich weiblich",
+    "Bis zum Alter x+1 durchlebte Jahre [L(x)] Durchschnittliche Lebenserwartung [e(x)] Gestorbene [d(x)] Insgesamt noch zu durchlebende Jahre [T(x)] Sterbewahrscheinlichkeit [q(x)] Vollendetes Alter Überlebende [l(x)] Überlebenswahrscheinlichkeit [p(x)]"
+  ],
+  "footnotes": [
+    "______________",
+    "q(x) = Sterbewahrscheinlichkeit vom Alter x bis x+1",
+    "p(x) = Überlebenswahrscheinlichkeit vom Alter x bis x+1",
+    "l(x) = Überlebende im Alter x",
+    "d(x) = Gestorbene im Alter x bis unter x+1",
+    "L(x) = Von den Überlebenden im Alter x bis zum Alter x+1",
+    "       durchlebte Jahre",
+    "T(x) = Von den Überlebenden im Alter x insgesamt noch",
+    "       zu durchlebende Jahre",
+    "e(x) = Durchschnittliche Lebenserwartung (von den",
+    "       Überlebenden) im Alter x in Jahren",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:46:59"
+  ],
+  "data": {
+    "2022/24 | 0 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00338118
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99661882
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 100000.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 338.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99703.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7846744.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 78.47
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00299336
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99700664
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 100000.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 299.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99741.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 8318724.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 83.19
+          }
+        }
+      }
+    },
+    "2022/24 | 1 Jahr": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00025354
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99974646
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99662.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 25.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99649.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7747040.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 77.73
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00022229
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99977771
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99701.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 22.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99690.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 8218983.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 82.44
+          }
+        }
+      }
+    },
+    "2022/24 | 2 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00016805
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99983195
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99637.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 17.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99628.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7647391.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 76.75
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00014069
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99985931
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99679.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 14.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99671.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 8119294.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 81.45
+          }
+        }
+      }
+    },
+    "2022/24 | 3 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00013947
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99986053
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99620.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 14.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99613.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7547763.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 75.77
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0001092
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9998908
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99664.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 11.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99659.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 8019622.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 80.47
+          }
+        }
+      }
+    },
+    "2022/24 | 4 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00013335
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99986665
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99606.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 13.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99599.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7448150.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 74.78
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 8.044e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99991956
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99654.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99650.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7919963.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 79.47
+          }
+        }
+      }
+    },
+    "2022/24 | 5 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 9.918e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99990082
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99593.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 10.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99588.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7348550.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 73.79
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 9.725e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99990275
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99646.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 10.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99641.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7820314.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 78.48
+          }
+        }
+      }
+    },
+    "2022/24 | 6 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00011265
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99988735
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99583.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 11.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99577.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7248963.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 72.79
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 8.499e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99991501
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99636.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99632.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7720673.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 77.49
+          }
+        }
+      }
+    },
+    "2022/24 | 7 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 8.884e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99991116
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99572.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 9.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99567.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7149385.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 71.8
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 7.701e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99992299
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99627.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99624.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7621041.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 76.5
+          }
+        }
+      }
+    },
+    "2022/24 | 8 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 9.51e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9999049
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99563.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 9.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99558.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7049818.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 70.81
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 7.303e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99992697
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99620.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 7.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99616.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7521418.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 75.5
+          }
+        }
+      }
+    },
+    "2022/24 | 9 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 8.583e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99991417
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99553.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 9.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99549.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6950260.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 69.81
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 6.025e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99993975
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99612.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 6.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99609.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7421802.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 74.51
+          }
+        }
+      }
+    },
+    "2022/24 | 10 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 8.448e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99991552
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99545.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99541.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6850711.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 68.82
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 6.385e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99993615
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99606.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 6.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99603.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7322192.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 73.51
+          }
+        }
+      }
+    },
+    "2022/24 | 11 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 6.438e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99993562
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99536.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 6.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99533.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6751171.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 67.83
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 7.15e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9999285
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99600.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 7.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99597.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7222589.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 72.52
+          }
+        }
+      }
+    },
+    "2022/24 | 12 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 7.803e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99992197
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99530.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99526.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6651638.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 66.83
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 7.688e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99992312
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99593.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 8.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99589.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7122992.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 71.52
+          }
+        }
+      }
+    },
+    "2022/24 | 13 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00011005
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99988995
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99522.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 11.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99517.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6552112.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 65.84
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 9.275e-05
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99990725
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99585.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 9.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99581.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7023403.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 70.53
+          }
+        }
+      }
+    },
+    "2022/24 | 14 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00012533
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99987467
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99511.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 12.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99505.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6452595.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 64.84
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00011459
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99988541
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99576.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 11.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99570.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6923822.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 69.53
+          }
+        }
+      }
+    },
+    "2022/24 | 15 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00017457
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99982543
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99499.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 17.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99490.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6353090.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 63.85
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00012002
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99987998
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99565.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 12.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99559.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6824252.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 68.54
+          }
+        }
+      }
+    },
+    "2022/24 | 16 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00022375
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99977625
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99481.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 22.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99470.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6253600.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 62.86
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00014716
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99985284
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99553.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 15.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99545.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6724693.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 67.55
+          }
+        }
+      }
+    },
+    "2022/24 | 17 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00029131
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99970869
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99459.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 29.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99445.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6154130.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 61.88
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0001805
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9998195
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99538.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 18.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99529.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6625148.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 66.56
+          }
+        }
+      }
+    },
+    "2022/24 | 18 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.000379
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.999621
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99430.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 38.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99411.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6054685.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 60.89
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00018819
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99981181
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99520.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 19.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99511.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6525619.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 65.57
+          }
+        }
+      }
+    },
+    "2022/24 | 19 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00046066
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99953934
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99392.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 46.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99370.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5955274.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 59.92
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00019515
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99980485
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99501.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 19.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99492.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6426108.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 64.58
+          }
+        }
+      }
+    },
+    "2022/24 | 20 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00045729
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99954271
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99347.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 45.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99324.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5855904.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 58.94
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00018947
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99981053
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99482.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 19.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99473.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6326616.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 63.6
+          }
+        }
+      }
+    },
+    "2022/24 | 21 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00044359
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99955641
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99301.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 44.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99279.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5756580.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 57.97
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00020774
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99979226
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99463.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 21.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99453.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6227144.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 62.61
+          }
+        }
+      }
+    },
+    "2022/24 | 22 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00045479
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99954521
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99257.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 45.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99235.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5657301.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 57.0
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00019407
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99980593
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99442.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 19.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99433.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6127691.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 61.62
+          }
+        }
+      }
+    },
+    "2022/24 | 23 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00044538
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99955462
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99212.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 44.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99190.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5558066.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 56.02
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00016288
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99983712
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99423.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 16.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99415.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 6028258.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 60.63
+          }
+        }
+      }
+    },
+    "2022/24 | 24 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00041925
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99958075
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99168.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 42.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99147.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5458876.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 55.05
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00019667
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99980333
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99407.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 20.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99397.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5928843.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 59.64
+          }
+        }
+      }
+    },
+    "2022/24 | 25 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00044936
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99955064
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99126.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 45.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99104.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5359729.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 54.07
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00018374
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99981626
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99387.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 18.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99378.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5829446.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 58.65
+          }
+        }
+      }
+    },
+    "2022/24 | 26 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00047555
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99952445
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99082.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 47.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99058.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5260625.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 53.09
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00019542
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99980458
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99369.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 19.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99359.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5730068.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 57.66
+          }
+        }
+      }
+    },
+    "2022/24 | 27 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00049132
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99950868
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99035.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 49.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99010.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5161567.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 52.12
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00020872
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99979128
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99350.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 21.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99339.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5630708.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 56.68
+          }
+        }
+      }
+    },
+    "2022/24 | 28 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00046918
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99953082
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98986.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 46.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98963.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5062557.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 51.14
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00022533
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99977467
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99329.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 22.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99318.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5531369.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 55.69
+          }
+        }
+      }
+    },
+    "2022/24 | 29 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00050336
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99949664
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98940.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 50.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98915.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4963594.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 50.17
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00024324
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99975676
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99307.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 24.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99295.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5432051.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 54.7
+          }
+        }
+      }
+    },
+    "2022/24 | 30 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00053145
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99946855
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98890.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 53.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98863.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4864680.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 49.19
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00025268
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99974732
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99282.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 25.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99270.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5332756.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 53.71
+          }
+        }
+      }
+    },
+    "2022/24 | 31 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00054087
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99945913
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98837.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 53.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98810.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4765816.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 48.22
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00029
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99971
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99257.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 29.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99243.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5233487.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 52.73
+          }
+        }
+      }
+    },
+    "2022/24 | 32 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00062394
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99937606
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98784.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 62.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98753.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4667006.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 47.24
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00033648
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99966352
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99229.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 33.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99212.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5134244.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 51.74
+          }
+        }
+      }
+    },
+    "2022/24 | 33 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00065306
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99934694
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98722.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 64.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98690.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4568253.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 46.27
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00033873
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99966127
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99195.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 34.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99178.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5035032.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 50.76
+          }
+        }
+      }
+    },
+    "2022/24 | 34 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00078266
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99921734
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98658.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 77.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98619.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4469563.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 45.3
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00039996
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99960004
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99162.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 40.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99142.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4935853.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 49.78
+          }
+        }
+      }
+    },
+    "2022/24 | 35 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00080549
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99919451
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98580.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 79.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98541.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4370944.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 44.34
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00045576
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99954424
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99122.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 45.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99099.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4836711.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 48.8
+          }
+        }
+      }
+    },
+    "2022/24 | 36 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00091026
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99908974
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98501.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 90.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98456.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4272403.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 43.37
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00046973
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99953027
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99077.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 47.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99053.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4737612.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 47.82
+          }
+        }
+      }
+    },
+    "2022/24 | 37 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00100676
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99899324
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98411.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 99.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98362.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4173947.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 42.41
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00051888
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99948112
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 99030.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 51.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 99005.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4638559.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 46.84
+          }
+        }
+      }
+    },
+    "2022/24 | 38 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0010466
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9989534
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98312.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 103.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98261.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4075585.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 41.46
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00061829
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99938171
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98979.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 61.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98948.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4539554.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 45.86
+          }
+        }
+      }
+    },
+    "2022/24 | 39 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00123033
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99876967
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98209.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 121.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98149.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3977325.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 40.5
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0006762
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9993238
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98918.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 67.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98884.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4440606.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 44.89
+          }
+        }
+      }
+    },
+    "2022/24 | 40 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00130734
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99869266
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98089.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 128.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98024.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3879176.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 39.55
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0006781
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9993219
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98851.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 67.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98817.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4341722.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 43.92
+          }
+        }
+      }
+    },
+    "2022/24 | 41 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00136103
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99863897
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97960.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 133.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97894.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3781151.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 38.6
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00079187
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99920813
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98784.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 78.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98745.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4242904.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 42.95
+          }
+        }
+      }
+    },
+    "2022/24 | 42 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00158261
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99841739
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97827.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 155.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97750.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3683258.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 37.65
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00082409
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99917591
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98706.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 81.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98665.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4144160.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 41.99
+          }
+        }
+      }
+    },
+    "2022/24 | 43 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00167137
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99832863
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97672.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 163.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97591.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3585508.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 36.71
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00092816
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99907184
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98624.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 92.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98578.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4045495.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 41.02
+          }
+        }
+      }
+    },
+    "2022/24 | 44 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00182839
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99817161
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97509.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 178.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97420.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3487918.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 35.77
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00099451
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99900549
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98533.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 98.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98484.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3946917.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 40.06
+          }
+        }
+      }
+    },
+    "2022/24 | 45 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00194057
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99805943
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97331.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 189.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97236.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3390498.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 34.83
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00104915
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99895085
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98435.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 103.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98383.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3848433.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 39.1
+          }
+        }
+      }
+    },
+    "2022/24 | 46 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00218942
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99781058
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97142.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 213.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97035.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3293262.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 33.9
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00118913
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99881087
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98331.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 117.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98273.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3750050.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 38.14
+          }
+        }
+      }
+    },
+    "2022/24 | 47 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00241383
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99758617
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96929.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 234.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96812.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3196226.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 32.97
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00135786
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99864214
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98214.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 133.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98148.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3651777.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 37.18
+          }
+        }
+      }
+    },
+    "2022/24 | 48 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00262874
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99737126
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96695.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 254.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96568.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3099414.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 32.05
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00147557
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99852443
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 98081.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 145.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 98009.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3553629.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 36.23
+          }
+        }
+      }
+    },
+    "2022/24 | 49 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00284717
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99715283
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96441.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 275.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96304.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3002846.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 31.14
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00164018
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99835982
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97936.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 161.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97856.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3455621.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 35.28
+          }
+        }
+      }
+    },
+    "2022/24 | 50 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00329865
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99670135
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96166.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 317.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96008.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2906543.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 30.22
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0018453
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9981547
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97776.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 180.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97685.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3357765.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 34.34
+          }
+        }
+      }
+    },
+    "2022/24 | 51 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00357913
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99642087
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 95849.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 343.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 95678.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2810535.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 29.32
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00200339
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99799661
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97595.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 196.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97498.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3260079.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 33.4
+          }
+        }
+      }
+    },
+    "2022/24 | 52 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0040468
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9959532
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 95506.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 386.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 95313.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2714858.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 28.43
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00216918
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99783082
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97400.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 211.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97294.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3162582.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 32.47
+          }
+        }
+      }
+    },
+    "2022/24 | 53 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00435427
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99564573
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 95120.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 414.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 94912.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2619545.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 27.54
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.002401
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.997599
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 97188.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 233.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 97072.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3065287.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 31.54
+          }
+        }
+      }
+    },
+    "2022/24 | 54 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00477717
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99522283
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 94705.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 452.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 94479.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2524632.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 26.66
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00269676
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99730324
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96955.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 261.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96824.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2968216.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 30.61
+          }
+        }
+      }
+    },
+    "2022/24 | 55 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00537098
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99462902
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 94253.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 506.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 94000.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2430153.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 25.78
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00294664
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99705336
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96694.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 285.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96551.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2871391.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 29.7
+          }
+        }
+      }
+    },
+    "2022/24 | 56 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00594998
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99405002
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 93747.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 558.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 93468.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2336153.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 24.92
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00326775
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99673225
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96409.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 315.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 96251.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2774840.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 28.78
+          }
+        }
+      }
+    },
+    "2022/24 | 57 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00666236
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99333764
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 93189.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 621.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 92878.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2242686.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 24.07
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00363967
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99636033
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 96094.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 350.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 95919.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2678589.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 27.87
+          }
+        }
+      }
+    },
+    "2022/24 | 58 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00745223
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99254777
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 92568.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 690.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 92223.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2149807.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 23.22
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00397455
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99602545
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 95744.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 381.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 95554.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2582670.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 26.97
+          }
+        }
+      }
+    },
+    "2022/24 | 59 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00824579
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99175421
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 91878.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 758.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 91499.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2057584.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 22.39
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0044308
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9955692
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 95363.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 423.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 95152.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2487116.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 26.08
+          }
+        }
+      }
+    },
+    "2022/24 | 60 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00927291
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99072709
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 91121.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 845.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 90698.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1966085.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 21.58
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00501472
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99498528
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 94941.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 476.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 94703.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2391964.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 25.19
+          }
+        }
+      }
+    },
+    "2022/24 | 61 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01023347
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98976653
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 90276.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 924.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 89814.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1875387.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 20.77
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0055344
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9944656
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 94465.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 523.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 94203.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2297261.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 24.32
+          }
+        }
+      }
+    },
+    "2022/24 | 62 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01142826
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98857174
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 89352.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1021.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 88841.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1785573.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 19.98
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00611742
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99388258
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 93942.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 575.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 93655.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2203058.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 23.45
+          }
+        }
+      }
+    },
+    "2022/24 | 63 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01271188
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98728812
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 88331.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1123.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 87769.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1696732.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 19.21
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00677516
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99322484
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 93367.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 633.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 93051.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2109403.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 22.59
+          }
+        }
+      }
+    },
+    "2022/24 | 64 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0142238
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9857762
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 87208.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1240.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 86588.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1608962.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 18.45
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00763671
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99236329
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 92735.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 708.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 92381.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2016352.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 21.74
+          }
+        }
+      }
+    },
+    "2022/24 | 65 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01543007
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98456993
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 85967.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1326.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 85304.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1522375.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 17.71
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00829459
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99170541
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 92027.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 763.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 91645.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1923972.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 20.91
+          }
+        }
+      }
+    },
+    "2022/24 | 66 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01680148
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98319852
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 84641.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1422.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 83930.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1437071.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 16.98
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.00929839
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.99070161
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 91263.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 849.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 90839.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1832327.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 20.08
+          }
+        }
+      }
+    },
+    "2022/24 | 67 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01849885
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98150115
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 83219.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1539.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 82449.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1353141.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 16.26
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01000269
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98999731
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 90415.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 904.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 89962.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1741488.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 19.26
+          }
+        }
+      }
+    },
+    "2022/24 | 68 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02000338
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97999662
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 81679.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1634.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 80862.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1270692.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 15.56
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01091752
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98908248
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 89510.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 977.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 89022.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1651525.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 18.45
+          }
+        }
+      }
+    },
+    "2022/24 | 69 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02181929
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97818071
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 80046.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1747.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 79172.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1189829.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 14.86
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01202489
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98797511
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 88533.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1065.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 88001.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1562504.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 17.65
+          }
+        }
+      }
+    },
+    "2022/24 | 70 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02331807
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97668193
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 78299.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1826.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 77386.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1110657.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 14.18
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.013055
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.986945
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 87468.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1142.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 86897.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1474503.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 16.86
+          }
+        }
+      }
+    },
+    "2022/24 | 71 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02567729
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97432271
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 76473.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1964.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 75491.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1033271.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 13.51
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01437107
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98562893
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 86326.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1241.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 85706.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1387606.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 16.07
+          }
+        }
+      }
+    },
+    "2022/24 | 72 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02757002
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97242998
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 74510.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2054.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 73482.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 957779.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 12.85
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01590366
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98409634
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 85086.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1353.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 84409.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1301900.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 15.3
+          }
+        }
+      }
+    },
+    "2022/24 | 73 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03020439
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96979561
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 72455.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2188.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 71361.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 884297.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 12.2
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01739806
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98260194
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 83733.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1457.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 83004.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1217490.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 14.54
+          }
+        }
+      }
+    },
+    "2022/24 | 74 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03258762
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96741238
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 70267.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2290.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 69122.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 812936.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 11.57
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.01903956
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.98096044
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 82276.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1566.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 81493.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1134486.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 13.79
+          }
+        }
+      }
+    },
+    "2022/24 | 75 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03625593
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96374407
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 67977.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2465.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 66745.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 743814.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 10.94
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02163885
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97836115
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 80709.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1746.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 79836.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1052993.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 13.05
+          }
+        }
+      }
+    },
+    "2022/24 | 76 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03871692
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96128308
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 65512.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2536.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 64244.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 677069.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 10.33
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0237455
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9762545
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 78963.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1875.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 78025.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 973157.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 12.32
+          }
+        }
+      }
+    },
+    "2022/24 | 77 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.04247745
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.95752255
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 62976.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2675.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 61638.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 612825.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 9.73
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02687506
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97312494
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 77088.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2072.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 76052.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 895132.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 11.61
+          }
+        }
+      }
+    },
+    "2022/24 | 78 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.04641016
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.95358984
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 60301.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2799.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 58902.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 551186.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 9.14
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.02966055
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.97033945
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 75016.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2225.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 73904.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 819080.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 10.92
+          }
+        }
+      }
+    },
+    "2022/24 | 79 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.05216699
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.94783301
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 57502.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3000.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 56003.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 492285.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 8.56
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03348369
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96651631
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 72791.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2437.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 71573.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 745176.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 10.24
+          }
+        }
+      }
+    },
+    "2022/24 | 80 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.05811334
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.94188666
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 54503.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3167.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 52919.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 436282.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 8.0
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.03774262
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.96225738
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 70354.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2655.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 69026.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 673603.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 9.57
+          }
+        }
+      }
+    },
+    "2022/24 | 81 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.06355441
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.93644559
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 51335.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3263.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 49704.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 383363.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 7.47
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0418337
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9581663
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 67699.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2832.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 66282.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 604577.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 8.93
+          }
+        }
+      }
+    },
+    "2022/24 | 82 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.07092334
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.92907666
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 48073.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3409.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 46368.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 333659.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 6.94
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.04795579
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.95204421
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 64866.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3111.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 63311.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 538295.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 8.3
+          }
+        }
+      }
+    },
+    "2022/24 | 83 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.07877536
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.92122464
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 44663.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3518.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 42904.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 287291.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 6.43
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.05346615
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.94653385
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 61756.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3302.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 60105.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 474984.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 7.69
+          }
+        }
+      }
+    },
+    "2022/24 | 84 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.08951281
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.91048719
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 41145.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3683.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 39303.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 244387.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 5.94
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.06201409
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.93798591
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 58454.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3625.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 56641.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 414879.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 7.1
+          }
+        }
+      }
+    },
+    "2022/24 | 85 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.09995358
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.90004642
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 37462.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3744.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 35590.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 205084.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 5.47
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.07155933
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.92844067
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 54829.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3924.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 52867.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 358237.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 6.53
+          }
+        }
+      }
+    },
+    "2022/24 | 86 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.11375793
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.88624207
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 33717.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3836.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 31800.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 169494.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 5.03
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.0831691
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.9168309
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 50905.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4234.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 48789.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 305370.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 6.0
+          }
+        }
+      }
+    },
+    "2022/24 | 87 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.13052789
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.86947211
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 29882.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3900.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 27932.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 137694.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 4.61
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.09748964
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.90251036
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 46672.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4550.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 44397.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 256582.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 5.5
+          }
+        }
+      }
+    },
+    "2022/24 | 88 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.14739997
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.85260003
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 25981.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3830.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 24067.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 109763.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 4.22
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.11204515
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.88795485
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 42122.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4720.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 39762.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 212185.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 5.04
+          }
+        }
+      }
+    },
+    "2022/24 | 89 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.16792841
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.83207159
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 22152.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3720.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 20292.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 85696.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.87
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.12812006
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.87187994
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 37402.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4792.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 35006.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 172423.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 4.61
+          }
+        }
+      }
+    },
+    "2022/24 | 90 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.18726912
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.81273088
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 18432.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3452.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 16706.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 65404.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.55
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.14687996
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.85312004
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 32610.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4790.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 30215.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 137417.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 4.21
+          }
+        }
+      }
+    },
+    "2022/24 | 91 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.21101066
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.78898934
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 14980.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3161.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 13400.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 48698.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.25
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.16817467
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.83182533
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 27820.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4679.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 25481.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 107202.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.85
+          }
+        }
+      }
+    },
+    "2022/24 | 92 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.23758403
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.76241597
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 11819.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2808.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 10415.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 35299.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.99
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.19055034
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.80944966
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 23142.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 4410.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 20937.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 81721.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.53
+          }
+        }
+      }
+    },
+    "2022/24 | 93 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.25980248
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.74019752
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 9011.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2341.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 7841.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 24884.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.76
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.21259961
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.78740039
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 18732.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3982.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 16741.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 60784.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 3.24
+          }
+        }
+      }
+    },
+    "2022/24 | 94 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.28368872
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.71631128
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 6670.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1892.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 5724.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 17043.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.56
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.23609014
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.76390986
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 14750.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 3482.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 13008.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 44043.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.99
+          }
+        }
+      }
+    },
+    "2022/24 | 95 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.30697839
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.69302161
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 4778.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1467.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 4044.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 11319.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.37
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.26132342
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.73867658
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 11267.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2944.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 9795.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 31035.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.75
+          }
+        }
+      }
+    },
+    "2022/24 | 96 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.33621989
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.66378011
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 3311.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1113.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 2754.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 7275.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.2
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.2857195
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.7142805
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 8323.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 2378.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 7134.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 21239.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.55
+          }
+        }
+      }
+    },
+    "2022/24 | 97 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.36314696
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.63685304
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 2198.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 798.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 1799.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 4520.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.06
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.31110631
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.68889369
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 5945.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1850.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 5020.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 14105.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.37
+          }
+        }
+      }
+    },
+    "2022/24 | 98 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.38767489
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.61232511
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 1400.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 543.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 1128.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 2721.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 1.94
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.3398341
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.6601659
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 4095.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 1392.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 3400.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 9085.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.22
+          }
+        }
+      }
+    },
+    "2022/24 | 99 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.39954454
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.60045546
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 857.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 342.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 686.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 1593.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 1.86
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.35873355
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.64126645
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 2704.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 970.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 2219.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 5686.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.1
+          }
+        }
+      }
+    },
+    "2022/24 | 100 Jahre": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.42042179
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.57957821
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 515.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 216.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 406.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 907.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 1.76
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": 0.37225504
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": 0.62774496
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": 1734.0
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": 645.0
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": 1411.0
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": 3467.0
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": 2.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": "<value>"
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": "<value>"
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": "<value>"
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": "<value>"
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": "<value>"
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": "<value>"
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": "<value>"
+          }
+        },
+        "weiblich": {
+          "Sterbewahrscheinlichkeit [q(x)]": {
+            "Ziffer": "<value>"
+          },
+          "Überlebenswahrscheinlichkeit [p(x)]": {
+            "Ziffer": "<value>"
+          },
+          "Überlebende [l(x)]": {
+            "Anzahl": "<value>"
+          },
+          "Gestorbene [d(x)]": {
+            "Anzahl": "<value>"
+          },
+          "Bis zum Alter x+1 durchlebte Jahre [L(x)]": {
+            "Jahre": "<value>"
+          },
+          "Insgesamt noch zu durchlebende Jahre [T(x)]": {
+            "Jahre": "<value>"
+          },
+          "Durchschnittliche Lebenserwartung [e(x)]": {
+            "Jahre": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 101,
+      "sampled_headers": [
+        "2022/24 | 0 Jahre",
+        "2022/24 | 1 Jahr",
+        "2022/24 | 3 Jahre",
+        "2022/24 | 5 Jahre",
+        "2022/24 | 7 Jahre",
+        "2022/24 | 9 Jahre",
+        "2022/24 | 11 Jahre",
+        "2022/24 | 13 Jahre",
+        "2022/24 | 15 Jahre",
+        "2022/24 | 17 Jahre",
+        "2022/24 | 19 Jahre",
+        "2022/24 | 21 Jahre",
+        "2022/24 | 23 Jahre",
+        "2022/24 | 25 Jahre",
+        "2022/24 | 27 Jahre",
+        "2022/24 | 29 Jahre",
+        "2022/24 | 31 Jahre",
+        "2022/24 | 33 Jahre",
+        "2022/24 | 35 Jahre",
+        "2022/24 | 37 Jahre",
+        "2022/24 | 39 Jahre",
+        "2022/24 | 41 Jahre",
+        "2022/24 | 43 Jahre",
+        "2022/24 | 45 Jahre",
+        "2022/24 | 47 Jahre",
+        "2022/24 | 49 Jahre",
+        "2022/24 | 51 Jahre",
+        "2022/24 | 53 Jahre",
+        "2022/24 | 55 Jahre",
+        "2022/24 | 57 Jahre",
+        "2022/24 | 59 Jahre",
+        "2022/24 | 61 Jahre",
+        "2022/24 | 63 Jahre",
+        "2022/24 | 65 Jahre",
+        "2022/24 | 67 Jahre",
+        "2022/24 | 69 Jahre",
+        "2022/24 | 71 Jahre",
+        "2022/24 | 73 Jahre",
+        "2022/24 | 75 Jahre",
+        "2022/24 | 77 Jahre",
+        "2022/24 | 79 Jahre",
+        "2022/24 | 81 Jahre",
+        "2022/24 | 83 Jahre",
+        "2022/24 | 85 Jahre",
+        "2022/24 | 87 Jahre",
+        "2022/24 | 89 Jahre",
+        "2022/24 | 91 Jahre",
+        "2022/24 | 93 Jahre",
+        "2022/24 | 95 Jahre",
+        "2022/24 | 97 Jahre"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022/24 | 0 Jahre']['Geschlecht']['männlich']['Sterbewahrscheinlichkeit [q(x)]']['Ziffer']",
+      "data['2022/24 | 50 Jahre']['Geschlecht']['weiblich']['Sterbewahrscheinlichkeit [q(x)]']['Ziffer']",
+      "data['2022/24 | 100 Jahre']['Geschlecht']['weiblich']['Durchschnittliche Lebenserwartung [e(x)]']['Jahre']"
+    ]
+  }
+}

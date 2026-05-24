@@ -1,0 +1,176 @@
+{
+  "file_name": "22121-0003.xlsx",
+  "sheet_name": "22121-0003",
+  "title": [
+    "Personengemeinschaften von Empfängern von Hilfe zum Lebensunterhalt: Deutschland, Stichtag, Ort der Leistungserbringung",
+    "Statistik d. Empfänger v. Hilfe z. Lebensunterhalt",
+    "Deutschland",
+    "Personengemeinschaften von Hilfeempfängern (Anzahl)",
+    "Ort der Leistungserbringung Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "2005 und 2006: Ohne Bremen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:59:53"
+  ],
+  "data": {
+    "31.12.2005": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 68964.0,
+        "in Einrichtungen": 191433.0
+      }
+    },
+    "31.12.2006": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 71583.0,
+        "in Einrichtungen": 223252.0
+      }
+    },
+    "31.12.2007": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 80299.0,
+        "in Einrichtungen": 223926.0
+      }
+    },
+    "31.12.2008": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 84198.0,
+        "in Einrichtungen": 232566.0
+      }
+    },
+    "31.12.2009": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 85027.0,
+        "in Einrichtungen": 221034.0
+      }
+    },
+    "31.12.2010": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 90259.0,
+        "in Einrichtungen": 220981.0
+      }
+    },
+    "31.12.2011": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 99524.0,
+        "in Einrichtungen": 223526.0
+      }
+    },
+    "31.12.2012": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 103923.0,
+        "in Einrichtungen": 230036.0
+      }
+    },
+    "31.12.2013": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 113115.0,
+        "in Einrichtungen": 247876.0
+      }
+    },
+    "31.12.2014": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 122936.0,
+        "in Einrichtungen": 249684.0
+      }
+    },
+    "31.12.2015": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 126419.0,
+        "in Einrichtungen": 260396.0
+      }
+    },
+    "31.12.2016": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 123103.0,
+        "in Einrichtungen": 240893.0
+      }
+    },
+    "31.12.2017": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 118562.0,
+        "in Einrichtungen": 247773.0
+      }
+    },
+    "31.12.2018": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 113887.0,
+        "in Einrichtungen": 248648.0
+      }
+    },
+    "31.12.2019": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 106147.0,
+        "in Einrichtungen": 231527.0
+      }
+    },
+    "31.12.2020": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 113165.0,
+        "in Einrichtungen": 97510.0
+      }
+    },
+    "31.12.2021": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 105730.0,
+        "in Einrichtungen": 103290.0
+      }
+    },
+    "31.12.2022": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 120030.0,
+        "in Einrichtungen": 98365.0
+      }
+    },
+    "31.12.2023": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 118545.0,
+        "in Einrichtungen": 98270.0
+      }
+    },
+    "31.12.2024": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": 118460.0,
+        "in Einrichtungen": 106865.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ort der Leistungserbringung": {
+        "außerhalb von Einrichtungen": "<value>",
+        "in Einrichtungen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "31.12.2005",
+        "31.12.2006",
+        "31.12.2007",
+        "31.12.2008",
+        "31.12.2009",
+        "31.12.2010",
+        "31.12.2011",
+        "31.12.2012",
+        "31.12.2013",
+        "31.12.2014",
+        "31.12.2015",
+        "31.12.2016",
+        "31.12.2017",
+        "31.12.2018",
+        "31.12.2019",
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2005']['Ort der Leistungserbringung']['außerhalb von Einrichtungen']",
+      "data['31.12.2015']['Ort der Leistungserbringung']['in Einrichtungen']"
+    ]
+  }
+}

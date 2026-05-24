@@ -1,0 +1,161 @@
+{
+  "file_name": "21241-0006_1758632324283_de_flat.csv",
+  "sheet_name": "21241-0006_1758632324283_de_flat",
+  "title": [
+    "Pflegeausbildungsstatistik",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2020": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 26391
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 53610
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 9918
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 17301
+        }
+      }
+    },
+    "31.12.2021": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 28479
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 56259
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 10938
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 16842
+        }
+      }
+    },
+    "31.12.2022": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 25941
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 52134
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 10494
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 15699
+        }
+      }
+    },
+    "31.12.2023": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 26049
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 54360
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 11214
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 17100
+        }
+      }
+    },
+    "31.12.2024": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 29688
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 59394
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 13146
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": 16560
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Freigemeinnützig": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Privat": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Öffentlich": {
+        "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Freigemeinnützig']['Auszubildende m.neu abgeschloss.Ausbildungsvertrag']['Anzahl']",
+      "data['31.12.2022']['Privat']['Auszubildende m.neu abgeschloss.Ausbildungsvertrag']['Anzahl']",
+      "data['31.12.2024']['Öffentlich']['Auszubildende m.neu abgeschloss.Ausbildungsvertrag']['Anzahl']"
+    ]
+  }
+}

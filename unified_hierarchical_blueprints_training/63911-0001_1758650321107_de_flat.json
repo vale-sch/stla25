@@ -1,0 +1,86 @@
+{
+  "file_name": "63911-0001_1758650321107_de_flat.csv",
+  "sheet_name": "63911-0001_1758650321107_de_flat",
+  "title": [
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Alleinerziehende": {
+      "Erfasste Haushalte": {
+        "Anzahl": 796
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 1403
+      }
+    },
+    "Alleinlebende": {
+      "Erfasste Haushalte": {
+        "Anzahl": 2467
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 16859
+      }
+    },
+    "Insgesamt": {
+      "Erfasste Haushalte": {
+        "Anzahl": 9774
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 40589
+      }
+    },
+    "Paare mit Kindern": {
+      "Erfasste Haushalte": {
+        "Anzahl": 3040
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 6438
+      }
+    },
+    "Paare ohne Kind": {
+      "Erfasste Haushalte": {
+        "Anzahl": 2180
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 11305
+      }
+    },
+    "Sonstige Haushalte": {
+      "Erfasste Haushalte": {
+        "Anzahl": 1291
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": 4584
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erfasste Haushalte": {
+        "Anzahl": "<value>"
+      },
+      "Hochgerechnete Haushalte": {
+        "1000": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Alleinerziehende",
+        "Alleinlebende",
+        "Insgesamt",
+        "Paare mit Kindern",
+        "Paare ohne Kind",
+        "Sonstige Haushalte"
+      ]
+    },
+    "example_access_paths": [
+      "data['Alleinerziehende']['Erfasste Haushalte']['Anzahl']",
+      "data['Paare mit Kindern']['Hochgerechnete Haushalte']['1000']"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "file_name": "22542-0017_1758633871646_de_flat.csv",
+  "sheet_name": "22542-0017_1758633871646_de_flat",
+  "title": [
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 15.12.2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Freie Träger": {
+      "Betreuung 24 Std./7 Tage, kein innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 7476
+        }
+      },
+      "Betreuung 24 Std./7 Tage, mit innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 2759
+        }
+      },
+      "Betreuung unter 24 Std./7 Tage oder flexibel": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 4321
+        }
+      },
+      "Insgesamt": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 14556
+        }
+      }
+    },
+    "Insgesamt": {
+      "Betreuung 24 Std./7 Tage, kein innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 7875
+        }
+      },
+      "Betreuung 24 Std./7 Tage, mit innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 2793
+        }
+      },
+      "Betreuung unter 24 Std./7 Tage oder flexibel": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 4529
+        }
+      },
+      "Insgesamt": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 15197
+        }
+      }
+    },
+    "Öffentliche Träger": {
+      "Betreuung 24 Std./7 Tage, kein innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 399
+        }
+      },
+      "Betreuung 24 Std./7 Tage, mit innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 34
+        }
+      },
+      "Betreuung unter 24 Std./7 Tage oder flexibel": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 208
+        }
+      },
+      "Insgesamt": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": 641
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betreuung 24 Std./7 Tage, kein innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Betreuung 24 Std./7 Tage, mit innewohn. Personal": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Betreuung unter 24 Std./7 Tage oder flexibel": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Gruppen in Einrichtungen der Jugendhilfe": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Freie Träger",
+        "Insgesamt",
+        "Öffentliche Träger"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freie Träger']['Betreuung 24 Std./7 Tage, kein innewohn. Personal']['Gruppen in Einrichtungen der Jugendhilfe']['Anzahl']",
+      "data['Insgesamt']['Betreuung unter 24 Std./7 Tage oder flexibel']['Gruppen in Einrichtungen der Jugendhilfe']['Anzahl']",
+      "data['Öffentliche Träger']['Insgesamt']['Gruppen in Einrichtungen der Jugendhilfe']['Anzahl']"
+    ]
+  }
+}

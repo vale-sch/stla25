@@ -1,0 +1,128 @@
+{
+  "file_name": "41231-0003_1758638247879_de_flat.csv",
+  "sheet_name": "41231-0003_1758638247879_de_flat",
+  "title": [
+    "Baumobstanbauerhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Verwertungsbirnen": {
+      "1600 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 72
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 169
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 11
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 17
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 224
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 501
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 336
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 879
+        }
+      }
+    },
+    "Verwertungsäpfel": {
+      "1600 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 450
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 245
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 54
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 39
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 3336
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 745
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": 1845
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1661
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1600 bis 3199 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "3200 und mehr Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "400 bis 1599 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "unter 400 Bäume/ha": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Verwertungsbirnen",
+        "Verwertungsäpfel"
+      ]
+    },
+    "example_access_paths": [
+      "data['Verwertungsbirnen']['1600 bis 3199 Bäume/ha']['Anbaufläche']['ha']",
+      "data['Verwertungsäpfel']['400 bis 1599 Bäume/ha']['Anbaufläche']['ha']"
+    ]
+  }
+}

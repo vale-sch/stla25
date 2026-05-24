@@ -1,0 +1,119 @@
+{
+  "file_name": "22518-0001.xlsx",
+  "sheet_name": "22518-0001",
+  "title": [
+    "Verfahren zur Einschätzung der Kindeswohlgefährdung: Deutschland, Jahre, Gefährdungseinschätzung",
+    "Stat. ü. d. Schutzauftrag bei Kindeswohlgefährdung",
+    "Deutschland",
+    "Verfahren z. Einschätzung der Kindeswohlgefährdung (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "2012: ohne Hamburg.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:28:39"
+  ],
+  "data": {
+    "Akute Kindeswohlgefährdung": {
+      "2012": 17016.0,
+      "2013": 17211.0,
+      "2014": 18630.0,
+      "2015": 20806.0,
+      "2016": 21571.0,
+      "2017": 21694.0,
+      "2018": 24939.0,
+      "2019": 27980.0,
+      "2020": 29690.0,
+      "2021": 30369.0,
+      "2022": 33425.0,
+      "2023": 34286.0
+    },
+    "Latente Kindeswohlgefährdung": {
+      "2012": 21408.0,
+      "2013": 21411.0,
+      "2014": 22419.0,
+      "2015": 24188.0,
+      "2016": 24206.0,
+      "2017": 24054.0,
+      "2018": 25473.0,
+      "2019": 27547.0,
+      "2020": 30861.0,
+      "2021": 29579.0,
+      "2022": 28854.0,
+      "2023": 29407.0
+    },
+    "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": {
+      "2012": 34175.0,
+      "2013": 37848.0,
+      "2014": 41543.0,
+      "2015": 43185.0,
+      "2016": 46623.0,
+      "2017": 48949.0,
+      "2018": 52995.0,
+      "2019": 59106.0,
+      "2020": 66557.0,
+      "2021": 67658.0,
+      "2022": 68910.0,
+      "2023": 68980.0
+    },
+    "Keine Kindeswohlgefährdung und kein Hilfebedarf": {
+      "2012": 36829.0,
+      "2013": 39217.0,
+      "2014": 41621.0,
+      "2015": 41306.0,
+      "2016": 44525.0,
+      "2017": 48578.0,
+      "2018": 53864.0,
+      "2019": 58396.0,
+      "2020": 67367.0,
+      "2021": 70153.0,
+      "2022": 72528.0,
+      "2023": 79022.0
+    },
+    "Insgesamt": {
+      "2012": 109428.0,
+      "2013": 115687.0,
+      "2014": 124213.0,
+      "2015": 129485.0,
+      "2016": 136925.0,
+      "2017": 143275.0,
+      "2018": 157271.0,
+      "2019": 173029.0,
+      "2020": 194475.0,
+      "2021": 197759.0,
+      "2022": 203717.0,
+      "2023": 211695.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2012": "<value>",
+      "2013": "<value>",
+      "2014": "<value>",
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Akute Kindeswohlgefährdung",
+        "Latente Kindeswohlgefährdung",
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf",
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Akute Kindeswohlgefährdung']['2012']",
+      "data['Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf']['2018']",
+      "data['Insgesamt']['2023']"
+    ]
+  }
+}

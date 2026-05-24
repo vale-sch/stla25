@@ -1,0 +1,63 @@
+{
+  "file_name": "41215-0004.xlsx",
+  "sheet_name": "41215-0004",
+  "title": [
+    "Betriebe mit Gemüseanbau (vollständig ökologisch), Anbaufläche, Erntemenge: Deutschland, Jahre",
+    "Gemüseerhebung",
+    "Deutschland",
+    "Anbaufläche Gemüse (vollständig ökologisch) Betriebe mit Gemüseanbau (vollständig ökologisch) Erntemenge Gemüse (vollständig ökologisch) Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:36:40"
+  ],
+  "data": {
+    "2023": {
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": 18431.1
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": 479947.4
+      }
+    },
+    "2024": {
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": 1340.0
+      },
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": 19349.4
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": 529835.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Gemüseanbau (vollständig ökologisch)": {
+        "Anzahl": "<value>"
+      },
+      "Anbaufläche Gemüse (vollständig ökologisch)": {
+        "ha": "<value>"
+      },
+      "Erntemenge Gemüse (vollständig ökologisch)": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Betriebe mit Gemüseanbau (vollständig ökologisch)']['Anzahl']",
+      "data['2024']['Anbaufläche Gemüse (vollständig ökologisch)']['ha']"
+    ]
+  }
+}

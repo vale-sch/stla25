@@ -1,0 +1,98 @@
+{
+  "file_name": "12231-9002.xlsx",
+  "sheet_name": "12231-9002",
+  "title": [
+    "Personen, die den Computer im 1. Quartal genutzt haben: Deutschland, Früheres Bundesgebiet/Neue Länder, Jahre (bis 2020), Häufigkeit und Ort der Computernutzung",
+    "IKT-Nutzung in privaten Haushalten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:25:38"
+  ],
+  "data": {
+    "2017 | 2017 | 2017": {
+      "Deutschland": 2017,
+      "Früheres Bundesgebiet": 2017,
+      "Neue Länder": 2017
+    },
+    "2017 | Erfasste Personen, die den Computer nutzen | Anzahl": {
+      "Deutschland": 21108.0,
+      "Früheres Bundesgebiet": 16928.0,
+      "Neue Länder": 4180.0
+    },
+    "2017 | Hochgerechnete Personen, die den Computer nutzen | 1000": {
+      "Deutschland": 65912.0,
+      "Früheres Bundesgebiet": 53034.0,
+      "Neue Länder": 12877.0
+    },
+    "2017 | Personen, die den Computer nutzen | Jeden Tag oder fast jeden Tag | Prozent": {
+      "Deutschland": 79.9,
+      "Früheres Bundesgebiet": 80.3,
+      "Neue Länder": 78.1
+    },
+    "2017 | Personen, die den Computer nutzen | Mindestens einmal in der Woche | Prozent": {
+      "Deutschland": 12.7,
+      "Früheres Bundesgebiet": 12.4,
+      "Neue Länder": 14.0
+    },
+    "2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent": {
+      "Deutschland": 5.6,
+      "Früheres Bundesgebiet": 5.6,
+      "Neue Länder": 6.0
+    },
+    "2017 | Personen, die den Computer nutzen | Zu Hause | Prozent": {
+      "Deutschland": "-",
+      "Früheres Bundesgebiet": "-",
+      "Neue Länder": "-"
+    },
+    "2017 | Personen, die den Computer nutzen | Am Arbeitsplatz | Prozent": {
+      "Deutschland": "-",
+      "Früheres Bundesgebiet": "-",
+      "Neue Länder": "-"
+    },
+    "2017 | Personen, die den Computer nutzen | Ort der Ausbildung/Schule/Universität | Prozent": {
+      "Deutschland": "-",
+      "Früheres Bundesgebiet": "-",
+      "Neue Länder": "-"
+    },
+    "2017 | Personen, die den Computer nutzen | In der Wohnung einer anderen Person | Prozent": {
+      "Deutschland": "-",
+      "Früheres Bundesgebiet": "-",
+      "Neue Länder": "-"
+    },
+    "2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent": {
+      "Deutschland": "-",
+      "Früheres Bundesgebiet": "-",
+      "Neue Länder": "-"
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Deutschland": "<value>",
+      "Früheres Bundesgebiet": "<value>",
+      "Neue Länder": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2017 | 2017 | 2017",
+        "2017 | Erfasste Personen, die den Computer nutzen | Anzahl",
+        "2017 | Hochgerechnete Personen, die den Computer nutzen | 1000",
+        "2017 | Personen, die den Computer nutzen | Jeden Tag oder fast jeden Tag | Prozent",
+        "2017 | Personen, die den Computer nutzen | Mindestens einmal in der Woche | Prozent",
+        "2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent",
+        "2017 | Personen, die den Computer nutzen | Zu Hause | Prozent",
+        "2017 | Personen, die den Computer nutzen | Am Arbeitsplatz | Prozent",
+        "2017 | Personen, die den Computer nutzen | Ort der Ausbildung/Schule/Universität | Prozent",
+        "2017 | Personen, die den Computer nutzen | In der Wohnung einer anderen Person | Prozent",
+        "2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent"
+      ]
+    },
+    "example_access_paths": [
+      "data['2017 | 2017 | 2017']['Deutschland']",
+      "data['2017 | Personen, die den Computer nutzen | Mindestens einmal im Monat oder seltener | Prozent']['Früheres Bundesgebiet']",
+      "data['2017 | Personen, die den Computer nutzen | Andere Orte (z.B. Hotel, Flughafen, Internetcafe) | Prozent']['Neue Länder']"
+    ]
+  }
+}

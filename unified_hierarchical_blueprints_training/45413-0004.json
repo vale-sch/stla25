@@ -1,0 +1,141 @@
+{
+  "file_name": "45413-0004.xlsx",
+  "sheet_name": "45413-0004",
+  "title": [
+    "Reisen: Deutschland, Jahre, Reisedauer/Reisegründe/Unterkünfte/Verkehrsmittel",
+    "Statistik über die touristische Nachfrage",
+    "Deutschland",
+    "Reisen (Anzahl)",
+    "Jahr Reisedauer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:47:14"
+  ],
+  "data": {
+    "2012": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 135085385.0,
+        "4 bis 9 Nächte": 77821495.0,
+        "10 Nächte und mehr": 34617105.0
+      }
+    },
+    "2013": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 132710587.0,
+        "4 bis 9 Nächte": 78960801.0,
+        "10 Nächte und mehr": 36910631.0
+      }
+    },
+    "2014": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 122241732.0,
+        "4 bis 9 Nächte": 76073313.0,
+        "10 Nächte und mehr": 38594902.0
+      }
+    },
+    "2015": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 132624449.0,
+        "4 bis 9 Nächte": 77783324.0,
+        "10 Nächte und mehr": 37468174.0
+      }
+    },
+    "2016": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 134491239.0,
+        "4 bis 9 Nächte": 82298698.0,
+        "10 Nächte und mehr": 38858141.0
+      }
+    },
+    "2017": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 124307084.0,
+        "4 bis 9 Nächte": 80364194.0,
+        "10 Nächte und mehr": 38905832.0
+      }
+    },
+    "2018": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 132288580.0,
+        "4 bis 9 Nächte": 91705784.0,
+        "10 Nächte und mehr": 43884748.0
+      }
+    },
+    "2019": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 132139044.0,
+        "4 bis 9 Nächte": 86812919.0,
+        "10 Nächte und mehr": 41565923.0
+      }
+    },
+    "2020": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 80139812.0,
+        "4 bis 9 Nächte": 45109162.0,
+        "10 Nächte und mehr": 20913439.0
+      }
+    },
+    "2021": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 94228781.0,
+        "4 bis 9 Nächte": 56283992.0,
+        "10 Nächte und mehr": 27645516.0
+      }
+    },
+    "2022": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 103776118.0,
+        "4 bis 9 Nächte": 81198566.0,
+        "10 Nächte und mehr": 36717038.0
+      }
+    },
+    "2023": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 118965277.0,
+        "4 bis 9 Nächte": 91817476.0,
+        "10 Nächte und mehr": 39862182.0
+      }
+    },
+    "2024": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": 132382101.0,
+        "4 bis 9 Nächte": 100519796.0,
+        "10 Nächte und mehr": 44253638.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Reisedauer": {
+        "1 bis 3 Nächte": "<value>",
+        "4 bis 9 Nächte": "<value>",
+        "10 Nächte und mehr": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Reisedauer']['1 bis 3 Nächte']",
+      "data['2018']['Reisedauer']['4 bis 9 Nächte']",
+      "data['2024']['Reisedauer']['10 Nächte und mehr']"
+    ]
+  }
+}

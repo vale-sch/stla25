@@ -1,0 +1,432 @@
+{
+  "file_name": "41311-0003.xlsx",
+  "sheet_name": "41311-0003",
+  "title": [
+    "Gehaltene Tiere: Deutschland, Stichmonat (bis 11/2010), Tierarten",
+    "Allg. und Repräs. Erhebung über die Viehbestände",
+    "Deutschland",
+    "Gehaltene Tiere (Anzahl)",
+    "Stichmonat Tierarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Erhebungszeitpunkte:",
+    "- Rinder und Schweine:",
+    "  1950 - 1997 im Dezember, 1998 im November, ab 1999 im Mai.",
+    "- Schweine:",
+    "  Schweine wurden zusätzlich in den Monaten März (1950",
+    "  1973), April (1974 - 1998) und Juni (1950 - 1998) erhoben.",
+    "- Rinder:",
+    "  Rinder wurden zusätzlich in den Monaten Juni (1950 - 1998)",
+    "  und Mai (1974) erhoben.",
+    "- Schafe:",
+    "  1950 - 1997 im Dezember, 1998 im Juni, ab 1999 im Mai.",
+    "- Pferde und Geflügel:",
+    "  1950 - 1996 im Dezember, ab 1999 zweijährlich im Mai.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:51"
+  ],
+  "data": {
+    "Rinder (einschließlich Kälber)": {
+      "Stichmonat": {
+        "11/2008": 12987543.0,
+        "05/2009": 12944903.0,
+        "11/2009": 12897170.0,
+        "05/2010": 12809492.0,
+        "11/2010": 12706229.0
+      }
+    },
+    "Rinder bis unter 1 Jahr": {
+      "Stichmonat": {
+        "11/2008": 4015318.0,
+        "05/2009": 3972742.0,
+        "11/2009": 3931229.0,
+        "05/2010": 3901540.0,
+        "11/2010": 3867576.0
+      }
+    },
+    "Kälber bis einschließlich 8 Monate": {
+      "Stichmonat": {
+        "11/2008": 2068816.0,
+        "05/2009": 2718233.0,
+        "11/2009": 2694519.0,
+        "05/2010": 2680750.0,
+        "11/2010": 2666771.0
+      }
+    },
+    "Jungrinder über 8 Monate bis 1 Jahr, männlich": {
+      "Stichmonat": {
+        "11/2008": 851272.0,
+        "05/2009": 537619.0,
+        "11/2009": 519604.0,
+        "05/2010": 515410.0,
+        "11/2010": 498011.0
+      }
+    },
+    "Jungrinder über 8 Monate bis 1 Jahr, weiblich": {
+      "Stichmonat": {
+        "11/2008": 1095230.0,
+        "05/2009": 716890.0,
+        "11/2009": 717106.0,
+        "05/2010": 705380.0,
+        "11/2010": 702794.0
+      }
+    },
+    "Rinder 1 bis unter 2 Jahre, männlich": {
+      "Stichmonat": {
+        "11/2008": 1090315.0,
+        "05/2009": 1105592.0,
+        "11/2009": 1094087.0,
+        "05/2010": 1074901.0,
+        "11/2010": 1025441.0
+      }
+    },
+    "Rinder 1 bis unter 2 Jahre, weiblich, zusammen": {
+      "Stichmonat": {
+        "11/2008": 1996239.0,
+        "05/2009": 2000049.0,
+        "11/2009": 2021912.0,
+        "05/2010": 2007634.0,
+        "11/2010": 1990583.0
+      }
+    },
+    "Rinder 1 bis u. 2 Jahre, weiblich, zum Schlachten": {
+      "Stichmonat": {
+        "11/2008": 152537.0,
+        "05/2009": 127889.0,
+        "11/2009": 152464.0,
+        "05/2010": 135679.0,
+        "11/2010": 159127.0
+      }
+    },
+    "Rinder 1 b.u.2 J., weiblich, Nutz- u.Zuchttiere": {
+      "Stichmonat": {
+        "11/2008": 1843702.0,
+        "05/2009": 1872160.0,
+        "11/2009": 1869448.0,
+        "05/2010": 1871955.0,
+        "11/2010": 1831456.0
+      }
+    },
+    "Rinder 2 Jahre und älter, Bullen und Ochsen": {
+      "Stichmonat": {
+        "11/2008": 101041.0,
+        "05/2009": 107468.0,
+        "11/2009": 108200.0,
+        "05/2010": 106867.0,
+        "11/2010": 102200.0
+      }
+    },
+    "Rinder 2 Jahre und älter, Färsen zusammen": {
+      "Stichmonat": {
+        "11/2008": 822324.0,
+        "05/2009": 818034.0,
+        "11/2009": 842929.0,
+        "05/2010": 818541.0,
+        "11/2010": 831466.0
+      }
+    },
+    "Rinder 2 Jahre und älter, Färsen zum Schlachten": {
+      "Stichmonat": {
+        "11/2008": 31735.0,
+        "05/2009": 26451.0,
+        "11/2009": 34675.0,
+        "05/2010": 29450.0,
+        "11/2010": 36877.0
+      }
+    },
+    "Rinder 2 J.u.älter, Färsen als Zucht- u. Nutztiere": {
+      "Stichmonat": {
+        "11/2008": 790589.0,
+        "05/2009": 791583.0,
+        "11/2009": 808254.0,
+        "05/2010": 789091.0,
+        "11/2010": 794589.0
+      }
+    },
+    "Rinder 2 Jahre und älter, Milchkühe": {
+      "Stichmonat": {
+        "11/2008": 4229138.0,
+        "05/2009": 4205493.0,
+        "11/2009": 4169349.0,
+        "05/2010": 4183111.0,
+        "11/2010": 4181679.0
+      }
+    },
+    "Rinder 2 Jahre und älter, Ammen- und Mutterkühe": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": "-",
+        "11/2009": "-",
+        "05/2010": "-",
+        "11/2010": "-"
+      }
+    },
+    "Rinder 2 Jahre und älter, Schlacht- und Mastkühe": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": "-",
+        "11/2009": "-",
+        "05/2010": "-",
+        "11/2010": "-"
+      }
+    },
+    "Rinder 2 Jahre und älter, andere Kühe": {
+      "Stichmonat": {
+        "11/2008": 733168.0,
+        "05/2009": 735525.0,
+        "11/2009": 729464.0,
+        "05/2010": 716898.0,
+        "11/2010": 707284.0
+      }
+    },
+    "Schweine": {
+      "Stichmonat": {
+        "11/2008": 26718600.0,
+        "05/2009": 26948300.0,
+        "11/2009": 26841000.0,
+        "05/2010": 26509100.0,
+        "11/2010": 26900800.0
+      }
+    },
+    "Ferkel": {
+      "Stichmonat": {
+        "11/2008": 6550500.0,
+        "05/2009": 6804500.0,
+        "11/2009": 6716200.0,
+        "05/2010": 7391400.0,
+        "11/2010": 7148700.0
+      }
+    },
+    "Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel": {
+      "Stichmonat": {
+        "11/2008": 6657600.0,
+        "05/2009": 6315500.0,
+        "11/2009": 6506000.0,
+        "05/2010": 5669300.0,
+        "11/2010": 6186000.0
+      }
+    },
+    "Mastschweine": {
+      "Stichmonat": {
+        "11/2008": 11181000.0,
+        "05/2009": 11488700.0,
+        "11/2009": 11353400.0,
+        "05/2010": 11173300.0,
+        "11/2010": 11301100.0
+      }
+    },
+    "Mastschweine 50 bis unter 80 kg Lebendgewicht": {
+      "Stichmonat": {
+        "11/2008": 5540300.0,
+        "05/2009": 5545800.0,
+        "11/2009": 5494800.0,
+        "05/2010": 5351900.0,
+        "11/2010": 5341300.0
+      }
+    },
+    "Mastschweine 80 bis unter 110 kg Lebendgewicht": {
+      "Stichmonat": {
+        "11/2008": 4762500.0,
+        "05/2009": 5104200.0,
+        "11/2009": 4895000.0,
+        "05/2010": 4882900.0,
+        "11/2010": 4939500.0
+      }
+    },
+    "Mastschweine 110 und mehr kg Lebendgewicht": {
+      "Stichmonat": {
+        "11/2008": 878200.0,
+        "05/2009": 838800.0,
+        "11/2009": 963600.0,
+        "05/2010": 938500.0,
+        "11/2010": 1020300.0
+      }
+    },
+    "Eber zur Zucht": {
+      "Stichmonat": {
+        "11/2008": 33200.0,
+        "05/2009": 32600.0,
+        "11/2009": 29700.0,
+        "05/2010": 32400.0,
+        "11/2010": 32300.0
+      }
+    },
+    "Zuchtschweine": {
+      "Stichmonat": {
+        "11/2008": 2296400.0,
+        "05/2009": 2339600.0,
+        "11/2009": 2265400.0,
+        "05/2010": 2275100.0,
+        "11/2010": 2265000.0
+      }
+    },
+    "Trächtige Sauen zusammen": {
+      "Stichmonat": {
+        "11/2008": 1632900.0,
+        "05/2009": 1657200.0,
+        "11/2009": 1621700.0,
+        "05/2010": 1625600.0,
+        "11/2010": 1607100.0
+      }
+    },
+    "Jungsauen, zum 1. Mal trächtig": {
+      "Stichmonat": {
+        "11/2008": 267400.0,
+        "05/2009": 284500.0,
+        "11/2009": 271900.0,
+        "05/2010": 277300.0,
+        "11/2010": 269600.0
+      }
+    },
+    "Andere trächtige Sauen": {
+      "Stichmonat": {
+        "11/2008": 1365400.0,
+        "05/2009": 1372700.0,
+        "11/2009": 1349800.0,
+        "05/2010": 1348200.0,
+        "11/2010": 1337400.0
+      }
+    },
+    "Nichtträchtige Sauen zusammen": {
+      "Stichmonat": {
+        "11/2008": 663600.0,
+        "05/2009": 649800.0,
+        "11/2009": 613900.0,
+        "05/2010": 617200.0,
+        "11/2010": 625600.0
+      }
+    },
+    "Jungsauen, noch nicht trächtig": {
+      "Stichmonat": {
+        "11/2008": 251200.0,
+        "05/2009": 239900.0,
+        "11/2009": 230000.0,
+        "05/2010": 238900.0,
+        "11/2010": 253000.0
+      }
+    },
+    "Andere nicht trächtige Sauen": {
+      "Stichmonat": {
+        "11/2008": 412300.0,
+        "05/2009": 409800.0,
+        "11/2009": 384000.0,
+        "05/2010": 378300.0,
+        "11/2010": 372700.0
+      }
+    },
+    "Schafe": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": 2350400.0,
+        "11/2009": "-",
+        "05/2010": 2088541.0,
+        "11/2010": "-"
+      }
+    },
+    "Schafe unter 1 Jahr alt": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": 862900.0,
+        "11/2009": "-",
+        "05/2010": 675783.0,
+        "11/2010": "-"
+      }
+    },
+    "Weibliche Schafe zur Zucht": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": 1396900.0,
+        "11/2009": "-",
+        "05/2010": 1338008.0,
+        "11/2010": "-"
+      }
+    },
+    "Andere Schafe": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": "-",
+        "11/2009": "-",
+        "05/2010": 74750.0,
+        "11/2010": "-"
+      }
+    },
+    "Schafböcke zur Zucht, 1 Jahr und älter": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": 34000.0,
+        "11/2009": "-",
+        "05/2010": "-",
+        "11/2010": "-"
+      }
+    },
+    "Hammel und übrige Schafe, 1 Jahr und älter": {
+      "Stichmonat": {
+        "11/2008": "-",
+        "05/2009": 56700.0,
+        "11/2009": "-",
+        "05/2010": "-",
+        "11/2010": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichmonat": {
+        "11/2008": "<value>",
+        "05/2009": "<value>",
+        "11/2009": "<value>",
+        "05/2010": "<value>",
+        "11/2010": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 38,
+      "total_count": 38,
+      "sampled_headers": [
+        "Rinder (einschließlich Kälber)",
+        "Rinder bis unter 1 Jahr",
+        "Kälber bis einschließlich 8 Monate",
+        "Jungrinder über 8 Monate bis 1 Jahr, männlich",
+        "Jungrinder über 8 Monate bis 1 Jahr, weiblich",
+        "Rinder 1 bis unter 2 Jahre, männlich",
+        "Rinder 1 bis unter 2 Jahre, weiblich, zusammen",
+        "Rinder 1 bis u. 2 Jahre, weiblich, zum Schlachten",
+        "Rinder 1 b.u.2 J., weiblich, Nutz- u.Zuchttiere",
+        "Rinder 2 Jahre und älter, Bullen und Ochsen",
+        "Rinder 2 Jahre und älter, Färsen zusammen",
+        "Rinder 2 Jahre und älter, Färsen zum Schlachten",
+        "Rinder 2 J.u.älter, Färsen als Zucht- u. Nutztiere",
+        "Rinder 2 Jahre und älter, Milchkühe",
+        "Rinder 2 Jahre und älter, Ammen- und Mutterkühe",
+        "Rinder 2 Jahre und älter, Schlacht- und Mastkühe",
+        "Rinder 2 Jahre und älter, andere Kühe",
+        "Schweine",
+        "Ferkel",
+        "Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel",
+        "Mastschweine",
+        "Mastschweine 50 bis unter 80 kg Lebendgewicht",
+        "Mastschweine 80 bis unter 110 kg Lebendgewicht",
+        "Mastschweine 110 und mehr kg Lebendgewicht",
+        "Eber zur Zucht",
+        "Zuchtschweine",
+        "Trächtige Sauen zusammen",
+        "Jungsauen, zum 1. Mal trächtig",
+        "Andere trächtige Sauen",
+        "Nichtträchtige Sauen zusammen",
+        "Jungsauen, noch nicht trächtig",
+        "Andere nicht trächtige Sauen",
+        "Schafe",
+        "Schafe unter 1 Jahr alt",
+        "Weibliche Schafe zur Zucht",
+        "Andere Schafe",
+        "Schafböcke zur Zucht, 1 Jahr und älter",
+        "Hammel und übrige Schafe, 1 Jahr und älter"
+      ]
+    },
+    "example_access_paths": [
+      "data['Rinder (einschließlich Kälber)']['Stichmonat']['11/2008']",
+      "data['Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel']['Stichmonat']['11/2009']",
+      "data['Hammel und übrige Schafe, 1 Jahr und älter']['Stichmonat']['11/2010']"
+    ]
+  }
+}

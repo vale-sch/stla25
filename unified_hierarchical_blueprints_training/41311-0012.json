@@ -1,0 +1,860 @@
+{
+  "file_name": "41311-0012.xlsx",
+  "sheet_name": "41311-0012",
+  "title": [
+    "Gehaltene Tiere: Bundesländer, Stichmonat (bis 11/2010), Tierarten",
+    "Allg. und Repräs. Erhebung über die Viehbestände",
+    "Gehaltene Tiere (Anzahl)",
+    "Bundesländer Stichmonat Tierarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Erhebungszeitpunkte:",
+    "- Rinder und Schweine:",
+    "  1950 - 1997 im Dezember, 1998 im November, ab 1999 im Mai.",
+    "- Schweine:",
+    "  Schweine wurden zusätzlich in den Monaten März (1950",
+    "  1973), April (1974 - 1998) und Juni (1950 - 1998) erhoben.",
+    "- Rinder:",
+    "  Rinder wurden zusätzlich in den Monaten Juni (1950 - 1998)",
+    "  und Mai (1974) erhoben.",
+    "- Schafe:",
+    "  1950 - 1997 im Dezember, 1998 im Juni, ab 1999 im Mai.",
+    "- Pferde und Geflügel:",
+    "  1950 - 1996 im Dezember, ab 1999 zweijährlich im Mai.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:46:26"
+  ],
+  "data": {
+    "11/2010 | Rinder (einschließlich Kälber)": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1027469.0,
+        "Bayern": 3350296.0,
+        "Berlin": 655.0,
+        "Brandenburg": 570257.0,
+        "Bremen": 10336.0,
+        "Hamburg": 6129.0,
+        "Hessen": 472120.0,
+        "Mecklenburg-Vorpommern": 551617.0,
+        "Niedersachsen": 2531282.0,
+        "Nordrhein-Westfalen": 1431448.0,
+        "Rheinland-Pfalz": 374054.0,
+        "Saarland": 49940.0,
+        "Sachsen": 503734.0,
+        "Sachsen-Anhalt": 342856.0,
+        "Schleswig-Holstein": 1137384.0,
+        "Thüringen": 346652.0
+      }
+    },
+    "11/2010 | Rinder bis unter 1 Jahr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 295655.0,
+        "Bayern": 982875.0,
+        "Berlin": 160.0,
+        "Brandenburg": 162772.0,
+        "Bremen": 2610.0,
+        "Hamburg": 1647.0,
+        "Hessen": 127261.0,
+        "Mecklenburg-Vorpommern": 160367.0,
+        "Niedersachsen": 865306.0,
+        "Nordrhein-Westfalen": 494562.0,
+        "Rheinland-Pfalz": 98754.0,
+        "Saarland": 13279.0,
+        "Sachsen": 137708.0,
+        "Sachsen-Anhalt": 92767.0,
+        "Schleswig-Holstein": 330469.0,
+        "Thüringen": 101384.0
+      }
+    },
+    "11/2010 | Kälber bis einschließlich 8 Monate": {
+      "Bundesländer": {
+        "Baden-Württemberg": 199259.0,
+        "Bayern": 662797.0,
+        "Berlin": 120.0,
+        "Brandenburg": 121464.0,
+        "Bremen": 1717.0,
+        "Hamburg": 1183.0,
+        "Hessen": 85365.0,
+        "Mecklenburg-Vorpommern": 117349.0,
+        "Niedersachsen": 597685.0,
+        "Nordrhein-Westfalen": 340546.0,
+        "Rheinland-Pfalz": 68649.0,
+        "Saarland": 9091.0,
+        "Sachsen": 95631.0,
+        "Sachsen-Anhalt": 64705.0,
+        "Schleswig-Holstein": 228015.0,
+        "Thüringen": 73195.0
+      }
+    },
+    "11/2010 | Jungrinder über 8 Monate bis 1 Jahr, männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 36375.0,
+        "Bayern": 120509.0,
+        "Berlin": 13.0,
+        "Brandenburg": 11092.0,
+        "Bremen": 189.0,
+        "Hamburg": 171.0,
+        "Hessen": 14168.0,
+        "Mecklenburg-Vorpommern": 13811.0,
+        "Niedersachsen": 140236.0,
+        "Nordrhein-Westfalen": 85759.0,
+        "Rheinland-Pfalz": 8790.0,
+        "Saarland": 1405.0,
+        "Sachsen": 9367.0,
+        "Sachsen-Anhalt": 5599.0,
+        "Schleswig-Holstein": 41910.0,
+        "Thüringen": 8617.0
+      }
+    },
+    "11/2010 | Jungrinder über 8 Monate bis 1 Jahr, weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 60021.0,
+        "Bayern": 199569.0,
+        "Berlin": 27.0,
+        "Brandenburg": 30216.0,
+        "Bremen": 704.0,
+        "Hamburg": 293.0,
+        "Hessen": 27728.0,
+        "Mecklenburg-Vorpommern": 29207.0,
+        "Niedersachsen": 127385.0,
+        "Nordrhein-Westfalen": 68257.0,
+        "Rheinland-Pfalz": 21315.0,
+        "Saarland": 2783.0,
+        "Sachsen": 32710.0,
+        "Sachsen-Anhalt": 22463.0,
+        "Schleswig-Holstein": 60544.0,
+        "Thüringen": 19572.0
+      }
+    },
+    "11/2010 | Rinder 1 bis unter 2 Jahre, männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 72439.0,
+        "Bayern": 228007.0,
+        "Berlin": 30.0,
+        "Brandenburg": 27354.0,
+        "Bremen": 582.0,
+        "Hamburg": 544.0,
+        "Hessen": 31163.0,
+        "Mecklenburg-Vorpommern": 26554.0,
+        "Niedersachsen": 286345.0,
+        "Nordrhein-Westfalen": 179991.0,
+        "Rheinland-Pfalz": 20411.0,
+        "Saarland": 3335.0,
+        "Sachsen": 17397.0,
+        "Sachsen-Anhalt": 11860.0,
+        "Schleswig-Holstein": 100717.0,
+        "Thüringen": 18712.0
+      }
+    },
+    "11/2010 | Rinder 1 bis unter 2 Jahre, weiblich, zusammen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 166272.0,
+        "Bayern": 564346.0,
+        "Berlin": 93.0,
+        "Brandenburg": 89419.0,
+        "Bremen": 1764.0,
+        "Hamburg": 1076.0,
+        "Hessen": 75931.0,
+        "Mecklenburg-Vorpommern": 87585.0,
+        "Niedersachsen": 354232.0,
+        "Nordrhein-Westfalen": 191970.0,
+        "Rheinland-Pfalz": 58842.0,
+        "Saarland": 7664.0,
+        "Sachsen": 90224.0,
+        "Sachsen-Anhalt": 63221.0,
+        "Schleswig-Holstein": 181231.0,
+        "Thüringen": 56713.0
+      }
+    },
+    "11/2010 | Rinder 1 bis u. 2 Jahre, weiblich, zum Schlachten": {
+      "Bundesländer": {
+        "Baden-Württemberg": 16515.0,
+        "Bayern": 61603.0,
+        "Berlin": 12.0,
+        "Brandenburg": 6946.0,
+        "Bremen": 101.0,
+        "Hamburg": 153.0,
+        "Hessen": 6147.0,
+        "Mecklenburg-Vorpommern": 6157.0,
+        "Niedersachsen": 17861.0,
+        "Nordrhein-Westfalen": 13909.0,
+        "Rheinland-Pfalz": 4911.0,
+        "Saarland": 729.0,
+        "Sachsen": 5052.0,
+        "Sachsen-Anhalt": 3977.0,
+        "Schleswig-Holstein": 11058.0,
+        "Thüringen": 3996.0
+      }
+    },
+    "11/2010 | Rinder 1 b.u.2 J., weiblich, Nutz- u.Zuchttiere": {
+      "Bundesländer": {
+        "Baden-Württemberg": 149757.0,
+        "Bayern": 502743.0,
+        "Berlin": 81.0,
+        "Brandenburg": 82473.0,
+        "Bremen": 1663.0,
+        "Hamburg": 923.0,
+        "Hessen": 69784.0,
+        "Mecklenburg-Vorpommern": 81428.0,
+        "Niedersachsen": 336371.0,
+        "Nordrhein-Westfalen": 178061.0,
+        "Rheinland-Pfalz": 53931.0,
+        "Saarland": 6935.0,
+        "Sachsen": 85172.0,
+        "Sachsen-Anhalt": 59244.0,
+        "Schleswig-Holstein": 170173.0,
+        "Thüringen": 52717.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Bullen und Ochsen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9183.0,
+        "Bayern": 13994.0,
+        "Berlin": 51.0,
+        "Brandenburg": 5547.0,
+        "Bremen": 232.0,
+        "Hamburg": 161.0,
+        "Hessen": 7049.0,
+        "Mecklenburg-Vorpommern": 4648.0,
+        "Niedersachsen": 20183.0,
+        "Nordrhein-Westfalen": 14177.0,
+        "Rheinland-Pfalz": 5377.0,
+        "Saarland": 766.0,
+        "Sachsen": 3674.0,
+        "Sachsen-Anhalt": 2794.0,
+        "Schleswig-Holstein": 11601.0,
+        "Thüringen": 2763.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Färsen zusammen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 67423.0,
+        "Bayern": 239735.0,
+        "Berlin": 39.0,
+        "Brandenburg": 29452.0,
+        "Bremen": 918.0,
+        "Hamburg": 571.0,
+        "Hessen": 36859.0,
+        "Mecklenburg-Vorpommern": 29039.0,
+        "Niedersachsen": 157965.0,
+        "Nordrhein-Westfalen": 80558.0,
+        "Rheinland-Pfalz": 28171.0,
+        "Saarland": 3539.0,
+        "Sachsen": 26568.0,
+        "Sachsen-Anhalt": 18632.0,
+        "Schleswig-Holstein": 93540.0,
+        "Thüringen": 18457.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Färsen zum Schlachten": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3447.0,
+        "Bayern": 13928.0,
+        "Berlin": 2.0,
+        "Brandenburg": 1265.0,
+        "Bremen": 31.0,
+        "Hamburg": 30.0,
+        "Hessen": 1527.0,
+        "Mecklenburg-Vorpommern": 1145.0,
+        "Niedersachsen": 5197.0,
+        "Nordrhein-Westfalen": 3082.0,
+        "Rheinland-Pfalz": 1124.0,
+        "Saarland": 154.0,
+        "Sachsen": 968.0,
+        "Sachsen-Anhalt": 737.0,
+        "Schleswig-Holstein": 3488.0,
+        "Thüringen": 752.0
+      }
+    },
+    "11/2010 | Rinder 2 J.u.älter, Färsen als Zucht- u. Nutztiere": {
+      "Bundesländer": {
+        "Baden-Württemberg": 63976.0,
+        "Bayern": 225807.0,
+        "Berlin": 37.0,
+        "Brandenburg": 28187.0,
+        "Bremen": 887.0,
+        "Hamburg": 541.0,
+        "Hessen": 35332.0,
+        "Mecklenburg-Vorpommern": 27894.0,
+        "Niedersachsen": 152768.0,
+        "Nordrhein-Westfalen": 77476.0,
+        "Rheinland-Pfalz": 27047.0,
+        "Saarland": 3385.0,
+        "Sachsen": 25600.0,
+        "Sachsen-Anhalt": 17895.0,
+        "Schleswig-Holstein": 90052.0,
+        "Thüringen": 17705.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Milchkühe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 353099.0,
+        "Bayern": 1243767.0,
+        "Berlin": 125.0,
+        "Brandenburg": 158943.0,
+        "Bremen": 3636.0,
+        "Hamburg": 947.0,
+        "Hessen": 148779.0,
+        "Mecklenburg-Vorpommern": 172330.0,
+        "Niedersachsen": 776442.0,
+        "Nordrhein-Westfalen": 398132.0,
+        "Rheinland-Pfalz": 118955.0,
+        "Saarland": 14292.0,
+        "Sachsen": 186346.0,
+        "Sachsen-Anhalt": 123192.0,
+        "Schleswig-Holstein": 373460.0,
+        "Thüringen": 109234.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Ammen- und Mutterkühe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, Schlacht- und Mastkühe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "11/2010 | Rinder 2 Jahre und älter, andere Kühe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 63398.0,
+        "Bayern": 77572.0,
+        "Berlin": 157.0,
+        "Brandenburg": 96770.0,
+        "Bremen": 594.0,
+        "Hamburg": 1183.0,
+        "Hessen": 45078.0,
+        "Mecklenburg-Vorpommern": 71094.0,
+        "Niedersachsen": 70809.0,
+        "Nordrhein-Westfalen": 72058.0,
+        "Rheinland-Pfalz": 43544.0,
+        "Saarland": 7065.0,
+        "Sachsen": 41817.0,
+        "Sachsen-Anhalt": 30390.0,
+        "Schleswig-Holstein": 46366.0,
+        "Thüringen": 39389.0
+      }
+    },
+    "11/2010 | Schweine": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2082500.0,
+        "Bayern": 3549900.0,
+        "Berlin": "-",
+        "Brandenburg": 799300.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 674000.0,
+        "Mecklenburg-Vorpommern": 780700.0,
+        "Niedersachsen": 8307700.0,
+        "Nordrhein-Westfalen": 6369000.0,
+        "Rheinland-Pfalz": 245300.0,
+        "Saarland": 8300.0,
+        "Sachsen": 665500.0,
+        "Sachsen-Anhalt": 1113000.0,
+        "Schleswig-Holstein": 1503000.0,
+        "Thüringen": 802600.0
+      }
+    },
+    "11/2010 | Ferkel": {
+      "Bundesländer": {
+        "Baden-Württemberg": 692500.0,
+        "Bayern": 1002200.0,
+        "Berlin": "-",
+        "Brandenburg": 277300.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 170300.0,
+        "Mecklenburg-Vorpommern": 248900.0,
+        "Niedersachsen": 1930500.0,
+        "Nordrhein-Westfalen": 1526900.0,
+        "Rheinland-Pfalz": 63100.0,
+        "Saarland": 1400.0,
+        "Sachsen": 211700.0,
+        "Sachsen-Anhalt": 385300.0,
+        "Schleswig-Holstein": 367500.0,
+        "Thüringen": 271200.0
+      }
+    },
+    "11/2010 | Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel": {
+      "Bundesländer": {
+        "Baden-Württemberg": 406500.0,
+        "Bayern": 745900.0,
+        "Berlin": "-",
+        "Brandenburg": 188300.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 160500.0,
+        "Mecklenburg-Vorpommern": 176100.0,
+        "Niedersachsen": 2031200.0,
+        "Nordrhein-Westfalen": 1422200.0,
+        "Rheinland-Pfalz": 58700.0,
+        "Saarland": 2400.0,
+        "Sachsen": 161900.0,
+        "Sachsen-Anhalt": 263700.0,
+        "Schleswig-Holstein": 347100.0,
+        "Thüringen": 221500.0
+      }
+    },
+    "11/2010 | Mastschweine": {
+      "Bundesländer": {
+        "Baden-Württemberg": 754700.0,
+        "Bayern": 1484000.0,
+        "Berlin": "-",
+        "Brandenburg": 234000.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 288100.0,
+        "Mecklenburg-Vorpommern": 273600.0,
+        "Niedersachsen": 3772500.0,
+        "Nordrhein-Westfalen": 2948200.0,
+        "Rheinland-Pfalz": 103900.0,
+        "Saarland": 3800.0,
+        "Sachsen": 216200.0,
+        "Sachsen-Anhalt": 330400.0,
+        "Schleswig-Holstein": 679000.0,
+        "Thüringen": 212700.0
+      }
+    },
+    "11/2010 | Mastschweine 50 bis unter 80 kg Lebendgewicht": {
+      "Bundesländer": {
+        "Baden-Württemberg": 372200.0,
+        "Bayern": 741100.0,
+        "Berlin": "-",
+        "Brandenburg": 111100.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 141100.0,
+        "Mecklenburg-Vorpommern": 125100.0,
+        "Niedersachsen": 1765900.0,
+        "Nordrhein-Westfalen": 1384600.0,
+        "Rheinland-Pfalz": 52300.0,
+        "Saarland": 2000.0,
+        "Sachsen": 88000.0,
+        "Sachsen-Anhalt": 150900.0,
+        "Schleswig-Holstein": 306300.0,
+        "Thüringen": 100700.0
+      }
+    },
+    "11/2010 | Mastschweine 80 bis unter 110 kg Lebendgewicht": {
+      "Bundesländer": {
+        "Baden-Württemberg": 322100.0,
+        "Bayern": 631900.0,
+        "Berlin": "-",
+        "Brandenburg": 97100.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 120400.0,
+        "Mecklenburg-Vorpommern": 120000.0,
+        "Niedersachsen": 1705000.0,
+        "Nordrhein-Westfalen": 1274200.0,
+        "Rheinland-Pfalz": 43900.0,
+        "Saarland": 1400.0,
+        "Sachsen": 98100.0,
+        "Sachsen-Anhalt": 140100.0,
+        "Schleswig-Holstein": 301300.0,
+        "Thüringen": 83900.0
+      }
+    },
+    "11/2010 | Mastschweine 110 und mehr kg Lebendgewicht": {
+      "Bundesländer": {
+        "Baden-Württemberg": 60400.0,
+        "Bayern": 111100.0,
+        "Berlin": "-",
+        "Brandenburg": 25800.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 26600.0,
+        "Mecklenburg-Vorpommern": 28500.0,
+        "Niedersachsen": 301700.0,
+        "Nordrhein-Westfalen": 289400.0,
+        "Rheinland-Pfalz": 7600.0,
+        "Saarland": 400.0,
+        "Sachsen": 30000.0,
+        "Sachsen-Anhalt": 39400.0,
+        "Schleswig-Holstein": 71300.0,
+        "Thüringen": 28100.0
+      }
+    },
+    "11/2010 | Eber zur Zucht": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4600.0,
+        "Bayern": 3900.0,
+        "Berlin": "-",
+        "Brandenburg": 1900.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 1300.0,
+        "Mecklenburg-Vorpommern": 500.0,
+        "Niedersachsen": 8100.0,
+        "Nordrhein-Westfalen": 8500.0,
+        "Rheinland-Pfalz": 300.0,
+        "Saarland": 0.0,
+        "Sachsen": 800.0,
+        "Sachsen-Anhalt": 700.0,
+        "Schleswig-Holstein": 1300.0,
+        "Thüringen": 500.0
+      }
+    },
+    "11/2010 | Zuchtschweine": {
+      "Bundesländer": {
+        "Baden-Württemberg": 228900.0,
+        "Bayern": 317800.0,
+        "Berlin": "-",
+        "Brandenburg": 99600.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 55100.0,
+        "Mecklenburg-Vorpommern": 82200.0,
+        "Niedersachsen": 573500.0,
+        "Nordrhein-Westfalen": 471700.0,
+        "Rheinland-Pfalz": 19700.0,
+        "Saarland": 600.0,
+        "Sachsen": 75700.0,
+        "Sachsen-Anhalt": 133600.0,
+        "Schleswig-Holstein": 109400.0,
+        "Thüringen": 97200.0
+      }
+    },
+    "11/2010 | Trächtige Sauen zusammen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 152400.0,
+        "Bayern": 221800.0,
+        "Berlin": "-",
+        "Brandenburg": 69200.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 39300.0,
+        "Mecklenburg-Vorpommern": 56100.0,
+        "Niedersachsen": 413000.0,
+        "Nordrhein-Westfalen": 342100.0,
+        "Rheinland-Pfalz": 13400.0,
+        "Saarland": 400.0,
+        "Sachsen": 52600.0,
+        "Sachsen-Anhalt": 97900.0,
+        "Schleswig-Holstein": 80200.0,
+        "Thüringen": 68700.0
+      }
+    },
+    "11/2010 | Jungsauen, zum 1. Mal trächtig": {
+      "Bundesländer": {
+        "Baden-Württemberg": 22300.0,
+        "Bayern": 30800.0,
+        "Berlin": "-",
+        "Brandenburg": 15200.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 6200.0,
+        "Mecklenburg-Vorpommern": 10800.0,
+        "Niedersachsen": 67500.0,
+        "Nordrhein-Westfalen": 55600.0,
+        "Rheinland-Pfalz": 1900.0,
+        "Saarland": 100.0,
+        "Sachsen": 11700.0,
+        "Sachsen-Anhalt": 19400.0,
+        "Schleswig-Holstein": 13400.0,
+        "Thüringen": 14900.0
+      }
+    },
+    "11/2010 | Andere trächtige Sauen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 130200.0,
+        "Bayern": 191000.0,
+        "Berlin": "-",
+        "Brandenburg": 54100.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 33100.0,
+        "Mecklenburg-Vorpommern": 45200.0,
+        "Niedersachsen": 345500.0,
+        "Nordrhein-Westfalen": 286500.0,
+        "Rheinland-Pfalz": 11500.0,
+        "Saarland": 400.0,
+        "Sachsen": 40900.0,
+        "Sachsen-Anhalt": 78500.0,
+        "Schleswig-Holstein": 66800.0,
+        "Thüringen": 53800.0
+      }
+    },
+    "11/2010 | Nichtträchtige Sauen zusammen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 71800.0,
+        "Bayern": 92100.0,
+        "Berlin": "-",
+        "Brandenburg": 28500.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 14600.0,
+        "Mecklenburg-Vorpommern": 25600.0,
+        "Niedersachsen": 152500.0,
+        "Nordrhein-Westfalen": 121100.0,
+        "Rheinland-Pfalz": 5900.0,
+        "Saarland": 200.0,
+        "Sachsen": 22300.0,
+        "Sachsen-Anhalt": 35000.0,
+        "Schleswig-Holstein": 28000.0,
+        "Thüringen": 28000.0
+      }
+    },
+    "11/2010 | Jungsauen, noch nicht trächtig": {
+      "Bundesländer": {
+        "Baden-Württemberg": 26800.0,
+        "Bayern": 33700.0,
+        "Berlin": "-",
+        "Brandenburg": 14500.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 5000.0,
+        "Mecklenburg-Vorpommern": 12900.0,
+        "Niedersachsen": 57300.0,
+        "Nordrhein-Westfalen": 39600.0,
+        "Rheinland-Pfalz": 1800.0,
+        "Saarland": 100.0,
+        "Sachsen": 12900.0,
+        "Sachsen-Anhalt": 20200.0,
+        "Schleswig-Holstein": 11800.0,
+        "Thüringen": 16400.0
+      }
+    },
+    "11/2010 | Andere nicht trächtige Sauen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 45000.0,
+        "Bayern": 58400.0,
+        "Berlin": "-",
+        "Brandenburg": 14000.0,
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": 9600.0,
+        "Mecklenburg-Vorpommern": 12700.0,
+        "Niedersachsen": 95200.0,
+        "Nordrhein-Westfalen": 81500.0,
+        "Rheinland-Pfalz": 4100.0,
+        "Saarland": 100.0,
+        "Sachsen": 9300.0,
+        "Sachsen-Anhalt": 14800.0,
+        "Schleswig-Holstein": 16200.0,
+        "Thüringen": 11600.0
+      }
+    },
+    "11/2010 | Schafe": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "11/2010 | Schafe unter 1 Jahr alt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "11/2010 | Weibliche Schafe zur Zucht": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "11/2010 | Andere Schafe": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "11/2010 | Schafböcke zur Zucht, 1 Jahr und älter": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "11/2010 | Hammel und übrige Schafe, 1 Jahr und älter": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 38,
+      "total_count": 38,
+      "sampled_headers": [
+        "11/2010 | Rinder (einschließlich Kälber)",
+        "11/2010 | Rinder bis unter 1 Jahr",
+        "11/2010 | Kälber bis einschließlich 8 Monate",
+        "11/2010 | Jungrinder über 8 Monate bis 1 Jahr, männlich",
+        "11/2010 | Jungrinder über 8 Monate bis 1 Jahr, weiblich",
+        "11/2010 | Rinder 1 bis unter 2 Jahre, männlich",
+        "11/2010 | Rinder 1 bis unter 2 Jahre, weiblich, zusammen",
+        "11/2010 | Rinder 1 bis u. 2 Jahre, weiblich, zum Schlachten",
+        "11/2010 | Rinder 1 b.u.2 J., weiblich, Nutz- u.Zuchttiere",
+        "11/2010 | Rinder 2 Jahre und älter, Bullen und Ochsen",
+        "11/2010 | Rinder 2 Jahre und älter, Färsen zusammen",
+        "11/2010 | Rinder 2 Jahre und älter, Färsen zum Schlachten",
+        "11/2010 | Rinder 2 J.u.älter, Färsen als Zucht- u. Nutztiere",
+        "11/2010 | Rinder 2 Jahre und älter, Milchkühe",
+        "11/2010 | Rinder 2 Jahre und älter, Ammen- und Mutterkühe",
+        "11/2010 | Rinder 2 Jahre und älter, Schlacht- und Mastkühe",
+        "11/2010 | Rinder 2 Jahre und älter, andere Kühe",
+        "11/2010 | Schweine",
+        "11/2010 | Ferkel",
+        "11/2010 | Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel",
+        "11/2010 | Mastschweine",
+        "11/2010 | Mastschweine 50 bis unter 80 kg Lebendgewicht",
+        "11/2010 | Mastschweine 80 bis unter 110 kg Lebendgewicht",
+        "11/2010 | Mastschweine 110 und mehr kg Lebendgewicht",
+        "11/2010 | Eber zur Zucht",
+        "11/2010 | Zuchtschweine",
+        "11/2010 | Trächtige Sauen zusammen",
+        "11/2010 | Jungsauen, zum 1. Mal trächtig",
+        "11/2010 | Andere trächtige Sauen",
+        "11/2010 | Nichtträchtige Sauen zusammen",
+        "11/2010 | Jungsauen, noch nicht trächtig",
+        "11/2010 | Andere nicht trächtige Sauen",
+        "11/2010 | Schafe",
+        "11/2010 | Schafe unter 1 Jahr alt",
+        "11/2010 | Weibliche Schafe zur Zucht",
+        "11/2010 | Andere Schafe",
+        "11/2010 | Schafböcke zur Zucht, 1 Jahr und älter",
+        "11/2010 | Hammel und übrige Schafe, 1 Jahr und älter"
+      ]
+    },
+    "example_access_paths": [
+      "data['11/2010 | Rinder (einschließlich Kälber)']['Bundesländer']['Baden-Württemberg']",
+      "data['11/2010 | Jungschweine unter 50 kg Lebendgewicht,ohne Ferkel']['Bundesländer']['Niedersachsen']",
+      "data['11/2010 | Hammel und übrige Schafe, 1 Jahr und älter']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

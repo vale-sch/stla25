@@ -1,0 +1,101 @@
+{
+  "file_name": "21521-0004.xlsx",
+  "sheet_name": "21521-0004",
+  "title": [
+    "Teilnahmequote an Lehrveranstaltungen in Unternehmen: Deutschland, Jahre, Geschlecht, Beschäftigtengrößenklassen",
+    "Europ. Erheb. über betriebl. Weiterbildung (CVTS)",
+    "Deutschland",
+    "Teilnahmequote an Lehrveranstaltungen in Untern. (Prozent)",
+    "Geschlecht Jahr Beschäftigtengrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:22:35"
+  ],
+  "data": {
+    "2020": {
+      "Geschlecht": {
+        "männlich": 2020,
+        "weiblich": 2020,
+        "Insgesamt": 2020
+      }
+    },
+    "2020 | 10-19 Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 31.4,
+        "weiblich": 37.2,
+        "Insgesamt": 33.7
+      }
+    },
+    "2020 | 20-49 Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 29.0,
+        "weiblich": 35.6,
+        "Insgesamt": 31.5
+      }
+    },
+    "2020 | 50-249 Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 31.9,
+        "weiblich": 25.7,
+        "Insgesamt": 29.5
+      }
+    },
+    "2020 | 250-499 Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 38.0,
+        "weiblich": 38.1,
+        "Insgesamt": 38.0
+      }
+    },
+    "2020 | 500-999 Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 45.9,
+        "weiblich": 45.2,
+        "Insgesamt": 45.7
+      }
+    },
+    "2020 | 1000 und mehr Beschäftigte": {
+      "Geschlecht": {
+        "männlich": 64.3,
+        "weiblich": 55.1,
+        "Insgesamt": 60.8
+      }
+    },
+    "2020 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 45.2,
+        "weiblich": 41.2,
+        "Insgesamt": 43.7
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2020",
+        "2020 | 10-19 Beschäftigte",
+        "2020 | 20-49 Beschäftigte",
+        "2020 | 50-249 Beschäftigte",
+        "2020 | 250-499 Beschäftigte",
+        "2020 | 500-999 Beschäftigte",
+        "2020 | 1000 und mehr Beschäftigte",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Geschlecht']['männlich']",
+      "data['2020 | 250-499 Beschäftigte']['Geschlecht']['weiblich']",
+      "data['2020 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

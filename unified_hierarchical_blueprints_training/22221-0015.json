@@ -1,0 +1,93 @@
+{
+  "file_name": "22221-0015.xlsx",
+  "sheet_name": "22221-0015",
+  "title": [
+    "Empfänger von Grundleistungen bzw. Hilfe zum Lebensunterhalt (AsylbLG): Deutschland, Stichtag, Geschlecht, Regelbedarfsstufen nach § 28 SGB XII",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh. (Anzahl)",
+    "Geschlecht Stichtag Regelbedarfsstufen nach § 28 SGB XII"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:48:00"
+  ],
+  "data": {
+    "31.12.2024 | Regelbedarfsstufe 1: Erwachsene ohne Partner": {
+      "Geschlecht": {
+        "männlich": 126065.0,
+        "weiblich": 41955.0,
+        "Insgesamt": 168020.0
+      }
+    },
+    "31.12.2024 | Regelbedarfsstufe 2: Erwachsene mit Partner": {
+      "Geschlecht": {
+        "männlich": 77260.0,
+        "weiblich": 53775.0,
+        "Insgesamt": 131035.0
+      }
+    },
+    "31.12.2024 | Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre": {
+      "Geschlecht": {
+        "männlich": 4895.0,
+        "weiblich": 3575.0,
+        "Insgesamt": 8475.0
+      }
+    },
+    "31.12.2024 | Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre": {
+      "Geschlecht": {
+        "männlich": 13205.0,
+        "weiblich": 9695.0,
+        "Insgesamt": 22895.0
+      }
+    },
+    "31.12.2024 | Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre": {
+      "Geschlecht": {
+        "männlich": 30960.0,
+        "weiblich": 28075.0,
+        "Insgesamt": 59035.0
+      }
+    },
+    "31.12.2024 | Regelbedarfsstufe 6: Kinder, unter 6 Jahre": {
+      "Geschlecht": {
+        "männlich": 25200.0,
+        "weiblich": 24200.0,
+        "Insgesamt": 49400.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 293045.0,
+        "weiblich": 167920.0,
+        "Insgesamt": 460970.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "31.12.2024 | Regelbedarfsstufe 1: Erwachsene ohne Partner",
+        "31.12.2024 | Regelbedarfsstufe 2: Erwachsene mit Partner",
+        "31.12.2024 | Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre",
+        "31.12.2024 | Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre",
+        "31.12.2024 | Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre",
+        "31.12.2024 | Regelbedarfsstufe 6: Kinder, unter 6 Jahre",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Regelbedarfsstufe 1: Erwachsene ohne Partner']['Geschlecht']['männlich']",
+      "data['31.12.2024 | Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre']['Geschlecht']['weiblich']",
+      "data['31.12.2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

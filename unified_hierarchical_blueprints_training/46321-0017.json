@@ -1,0 +1,640 @@
+{
+  "file_name": "46321-0017.xlsx",
+  "sheet_name": "46321-0017",
+  "title": [
+    "Beförderte Güter, Beförderungsleistung, Ladeeinheiten, Container u.Wechselbehälter(Binnensch.): Deutschland, Jahre, Hauptverkehrsbeziehungen, Art der Ladeeinheit, Ladezustand",
+    "Güterverkehrsstatistik der Binnenschifffahrt",
+    "Deutschland",
+    "Hauptverkehrsbeziehungen Jahr Art der Ladeeinheit (Containergröße) Ladezustand",
+    "Durchgangsverkehr Grenzüberschreitender Empfang Grenzüberschreitender Versand Jahr Art der Ladeeinheit (Containergröße) Ladezustand Verkehr innerhalb Deutschlands",
+    "Beförderte Güter Beförderungsleistung Container und Wechselbehälter Jahr Art der Ladeeinheit (Containergröße) Ladezustand Ladeeinheiten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:25:47"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 2024
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 2024
+          },
+          "Ladeeinheiten": {
+            "TEU": 2024
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 2024
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 2024
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 2024
+          },
+          "Ladeeinheiten": {
+            "TEU": 2024
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 2024
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 2024
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 2024
+          },
+          "Ladeeinheiten": {
+            "TEU": 2024
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 2024
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 2024
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 2024
+          },
+          "Ladeeinheiten": {
+            "TEU": 2024
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 2024
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 20 Fuß | Leer": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 56159.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 8.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 24417.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 24417.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 61097.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 16.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 26564.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 26564.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 133165.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 26.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 57898.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 57898.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 8538.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 5.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 3712.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 3712.0
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 20 Fuß | Beladen": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 600062.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 78.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 25698.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 25698.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 2761300.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 671.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 128005.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 128005.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 1700781.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 359.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 78224.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 78224.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 223753.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 146.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 11315.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 11315.0
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 20 bis 40 Fuß | Leer": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 663.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 0.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 331.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 221.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 2337.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 1.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 1168.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 779.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 48687.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 21.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 24343.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 16229.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 237.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 0.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 118.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 79.0
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 20 bis 40 Fuß | Beladen": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 1518.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 0.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 78.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 52.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 578147.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 238.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 43660.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 29107.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 237064.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 107.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 23502.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 15668.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 10433.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 7.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 744.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 496.0
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 40 Fuß | Leer": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 141865.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 25.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 76684.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 38342.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 226566.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 36.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 122468.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 61234.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 234706.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 84.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 126868.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 63434.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 116650.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 74.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 63054.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 31527.0
+          }
+        }
+      }
+    },
+    "2024 | Container / Wechselbehälter 40 Fuß | Beladen": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 1019445.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 155.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 110604.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 55302.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 3193641.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 916.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 324782.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 162391.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 2433147.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 486.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 300574.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 150287.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": 1952860.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 1237.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 177720.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 88860.0
+          }
+        }
+      }
+    },
+    "2024 | Sonstige Großcontainer / Wechselbehälter | Leer": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 8537.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 1.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 4236.8
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 2667.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 36645.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 1.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 18290.3
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 12033.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 36110.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 3.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 17530.5
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 9064.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": "-"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "-"
+          },
+          "Ladeeinheiten": {
+            "TEU": "-"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "-"
+          }
+        }
+      }
+    },
+    "2024 | Sonstige Großcontainer / Wechselbehälter | Beladen": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": 1160.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 0.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 80.3
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 49.0
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": 427775.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 27.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 40163.3
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 21582.0
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": 485627.0
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": 23.0
+          },
+          "Ladeeinheiten": {
+            "TEU": 45603.0
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": 26442.0
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": "-"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "-"
+          },
+          "Ladeeinheiten": {
+            "TEU": "-"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "-"
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Hauptverkehrsbeziehungen": {
+        "Verkehr innerhalb Deutschlands": {
+          "Beförderte Güter": {
+            "t": "<value>"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "<value>"
+          },
+          "Ladeeinheiten": {
+            "TEU": "<value>"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Grenzüberschreitender Versand": {
+          "Beförderte Güter": {
+            "t": "<value>"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "<value>"
+          },
+          "Ladeeinheiten": {
+            "TEU": "<value>"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Grenzüberschreitender Empfang": {
+          "Beförderte Güter": {
+            "t": "<value>"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "<value>"
+          },
+          "Ladeeinheiten": {
+            "TEU": "<value>"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Durchgangsverkehr": {
+          "Beförderte Güter": {
+            "t": "<value>"
+          },
+          "Beförderungsleistung": {
+            "Mill. Tkm": "<value>"
+          },
+          "Ladeeinheiten": {
+            "TEU": "<value>"
+          },
+          "Container und Wechselbehälter": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Container / Wechselbehälter 20 Fuß | Leer",
+        "2024 | Container / Wechselbehälter 20 Fuß | Beladen",
+        "2024 | Container / Wechselbehälter 20 bis 40 Fuß | Leer",
+        "2024 | Container / Wechselbehälter 20 bis 40 Fuß | Beladen",
+        "2024 | Container / Wechselbehälter 40 Fuß | Leer",
+        "2024 | Container / Wechselbehälter 40 Fuß | Beladen",
+        "2024 | Sonstige Großcontainer / Wechselbehälter | Leer",
+        "2024 | Sonstige Großcontainer / Wechselbehälter | Beladen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Hauptverkehrsbeziehungen']['Verkehr innerhalb Deutschlands']['Beförderte Güter']['t']",
+      "data['2024 | Container / Wechselbehälter 20 bis 40 Fuß | Beladen']['Hauptverkehrsbeziehungen']['Grenzüberschreitender Empfang']['Beförderte Güter']['t']",
+      "data['2024 | Sonstige Großcontainer / Wechselbehälter | Beladen']['Hauptverkehrsbeziehungen']['Durchgangsverkehr']['Container und Wechselbehälter']['Anzahl']"
+    ]
+  }
+}

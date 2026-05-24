@@ -1,0 +1,377 @@
+{
+  "file_name": "22971-0008.xlsx",
+  "sheet_name": "22971-0008",
+  "title": [
+    "Untergebrachte wohnungslose Personen: Deutschland, Stichtag, Geschlecht, Haushaltstyp, Haushaltsgröße",
+    "Statistik untergebrachter wohnungsloser Personen",
+    "Deutschland",
+    "Untergebrachte wohnungslose Personen (Anzahl)",
+    "Haushaltsgröße Stichtag Geschlecht Haushaltstyp"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:58:45"
+  ],
+  "data": {
+    "31.01.2025 | männlich | Alleinstehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 120420.0,
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 120420.0
+      }
+    },
+    "31.01.2025 | männlich | Alleinerziehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 9230.0,
+        "Haushalte mit 3 Personen": 8485.0,
+        "Haushalte mit 4 Personen": 5145.0,
+        "Haushalte mit 5 und mehr Personen": 6255.0,
+        "unbekannt": 170.0,
+        "Insgesamt": 29290.0
+      }
+    },
+    "31.01.2025 | männlich | Ehepaare / Paare ohne Kind": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 8660.0,
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 8660.0
+      }
+    },
+    "31.01.2025 | männlich | Ehepaare / Paare mit Kind(ern)": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": 10745.0,
+        "Haushalte mit 4 Personen": 18935.0,
+        "Haushalte mit 5 und mehr Personen": 53415.0,
+        "unbekannt": 420.0,
+        "Insgesamt": 83515.0
+      }
+    },
+    "31.01.2025 | männlich | Sonstige Mehrpersonenhaushalte": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 2985.0,
+        "Haushalte mit 3 Personen": 2535.0,
+        "Haushalte mit 4 Personen": 2485.0,
+        "Haushalte mit 5 und mehr Personen": 7155.0,
+        "unbekannt": 505.0,
+        "Insgesamt": 15670.0
+      }
+    },
+    "31.01.2025 | männlich | unbekannt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": 9835.0,
+        "Insgesamt": 9835.0
+      }
+    },
+    "31.01.2025 | männlich | Insgesamt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 120420.0,
+        "Haushalte mit 2 Personen": 20875.0,
+        "Haushalte mit 3 Personen": 21770.0,
+        "Haushalte mit 4 Personen": 26565.0,
+        "Haushalte mit 5 und mehr Personen": 66830.0,
+        "unbekannt": 10930.0,
+        "Insgesamt": 267385.0
+      }
+    },
+    "31.01.2025 | weiblich | Alleinstehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 38950.0,
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 38950.0
+      }
+    },
+    "31.01.2025 | weiblich | Alleinerziehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 18735.0,
+        "Haushalte mit 3 Personen": 14030.0,
+        "Haushalte mit 4 Personen": 7465.0,
+        "Haushalte mit 5 und mehr Personen": 8315.0,
+        "unbekannt": 255.0,
+        "Insgesamt": 48805.0
+      }
+    },
+    "31.01.2025 | weiblich | Ehepaare / Paare ohne Kind": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 8495.0,
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 8495.0
+      }
+    },
+    "31.01.2025 | weiblich | Ehepaare / Paare mit Kind(ern)": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": 10205.0,
+        "Haushalte mit 4 Personen": 17480.0,
+        "Haushalte mit 5 und mehr Personen": 49275.0,
+        "unbekannt": 380.0,
+        "Insgesamt": 77340.0
+      }
+    },
+    "31.01.2025 | weiblich | Sonstige Mehrpersonenhaushalte": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 3010.0,
+        "Haushalte mit 3 Personen": 3430.0,
+        "Haushalte mit 4 Personen": 3165.0,
+        "Haushalte mit 5 und mehr Personen": 7490.0,
+        "unbekannt": 265.0,
+        "Insgesamt": 17360.0
+      }
+    },
+    "31.01.2025 | weiblich | unbekannt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": 8010.0,
+        "Insgesamt": 8010.0
+      }
+    },
+    "31.01.2025 | weiblich | Insgesamt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 38950.0,
+        "Haushalte mit 2 Personen": 30240.0,
+        "Haushalte mit 3 Personen": 27665.0,
+        "Haushalte mit 4 Personen": 28110.0,
+        "Haushalte mit 5 und mehr Personen": 65075.0,
+        "unbekannt": 8910.0,
+        "Insgesamt": 198955.0
+      }
+    },
+    "31.01.2025 | unbekannt | Alleinstehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 470.0,
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 470.0
+      }
+    },
+    "31.01.2025 | unbekannt | Alleinerziehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 170.0,
+        "Haushalte mit 3 Personen": 295.0,
+        "Haushalte mit 4 Personen": 215.0,
+        "Haushalte mit 5 und mehr Personen": 270.0,
+        "unbekannt": "-",
+        "Insgesamt": 955.0
+      }
+    },
+    "31.01.2025 | unbekannt | Ehepaare / Paare ohne Kind": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 115.0,
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 115.0
+      }
+    },
+    "31.01.2025 | unbekannt | Ehepaare / Paare mit Kind(ern)": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": 185.0,
+        "Haushalte mit 4 Personen": 495.0,
+        "Haushalte mit 5 und mehr Personen": 1815.0,
+        "unbekannt": 10.0,
+        "Insgesamt": 2505.0
+      }
+    },
+    "31.01.2025 | unbekannt | Sonstige Mehrpersonenhaushalte": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 45.0,
+        "Haushalte mit 3 Personen": 45.0,
+        "Haushalte mit 4 Personen": 90.0,
+        "Haushalte mit 5 und mehr Personen": 150.0,
+        "unbekannt": 5.0,
+        "Insgesamt": 335.0
+      }
+    },
+    "31.01.2025 | unbekannt | unbekannt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": 3965.0,
+        "Insgesamt": 3965.0
+      }
+    },
+    "31.01.2025 | unbekannt | Insgesamt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 470.0,
+        "Haushalte mit 2 Personen": 335.0,
+        "Haushalte mit 3 Personen": 525.0,
+        "Haushalte mit 4 Personen": 800.0,
+        "Haushalte mit 5 und mehr Personen": 2235.0,
+        "unbekannt": 3975.0,
+        "Insgesamt": 8340.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Alleinstehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 159840.0,
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 159840.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Alleinerziehende": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 28140.0,
+        "Haushalte mit 3 Personen": 22815.0,
+        "Haushalte mit 4 Personen": 12825.0,
+        "Haushalte mit 5 und mehr Personen": 14840.0,
+        "unbekannt": 430.0,
+        "Insgesamt": 79045.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Ehepaare / Paare ohne Kind": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 17270.0,
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": "-",
+        "Insgesamt": 17270.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Ehepaare / Paare mit Kind(ern)": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": 21135.0,
+        "Haushalte mit 4 Personen": 36905.0,
+        "Haushalte mit 5 und mehr Personen": 104505.0,
+        "unbekannt": 810.0,
+        "Insgesamt": 163355.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Sonstige Mehrpersonenhaushalte": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": 6040.0,
+        "Haushalte mit 3 Personen": 6010.0,
+        "Haushalte mit 4 Personen": 5740.0,
+        "Haushalte mit 5 und mehr Personen": 14795.0,
+        "unbekannt": 775.0,
+        "Insgesamt": 33360.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "-",
+        "Haushalte mit 2 Personen": "-",
+        "Haushalte mit 3 Personen": "-",
+        "Haushalte mit 4 Personen": "-",
+        "Haushalte mit 5 und mehr Personen": "-",
+        "unbekannt": 21805.0,
+        "Insgesamt": 21805.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": 159840.0,
+        "Haushalte mit 2 Personen": 51450.0,
+        "Haushalte mit 3 Personen": 49960.0,
+        "Haushalte mit 4 Personen": 55475.0,
+        "Haushalte mit 5 und mehr Personen": 134140.0,
+        "unbekannt": 23820.0,
+        "Insgesamt": 474675.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haushaltsgröße": {
+        "Haushalte mit 1 Person": "<value>",
+        "Haushalte mit 2 Personen": "<value>",
+        "Haushalte mit 3 Personen": "<value>",
+        "Haushalte mit 4 Personen": "<value>",
+        "Haushalte mit 5 und mehr Personen": "<value>",
+        "unbekannt": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 28,
+      "total_count": 28,
+      "sampled_headers": [
+        "31.01.2025 | männlich | Alleinstehende",
+        "31.01.2025 | männlich | Alleinerziehende",
+        "31.01.2025 | männlich | Ehepaare / Paare ohne Kind",
+        "31.01.2025 | männlich | Ehepaare / Paare mit Kind(ern)",
+        "31.01.2025 | männlich | Sonstige Mehrpersonenhaushalte",
+        "31.01.2025 | männlich | unbekannt",
+        "31.01.2025 | männlich | Insgesamt",
+        "31.01.2025 | weiblich | Alleinstehende",
+        "31.01.2025 | weiblich | Alleinerziehende",
+        "31.01.2025 | weiblich | Ehepaare / Paare ohne Kind",
+        "31.01.2025 | weiblich | Ehepaare / Paare mit Kind(ern)",
+        "31.01.2025 | weiblich | Sonstige Mehrpersonenhaushalte",
+        "31.01.2025 | weiblich | unbekannt",
+        "31.01.2025 | weiblich | Insgesamt",
+        "31.01.2025 | unbekannt | Alleinstehende",
+        "31.01.2025 | unbekannt | Alleinerziehende",
+        "31.01.2025 | unbekannt | Ehepaare / Paare ohne Kind",
+        "31.01.2025 | unbekannt | Ehepaare / Paare mit Kind(ern)",
+        "31.01.2025 | unbekannt | Sonstige Mehrpersonenhaushalte",
+        "31.01.2025 | unbekannt | unbekannt",
+        "31.01.2025 | unbekannt | Insgesamt",
+        "31.01.2025 | Insgesamt | Alleinstehende",
+        "31.01.2025 | Insgesamt | Alleinerziehende",
+        "31.01.2025 | Insgesamt | Ehepaare / Paare ohne Kind",
+        "31.01.2025 | Insgesamt | Ehepaare / Paare mit Kind(ern)",
+        "31.01.2025 | Insgesamt | Sonstige Mehrpersonenhaushalte",
+        "31.01.2025 | Insgesamt | unbekannt",
+        "31.01.2025 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.01.2025 | männlich | Alleinstehende']['Haushaltsgröße']['Haushalte mit 1 Person']",
+      "data['31.01.2025 | unbekannt | Alleinstehende']['Haushaltsgröße']['Haushalte mit 4 Personen']",
+      "data['31.01.2025 | Insgesamt | Insgesamt']['Haushaltsgröße']['Insgesamt']"
+    ]
+  }
+}

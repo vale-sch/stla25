@@ -1,0 +1,62 @@
+{
+  "file_name": "22221-0030.xlsx",
+  "sheet_name": "22221-0030",
+  "title": [
+    "Empfänger von anderen Asylbewerberleistungen: Deutschland, Jahre, Art der Unterbringung",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger von anderen Asylbewerberleistungen Jahr Art der Unterbringung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:48:41"
+  ],
+  "data": {
+    "2024": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Aufnahmeeinrichtung": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 50650.0
+      }
+    },
+    "2024 | Gemeinschaftsunterkunft": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 199005.0
+      }
+    },
+    "2024 | Dezentrale Unterbringung": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 164710.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": 414365.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfänger von anderen Asylbewerberleistungen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2024",
+        "2024 | Aufnahmeeinrichtung",
+        "2024 | Gemeinschaftsunterkunft",
+        "2024 | Dezentrale Unterbringung",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Empfänger von anderen Asylbewerberleistungen']['Anzahl']"
+    ]
+  }
+}

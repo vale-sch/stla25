@@ -1,0 +1,438 @@
+{
+  "file_name": "61111-0006.xlsx",
+  "sheet_name": "61111-0006",
+  "title": [
+    "Verbraucherpreisindex: Deutschland, Monate, Klassifikation der Verwendungszwecke des Individualkonsums (COICOP 2-/3-/4-/5-/10-Steller/Sonderpositionen)",
+    "Verbraucherpreisindex für Deutschland",
+    "Deutschland",
+    "Verbraucherpreisindex (2020=100)",
+    "2024 2025 Verwendungszwecke des Individualkonsums, 2-Steller"
+  ],
+  "footnotes": [
+    "______________",
+    "Dezember 2024: ",
+    "Aufgrund des Umstiegs auf den Erhebungskatalog 2025 mit",
+    "erheblichen klassifikationsbedingten Strukturveränderungen",
+    "sind die Werte für Dezember 2024 vor allem im Hinblick auf",
+    "den Vormonatsvergleich teilweise in der Qualität",
+    "beeinflusst.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:48:45"
+  ],
+  "data": {
+    "Nahrungsmittel und alkoholfreie Getränke": {
+      "2024": {
+        "Januar": 132.3,
+        "Februar": 132.0,
+        "März": 131.7,
+        "April": 132.2,
+        "Mai": 132.1,
+        "Juni": 132.3,
+        "Juli": 132.5,
+        "August": 132.4,
+        "September": 133.0,
+        "Oktober": 134.1,
+        "November": 134.4,
+        "Dezember": 134.6
+      },
+      "2025": {
+        "Januar": 134.2,
+        "Februar": 135.7,
+        "März": 136.2,
+        "April": 136.5,
+        "Mai": 136.5,
+        "Juni": 135.9,
+        "Juli": 136.2,
+        "August": 136.6,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Alkoholische Getränke und Tabakwaren": {
+      "2024": {
+        "Januar": 120.0,
+        "Februar": 120.6,
+        "März": 121.2,
+        "April": 122.0,
+        "Mai": 121.5,
+        "Juni": 121.9,
+        "Juli": 122.2,
+        "August": 122.7,
+        "September": 122.8,
+        "Oktober": 124.1,
+        "November": 124.4,
+        "Dezember": 124.7
+      },
+      "2025": {
+        "Januar": 124.6,
+        "Februar": 124.4,
+        "März": 124.4,
+        "April": 125.2,
+        "Mai": 126.5,
+        "Juni": 126.7,
+        "Juli": 126.9,
+        "August": 127.0,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Bekleidung und Schuhe": {
+      "2024": {
+        "Januar": 103.6,
+        "Februar": 106.4,
+        "März": 109.8,
+        "April": 111.1,
+        "Mai": 111.2,
+        "Juni": 110.3,
+        "Juli": 105.8,
+        "August": 106.3,
+        "September": 110.4,
+        "Oktober": 112.0,
+        "November": 112.7,
+        "Dezember": 112.2
+      },
+      "2025": {
+        "Januar": 106.6,
+        "Februar": 106.9,
+        "März": 110.9,
+        "April": 112.2,
+        "Mai": 111.8,
+        "Juni": 110.0,
+        "Juli": 106.8,
+        "August": 106.8,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Wohnung, Wasser, Strom, Gas und andere Brennstoffe": {
+      "2024": {
+        "Januar": 115.2,
+        "Februar": 115.3,
+        "März": 115.3,
+        "April": 115.9,
+        "Mai": 115.9,
+        "Juni": 116.0,
+        "Juli": 116.2,
+        "August": 116.1,
+        "September": 116.2,
+        "Oktober": 116.3,
+        "November": 116.3,
+        "Dezember": 116.4
+      },
+      "2025": {
+        "Januar": 116.7,
+        "Februar": 116.9,
+        "März": 117.0,
+        "April": 117.2,
+        "Mai": 117.3,
+        "Juni": 117.4,
+        "Juli": 117.6,
+        "August": 117.7,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Möbel, Leuchten, Geräte u.a. Haushaltszubehör": {
+      "2024": {
+        "Januar": 118.5,
+        "Februar": 118.4,
+        "März": 118.4,
+        "April": 118.6,
+        "Mai": 118.2,
+        "Juni": 118.1,
+        "Juli": 117.9,
+        "August": 117.5,
+        "September": 117.1,
+        "Oktober": 117.3,
+        "November": 117.7,
+        "Dezember": 118.2
+      },
+      "2025": {
+        "Januar": 117.6,
+        "Februar": 117.6,
+        "März": 118.1,
+        "April": 118.2,
+        "Mai": 117.9,
+        "Juni": 118.2,
+        "Juli": 118.3,
+        "August": 118.1,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Gesundheit": {
+      "2024": {
+        "Januar": 106.8,
+        "Februar": 107.3,
+        "März": 107.4,
+        "April": 107.6,
+        "Mai": 107.6,
+        "Juni": 107.8,
+        "Juli": 107.9,
+        "August": 108.0,
+        "September": 108.0,
+        "Oktober": 108.2,
+        "November": 108.3,
+        "Dezember": 108.5
+      },
+      "2025": {
+        "Januar": 110.1,
+        "Februar": 110.3,
+        "März": 110.6,
+        "April": 110.6,
+        "Mai": 110.7,
+        "Juni": 110.9,
+        "Juli": 111.0,
+        "August": 110.9,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Verkehr": {
+      "2024": {
+        "Januar": 122.6,
+        "Februar": 123.7,
+        "März": 125.1,
+        "April": 125.7,
+        "Mai": 125.7,
+        "Juni": 124.9,
+        "Juli": 126.3,
+        "August": 125.1,
+        "September": 123.7,
+        "Oktober": 124.9,
+        "November": 123.8,
+        "Dezember": 125.6
+      },
+      "2025": {
+        "Januar": 126.2,
+        "Februar": 126.7,
+        "März": 126.2,
+        "April": 127.5,
+        "Mai": 126.5,
+        "Juni": 126.9,
+        "Juli": 127.6,
+        "August": 126.9,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Post und Telekommunikation": {
+      "2024": {
+        "Januar": 99.9,
+        "Februar": 99.9,
+        "März": 99.6,
+        "April": 99.2,
+        "Mai": 99.3,
+        "Juni": 99.2,
+        "Juli": 99.0,
+        "August": 98.8,
+        "September": 98.8,
+        "Oktober": 98.5,
+        "November": 98.4,
+        "Dezember": 98.3
+      },
+      "2025": {
+        "Januar": 99.0,
+        "Februar": 98.7,
+        "März": 98.5,
+        "April": 98.3,
+        "Mai": 98.1,
+        "Juni": 98.0,
+        "Juli": 98.4,
+        "August": 98.3,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Freizeit, Unterhaltung und Kultur": {
+      "2024": {
+        "Januar": 112.3,
+        "Februar": 113.8,
+        "März": 114.7,
+        "April": 114.8,
+        "Mai": 115.7,
+        "Juni": 116.5,
+        "Juli": 118.6,
+        "August": 118.6,
+        "September": 117.8,
+        "Oktober": 117.8,
+        "November": 115.2,
+        "Dezember": 117.1
+      },
+      "2025": {
+        "Januar": 114.2,
+        "Februar": 115.1,
+        "März": 115.9,
+        "April": 116.6,
+        "Mai": 117.0,
+        "Juni": 117.7,
+        "Juli": 119.7,
+        "August": 120.3,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Bildungswesen": {
+      "2024": {
+        "Januar": 112.8,
+        "Februar": 112.9,
+        "März": 113.4,
+        "April": 113.6,
+        "Mai": 113.7,
+        "Juni": 113.7,
+        "Juli": 113.7,
+        "August": 112.9,
+        "September": 115.8,
+        "Oktober": 116.2,
+        "November": 116.2,
+        "Dezember": 116.2
+      },
+      "2025": {
+        "Januar": 118.1,
+        "Februar": 118.5,
+        "März": 118.7,
+        "April": 119.0,
+        "Mai": 119.0,
+        "Juni": 119.0,
+        "Juli": 119.3,
+        "August": 118.7,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "Nahrungsmittel und alkoholfreie Getränke | Gaststätten- und Beherbergungsdienstleistungen": {
+      "2024": {
+        "Januar": 123.4,
+        "Februar": 124.2,
+        "März": 125.1,
+        "April": 125.9,
+        "Mai": 126.7,
+        "Juni": 127.7,
+        "Juli": 127.8,
+        "August": 128.2,
+        "September": 128.4,
+        "Oktober": 128.4,
+        "November": 128.1,
+        "Dezember": 128.3
+      },
+      "2025": {
+        "Januar": 128.8,
+        "Februar": 129.4,
+        "März": 129.9,
+        "April": 130.6,
+        "Mai": 132.2,
+        "Juni": 132.2,
+        "Juli": 132.6,
+        "August": 132.8,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    },
+    "CC13-12 | Andere Waren und Dienstleistungen": {
+      "2024": {
+        "Januar": 116.8,
+        "Februar": 117.2,
+        "März": 118.1,
+        "April": 118.9,
+        "Mai": 119.3,
+        "Juni": 120.0,
+        "Juli": 121.2,
+        "August": 121.3,
+        "September": 121.7,
+        "Oktober": 122.4,
+        "November": 122.7,
+        "Dezember": 122.8
+      },
+      "2025": {
+        "Januar": 124.1,
+        "Februar": 124.7,
+        "März": 125.5,
+        "April": 126.0,
+        "Mai": 126.4,
+        "Juni": 126.9,
+        "Juli": 127.5,
+        "August": 127.9,
+        "September": "...",
+        "Oktober": "...",
+        "November": "...",
+        "Dezember": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2024": {
+        "Januar": "<value>",
+        "Februar": "<value>",
+        "März": "<value>",
+        "April": "<value>",
+        "Mai": "<value>",
+        "Juni": "<value>",
+        "Juli": "<value>",
+        "August": "<value>",
+        "September": "<value>",
+        "Oktober": "<value>",
+        "November": "<value>",
+        "Dezember": "<value>"
+      },
+      "2025": {
+        "Januar": "<value>",
+        "Februar": "<value>",
+        "März": "<value>",
+        "April": "<value>",
+        "Mai": "<value>",
+        "Juni": "<value>",
+        "Juli": "<value>",
+        "August": "<value>",
+        "September": "<value>",
+        "Oktober": "<value>",
+        "November": "<value>",
+        "Dezember": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Nahrungsmittel und alkoholfreie Getränke",
+        "Nahrungsmittel und alkoholfreie Getränke | Alkoholische Getränke und Tabakwaren",
+        "Nahrungsmittel und alkoholfreie Getränke | Bekleidung und Schuhe",
+        "Nahrungsmittel und alkoholfreie Getränke | Wohnung, Wasser, Strom, Gas und andere Brennstoffe",
+        "Nahrungsmittel und alkoholfreie Getränke | Möbel, Leuchten, Geräte u.a. Haushaltszubehör",
+        "Nahrungsmittel und alkoholfreie Getränke | Gesundheit",
+        "Nahrungsmittel und alkoholfreie Getränke | Verkehr",
+        "Nahrungsmittel und alkoholfreie Getränke | Post und Telekommunikation",
+        "Nahrungsmittel und alkoholfreie Getränke | Freizeit, Unterhaltung und Kultur",
+        "Nahrungsmittel und alkoholfreie Getränke | Bildungswesen",
+        "Nahrungsmittel und alkoholfreie Getränke | Gaststätten- und Beherbergungsdienstleistungen",
+        "CC13-12 | Andere Waren und Dienstleistungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Nahrungsmittel und alkoholfreie Getränke']['2024']['Januar']",
+      "data['Nahrungsmittel und alkoholfreie Getränke | Verkehr']['2025']['Januar']",
+      "data['CC13-12 | Andere Waren und Dienstleistungen']['2025']['Dezember']"
+    ]
+  }
+}

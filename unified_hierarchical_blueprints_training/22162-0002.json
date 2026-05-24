@@ -1,0 +1,88 @@
+{
+  "file_name": "22162-0002.xlsx",
+  "sheet_name": "22162-0002",
+  "title": [
+    "Bruttoausgaben, Einnahmen, Nettoausgaben der Eingliederungshilfe: Deutschland, Jahre",
+    "Stat.d.Ausg.u.Einn.d.Eingliederungshilfe (SGB IX)",
+    "Deutschland",
+    "Bruttoausgaben der Eingliederungshilfe Einnahmen der Eingliederungshilfe Jahr Nettoausgaben der Eingliederungshilfe"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:33:23"
+  ],
+  "data": {
+    "2020": {
+      "Bruttoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 21630687.0
+      },
+      "Einnahmen der Eingliederungshilfe": {
+        "Tsd. EUR": 806221.0
+      },
+      "Nettoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 20824466.0
+      }
+    },
+    "2021": {
+      "Bruttoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 22870100.0
+      },
+      "Einnahmen der Eingliederungshilfe": {
+        "Tsd. EUR": 849882.0
+      },
+      "Nettoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 22020219.0
+      }
+    },
+    "2022": {
+      "Bruttoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 24051947.0
+      },
+      "Einnahmen der Eingliederungshilfe": {
+        "Tsd. EUR": 838118.0
+      },
+      "Nettoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 23213829.0
+      }
+    },
+    "2023": {
+      "Bruttoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 26212187.0
+      },
+      "Einnahmen der Eingliederungshilfe": {
+        "Tsd. EUR": 810977.0
+      },
+      "Nettoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": 25401209.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bruttoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": "<value>"
+      },
+      "Einnahmen der Eingliederungshilfe": {
+        "Tsd. EUR": "<value>"
+      },
+      "Nettoausgaben der Eingliederungshilfe": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Bruttoausgaben der Eingliederungshilfe']['Tsd. EUR']",
+      "data['2022']['Einnahmen der Eingliederungshilfe']['Tsd. EUR']",
+      "data['2023']['Nettoausgaben der Eingliederungshilfe']['Tsd. EUR']"
+    ]
+  }
+}

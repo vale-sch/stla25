@@ -1,0 +1,41 @@
+{
+  "file_name": "49911-0016_1758647850416_de_flat.csv",
+  "sheet_name": "49911-0016_1758647850416_de_flat",
+  "title": [
+    "Fleischuntersuchungsstatistik",
+    "Deutschland insgesamt: Deutschland",
+    "Herkunft: Tiere inländischer Herkunft",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 464128
+      }
+    },
+    "Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Negative Trichinenuntersuchungen",
+        "Positive Trichinenuntersuchungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Negative Trichinenuntersuchungen']['Durchgeführte Trichinenuntersuch. bei Schwarzwild']['Anzahl']"
+    ]
+  }
+}

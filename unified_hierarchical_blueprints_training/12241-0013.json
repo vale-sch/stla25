@@ -1,0 +1,81 @@
+{
+  "file_name": "12241-0013.xlsx",
+  "sheet_name": "12241-0013",
+  "title": [
+    "EU-SILC - Personen ab 16 Jahren in Hauptwohnsitzhaushalten, Nettoäquivalenzeinkommen: Deutschland, Jahre, Bildungsstatus",
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland",
+    "Durchschnittliches Nettoäquivalenzeinkommen Jahr Bildungsstatus Personen ab 16 Jahren in Hauptwohnsitzhaushalten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:26:35"
+  ],
+  "data": {
+    "2024": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 2024
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 2024
+      }
+    },
+    "2024 | Niedriger Bildungsabschluss": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 15214.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 24587.0
+      }
+    },
+    "2024 | Mittlerer Bildungsabschluss": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 34885.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 29924.0
+      }
+    },
+    "2024 | Hoher Bildungsabschluss": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 20623.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 41246.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": 70738.0
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": 32075.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Personen ab 16 Jahren in Hauptwohnsitzhaushalten": {
+        "1000": "<value>"
+      },
+      "Durchschnittliches Nettoäquivalenzeinkommen": {
+        "EUR/Jahr": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2024",
+        "2024 | Niedriger Bildungsabschluss",
+        "2024 | Mittlerer Bildungsabschluss",
+        "2024 | Hoher Bildungsabschluss",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Personen ab 16 Jahren in Hauptwohnsitzhaushalten']['1000']",
+      "data['2024 | Mittlerer Bildungsabschluss']['Durchschnittliches Nettoäquivalenzeinkommen']['EUR/Jahr']"
+    ]
+  }
+}

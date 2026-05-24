@@ -1,0 +1,154 @@
+{
+  "file_name": "12613-0006.xlsx",
+  "sheet_name": "12613-0006",
+  "title": [
+    "Gestorbene: Deutschland, Monate, Geschlecht",
+    "Statistik der Sterbefälle",
+    "Deutschland",
+    "Gestorbene (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "Ohne Totgeborene, nachträglich beurkundete Kriegssterbefälle",
+    "und gerichtliche Todeserklärungen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:34:45"
+  ],
+  "data": {
+    "2024 | Januar": {
+      "männlich": 48262.0,
+      "weiblich": 48307.0
+    },
+    "2024 | Februar": {
+      "männlich": 43461.0,
+      "weiblich": 44255.0
+    },
+    "2024 | März": {
+      "männlich": 42213.0,
+      "weiblich": 42616.0
+    },
+    "2024 | April": {
+      "männlich": 39929.0,
+      "weiblich": 39927.0
+    },
+    "2024 | Mai": {
+      "männlich": 40078.0,
+      "weiblich": 40625.0
+    },
+    "2024 | Juni": {
+      "männlich": 38988.0,
+      "weiblich": 38532.0
+    },
+    "2024 | Juli": {
+      "männlich": 39094.0,
+      "weiblich": 39060.0
+    },
+    "2024 | August": {
+      "männlich": 39441.0,
+      "weiblich": 39302.0
+    },
+    "2024 | September": {
+      "männlich": 39175.0,
+      "weiblich": 39732.0
+    },
+    "2024 | Oktober": {
+      "männlich": 43298.0,
+      "weiblich": 43587.0
+    },
+    "2024 | November": {
+      "männlich": 43449.0,
+      "weiblich": 42810.0
+    },
+    "2024 | Dezember": {
+      "männlich": 45408.0,
+      "weiblich": 46209.0
+    },
+    "2025 | Januar": {
+      "männlich": 48740.0,
+      "weiblich": 49660.0
+    },
+    "2025 | Februar": {
+      "männlich": 44815.0,
+      "weiblich": 46586.0
+    },
+    "2025 | März": {
+      "männlich": 46260.0,
+      "weiblich": 48065.0
+    },
+    "2025 | April": {
+      "männlich": 40549.0,
+      "weiblich": 41579.0
+    },
+    "2025 | Mai": {
+      "männlich": 39547.0,
+      "weiblich": 39767.0
+    },
+    "2025 | Juni": {
+      "männlich": 37647.0,
+      "weiblich": 37361.0
+    },
+    "2025 | Juli": {
+      "männlich": 38215.0,
+      "weiblich": 38184.0
+    },
+    "2025 | August": {
+      "männlich": 39254.0,
+      "weiblich": 39355.0
+    },
+    "2025 | September": {
+      "männlich": "...",
+      "weiblich": "..."
+    },
+    "2025 | Oktober": {
+      "männlich": "...",
+      "weiblich": "..."
+    },
+    "2025 | November": {
+      "männlich": "...",
+      "weiblich": "..."
+    },
+    "2025 | Dezember": {
+      "männlich": "...",
+      "weiblich": "..."
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": "<value>",
+      "weiblich": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 24,
+      "total_count": 24,
+      "sampled_headers": [
+        "2024 | Januar",
+        "2024 | Februar",
+        "2024 | März",
+        "2024 | April",
+        "2024 | Mai",
+        "2024 | Juni",
+        "2024 | Juli",
+        "2024 | August",
+        "2024 | September",
+        "2024 | Oktober",
+        "2024 | November",
+        "2024 | Dezember",
+        "2025 | Januar",
+        "2025 | Februar",
+        "2025 | März",
+        "2025 | April",
+        "2025 | Mai",
+        "2025 | Juni",
+        "2025 | Juli",
+        "2025 | August",
+        "2025 | September",
+        "2025 | Oktober",
+        "2025 | November",
+        "2025 | Dezember"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | Januar']['männlich']",
+      "data['2025 | Januar']['weiblich']"
+    ]
+  }
+}

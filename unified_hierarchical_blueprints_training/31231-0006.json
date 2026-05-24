@@ -1,0 +1,930 @@
+{
+  "file_name": "31231-0006.xlsx",
+  "sheet_name": "31231-0006",
+  "title": [
+    "Wohngebäude, Wohnungen, Wohnfläche: Deutschland, Stichtag, Anzahl der Wohnungen, Bestandsveränderungen",
+    "Fortschreibung Wohngebäude- und Wohnungsbestand",
+    "Deutschland",
+    "Anzahl der Wohnungen in Wohngebäuden Stichtag Bestandsveränderungen",
+    "1 Wohnung 2 Wohnungen 3 und mehr Wohnungen Insgesamt Stichtag Bestandsveränderungen Wohnheime",
+    "Stichtag Bestandsveränderungen Wohnfläche Wohngebäude Wohnungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:34:38"
+  ],
+  "data": {
+    "31.12.2023 | Zugang durch Neubau": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 66916.0
+          },
+          "Wohnungen": {
+            "Anzahl": 66916.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 10386.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 11574.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23148.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 2595.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 14506.0
+          },
+          "Wohnungen": {
+            "Anzahl": 152636.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 11503.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 147.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7103.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 213.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 93143.0
+          },
+          "Wohnungen": {
+            "Anzahl": 249803.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 24697.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 2911.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2911.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3940.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 6328.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23378.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 2752.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 4794.0
+          },
+          "Wohnungen": {
+            "Anzahl": 93207.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 6918.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 128.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4255.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 162.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 4606.0
+          },
+          "Wohnungen": {
+            "Anzahl": 144976.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 13772.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Sonstiger Zugang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 23.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 2.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 14.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 0.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 2.0
+          },
+          "Wohnungen": {
+            "Anzahl": 42.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 5.0
+          },
+          "Wohnungen": {
+            "Anzahl": 51.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 37.0
+          },
+          "Wohnungen": {
+            "Anzahl": 129.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 6.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Totalabgang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 2073.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2073.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 263.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 517.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1034.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 97.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 778.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7282.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 449.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 20.0
+          },
+          "Wohnungen": {
+            "Anzahl": 299.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 15.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 3388.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10688.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 824.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 5992.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5992.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3787.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3090.0
+          },
+          "Wohnungen": {
+            "Anzahl": 16902.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1714.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 384.0
+          },
+          "Wohnungen": {
+            "Anzahl": 66654.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 4565.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 89.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3064.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 125.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": "-"
+          },
+          "Wohnungen": {
+            "Anzahl": 113836.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 10191.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Sonstiger Abgang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 28.0
+          },
+          "Wohnungen": {
+            "Anzahl": 28.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 4.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 50.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 38.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 45.0
+          },
+          "Wohnungen": {
+            "Anzahl": 124.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 9.0
+          }
+        }
+      }
+    },
+    "31.12.2023 | Insgesamt": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 13405511.0
+          },
+          "Wohnungen": {
+            "Anzahl": 13405511.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1820563.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 2736368.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5472736.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 536877.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3487346.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23348714.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1634971.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 15095.0
+          },
+          "Wohnungen": {
+            "Anzahl": 405360.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 15206.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 19644320.0
+          },
+          "Wohnungen": {
+            "Anzahl": 42632321.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 4007617.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Zugang durch Neubau": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 52454.0
+          },
+          "Wohnungen": {
+            "Anzahl": 52454.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 8143.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 8543.0
+          },
+          "Wohnungen": {
+            "Anzahl": 17086.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1931.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 12449.0
+          },
+          "Wohnungen": {
+            "Anzahl": 133393.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 10038.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 158.0
+          },
+          "Wohnungen": {
+            "Anzahl": 8481.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 261.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 73604.0
+          },
+          "Wohnungen": {
+            "Anzahl": 211414.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 20374.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 2946.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2946.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3835.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 6392.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23692.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 2799.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 5037.0
+          },
+          "Wohnungen": {
+            "Anzahl": 94798.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 6900.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 122.0
+          },
+          "Wohnungen": {
+            "Anzahl": 4335.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 155.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 4625.0
+          },
+          "Wohnungen": {
+            "Anzahl": 146232.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 13689.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Sonstiger Zugang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 29.0
+          },
+          "Wohnungen": {
+            "Anzahl": 29.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 0.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3.0
+          },
+          "Wohnungen": {
+            "Anzahl": 62.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 12.0
+          },
+          "Wohnungen": {
+            "Anzahl": 153.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 7.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 46.0
+          },
+          "Wohnungen": {
+            "Anzahl": 249.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 8.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Totalabgang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 2008.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2008.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 254.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 527.0
+          },
+          "Wohnungen": {
+            "Anzahl": 1054.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 98.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 762.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6252.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 396.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 29.0
+          },
+          "Wohnungen": {
+            "Anzahl": 794.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 39.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 3326.0
+          },
+          "Wohnungen": {
+            "Anzahl": 10108.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 787.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 6183.0
+          },
+          "Wohnungen": {
+            "Anzahl": 6183.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3746.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3244.0
+          },
+          "Wohnungen": {
+            "Anzahl": 17396.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1774.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 360.0
+          },
+          "Wohnungen": {
+            "Anzahl": 67245.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 4496.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 85.0
+          },
+          "Wohnungen": {
+            "Anzahl": 3229.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 111.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": "-"
+          },
+          "Wohnungen": {
+            "Anzahl": 114514.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 10127.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Sonstiger Abgang": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 7.0
+          },
+          "Wohnungen": {
+            "Anzahl": 7.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 2.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 0.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 5.0
+          },
+          "Wohnungen": {
+            "Anzahl": 58.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 3.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 1.0
+          },
+          "Wohnungen": {
+            "Anzahl": 9.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 0.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 13.0
+          },
+          "Wohnungen": {
+            "Anzahl": 75.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 4.0
+          }
+        }
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": 13405511.0
+          },
+          "Wohnungen": {
+            "Anzahl": 13405511.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1820563.0
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 2736368.0
+          },
+          "Wohnungen": {
+            "Anzahl": 5472736.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 536877.0
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": 3487346.0
+          },
+          "Wohnungen": {
+            "Anzahl": 23348714.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 1634971.0
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": 15095.0
+          },
+          "Wohnungen": {
+            "Anzahl": 405360.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 15206.0
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": 19719256.0
+          },
+          "Wohnungen": {
+            "Anzahl": 42865519.0
+          },
+          "Wohnfläche": {
+            "1000 qm": 4030770.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anzahl der Wohnungen in Wohngebäuden": {
+        "1 Wohnung": {
+          "Wohngebäude": {
+            "Anzahl": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          },
+          "Wohnfläche": {
+            "1000 qm": "<value>"
+          }
+        },
+        "2 Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          },
+          "Wohnfläche": {
+            "1000 qm": "<value>"
+          }
+        },
+        "3 und mehr Wohnungen": {
+          "Wohngebäude": {
+            "Anzahl": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          },
+          "Wohnfläche": {
+            "1000 qm": "<value>"
+          }
+        },
+        "Wohnheime": {
+          "Wohngebäude": {
+            "Anzahl": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          },
+          "Wohnfläche": {
+            "1000 qm": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Wohngebäude": {
+            "Anzahl": "<value>"
+          },
+          "Wohnungen": {
+            "Anzahl": "<value>"
+          },
+          "Wohnfläche": {
+            "1000 qm": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "31.12.2023 | Zugang durch Neubau",
+        "31.12.2023 | Zugang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2023 | Sonstiger Zugang",
+        "31.12.2023 | Totalabgang",
+        "31.12.2023 | Abgang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2023 | Sonstiger Abgang",
+        "31.12.2023 | Insgesamt",
+        "31.12.2024 | Zugang durch Neubau",
+        "31.12.2024 | Zugang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2024 | Sonstiger Zugang",
+        "31.12.2024 | Totalabgang",
+        "31.12.2024 | Abgang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2024 | Sonstiger Abgang",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2023 | Zugang durch Neubau']['Anzahl der Wohnungen in Wohngebäuden']['1 Wohnung']['Wohngebäude']['Anzahl']",
+      "data['31.12.2024 | Zugang durch Neubau']['Anzahl der Wohnungen in Wohngebäuden']['3 und mehr Wohnungen']['Wohnungen']['Anzahl']",
+      "data['31.12.2024 | Insgesamt']['Anzahl der Wohnungen in Wohngebäuden']['Insgesamt']['Wohnfläche']['1000 qm']"
+    ]
+  }
+}

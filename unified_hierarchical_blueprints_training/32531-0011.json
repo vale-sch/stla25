@@ -1,0 +1,190 @@
+{
+  "file_name": "32531-0011.xlsx",
+  "sheet_name": "32531-0011",
+  "title": [
+    "Umweltschutzbezogener Umsatz: Bundesländer, Jahre (bis 2010), Umsatzarten",
+    "Erh. der Güter und Leistungen für den Umweltschutz",
+    "Umweltschutzbezogener Umsatz (Mill. EUR)",
+    "Jahr Bundesländer Umsatzarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:37:47"
+  ],
+  "data": {
+    "2010": {
+      "Umsatzarten": {
+        "Waren": 2010,
+        "Bauleistungen": 2010,
+        "Dienstleistungen": 2010,
+        "Insgesamt": 2010
+      }
+    },
+    "2010 | Baden-Württemberg": {
+      "Umsatzarten": {
+        "Waren": 6972.0,
+        "Bauleistungen": 1037.0,
+        "Dienstleistungen": 563.0,
+        "Insgesamt": 8571.0
+      }
+    },
+    "2010 | Bayern": {
+      "Umsatzarten": {
+        "Waren": 9723.0,
+        "Bauleistungen": 4080.0,
+        "Dienstleistungen": 2280.0,
+        "Insgesamt": 16082.0
+      }
+    },
+    "2010 | Berlin": {
+      "Umsatzarten": {
+        "Waren": 171.0,
+        "Bauleistungen": 104.0,
+        "Dienstleistungen": 30.0,
+        "Insgesamt": 305.0
+      }
+    },
+    "2010 | Brandenburg": {
+      "Umsatzarten": {
+        "Waren": 1604.0,
+        "Bauleistungen": 97.0,
+        "Dienstleistungen": 41.0,
+        "Insgesamt": 1743.0
+      }
+    },
+    "2010 | Bremen": {
+      "Umsatzarten": {
+        "Waren": 263.0,
+        "Bauleistungen": 117.0,
+        "Dienstleistungen": 120.0,
+        "Insgesamt": 499.0
+      }
+    },
+    "2010 | Hamburg": {
+      "Umsatzarten": {
+        "Waren": 113.0,
+        "Bauleistungen": 295.0,
+        "Dienstleistungen": 115.0,
+        "Insgesamt": 524.0
+      }
+    },
+    "2010 | Hessen": {
+      "Umsatzarten": {
+        "Waren": 2781.0,
+        "Bauleistungen": 606.0,
+        "Dienstleistungen": 297.0,
+        "Insgesamt": 3683.0
+      }
+    },
+    "2010 | Mecklenburg-Vorpommern": {
+      "Umsatzarten": {
+        "Waren": 1721.0,
+        "Bauleistungen": 163.0,
+        "Dienstleistungen": 88.0,
+        "Insgesamt": 1971.0
+      }
+    },
+    "2010 | Niedersachsen": {
+      "Umsatzarten": {
+        "Waren": 2435.0,
+        "Bauleistungen": 3546.0,
+        "Dienstleistungen": 426.0,
+        "Insgesamt": 6407.0
+      }
+    },
+    "2010 | Nordrhein-Westfalen": {
+      "Umsatzarten": {
+        "Waren": 4494.0,
+        "Bauleistungen": 1093.0,
+        "Dienstleistungen": 466.0,
+        "Insgesamt": 6053.0
+      }
+    },
+    "2010 | Rheinland-Pfalz": {
+      "Umsatzarten": {
+        "Waren": 2752.0,
+        "Bauleistungen": 1049.0,
+        "Dienstleistungen": 99.0,
+        "Insgesamt": 3900.0
+      }
+    },
+    "2010 | Saarland": {
+      "Umsatzarten": {
+        "Waren": 952.0,
+        "Bauleistungen": 102.0,
+        "Dienstleistungen": 47.0,
+        "Insgesamt": 1100.0
+      }
+    },
+    "2010 | Sachsen": {
+      "Umsatzarten": {
+        "Waren": 2578.0,
+        "Bauleistungen": 338.0,
+        "Dienstleistungen": 292.0,
+        "Insgesamt": 3208.0
+      }
+    },
+    "2010 | Sachsen-Anhalt": {
+      "Umsatzarten": {
+        "Waren": 2436.0,
+        "Bauleistungen": 206.0,
+        "Dienstleistungen": 125.0,
+        "Insgesamt": 2766.0
+      }
+    },
+    "2010 | Schleswig-Holstein": {
+      "Umsatzarten": {
+        "Waren": 1195.0,
+        "Bauleistungen": 879.0,
+        "Dienstleistungen": 82.0,
+        "Insgesamt": 2157.0
+      }
+    },
+    "2010 | Thüringen": {
+      "Umsatzarten": {
+        "Waren": 1909.0,
+        "Bauleistungen": 213.0,
+        "Dienstleistungen": 66.0,
+        "Insgesamt": 2189.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Umsatzarten": {
+        "Waren": "<value>",
+        "Bauleistungen": "<value>",
+        "Dienstleistungen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2010",
+        "2010 | Baden-Württemberg",
+        "2010 | Bayern",
+        "2010 | Berlin",
+        "2010 | Brandenburg",
+        "2010 | Bremen",
+        "2010 | Hamburg",
+        "2010 | Hessen",
+        "2010 | Mecklenburg-Vorpommern",
+        "2010 | Niedersachsen",
+        "2010 | Nordrhein-Westfalen",
+        "2010 | Rheinland-Pfalz",
+        "2010 | Saarland",
+        "2010 | Sachsen",
+        "2010 | Sachsen-Anhalt",
+        "2010 | Schleswig-Holstein",
+        "2010 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010']['Umsatzarten']['Waren']",
+      "data['2010 | Mecklenburg-Vorpommern']['Umsatzarten']['Dienstleistungen']",
+      "data['2010 | Thüringen']['Umsatzarten']['Insgesamt']"
+    ]
+  }
+}

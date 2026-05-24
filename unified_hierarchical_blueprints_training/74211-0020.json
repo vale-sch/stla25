@@ -1,0 +1,4703 @@
+{
+  "file_name": "74211-0020.xlsx",
+  "sheet_name": "74211-0020",
+  "title": [
+    "Versorgungszugänge der Empfänger von Ruhegehalt (Landesbereich): Bundesländer, Jahre, Körperschaftsebenen, Grund für den Eintritt des Versorgungsfalls, Geschlecht",
+    "Versorgungsempfängerstatistik",
+    "Versorgungszug. d.Empf. v.Ruhegeh. (Landesbereich) (Anzahl)",
+    "Jahr Bundesländer Grund für den Eintritt des Versorgungsfalls Geschlecht Körperschaftsebenen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 22:26:29"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 2023,
+        "Vollzugsdienst des Landesbereichs": 2023,
+        "Übrige Landesbereiche": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 105.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 150.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 85.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 95.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 160.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 85.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Baden-Württemberg | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 125.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 75.0,
+        "Insgesamt": 220.0
+      }
+    },
+    "Baden-Württemberg | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 975.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 975.0
+      }
+    },
+    "Baden-Württemberg | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Baden-Württemberg | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 995.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 995.0
+      }
+    },
+    "Baden-Württemberg | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 115.0,
+        "Übrige Landesbereiche": 100.0,
+        "Insgesamt": 275.0
+      }
+    },
+    "Baden-Württemberg | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 100.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 70.0,
+        "Insgesamt": 185.0
+      }
+    },
+    "Baden-Württemberg | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 160.0,
+        "Vollzugsdienst des Landesbereichs": 125.0,
+        "Übrige Landesbereiche": 170.0,
+        "Insgesamt": 460.0
+      }
+    },
+    "Baden-Württemberg | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 260.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 440.0,
+        "Insgesamt": 700.0
+      }
+    },
+    "Baden-Württemberg | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 760.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 380.0,
+        "Insgesamt": 1140.0
+      }
+    },
+    "Baden-Württemberg | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1020.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 820.0,
+        "Insgesamt": 1845.0
+      }
+    },
+    "Baden-Württemberg | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 240.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 325.0,
+        "Insgesamt": 565.0
+      }
+    },
+    "Baden-Württemberg | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 365.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 140.0,
+        "Insgesamt": 505.0
+      }
+    },
+    "Baden-Württemberg | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 610.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 465.0,
+        "Insgesamt": 1075.0
+      }
+    },
+    "Baden-Württemberg | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Baden-Württemberg | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Baden-Württemberg | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Baden-Württemberg | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Baden-Württemberg | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Baden-Württemberg | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Baden-Württemberg | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 670.0,
+        "Vollzugsdienst des Landesbereichs": 1180.0,
+        "Übrige Landesbereiche": 940.0,
+        "Insgesamt": 2790.0
+      }
+    },
+    "Baden-Württemberg | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1545.0,
+        "Vollzugsdienst des Landesbereichs": 70.0,
+        "Übrige Landesbereiche": 695.0,
+        "Insgesamt": 2305.0
+      }
+    },
+    "Baden-Württemberg | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 2210.0,
+        "Vollzugsdienst des Landesbereichs": 1250.0,
+        "Übrige Landesbereiche": 1635.0,
+        "Insgesamt": 5095.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 90.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 115.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 95.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 180.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 120.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 170.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 170.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 295.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 205.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 240.0
+      }
+    },
+    "Bayern | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 245.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 340.0
+      }
+    },
+    "Bayern | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 405.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 405.0
+      }
+    },
+    "Bayern | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Bayern | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 420.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 420.0
+      }
+    },
+    "Bayern | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 585.0,
+        "Übrige Landesbereiche": 130.0,
+        "Insgesamt": 775.0
+      }
+    },
+    "Bayern | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 150.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 220.0
+      }
+    },
+    "Bayern | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 210.0,
+        "Vollzugsdienst des Landesbereichs": 595.0,
+        "Übrige Landesbereiche": 190.0,
+        "Insgesamt": 995.0
+      }
+    },
+    "Bayern | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 275.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 590.0,
+        "Insgesamt": 865.0
+      }
+    },
+    "Bayern | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 785.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 420.0,
+        "Insgesamt": 1205.0
+      }
+    },
+    "Bayern | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1060.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 1010.0,
+        "Insgesamt": 2070.0
+      }
+    },
+    "Bayern | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 135.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 570.0,
+        "Insgesamt": 710.0
+      }
+    },
+    "Bayern | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 285.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 190.0,
+        "Insgesamt": 475.0
+      }
+    },
+    "Bayern | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 420.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 760.0,
+        "Insgesamt": 1180.0
+      }
+    },
+    "Bayern | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bayern | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bayern | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bayern | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bayern | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Bayern | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bayern | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 595.0,
+        "Vollzugsdienst des Landesbereichs": 1095.0,
+        "Übrige Landesbereiche": 1435.0,
+        "Insgesamt": 3125.0
+      }
+    },
+    "Bayern | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1725.0,
+        "Vollzugsdienst des Landesbereichs": 75.0,
+        "Übrige Landesbereiche": 800.0,
+        "Insgesamt": 2595.0
+      }
+    },
+    "Bayern | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 2320.0,
+        "Vollzugsdienst des Landesbereichs": 1165.0,
+        "Übrige Landesbereiche": 2235.0,
+        "Insgesamt": 5720.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 50.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 130.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 135.0
+      }
+    },
+    "Berlin | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 95.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 200.0
+      }
+    },
+    "Berlin | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 600.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 600.0
+      }
+    },
+    "Berlin | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 80.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "Berlin | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 680.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 680.0
+      }
+    },
+    "Berlin | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "Berlin | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 55.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Berlin | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 140.0
+      }
+    },
+    "Berlin | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Berlin | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 250.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 175.0,
+        "Insgesamt": 425.0
+      }
+    },
+    "Berlin | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 310.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 260.0,
+        "Insgesamt": 570.0
+      }
+    },
+    "Berlin | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 100.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 160.0,
+        "Insgesamt": 260.0
+      }
+    },
+    "Berlin | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 165.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 195.0,
+        "Insgesamt": 360.0
+      }
+    },
+    "Berlin | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 265.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 355.0,
+        "Insgesamt": 620.0
+      }
+    },
+    "Berlin | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Berlin | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Berlin | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Berlin | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Berlin | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Berlin | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Berlin | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 205.0,
+        "Vollzugsdienst des Landesbereichs": 705.0,
+        "Übrige Landesbereiche": 340.0,
+        "Insgesamt": 1255.0
+      }
+    },
+    "Berlin | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 555.0,
+        "Vollzugsdienst des Landesbereichs": 115.0,
+        "Übrige Landesbereiche": 550.0,
+        "Insgesamt": 1220.0
+      }
+    },
+    "Berlin | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 760.0,
+        "Vollzugsdienst des Landesbereichs": 825.0,
+        "Übrige Landesbereiche": 890.0,
+        "Insgesamt": 2475.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Brandenburg | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 80.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Brandenburg | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 225.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 225.0
+      }
+    },
+    "Brandenburg | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Brandenburg | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 260.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 260.0
+      }
+    },
+    "Brandenburg | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Brandenburg | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "Brandenburg | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 70.0
+      }
+    },
+    "Brandenburg | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Brandenburg | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 355.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 70.0,
+        "Insgesamt": 425.0
+      }
+    },
+    "Brandenburg | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 445.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 105.0,
+        "Insgesamt": 550.0
+      }
+    },
+    "Brandenburg | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 75.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Brandenburg | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Brandenburg | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 195.0
+      }
+    },
+    "Brandenburg | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Brandenburg | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Brandenburg | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Brandenburg | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 160.0,
+        "Vollzugsdienst des Landesbereichs": 245.0,
+        "Übrige Landesbereiche": 135.0,
+        "Insgesamt": 540.0
+      }
+    },
+    "Brandenburg | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 540.0,
+        "Vollzugsdienst des Landesbereichs": 45.0,
+        "Übrige Landesbereiche": 160.0,
+        "Insgesamt": 745.0
+      }
+    },
+    "Brandenburg | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 700.0,
+        "Vollzugsdienst des Landesbereichs": 290.0,
+        "Übrige Landesbereiche": 295.0,
+        "Insgesamt": 1290.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Bremen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 155.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 155.0
+      }
+    },
+    "Bremen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Bremen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 155.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 155.0
+      }
+    },
+    "Bremen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Bremen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Bremen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Bremen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Bremen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Bremen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 95.0,
+        "Insgesamt": 130.0
+      }
+    },
+    "Bremen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Bremen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Bremen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Bremen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bremen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bremen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bremen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Bremen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 160.0,
+        "Übrige Landesbereiche": 115.0,
+        "Insgesamt": 315.0
+      }
+    },
+    "Bremen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 165.0
+      }
+    },
+    "Bremen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 110.0,
+        "Vollzugsdienst des Landesbereichs": 170.0,
+        "Übrige Landesbereiche": 205.0,
+        "Insgesamt": 480.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Hamburg | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Hamburg | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 445.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 445.0
+      }
+    },
+    "Hamburg | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Hamburg | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 485.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 485.0
+      }
+    },
+    "Hamburg | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Hamburg | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hamburg | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Hamburg | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 105.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Hamburg | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 105.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 225.0
+      }
+    },
+    "Hamburg | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 150.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 225.0,
+        "Insgesamt": 375.0
+      }
+    },
+    "Hamburg | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 80.0,
+        "Insgesamt": 110.0
+      }
+    },
+    "Hamburg | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 55.0,
+        "Insgesamt": 110.0
+      }
+    },
+    "Hamburg | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 80.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 135.0,
+        "Insgesamt": 215.0
+      }
+    },
+    "Hamburg | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hamburg | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hamburg | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hamburg | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hamburg | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hamburg | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hamburg | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 460.0,
+        "Übrige Landesbereiche": 215.0,
+        "Insgesamt": 765.0
+      }
+    },
+    "Hamburg | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 210.0,
+        "Vollzugsdienst des Landesbereichs": 60.0,
+        "Übrige Landesbereiche": 225.0,
+        "Insgesamt": 495.0
+      }
+    },
+    "Hamburg | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 300.0,
+        "Vollzugsdienst des Landesbereichs": 520.0,
+        "Übrige Landesbereiche": 445.0,
+        "Insgesamt": 1260.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 85.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 115.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 45.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "Hessen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Hessen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 410.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 410.0
+      }
+    },
+    "Hessen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Hessen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 445.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 445.0
+      }
+    },
+    "Hessen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 110.0
+      }
+    },
+    "Hessen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 130.0
+      }
+    },
+    "Hessen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 135.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 100.0,
+        "Insgesamt": 240.0
+      }
+    },
+    "Hessen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 155.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 250.0,
+        "Insgesamt": 405.0
+      }
+    },
+    "Hessen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 450.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 185.0,
+        "Insgesamt": 635.0
+      }
+    },
+    "Hessen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 605.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 435.0,
+        "Insgesamt": 1040.0
+      }
+    },
+    "Hessen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 115.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 220.0,
+        "Insgesamt": 335.0
+      }
+    },
+    "Hessen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 170.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 255.0
+      }
+    },
+    "Hessen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 285.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 305.0,
+        "Insgesamt": 590.0
+      }
+    },
+    "Hessen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hessen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hessen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hessen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hessen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hessen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Hessen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 380.0,
+        "Vollzugsdienst des Landesbereichs": 470.0,
+        "Übrige Landesbereiche": 575.0,
+        "Insgesamt": 1430.0
+      }
+    },
+    "Hessen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 875.0,
+        "Vollzugsdienst des Landesbereichs": 55.0,
+        "Übrige Landesbereiche": 380.0,
+        "Insgesamt": 1310.0
+      }
+    },
+    "Hessen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1255.0,
+        "Vollzugsdienst des Landesbereichs": 525.0,
+        "Übrige Landesbereiche": 955.0,
+        "Insgesamt": 2740.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 165.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 165.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 175.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 175.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 85.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 55.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 95.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Mecklenburg-Vorpommern | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Mecklenburg-Vorpommern | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Mecklenburg-Vorpommern | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 190.0,
+        "Übrige Landesbereiche": 115.0,
+        "Insgesamt": 305.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 160.0,
+        "Insgesamt": 190.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 210.0,
+        "Übrige Landesbereiche": 275.0,
+        "Insgesamt": 495.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 85.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 135.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 85.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 80.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 115.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 115.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 155.0
+      }
+    },
+    "Niedersachsen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 160.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 80.0,
+        "Insgesamt": 265.0
+      }
+    },
+    "Niedersachsen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 595.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 595.0
+      }
+    },
+    "Niedersachsen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 70.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 70.0
+      }
+    },
+    "Niedersachsen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 660.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 660.0
+      }
+    },
+    "Niedersachsen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 60.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Niedersachsen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 110.0
+      }
+    },
+    "Niedersachsen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 95.0,
+        "Vollzugsdienst des Landesbereichs": 70.0,
+        "Übrige Landesbereiche": 90.0,
+        "Insgesamt": 250.0
+      }
+    },
+    "Niedersachsen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 230.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 325.0,
+        "Insgesamt": 555.0
+      }
+    },
+    "Niedersachsen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 645.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 265.0,
+        "Insgesamt": 910.0
+      }
+    },
+    "Niedersachsen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 875.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 585.0,
+        "Insgesamt": 1465.0
+      }
+    },
+    "Niedersachsen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 135.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 215.0,
+        "Insgesamt": 345.0
+      }
+    },
+    "Niedersachsen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 185.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 70.0,
+        "Insgesamt": 255.0
+      }
+    },
+    "Niedersachsen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 320.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 280.0,
+        "Insgesamt": 600.0
+      }
+    },
+    "Niedersachsen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Niedersachsen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Niedersachsen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Niedersachsen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Niedersachsen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Niedersachsen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Niedersachsen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 495.0,
+        "Vollzugsdienst des Landesbereichs": 715.0,
+        "Übrige Landesbereiche": 675.0,
+        "Insgesamt": 1885.0
+      }
+    },
+    "Niedersachsen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1230.0,
+        "Vollzugsdienst des Landesbereichs": 115.0,
+        "Übrige Landesbereiche": 485.0,
+        "Insgesamt": 1830.0
+      }
+    },
+    "Niedersachsen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1725.0,
+        "Vollzugsdienst des Landesbereichs": 830.0,
+        "Übrige Landesbereiche": 1165.0,
+        "Insgesamt": 3715.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 80.0,
+        "Vollzugsdienst des Landesbereichs": 50.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 155.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 90.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 115.0,
+        "Vollzugsdienst des Landesbereichs": 45.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 205.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 45.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 90.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 95.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 150.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 120.0,
+        "Vollzugsdienst des Landesbereichs": 60.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 240.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 90.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Nordrhein-Westfalen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 115.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 195.0
+      }
+    },
+    "Nordrhein-Westfalen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 1345.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 1345.0
+      }
+    },
+    "Nordrhein-Westfalen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 35.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Nordrhein-Westfalen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 1385.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 1385.0
+      }
+    },
+    "Nordrhein-Westfalen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 295.0,
+        "Übrige Landesbereiche": 165.0,
+        "Insgesamt": 530.0
+      }
+    },
+    "Nordrhein-Westfalen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 220.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 130.0,
+        "Insgesamt": 375.0
+      }
+    },
+    "Nordrhein-Westfalen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 290.0,
+        "Vollzugsdienst des Landesbereichs": 315.0,
+        "Übrige Landesbereiche": 295.0,
+        "Insgesamt": 905.0
+      }
+    },
+    "Nordrhein-Westfalen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 385.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 545.0,
+        "Insgesamt": 930.0
+      }
+    },
+    "Nordrhein-Westfalen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1170.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 490.0,
+        "Insgesamt": 1665.0
+      }
+    },
+    "Nordrhein-Westfalen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 1555.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 1035.0,
+        "Insgesamt": 2590.0
+      }
+    },
+    "Nordrhein-Westfalen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 205.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 455.0,
+        "Insgesamt": 665.0
+      }
+    },
+    "Nordrhein-Westfalen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 325.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 175.0,
+        "Insgesamt": 505.0
+      }
+    },
+    "Nordrhein-Westfalen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 535.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 635.0,
+        "Insgesamt": 1170.0
+      }
+    },
+    "Nordrhein-Westfalen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Nordrhein-Westfalen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Nordrhein-Westfalen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Nordrhein-Westfalen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Nordrhein-Westfalen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Nordrhein-Westfalen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Nordrhein-Westfalen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 765.0,
+        "Vollzugsdienst des Landesbereichs": 1780.0,
+        "Übrige Landesbereiche": 1235.0,
+        "Insgesamt": 3775.0
+      }
+    },
+    "Nordrhein-Westfalen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 2120.0,
+        "Vollzugsdienst des Landesbereichs": 140.0,
+        "Übrige Landesbereiche": 930.0,
+        "Insgesamt": 3190.0
+      }
+    },
+    "Nordrhein-Westfalen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 2880.0,
+        "Vollzugsdienst des Landesbereichs": 1920.0,
+        "Übrige Landesbereiche": 2165.0,
+        "Insgesamt": 6965.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Rheinland-Pfalz | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "Rheinland-Pfalz | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 285.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 285.0
+      }
+    },
+    "Rheinland-Pfalz | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Rheinland-Pfalz | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 300.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 300.0
+      }
+    },
+    "Rheinland-Pfalz | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 90.0
+      }
+    },
+    "Rheinland-Pfalz | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Rheinland-Pfalz | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 50.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 55.0,
+        "Insgesamt": 135.0
+      }
+    },
+    "Rheinland-Pfalz | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 265.0,
+        "Insgesamt": 325.0
+      }
+    },
+    "Rheinland-Pfalz | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 105.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 225.0
+      }
+    },
+    "Rheinland-Pfalz | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 165.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 385.0,
+        "Insgesamt": 550.0
+      }
+    },
+    "Rheinland-Pfalz | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 185.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 185.0,
+        "Insgesamt": 370.0
+      }
+    },
+    "Rheinland-Pfalz | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 315.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 370.0
+      }
+    },
+    "Rheinland-Pfalz | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 500.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 240.0,
+        "Insgesamt": 740.0
+      }
+    },
+    "Rheinland-Pfalz | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Rheinland-Pfalz | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Rheinland-Pfalz | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Rheinland-Pfalz | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Rheinland-Pfalz | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Rheinland-Pfalz | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Rheinland-Pfalz | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 285.0,
+        "Vollzugsdienst des Landesbereichs": 345.0,
+        "Übrige Landesbereiche": 535.0,
+        "Insgesamt": 1170.0
+      }
+    },
+    "Rheinland-Pfalz | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 555.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 230.0,
+        "Insgesamt": 815.0
+      }
+    },
+    "Rheinland-Pfalz | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 840.0,
+        "Vollzugsdienst des Landesbereichs": 375.0,
+        "Übrige Landesbereiche": 765.0,
+        "Insgesamt": 1985.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Saarland | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Saarland | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 50.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Saarland | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Saarland | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 50.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Saarland | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Saarland | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Saarland | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Saarland | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Saarland | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Saarland | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 50.0,
+        "Insgesamt": 115.0
+      }
+    },
+    "Saarland | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Saarland | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Saarland | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Saarland | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Saarland | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Saarland | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Saarland | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Saarland | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Saarland | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 95.0,
+        "Übrige Landesbereiche": 75.0,
+        "Insgesamt": 220.0
+      }
+    },
+    "Saarland | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 105.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 40.0,
+        "Insgesamt": 150.0
+      }
+    },
+    "Saarland | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 150.0,
+        "Vollzugsdienst des Landesbereichs": 105.0,
+        "Übrige Landesbereiche": 115.0,
+        "Insgesamt": 370.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Sachsen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Sachsen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 290.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 290.0
+      }
+    },
+    "Sachsen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 40.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Sachsen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 330.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 330.0
+      }
+    },
+    "Sachsen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 30.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Sachsen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 95.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Sachsen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 145.0,
+        "Insgesamt": 160.0
+      }
+    },
+    "Sachsen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 240.0,
+        "Insgesamt": 280.0
+      }
+    },
+    "Sachsen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 105.0,
+        "Insgesamt": 110.0
+      }
+    },
+    "Sachsen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 70.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "Sachsen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 175.0,
+        "Insgesamt": 190.0
+      }
+    },
+    "Sachsen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 325.0,
+        "Übrige Landesbereiche": 225.0,
+        "Insgesamt": 580.0
+      }
+    },
+    "Sachsen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 60.0,
+        "Übrige Landesbereiche": 290.0,
+        "Insgesamt": 380.0
+      }
+    },
+    "Sachsen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 65.0,
+        "Vollzugsdienst des Landesbereichs": 385.0,
+        "Übrige Landesbereiche": 515.0,
+        "Insgesamt": 965.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Sachsen-Anhalt | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Sachsen-Anhalt | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 235.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 235.0
+      }
+    },
+    "Sachsen-Anhalt | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 250.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 250.0
+      }
+    },
+    "Sachsen-Anhalt | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen-Anhalt | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Sachsen-Anhalt | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Sachsen-Anhalt | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Sachsen-Anhalt | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 65.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Sachsen-Anhalt | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 70.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 110.0,
+        "Insgesamt": 180.0
+      }
+    },
+    "Sachsen-Anhalt | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 85.0
+      }
+    },
+    "Sachsen-Anhalt | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 55.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Sachsen-Anhalt | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 140.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Sachsen-Anhalt | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen-Anhalt | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen-Anhalt | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen-Anhalt | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 240.0,
+        "Übrige Landesbereiche": 155.0,
+        "Insgesamt": 425.0
+      }
+    },
+    "Sachsen-Anhalt | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 85.0,
+        "Vollzugsdienst des Landesbereichs": 25.0,
+        "Übrige Landesbereiche": 155.0,
+        "Insgesamt": 265.0
+      }
+    },
+    "Sachsen-Anhalt | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 115.0,
+        "Vollzugsdienst des Landesbereichs": 265.0,
+        "Übrige Landesbereiche": 310.0,
+        "Insgesamt": 690.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 25.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 30.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 30.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 35.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 65.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Schleswig-Holstein | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 75.0
+      }
+    },
+    "Schleswig-Holstein | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 235.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 235.0
+      }
+    },
+    "Schleswig-Holstein | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Schleswig-Holstein | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 240.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 240.0
+      }
+    },
+    "Schleswig-Holstein | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 20.0,
+        "Insgesamt": 40.0
+      }
+    },
+    "Schleswig-Holstein | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 55.0
+      }
+    },
+    "Schleswig-Holstein | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 60.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Schleswig-Holstein | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 110.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 85.0,
+        "Insgesamt": 195.0
+      }
+    },
+    "Schleswig-Holstein | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 280.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 60.0,
+        "Insgesamt": 340.0
+      }
+    },
+    "Schleswig-Holstein | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 390.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 145.0,
+        "Insgesamt": 535.0
+      }
+    },
+    "Schleswig-Holstein | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 75.0,
+        "Insgesamt": 115.0
+      }
+    },
+    "Schleswig-Holstein | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 85.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 35.0,
+        "Insgesamt": 120.0
+      }
+    },
+    "Schleswig-Holstein | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 125.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 110.0,
+        "Insgesamt": 235.0
+      }
+    },
+    "Schleswig-Holstein | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Schleswig-Holstein | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Schleswig-Holstein | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Schleswig-Holstein | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Schleswig-Holstein | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Schleswig-Holstein | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Schleswig-Holstein | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 210.0,
+        "Vollzugsdienst des Landesbereichs": 260.0,
+        "Übrige Landesbereiche": 205.0,
+        "Insgesamt": 675.0
+      }
+    },
+    "Schleswig-Holstein | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 545.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 125.0,
+        "Insgesamt": 685.0
+      }
+    },
+    "Schleswig-Holstein | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 755.0,
+        "Vollzugsdienst des Landesbereichs": 275.0,
+        "Übrige Landesbereiche": 330.0,
+        "Insgesamt": 1355.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: unter 45 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: unter 45 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: unter 45 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 5.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 35.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 60 Jahre und älter | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 60 Jahre und älter | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 40.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Thüringen | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 45.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 70.0
+      }
+    },
+    "Thüringen | Erreichen einer besonderen Altersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 160.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 160.0
+      }
+    },
+    "Thüringen | Erreichen einer besonderen Altersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 20.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 20.0
+      }
+    },
+    "Thüringen | Erreichen einer besonderen Altersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 180.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 180.0
+      }
+    },
+    "Thüringen | Antragsaltersgrenze bei Schwerbehinderung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 5.0,
+        "Vollzugsdienst des Landesbereichs": 10.0,
+        "Übrige Landesbereiche": 15.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Thüringen | Antragsaltersgrenze bei Schwerbehinderung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 10.0,
+        "Vollzugsdienst des Landesbereichs": 5.0,
+        "Übrige Landesbereiche": 10.0,
+        "Insgesamt": 25.0
+      }
+    },
+    "Thüringen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 15.0,
+        "Vollzugsdienst des Landesbereichs": 15.0,
+        "Übrige Landesbereiche": 25.0,
+        "Insgesamt": 50.0
+      }
+    },
+    "Thüringen | Allgemeine Antragsaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 75.0,
+        "Insgesamt": 150.0
+      }
+    },
+    "Thüringen | Allgemeine Antragsaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 335.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 455.0
+      }
+    },
+    "Thüringen | Allgemeine Antragsaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 410.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 195.0,
+        "Insgesamt": 605.0
+      }
+    },
+    "Thüringen | Gesetzliche Regelaltersgrenze | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 20.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 80.0,
+        "Insgesamt": 100.0
+      }
+    },
+    "Thüringen | Gesetzliche Regelaltersgrenze | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 55.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 45.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "Thüringen | Gesetzliche Regelaltersgrenze | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 75.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 120.0,
+        "Insgesamt": 195.0
+      }
+    },
+    "Thüringen | Vorruhestandsregelung | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Thüringen | Vorruhestandsregelung | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Thüringen | Vorruhestandsregelung | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "-",
+        "Vollzugsdienst des Landesbereichs": "-",
+        "Übrige Landesbereiche": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Thüringen | Sonstige Gründe | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Thüringen | Sonstige Gründe | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Thüringen | Sonstige Gründe | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 0.0,
+        "Vollzugsdienst des Landesbereichs": 0.0,
+        "Übrige Landesbereiche": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "Thüringen | Insgesamt | männlich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 110.0,
+        "Vollzugsdienst des Landesbereichs": 185.0,
+        "Übrige Landesbereiche": 190.0,
+        "Insgesamt": 485.0
+      }
+    },
+    "Thüringen | Insgesamt | weiblich": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 450.0,
+        "Vollzugsdienst des Landesbereichs": 30.0,
+        "Übrige Landesbereiche": 205.0,
+        "Insgesamt": 685.0
+      }
+    },
+    "Thüringen | Insgesamt | Insgesamt": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": 560.0,
+        "Vollzugsdienst des Landesbereichs": 215.0,
+        "Übrige Landesbereiche": 395.0,
+        "Insgesamt": 1170.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Körperschaftsebenen": {
+        "Schuldienst des Landesbereichs": "<value>",
+        "Vollzugsdienst des Landesbereichs": "<value>",
+        "Übrige Landesbereiche": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 577,
+      "sampled_headers": [
+        "2023 | 2023",
+        "Baden-Württemberg | Dienstunfähigkeit: unter 45 Jahre | männlich",
+        "Baden-Württemberg | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt",
+        "Baden-Württemberg | Allgemeine Antragsaltersgrenze | weiblich",
+        "Baden-Württemberg | Insgesamt | männlich",
+        "Bayern | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt",
+        "Bayern | Antragsaltersgrenze bei Schwerbehinderung | weiblich",
+        "Bayern | Sonstige Gründe | männlich",
+        "Berlin | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt",
+        "Berlin | Erreichen einer besonderen Altersgrenze | weiblich",
+        "Berlin | Vorruhestandsregelung | männlich",
+        "Brandenburg | Dienstunfähigkeit: unter 45 Jahre | Insgesamt",
+        "Brandenburg | Dienstunfähigkeit: 60 Jahre und älter | weiblich",
+        "Brandenburg | Gesetzliche Regelaltersgrenze | männlich",
+        "Brandenburg | Insgesamt | Insgesamt",
+        "Bremen | Dienstunfähigkeit: 55 bis unter 60 Jahre | weiblich",
+        "Bremen | Allgemeine Antragsaltersgrenze | männlich",
+        "Bremen | Sonstige Gründe | Insgesamt",
+        "Hamburg | Dienstunfähigkeit: 50 bis unter 55 Jahre | weiblich",
+        "Hamburg | Antragsaltersgrenze bei Schwerbehinderung | männlich",
+        "Hamburg | Vorruhestandsregelung | Insgesamt",
+        "Hessen | Dienstunfähigkeit: 45 bis unter 50 Jahre | weiblich",
+        "Hessen | Erreichen einer besonderen Altersgrenze | männlich",
+        "Hessen | Gesetzliche Regelaltersgrenze | Insgesamt",
+        "Mecklenburg-Vorpommern | Dienstunfähigkeit: unter 45 Jahre | weiblich",
+        "Mecklenburg-Vorpommern | Dienstunfähigkeit: 60 Jahre und älter | männlich",
+        "Mecklenburg-Vorpommern | Allgemeine Antragsaltersgrenze | Insgesamt",
+        "Mecklenburg-Vorpommern | Insgesamt | weiblich",
+        "Niedersachsen | Dienstunfähigkeit: 55 bis unter 60 Jahre | männlich",
+        "Niedersachsen | Antragsaltersgrenze bei Schwerbehinderung | Insgesamt",
+        "Niedersachsen | Sonstige Gründe | weiblich",
+        "Nordrhein-Westfalen | Dienstunfähigkeit: 50 bis unter 55 Jahre | männlich",
+        "Nordrhein-Westfalen | Erreichen einer besonderen Altersgrenze | Insgesamt",
+        "Nordrhein-Westfalen | Vorruhestandsregelung | weiblich",
+        "Rheinland-Pfalz | Dienstunfähigkeit: 45 bis unter 50 Jahre | männlich",
+        "Rheinland-Pfalz | Dienstunfähigkeit: 60 Jahre und älter | Insgesamt",
+        "Rheinland-Pfalz | Gesetzliche Regelaltersgrenze | weiblich",
+        "Saarland | Dienstunfähigkeit: unter 45 Jahre | männlich",
+        "Saarland | Dienstunfähigkeit: 55 bis unter 60 Jahre | Insgesamt",
+        "Saarland | Allgemeine Antragsaltersgrenze | weiblich",
+        "Saarland | Insgesamt | männlich",
+        "Sachsen | Dienstunfähigkeit: 50 bis unter 55 Jahre | Insgesamt",
+        "Sachsen | Antragsaltersgrenze bei Schwerbehinderung | weiblich",
+        "Sachsen | Sonstige Gründe | männlich",
+        "Sachsen-Anhalt | Dienstunfähigkeit: 45 bis unter 50 Jahre | Insgesamt",
+        "Sachsen-Anhalt | Erreichen einer besonderen Altersgrenze | weiblich",
+        "Sachsen-Anhalt | Vorruhestandsregelung | männlich",
+        "Schleswig-Holstein | Dienstunfähigkeit: unter 45 Jahre | Insgesamt",
+        "Schleswig-Holstein | Dienstunfähigkeit: 60 Jahre und älter | weiblich",
+        "Schleswig-Holstein | Gesetzliche Regelaltersgrenze | männlich"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['Körperschaftsebenen']['Schuldienst des Landesbereichs']",
+      "data['Mecklenburg-Vorpommern | Insgesamt | Insgesamt']['Körperschaftsebenen']['Übrige Landesbereiche']",
+      "data['Thüringen | Insgesamt | Insgesamt']['Körperschaftsebenen']['Insgesamt']"
+    ]
+  }
+}

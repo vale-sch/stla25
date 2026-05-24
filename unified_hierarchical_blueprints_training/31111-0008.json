@@ -1,0 +1,512 @@
+{
+  "file_name": "31111-0008.xlsx",
+  "sheet_name": "31111-0008",
+  "title": [
+    "Baugenehmigungen neuer Gebäude: Deutschland, Jahre, Gebäudeart, Geschosszahl",
+    "Statistik der Baugenehmigungen",
+    "Deutschland",
+    "Jahr Gebäudeart Geschosszahl Neue Gebäude Nutzfläche Rauminhalt Veranschlagte Kosten des Bauwerks Wohnfläche der Wohnungen Wohnungen"
+  ],
+  "footnotes": [
+    "______________",
+    "Baugenehmigungen: Einschließlich Fertigteilbau.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:31:07"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Neue Gebäude": {
+        "Anzahl": 2024
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2024
+      },
+      "Nutzfläche": {
+        "1000 qm": 2024
+      },
+      "Wohnungen": {
+        "Anzahl": 2024
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2024
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2024
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 1 Vollgeschoss": {
+      "Neue Gebäude": {
+        "Anzahl": 33409.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 124686.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 13678.0
+      },
+      "Wohnungen": {
+        "Anzahl": 21254.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2514.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 17846901.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 2 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 34995.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 73961.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6571.0
+      },
+      "Wohnungen": {
+        "Anzahl": 63434.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7254.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 27089368.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 3 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 5270.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 34956.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3548.0
+      },
+      "Wohnungen": {
+        "Anzahl": 37055.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2847.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 13814187.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 4-5 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 2211.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 28988.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3217.0
+      },
+      "Wohnungen": {
+        "Anzahl": 35451.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2393.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 14252251.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 6-7 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 591.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 11643.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1351.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14226.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 902.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6028400.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 8-12 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 88.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2705.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 330.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2941.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 195.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1152440.0
+      }
+    },
+    "2024 | Wohn- und Nichtwohngebäude | 13 und mehr Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 24.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 3020.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 395.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1593.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 119.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2241819.0
+      }
+    },
+    "2024 | Wohngebäude | 1 Vollgeschoss": {
+      "Neue Gebäude": {
+        "Anzahl": 16680.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 13296.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 545.0
+      },
+      "Wohnungen": {
+        "Anzahl": 21037.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2493.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 5720431.0
+      }
+    },
+    "2024 | Wohngebäude | 2 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 31605.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 38652.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1882.0
+      },
+      "Wohnungen": {
+        "Anzahl": 62575.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7171.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 17969592.0
+      }
+    },
+    "2024 | Wohngebäude | 3 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 4299.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 15449.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 841.0
+      },
+      "Wohnungen": {
+        "Anzahl": 36064.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2775.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 7249869.0
+      }
+    },
+    "2024 | Wohngebäude | 4-5 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 1694.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 12980.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 622.0
+      },
+      "Wohnungen": {
+        "Anzahl": 33993.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2311.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6311370.0
+      }
+    },
+    "2024 | Wohngebäude | 6-7 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 451.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 4878.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 215.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13479.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 858.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 2451239.0
+      }
+    },
+    "2024 | Wohngebäude | 8-12 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 64.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1011.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 37.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2886.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 191.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 528919.0
+      }
+    },
+    "2024 | Wohngebäude | 13 und mehr Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 13.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 792.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 27.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1593.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 119.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 458040.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 1 Vollgeschoss": {
+      "Neue Gebäude": {
+        "Anzahl": 16729.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 111390.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 13133.0
+      },
+      "Wohnungen": {
+        "Anzahl": 217.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 22.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 12126470.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 2 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 3390.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 35309.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4689.0
+      },
+      "Wohnungen": {
+        "Anzahl": 859.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 83.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 9119776.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 3 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 971.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 19507.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2706.0
+      },
+      "Wohnungen": {
+        "Anzahl": 991.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 72.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 6564318.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 4-5 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 517.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 16008.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2595.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1458.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 82.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 7940881.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 6-7 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 140.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 6765.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1135.0
+      },
+      "Wohnungen": {
+        "Anzahl": 747.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 44.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 3577161.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 8-12 Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 24.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 1694.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 293.0
+      },
+      "Wohnungen": {
+        "Anzahl": 55.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 623521.0
+      }
+    },
+    "2024 | Nichtwohngebäude | 13 und mehr Vollgeschosse": {
+      "Neue Gebäude": {
+        "Anzahl": 11.0
+      },
+      "Rauminhalt": {
+        "1000 cbm": 2228.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 368.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": 1783779.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Neue Gebäude": {
+        "Anzahl": "<value>"
+      },
+      "Rauminhalt": {
+        "1000 cbm": "<value>"
+      },
+      "Nutzfläche": {
+        "1000 qm": "<value>"
+      },
+      "Wohnungen": {
+        "Anzahl": "<value>"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "<value>"
+      },
+      "Veranschlagte Kosten des Bauwerks": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | Wohn- und Nichtwohngebäude | 1 Vollgeschoss",
+        "2024 | Wohn- und Nichtwohngebäude | 2 Vollgeschosse",
+        "2024 | Wohn- und Nichtwohngebäude | 3 Vollgeschosse",
+        "2024 | Wohn- und Nichtwohngebäude | 4-5 Vollgeschosse",
+        "2024 | Wohn- und Nichtwohngebäude | 6-7 Vollgeschosse",
+        "2024 | Wohn- und Nichtwohngebäude | 8-12 Vollgeschosse",
+        "2024 | Wohn- und Nichtwohngebäude | 13 und mehr Vollgeschosse",
+        "2024 | Wohngebäude | 1 Vollgeschoss",
+        "2024 | Wohngebäude | 2 Vollgeschosse",
+        "2024 | Wohngebäude | 3 Vollgeschosse",
+        "2024 | Wohngebäude | 4-5 Vollgeschosse",
+        "2024 | Wohngebäude | 6-7 Vollgeschosse",
+        "2024 | Wohngebäude | 8-12 Vollgeschosse",
+        "2024 | Wohngebäude | 13 und mehr Vollgeschosse",
+        "2024 | Nichtwohngebäude | 1 Vollgeschoss",
+        "2024 | Nichtwohngebäude | 2 Vollgeschosse",
+        "2024 | Nichtwohngebäude | 3 Vollgeschosse",
+        "2024 | Nichtwohngebäude | 4-5 Vollgeschosse",
+        "2024 | Nichtwohngebäude | 6-7 Vollgeschosse",
+        "2024 | Nichtwohngebäude | 8-12 Vollgeschosse",
+        "2024 | Nichtwohngebäude | 13 und mehr Vollgeschosse"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Neue Gebäude']['Anzahl']",
+      "data['2024 | Wohngebäude | 4-5 Vollgeschosse']['Wohnungen']['Anzahl']",
+      "data['2024 | Nichtwohngebäude | 13 und mehr Vollgeschosse']['Veranschlagte Kosten des Bauwerks']['Tsd. EUR']"
+    ]
+  }
+}

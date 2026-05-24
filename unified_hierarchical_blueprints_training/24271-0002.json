@@ -1,0 +1,88 @@
+{
+  "file_name": "24271-0002.xlsx",
+  "sheet_name": "24271-0002",
+  "title": [
+    "Klageverfahren vor dem Sozialgericht: Deutschland, Jahre, Stand der Erledigung",
+    "Statistik in der Sozialgerichtsbarkeit",
+    "Deutschland",
+    "Klageverfahren vor dem Sozialgericht (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:51"
+  ],
+  "data": {
+    "Anhängige Verfahren zu Jahresbeginn": {
+      "2017": 458053.0,
+      "2018": 445559.0,
+      "2019": 493182.0,
+      "2020": 472605.0,
+      "2021": 453867.0,
+      "2022": 421450.0,
+      "2023": 379523.0
+    },
+    "Neuzugänge (ohne Abgaben innerhalb des Gerichts)": {
+      "2017": 342767.0,
+      "2018": 395292.0,
+      "2019": 368473.0,
+      "2020": 309650.0,
+      "2021": 280953.0,
+      "2022": 241904.0,
+      "2023": 236429.0
+    },
+    "Abgaben innerhalb des Gerichts": {
+      "2017": 69367.0,
+      "2018": 55277.0,
+      "2019": 77648.0,
+      "2020": 77327.0,
+      "2021": 58782.0,
+      "2022": 59663.0,
+      "2023": 49252.0
+    },
+    "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)": {
+      "2017": 355297.0,
+      "2018": 347759.0,
+      "2019": 388883.0,
+      "2020": 328471.0,
+      "2021": 313448.0,
+      "2022": 283843.0,
+      "2023": 269176.0
+    },
+    "Anhängige Verfahren am Jahresende": {
+      "2017": 445523.0,
+      "2018": 493135.0,
+      "2019": 472563.0,
+      "2020": 453863.0,
+      "2021": 421429.0,
+      "2022": 379492.0,
+      "2023": 346848.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anhängige Verfahren zu Jahresbeginn",
+        "Neuzugänge (ohne Abgaben innerhalb des Gerichts)",
+        "Abgaben innerhalb des Gerichts",
+        "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)",
+        "Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anhängige Verfahren zu Jahresbeginn']['2017']",
+      "data['Abgaben innerhalb des Gerichts']['2020']",
+      "data['Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

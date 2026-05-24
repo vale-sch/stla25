@@ -1,0 +1,86 @@
+{
+  "file_name": "21431-0001_1758632682039_de_flat.csv",
+  "sheet_name": "21431-0001_1758632682039_de_flat",
+  "title": [
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Mittelgeber": {
+        "Anzahl": 3578
+      },
+      "Stipendiaten": {
+        "Anzahl": 10613
+      }
+    },
+    "Insgesamt": {
+      "Mittelgeber": {
+        "Anzahl": 8936
+      },
+      "Stipendiaten": {
+        "Anzahl": 33033
+      }
+    },
+    "Kunsthochschulen": {
+      "Mittelgeber": {
+        "Anzahl": 589
+      },
+      "Stipendiaten": {
+        "Anzahl": 1764
+      }
+    },
+    "Pädagogische Hochschulen": {
+      "Mittelgeber": {
+        "Anzahl": 15
+      },
+      "Stipendiaten": {
+        "Anzahl": 76
+      }
+    },
+    "Theologische Hochschulen": {
+      "Mittelgeber": {
+        "Anzahl": 47
+      },
+      "Stipendiaten": {
+        "Anzahl": 111
+      }
+    },
+    "Universitäten": {
+      "Mittelgeber": {
+        "Anzahl": 4707
+      },
+      "Stipendiaten": {
+        "Anzahl": 20469
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Mittelgeber": {
+        "Anzahl": "<value>"
+      },
+      "Stipendiaten": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Fachhochschulen (ohne Verwaltungsfachhochschulen)",
+        "Insgesamt",
+        "Kunsthochschulen",
+        "Pädagogische Hochschulen",
+        "Theologische Hochschulen",
+        "Universitäten"
+      ]
+    },
+    "example_access_paths": [
+      "data['Fachhochschulen (ohne Verwaltungsfachhochschulen)']['Mittelgeber']['Anzahl']",
+      "data['Pädagogische Hochschulen']['Stipendiaten']['Anzahl']"
+    ]
+  }
+}

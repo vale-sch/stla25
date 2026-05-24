@@ -1,0 +1,941 @@
+{
+  "file_name": "12411-0042_1758631271343_de_flat.csv",
+  "sheet_name": "12411-0042_1758631271343_de_flat",
+  "title": [
+    "Fortschreibung des Bevölkerungsstandes",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2032474
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1058747
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 973727
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 9205845
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 4517043
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 4688802
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 11238319
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 5575790
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 5662529
+          }
+        }
+      }
+    },
+    "Bayern": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2049449
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1081095
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 968355
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 11163228
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 5469942
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 5693287
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 13212677
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 6551036
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 6661641
+          }
+        }
+      }
+    },
+    "Berlin": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 814788
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 418950
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 395838
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2859035
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1384384
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1474651
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3673823
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1803334
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1870489
+          }
+        }
+      }
+    },
+    "Brandenburg": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 179766
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 97003
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 82763
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2375840
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1161019
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1214822
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2555606
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1258021
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1297585
+          }
+        }
+      }
+    },
+    "Bremen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 158586
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 82533
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 76054
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 545182
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 265370
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 279812
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 703768
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 347903
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 355866
+          }
+        }
+      }
+    },
+    "Hamburg": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 354219
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 186250
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 167970
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1502862
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 722822
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 780040
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1857081
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 909071
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 948010
+          }
+        }
+      }
+    },
+    "Hessen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1146258
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 591391
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 554867
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 5127912
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2503737
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2624175
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 6274170
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3095128
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3179042
+          }
+        }
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 97104
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 52474
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 44630
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1478716
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 719018
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 759698
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1575819
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 771491
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 804328
+          }
+        }
+      }
+    },
+    "Niedersachsen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 924067
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 485614
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 438453
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 7082245
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3465808
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3616437
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 8006312
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3951422
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 4054890
+          }
+        }
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2825554
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1464803
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1360751
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 15200433
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 7400947
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 7799486
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 18025987
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 8865750
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 9160237
+          }
+        }
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 566643
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 299362
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 267281
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3560723
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1743259
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1817465
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 4127366
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2042621
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2084746
+          }
+        }
+      }
+    },
+    "Saarland": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 151070
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 78537
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 72534
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 862024
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 420350
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 441674
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1013094
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 498887
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 514208
+          }
+        }
+      }
+    },
+    "Sachsen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 320889
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 175515
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 145374
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 3727667
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1818185
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1909482
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 4048556
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1993700
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2054856
+          }
+        }
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 158143
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 88204
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 69939
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1981941
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 962251
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1019691
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2140084
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1050454
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1089630
+          }
+        }
+      }
+    },
+    "Schleswig-Holstein": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 300000
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 156826
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 143175
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2656360
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1289070
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1367290
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2956360
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1445895
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1510465
+          }
+        }
+      }
+    },
+    "Thüringen": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 171624
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 94072
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 77552
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1935950
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 947244
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 988707
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 2107574
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1041316
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": 1066258
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Ausländer": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Deutsche": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Insgesamt": {
+        "Insgesamt": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "männlich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        },
+        "weiblich": {
+          "Durchschnittliche Bevölkerung": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Ausländer']['Insgesamt']['Durchschnittliche Bevölkerung']['Anzahl']",
+      "data['Niedersachsen']['Deutsche']['männlich']['Durchschnittliche Bevölkerung']['Anzahl']",
+      "data['Thüringen']['Insgesamt']['weiblich']['Durchschnittliche Bevölkerung']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "file_name": "41271-0010.xlsx",
+  "sheet_name": "41271-0010",
+  "title": [
+    "Landwirtschaftliche Betriebe, Landwirtschaftlich genutzte Fläche: Bundesländer, Jahre",
+    "Bodennutzungshaupterhebung",
+    "Bundesländer Landwirtschaftlich genutzte Fläche Landwirtschaftliche Betriebe"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:46:04"
+  ],
+  "data": {
+    "2025": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 2025
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 2025
+      }
+    },
+    "2025 | Baden-Württemberg": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1399200.0
+      }
+    },
+    "2025 | Bayern": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 3073500.0
+      }
+    },
+    "2025 | Berlin": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1900.0
+      }
+    },
+    "2025 | Brandenburg": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1287800.0
+      }
+    },
+    "2025 | Bremen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 7800.0
+      }
+    },
+    "2025 | Hamburg": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 14000.0
+      }
+    },
+    "2025 | Hessen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 779700.0
+      }
+    },
+    "2025 | Mecklenburg-Vorpommern": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1347000.0
+      }
+    },
+    "2025 | Niedersachsen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 2609400.0
+      }
+    },
+    "2025 | Nordrhein-Westfalen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1501300.0
+      }
+    },
+    "2025 | Rheinland-Pfalz": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 719400.0
+      }
+    },
+    "2025 | Saarland": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 71600.0
+      }
+    },
+    "2025 | Sachsen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 897700.0
+      }
+    },
+    "2025 | Sachsen-Anhalt": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1144000.0
+      }
+    },
+    "2025 | Schleswig-Holstein": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 970800.0
+      }
+    },
+    "2025 | Thüringen": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 772100.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "<value>"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2025",
+        "2025 | Baden-Württemberg",
+        "2025 | Bayern",
+        "2025 | Berlin",
+        "2025 | Brandenburg",
+        "2025 | Bremen",
+        "2025 | Hamburg",
+        "2025 | Hessen",
+        "2025 | Mecklenburg-Vorpommern",
+        "2025 | Niedersachsen",
+        "2025 | Nordrhein-Westfalen",
+        "2025 | Rheinland-Pfalz",
+        "2025 | Saarland",
+        "2025 | Sachsen",
+        "2025 | Sachsen-Anhalt",
+        "2025 | Schleswig-Holstein",
+        "2025 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2025']['Landwirtschaftliche Betriebe']['Anzahl']",
+      "data['2025 | Mecklenburg-Vorpommern']['Landwirtschaftlich genutzte Fläche']['ha']"
+    ]
+  }
+}

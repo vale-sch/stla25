@@ -1,0 +1,895 @@
+{
+  "file_name": "71211-0003.xlsx",
+  "sheet_name": "71211-0003",
+  "title": [
+    "Steuereinnahmen: Deutschland, Quartale, Steuerarten vor der Steuerverteilung",
+    "Statistik über das Steueraufkommen",
+    "Deutschland",
+    "Steuereinnahmen (Tsd. EUR)",
+    "2024 2025 Steuerarten vor der Steuerverteilung"
+  ],
+  "footnotes": [
+    "______________",
+    "Lohnsteuer:",
+    "Nach Abzug des Kindergeldes (Familienkassen und",
+    "Arbeitgeber).",
+    "Veranlagte Einkommensteuer, Nicht veranlagte Steuern vom",
+    "Ertrag, Körperschaftssteuer:",
+    "Nach Erstattungen durch das Bundeszentralamt für Steuern.",
+    "Abgeltungsteuer:",
+    "Ab 1.1.2009 Abgeltungsteuer auf Zins- und",
+    "Veräußerungserträge (einschließlich ehemaliger",
+    "Zinsabschlag).",
+    "Energiesteuer:",
+    "Bis 2006 Mineralölsteuer.",
+    "Kraftfahrzeugsteuer:",
+    "1.7.2009: Wechsel von Landessteuer zur Bundessteuer.",
+    "Sportwettsteuer:",
+    "Soweit von den Länderfinanzverwaltungen getrennt",
+    "nachgewiesen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:16:29"
+  ],
+  "data": {
+    "Steuereinnahmen insgesamt": {
+      "2024": {
+        "1. Quartal": 225303927.0,
+        "2. Quartal": 232174908.0,
+        "3. Quartal": 234084884.0,
+        "4. Quartal": 256143129.0
+      },
+      "2025": {
+        "1. Quartal": 243304318.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Gemeinschaftsteuern": {
+      "2024": {
+        "1. Quartal": 171036660.0,
+        "2. Quartal": 177177971.0,
+        "3. Quartal": 175411725.0,
+        "4. Quartal": 195329602.0
+      },
+      "2025": {
+        "1. Quartal": 185577697.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Lohnsteuer": {
+      "2024": {
+        "1. Quartal": 57100675.0,
+        "2. Quartal": 62649905.0,
+        "3. Quartal": 60054795.0,
+        "4. Quartal": 69115021.0
+      },
+      "2025": {
+        "1. Quartal": 61305788.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Veranlagte Einkommensteuer": {
+      "2024": {
+        "1. Quartal": 19102453.0,
+        "2. Quartal": 14830794.0,
+        "3. Quartal": 18786752.0,
+        "4. Quartal": 22124799.0
+      },
+      "2025": {
+        "1. Quartal": 20067588.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Nicht veranlagte Steuern vom Ertrag": {
+      "2024": {
+        "1. Quartal": 5509618.0,
+        "2. Quartal": 13870110.0,
+        "3. Quartal": 7335932.0,
+        "4. Quartal": 7307115.0
+      },
+      "2025": {
+        "1. Quartal": 5379985.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Abgeltungssteuer": {
+      "2024": {
+        "1. Quartal": 5570093.0,
+        "2. Quartal": 4218956.0,
+        "3. Quartal": 4156043.0,
+        "4. Quartal": 5321996.0
+      },
+      "2025": {
+        "1. Quartal": 9166983.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Körperschaftsteuer": {
+      "2024": {
+        "1. Quartal": 10140556.0,
+        "2. Quartal": 10361151.0,
+        "3. Quartal": 8695684.0,
+        "4. Quartal": 10560170.0
+      },
+      "2025": {
+        "1. Quartal": 10639624.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Umsatzsteuer": {
+      "2024": {
+        "1. Quartal": 56469440.0,
+        "2. Quartal": 52495985.0,
+        "3. Quartal": 58084705.0,
+        "4. Quartal": 61600415.0
+      },
+      "2025": {
+        "1. Quartal": 61109783.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Einfuhrumsatzsteuer": {
+      "2024": {
+        "1. Quartal": 17143826.0,
+        "2. Quartal": 18751069.0,
+        "3. Quartal": 18297812.0,
+        "4. Quartal": 19300086.0
+      },
+      "2025": {
+        "1. Quartal": 17907946.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Bundessteuern": {
+      "2024": {
+        "1. Quartal": 23845884.0,
+        "2. Quartal": 24634021.0,
+        "3. Quartal": 26550213.0,
+        "4. Quartal": 28498269.0
+      },
+      "2025": {
+        "1. Quartal": 27472685.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Versicherungsteuer": {
+      "2024": {
+        "1. Quartal": 8255174.0,
+        "2. Quartal": 3354775.0,
+        "3. Quartal": 3545992.0,
+        "4. Quartal": 3071401.0
+      },
+      "2025": {
+        "1. Quartal": 8862770.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Tabaksteuer": {
+      "2024": {
+        "1. Quartal": 2672005.0,
+        "2. Quartal": 3904970.0,
+        "3. Quartal": 3883781.0,
+        "4. Quartal": 5176639.0
+      },
+      "2025": {
+        "1. Quartal": 3414536.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Kaffeesteuer": {
+      "2024": {
+        "1. Quartal": 248001.0,
+        "2. Quartal": 258091.0,
+        "3. Quartal": 221552.0,
+        "4. Quartal": 264655.0
+      },
+      "2025": {
+        "1. Quartal": 246476.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Alkoholsteuer": {
+      "2024": {
+        "1. Quartal": 520182.0,
+        "2. Quartal": 460034.0,
+        "3. Quartal": 503083.0,
+        "4. Quartal": 496330.0
+      },
+      "2025": {
+        "1. Quartal": 518847.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Alcopopsteuer": {
+      "2024": {
+        "1. Quartal": 40.0,
+        "2. Quartal": 57.0,
+        "3. Quartal": 1211.0,
+        "4. Quartal": 74.0
+      },
+      "2025": {
+        "1. Quartal": -697.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Schaumweinsteuer": {
+      "2024": {
+        "1. Quartal": 109552.0,
+        "2. Quartal": 80130.0,
+        "3. Quartal": 76716.0,
+        "4. Quartal": 85570.0
+      },
+      "2025": {
+        "1. Quartal": 102867.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Zwischenerzeugnissteuer": {
+      "2024": {
+        "1. Quartal": 6123.0,
+        "2. Quartal": 5572.0,
+        "3. Quartal": 7838.0,
+        "4. Quartal": 5933.0
+      },
+      "2025": {
+        "1. Quartal": 5484.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Energiesteuer": {
+      "2024": {
+        "1. Quartal": 4488023.0,
+        "2. Quartal": 8717165.0,
+        "3. Quartal": 9298829.0,
+        "4. Quartal": 12582998.0
+      },
+      "2025": {
+        "1. Quartal": 5961773.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Stromsteuer": {
+      "2024": {
+        "1. Quartal": 1540213.0,
+        "2. Quartal": 1313479.0,
+        "3. Quartal": 1362348.0,
+        "4. Quartal": 937384.0
+      },
+      "2025": {
+        "1. Quartal": 2021477.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Kraftfahrzeugsteuer (Bund)": {
+      "2024": {
+        "1. Quartal": 2661065.0,
+        "2. Quartal": 2533069.0,
+        "3. Quartal": 2372662.0,
+        "4. Quartal": 2100500.0
+      },
+      "2025": {
+        "1. Quartal": 2658867.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Luftverkehrsteuer": {
+      "2024": {
+        "1. Quartal": 316313.0,
+        "2. Quartal": 401635.0,
+        "3. Quartal": 580052.0,
+        "4. Quartal": 534551.0
+      },
+      "2025": {
+        "1. Quartal": 426676.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Kernbrennstoffsteuer": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Solidaritätszuschlag": {
+      "2024": {
+        "1. Quartal": 3028385.0,
+        "2. Quartal": 3491181.0,
+        "3. Quartal": 2872186.0,
+        "4. Quartal": 3242542.0
+      },
+      "2025": {
+        "1. Quartal": 3344467.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "EU-Energiekrisenbeitrag": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": 113010.0,
+        "3. Quartal": 1823150.0,
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": -92.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Pauschalierte Eingangsabgaben": {
+      "2024": {
+        "1. Quartal": 808.0,
+        "2. Quartal": 850.0,
+        "3. Quartal": 811.0,
+        "4. Quartal": -308.0
+      },
+      "2025": {
+        "1. Quartal": 867.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Sonstige Bundessteuern": {
+      "2024": {
+        "1. Quartal": 1.0,
+        "2. Quartal": 3.0,
+        "3. Quartal": 0.0,
+        "4. Quartal": 0.0
+      },
+      "2025": {
+        "1. Quartal": 0.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Zölle": {
+      "2024": {
+        "1. Quartal": 1124706.0,
+        "2. Quartal": 1360144.0,
+        "3. Quartal": 1415825.0,
+        "4. Quartal": 1562494.0
+      },
+      "2025": {
+        "1. Quartal": 1357198.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Landessteuern": {
+      "2024": {
+        "1. Quartal": 6477949.0,
+        "2. Quartal": 6257481.0,
+        "3. Quartal": 7041349.0,
+        "4. Quartal": 6731765.0
+      },
+      "2025": {
+        "1. Quartal": 7529095.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Vermögensteuer": {
+      "2024": {
+        "1. Quartal": -2.0,
+        "2. Quartal": -12.0,
+        "3. Quartal": 3.0,
+        "4. Quartal": 0.0
+      },
+      "2025": {
+        "1. Quartal": 0.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Erbschaftsteuer": {
+      "2024": {
+        "1. Quartal": 2387790.0,
+        "2. Quartal": 2313793.0,
+        "3. Quartal": 2751161.0,
+        "4. Quartal": 2537652.0
+      },
+      "2025": {
+        "1. Quartal": 2681430.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Grunderwerbsteuer": {
+      "2024": {
+        "1. Quartal": 2985758.0,
+        "2. Quartal": 3049934.0,
+        "3. Quartal": 3410266.0,
+        "4. Quartal": 3303743.0
+      },
+      "2025": {
+        "1. Quartal": 3726435.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Kraftfahrzeugsteuer (Land)": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Totalisatorsteuer": {
+      "2024": {
+        "1. Quartal": 1066.0,
+        "2. Quartal": 1390.0,
+        "3. Quartal": 1757.0,
+        "4. Quartal": 1482.0
+      },
+      "2025": {
+        "1. Quartal": 1073.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Andere Rennwettsteuer": {
+      "2024": {
+        "1. Quartal": 189.0,
+        "2. Quartal": 233.0,
+        "3. Quartal": 228.0,
+        "4. Quartal": 204.0
+      },
+      "2025": {
+        "1. Quartal": 158.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Lotteriesteuer": {
+      "2024": {
+        "1. Quartal": 475940.0,
+        "2. Quartal": 437475.0,
+        "3. Quartal": 428548.0,
+        "4. Quartal": 464874.0
+      },
+      "2025": {
+        "1. Quartal": 462843.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Sportwettsteuer": {
+      "2024": {
+        "1. Quartal": 107633.0,
+        "2. Quartal": 107747.0,
+        "3. Quartal": 101775.0,
+        "4. Quartal": 106112.0
+      },
+      "2025": {
+        "1. Quartal": 113252.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Online-Pokersteuer": {
+      "2024": {
+        "1. Quartal": 9102.0,
+        "2. Quartal": 9658.0,
+        "3. Quartal": 8209.0,
+        "4. Quartal": 8513.0
+      },
+      "2025": {
+        "1. Quartal": 7875.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Virtuelle Automatensteuer": {
+      "2024": {
+        "1. Quartal": 57279.0,
+        "2. Quartal": 52714.0,
+        "3. Quartal": 51872.0,
+        "4. Quartal": 51625.0
+      },
+      "2025": {
+        "1. Quartal": 54589.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Feuerschutzsteuer": {
+      "2024": {
+        "1. Quartal": 330084.0,
+        "2. Quartal": 135770.0,
+        "3. Quartal": 128150.0,
+        "4. Quartal": 130488.0
+      },
+      "2025": {
+        "1. Quartal": 354125.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Biersteuer": {
+      "2024": {
+        "1. Quartal": 123111.0,
+        "2. Quartal": 148773.0,
+        "3. Quartal": 159381.0,
+        "4. Quartal": 127073.0
+      },
+      "2025": {
+        "1. Quartal": 127315.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Sonstige Landessteuern": {
+      "2024": {
+        "1. Quartal": 0.0,
+        "2. Quartal": 8.0,
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Gemeindesteuern": {
+      "2024": {
+        "1. Quartal": 22818727.0,
+        "2. Quartal": 22745292.0,
+        "3. Quartal": 23665773.0,
+        "4. Quartal": 24020999.0
+      },
+      "2025": {
+        "1. Quartal": 21367643.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Grundsteuer A": {
+      "2024": {
+        "1. Quartal": 100475.0,
+        "2. Quartal": 108534.0,
+        "3. Quartal": 124638.0,
+        "4. Quartal": 94631.0
+      },
+      "2025": {
+        "1. Quartal": 71568.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Grundsteuer B": {
+      "2024": {
+        "1. Quartal": 3617483.0,
+        "2. Quartal": 4203236.0,
+        "3. Quartal": 4330527.0,
+        "4. Quartal": 3486955.0
+      },
+      "2025": {
+        "1. Quartal": 3042814.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Grundsteuer C": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Gewerbesteuer (brutto)": {
+      "2024": {
+        "1. Quartal": 18586842.0,
+        "2. Quartal": 17976195.0,
+        "3. Quartal": 18704507.0,
+        "4. Quartal": 20025981.0
+      },
+      "2025": {
+        "1. Quartal": 17703838.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Grunderwerbsteuer (Gemeindeanteil)": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Sonstige Vergnügungsteuer": {
+      "2024": {
+        "1. Quartal": 214355.0,
+        "2. Quartal": 232149.0,
+        "3. Quartal": 225837.0,
+        "4. Quartal": 227990.0
+      },
+      "2025": {
+        "1. Quartal": 217790.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Hundesteuer": {
+      "2024": {
+        "1. Quartal": 172589.0,
+        "2. Quartal": 92796.0,
+        "3. Quartal": 114002.0,
+        "4. Quartal": 50554.0
+      },
+      "2025": {
+        "1. Quartal": 172441.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Jagd- und Fischereisteuer": {
+      "2024": {
+        "1. Quartal": 747.0,
+        "2. Quartal": 1880.0,
+        "3. Quartal": 2149.0,
+        "4. Quartal": 2130.0
+      },
+      "2025": {
+        "1. Quartal": 449.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Zweitwohnungsteuer": {
+      "2024": {
+        "1. Quartal": 82786.0,
+        "2. Quartal": 75724.0,
+        "3. Quartal": 79190.0,
+        "4. Quartal": 44234.0
+      },
+      "2025": {
+        "1. Quartal": 83355.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Vergnügungsteuer f. d. Vorführung von Bildstreifen": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Getränkesteuer": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Schankerlaubnissteuer": {
+      "2024": {
+        "1. Quartal": 33.0,
+        "2. Quartal": 52.0,
+        "3. Quartal": 36.0,
+        "4. Quartal": 36.0
+      },
+      "2025": {
+        "1. Quartal": 63.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Verpackungssteuer": {
+      "2024": {
+        "1. Quartal": "-",
+        "2. Quartal": "-",
+        "3. Quartal": "-",
+        "4. Quartal": "-"
+      },
+      "2025": {
+        "1. Quartal": "-",
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Sonstige Steuern": {
+      "2024": {
+        "1. Quartal": 43417.0,
+        "2. Quartal": 54727.0,
+        "3. Quartal": 84887.0,
+        "4. Quartal": 88489.0
+      },
+      "2025": {
+        "1. Quartal": 73880.0,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2024": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      },
+      "2025": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 56,
+      "sampled_headers": [
+        "Steuereinnahmen insgesamt",
+        "Gemeinschaftsteuern",
+        "Lohnsteuer",
+        "Veranlagte Einkommensteuer",
+        "Nicht veranlagte Steuern vom Ertrag",
+        "Abgeltungssteuer",
+        "Körperschaftsteuer",
+        "Umsatzsteuer",
+        "Einfuhrumsatzsteuer",
+        "Bundessteuern",
+        "Versicherungsteuer",
+        "Tabaksteuer",
+        "Kaffeesteuer",
+        "Alkoholsteuer",
+        "Alcopopsteuer",
+        "Schaumweinsteuer",
+        "Zwischenerzeugnissteuer",
+        "Energiesteuer",
+        "Stromsteuer",
+        "Kraftfahrzeugsteuer (Bund)",
+        "Luftverkehrsteuer",
+        "Kernbrennstoffsteuer",
+        "Solidaritätszuschlag",
+        "EU-Energiekrisenbeitrag",
+        "Pauschalierte Eingangsabgaben",
+        "Sonstige Bundessteuern",
+        "Zölle",
+        "Landessteuern",
+        "Vermögensteuer",
+        "Erbschaftsteuer",
+        "Grunderwerbsteuer",
+        "Kraftfahrzeugsteuer (Land)",
+        "Totalisatorsteuer",
+        "Andere Rennwettsteuer",
+        "Lotteriesteuer",
+        "Sportwettsteuer",
+        "Online-Pokersteuer",
+        "Virtuelle Automatensteuer",
+        "Feuerschutzsteuer",
+        "Biersteuer",
+        "Sonstige Landessteuern",
+        "Gemeindesteuern",
+        "Grundsteuer A",
+        "Grundsteuer B",
+        "Grundsteuer C",
+        "Gewerbesteuer (brutto)",
+        "Grunderwerbsteuer (Gemeindeanteil)",
+        "Sonstige Vergnügungsteuer",
+        "Hundesteuer",
+        "Jagd- und Fischereisteuer"
+      ]
+    },
+    "example_access_paths": [
+      "data['Steuereinnahmen insgesamt']['2024']['1. Quartal']",
+      "data['Vermögensteuer']['2025']['1. Quartal']",
+      "data['Sonstige Steuern']['2025']['4. Quartal']"
+    ]
+  }
+}

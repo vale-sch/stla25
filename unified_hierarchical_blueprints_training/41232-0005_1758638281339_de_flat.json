@@ -1,0 +1,327 @@
+{
+  "file_name": "41232-0005_1758638281339_de_flat.csv",
+  "sheet_name": "41232-0005_1758638281339_de_flat",
+  "title": [
+    "Erhebung über Strauchbeeren",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Freiland": {
+      "Aroniabeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 122.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 523.8
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 871.32
+        }
+      },
+      "Brombeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 27.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 8.4
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 5.69
+        }
+      },
+      "Himbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 36.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 37.6
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 27.24
+        }
+      },
+      "Holunderbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 43.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 357.3
+        }
+      },
+      "Holunderblüten": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 36.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 23.1
+        }
+      },
+      "Insgesamt": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 289.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 3728.8
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 2924.49
+        }
+      },
+      "Kulturheidelbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 73.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 1599.2
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 581.94
+        }
+      },
+      "Rote und Weiße Johannisbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 68.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 150.8
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 97.37
+        }
+      },
+      "Sanddorn (abgeerntet)": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 11.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 634.8
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 174.58
+        }
+      },
+      "Sanddorn (nicht abgeerntet)": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 13.0
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 353.63
+        }
+      },
+      "Schwarze Johannisbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 80.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 251.0
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 356.87
+        }
+      },
+      "Schwarzer Holunder": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 62.0
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 273.48
+        }
+      },
+      "Sonstige Strauchbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 45.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 120.3
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 158.81
+        }
+      },
+      "Stachelbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 33.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 45.6
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 23.56
+        }
+      }
+    },
+    "Unter hohen begehbaren Schutzabdeckungen": {
+      "Insgesamt": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": 24.0
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": 430.1
+        },
+        "Ökologische Anbaufläche": {
+          "ha": 58.89
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aroniabeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Brombeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Himbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Holunderbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Holunderblüten": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Kulturheidelbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Rote und Weiße Johannisbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Sanddorn (abgeerntet)": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Sanddorn (nicht abgeerntet)": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Schwarze Johannisbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Schwarzer Holunder": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Sonstige Strauchbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      },
+      "Stachelbeeren": {
+        "Betriebe mit ökologischem Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Ökologisch erzeugte Erntemenge": {
+          "t": "<value>"
+        },
+        "Ökologische Anbaufläche": {
+          "ha": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Freiland",
+        "Unter hohen begehbaren Schutzabdeckungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freiland']['Aroniabeeren']['Betriebe mit ökologischem Strauchbeerenanbau']['Anzahl']",
+      "data['Unter hohen begehbaren Schutzabdeckungen']['Rote und Weiße Johannisbeeren']['Betriebe mit ökologischem Strauchbeerenanbau']['Anzahl']"
+    ]
+  }
+}

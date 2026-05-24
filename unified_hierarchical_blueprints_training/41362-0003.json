@@ -1,0 +1,174 @@
+{
+  "file_name": "41362-0003.xlsx",
+  "sheet_name": "41362-0003",
+  "title": [
+    "Betriebe mit Erzeugung in Aquakultur, Erzeugte Menge: Deutschland, Jahre, Fischarten",
+    "Erhebung über die Erzeugung in Aquakulturbetrieben",
+    "Deutschland",
+    "Betriebe mit Erzeugung in Aquakultur Erzeugte Menge Fischarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Betriebe mit Erzeugung in Aquakultur, Erzeugte Menge:",
+    "Ohne Aquarien- und Zierarten, ohne Brut- und",
+    "Aufzuchtanlagen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:07:31"
+  ],
+  "data": {
+    "2024": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 2024
+      },
+      "Erzeugte Menge": {
+        "kg": 2024
+      }
+    },
+    "2024 | Bachforelle": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 188.0
+      },
+      "Erzeugte Menge": {
+        "kg": 572077.0
+      }
+    },
+    "2024 | Regenbogenforelle (ohne Lachsforelle)": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 704.0
+      },
+      "Erzeugte Menge": {
+        "kg": 5401422.0
+      }
+    },
+    "2024 | Lachsforelle": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 233.0
+      },
+      "Erzeugte Menge": {
+        "kg": 1941600.0
+      }
+    },
+    "2024 | Bachsaibling": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 99.0
+      },
+      "Erzeugte Menge": {
+        "kg": 282644.0
+      }
+    },
+    "2024 | Elsässer Saibling": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 154.0
+      },
+      "Erzeugte Menge": {
+        "kg": 1443323.0
+      }
+    },
+    "2024 | Gemeiner Karpfen": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 1303.0
+      },
+      "Erzeugte Menge": {
+        "kg": 4334569.0
+      }
+    },
+    "2024 | Schleie": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 253.0
+      },
+      "Erzeugte Menge": {
+        "kg": 130678.0
+      }
+    },
+    "2024 | Zander": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 162.0
+      },
+      "Erzeugte Menge": {
+        "kg": 146345.0
+      }
+    },
+    "2024 | Hecht": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 179.0
+      },
+      "Erzeugte Menge": {
+        "kg": "."
+      }
+    },
+    "2024 | Europäischer Aal": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 12.0
+      },
+      "Erzeugte Menge": {
+        "kg": 1191042.0
+      }
+    },
+    "2024 | Europäischer Wels": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 72.0
+      },
+      "Erzeugte Menge": {
+        "kg": 113210.0
+      }
+    },
+    "2024 | Afrikanischer Raubwels": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 7.0
+      },
+      "Erzeugte Menge": {
+        "kg": "."
+      }
+    },
+    "2024 | Sibirischer Stör": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 37.0
+      },
+      "Erzeugte Menge": {
+        "kg": 125597.0
+      }
+    },
+    "2024 | Sonstige Fische": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": 303.0
+      },
+      "Erzeugte Menge": {
+        "kg": 576111.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Erzeugung in Aquakultur": {
+        "Anzahl": "<value>"
+      },
+      "Erzeugte Menge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "2024",
+        "2024 | Bachforelle",
+        "2024 | Regenbogenforelle (ohne Lachsforelle)",
+        "2024 | Lachsforelle",
+        "2024 | Bachsaibling",
+        "2024 | Elsässer Saibling",
+        "2024 | Gemeiner Karpfen",
+        "2024 | Schleie",
+        "2024 | Zander",
+        "2024 | Hecht",
+        "2024 | Europäischer Aal",
+        "2024 | Europäischer Wels",
+        "2024 | Afrikanischer Raubwels",
+        "2024 | Sibirischer Stör",
+        "2024 | Sonstige Fische"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Betriebe mit Erzeugung in Aquakultur']['Anzahl']",
+      "data['2024 | Schleie']['Erzeugte Menge']['kg']"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "file_name": "21241-0020_1758632331907_de_flat.csv",
+  "sheet_name": "21241-0020_1758632331907_de_flat",
+  "title": [
+    "Pflegeausbildungsstatistik",
+    "Stichtag: 31.12.2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 7251
+      }
+    },
+    "Bayern": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 6969
+      }
+    },
+    "Berlin": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 2319
+      }
+    },
+    "Brandenburg": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1629
+      }
+    },
+    "Bremen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 594
+      }
+    },
+    "Hamburg": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1317
+      }
+    },
+    "Hessen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 3594
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1086
+      }
+    },
+    "Niedersachsen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 5880
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 16938
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 2382
+      }
+    },
+    "Saarland": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 927
+      }
+    },
+    "Sachsen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 3600
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1593
+      }
+    },
+    "Schleswig-Holstein": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1632
+      }
+    },
+    "Thüringen": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": 1683
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Auszubildende m.neu abgeschloss.Ausbildungsvertrag": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Auszubildende m.neu abgeschloss.Ausbildungsvertrag']['Anzahl']"
+    ]
+  }
+}

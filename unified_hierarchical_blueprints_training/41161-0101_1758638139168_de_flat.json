@@ -1,0 +1,279 @@
+{
+  "file_name": "41161-0101_1758638139168_de_flat.csv",
+  "sheet_name": "41161-0101_1758638139168_de_flat",
+  "title": [
+    "Strukturerhebung der Forstbetriebe",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2007"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "1 bis unter 50 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 18932
+        },
+        "Waldfläche": {
+          "ha": 371143
+        }
+      },
+      "1000 und mehr ha": {
+        "Forstbetriebe": {
+          "Anzahl": 1050
+        },
+        "Waldfläche": {
+          "ha": 5101019
+        }
+      },
+      "200 bis unter 500 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 2175
+        },
+        "Waldfläche": {
+          "ha": 682192
+        }
+      },
+      "50 bis unter 200 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 5361
+        },
+        "Waldfläche": {
+          "ha": 551053
+        }
+      },
+      "500 bis unter 1000 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 948
+        },
+        "Waldfläche": {
+          "ha": 672663
+        }
+      },
+      "Insgesamt": {
+        "Forstbetriebe": {
+          "Anzahl": 28466
+        },
+        "Waldfläche": {
+          "ha": 7378070
+        }
+      }
+    },
+    "Körperschaftsforsten": {
+      "1 bis unter 50 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 3048
+        },
+        "Waldfläche": {
+          "ha": 76207
+        }
+      },
+      "1000 und mehr ha": {
+        "Forstbetriebe": {
+          "Anzahl": 492
+        },
+        "Waldfläche": {
+          "ha": 1118538
+        }
+      },
+      "200 bis unter 500 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 1323
+        },
+        "Waldfläche": {
+          "ha": 416337
+        }
+      },
+      "50 bis unter 200 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 2664
+        },
+        "Waldfläche": {
+          "ha": 286792
+        }
+      },
+      "500 bis unter 1000 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 595
+        },
+        "Waldfläche": {
+          "ha": 422529
+        }
+      },
+      "Insgesamt": {
+        "Forstbetriebe": {
+          "Anzahl": 8122
+        },
+        "Waldfläche": {
+          "ha": 2320403
+        }
+      }
+    },
+    "Privatforsten": {
+      "1 bis unter 50 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 15859
+        },
+        "Waldfläche": {
+          "ha": 294429
+        }
+      },
+      "1000 und mehr ha": {
+        "Forstbetriebe": {
+          "Anzahl": 200
+        },
+        "Waldfläche": {
+          "ha": 635573
+        }
+      },
+      "200 bis unter 500 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 828
+        },
+        "Waldfläche": {
+          "ha": 257265
+        }
+      },
+      "50 bis unter 200 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 2670
+        },
+        "Waldfläche": {
+          "ha": 261108
+        }
+      },
+      "500 bis unter 1000 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 318
+        },
+        "Waldfläche": {
+          "ha": 221315
+        }
+      },
+      "Insgesamt": {
+        "Forstbetriebe": {
+          "Anzahl": 19875
+        },
+        "Waldfläche": {
+          "ha": 1669690
+        }
+      }
+    },
+    "Staatsforsten": {
+      "1 bis unter 50 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 25
+        },
+        "Waldfläche": {
+          "ha": 507
+        }
+      },
+      "1000 und mehr ha": {
+        "Forstbetriebe": {
+          "Anzahl": 358
+        },
+        "Waldfläche": {
+          "ha": 3346908
+        }
+      },
+      "200 bis unter 500 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 24
+        },
+        "Waldfläche": {
+          "ha": 8590
+        }
+      },
+      "50 bis unter 200 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 27
+        },
+        "Waldfläche": {
+          "ha": 3153
+        }
+      },
+      "500 bis unter 1000 ha": {
+        "Forstbetriebe": {
+          "Anzahl": 35
+        },
+        "Waldfläche": {
+          "ha": 28819
+        }
+      },
+      "Insgesamt": {
+        "Forstbetriebe": {
+          "Anzahl": 469
+        },
+        "Waldfläche": {
+          "ha": 3387977
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1 bis unter 50 ha": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      },
+      "1000 und mehr ha": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      },
+      "200 bis unter 500 ha": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      },
+      "50 bis unter 200 ha": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      },
+      "500 bis unter 1000 ha": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Forstbetriebe": {
+          "Anzahl": "<value>"
+        },
+        "Waldfläche": {
+          "ha": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Insgesamt",
+        "Körperschaftsforsten",
+        "Privatforsten",
+        "Staatsforsten"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['1 bis unter 50 ha']['Forstbetriebe']['Anzahl']",
+      "data['Privatforsten']['50 bis unter 200 ha']['Forstbetriebe']['Anzahl']",
+      "data['Staatsforsten']['Insgesamt']['Waldfläche']['ha']"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "file_name": "81711-0008.xlsx",
+  "sheet_name": "81711-0008",
+  "title": [
+    "Tourismussatellitenkonto - Tourismusbezogene Bruttoanlageinvestitionen: Deutschland, Jahre, Anlagearten",
+    "Satellitensysteme",
+    "Deutschland",
+    "Tourismusbezogene Bruttoanlageinvestitionen (Mill. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:25"
+  ],
+  "data": {
+    "Bauten": {
+      "2015": 7631.0,
+      "2016": 7898.0,
+      "2017": 8158.0,
+      "2018": 8259.0,
+      "2019": 8717.0,
+      "2020": 7733.0,
+      "2021": 8355.0
+    },
+    "Maschinen": {
+      "2015": 1848.0,
+      "2016": 2000.0,
+      "2017": 2006.0,
+      "2018": 2038.0,
+      "2019": 1921.0,
+      "2020": 1050.0,
+      "2021": 1348.0
+    },
+    "Computer- und Büroausstattung": {
+      "2015": 502.0,
+      "2016": 509.0,
+      "2017": 498.0,
+      "2018": 523.0,
+      "2019": 526.0,
+      "2020": 369.0,
+      "2021": 430.0
+    },
+    "Kommunikationsausstattung": {
+      "2015": 272.0,
+      "2016": 307.0,
+      "2017": 340.0,
+      "2018": 343.0,
+      "2019": 326.0,
+      "2020": 203.0,
+      "2021": 239.0
+    },
+    "Möbel, Musik- und Sportausrüstungen": {
+      "2015": 767.0,
+      "2016": 797.0,
+      "2017": 758.0,
+      "2018": 751.0,
+      "2019": 787.0,
+      "2020": 514.0,
+      "2021": 787.0
+    },
+    "Kraftwagen und Kraftwagenteile": {
+      "2015": 805.0,
+      "2016": 836.0,
+      "2017": 854.0,
+      "2018": 948.0,
+      "2019": 1045.0,
+      "2020": 1199.0,
+      "2021": 1464.0
+    },
+    "Sonstige Fahrzeuge": {
+      "2015": 3.0,
+      "2016": 5.0,
+      "2017": 5.0,
+      "2018": 7.0,
+      "2019": 11.0,
+      "2020": 11.0,
+      "2021": 12.0
+    },
+    "Sonstige Maschinen und Geräte": {
+      "2015": 949.0,
+      "2016": 975.0,
+      "2017": 931.0,
+      "2018": 1065.0,
+      "2019": 935.0,
+      "2020": 612.0,
+      "2021": 687.0
+    },
+    "Sonstige Ausrüstungen": {
+      "2015": 1269.0,
+      "2016": 1279.0,
+      "2017": 1302.0,
+      "2018": 1402.0,
+      "2019": 1362.0,
+      "2020": 708.0,
+      "2021": 875.0
+    },
+    "Sonstige Anlagen": {
+      "2015": 1794.0,
+      "2016": 1893.0,
+      "2017": 1940.0,
+      "2018": 2010.0,
+      "2019": 2101.0,
+      "2020": 1282.0,
+      "2021": 1211.0
+    },
+    "Insgesamt": {
+      "2015": 15841.0,
+      "2016": 16498.0,
+      "2017": 16792.0,
+      "2018": 17347.0,
+      "2019": 17732.0,
+      "2020": 13680.0,
+      "2021": 15408.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "Bauten",
+        "Maschinen",
+        "Computer- und Büroausstattung",
+        "Kommunikationsausstattung",
+        "Möbel, Musik- und Sportausrüstungen",
+        "Kraftwagen und Kraftwagenteile",
+        "Sonstige Fahrzeuge",
+        "Sonstige Maschinen und Geräte",
+        "Sonstige Ausrüstungen",
+        "Sonstige Anlagen",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bauten']['2015']",
+      "data['Kraftwagen und Kraftwagenteile']['2018']",
+      "data['Insgesamt']['2021']"
+    ]
+  }
+}

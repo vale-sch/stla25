@@ -1,0 +1,101 @@
+{
+  "file_name": "22542-0014.xlsx",
+  "sheet_name": "22542-0014",
+  "title": [
+    "Pädagogisches, Leitungs- und Verwaltungspersonal: Deutschland, Stichtag, Geschlecht, Stellung im Beruf",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Pädagogisches, Leitungs- und Verwaltungspersonal (Anzahl)",
+    "Geschlecht Stichtag Stellung im Beruf"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:26"
+  ],
+  "data": {
+    "15.12.2022 | Selbstständige und Freiberufler": {
+      "Geschlecht": {
+        "männlich": 826.0,
+        "weiblich": 1618.0,
+        "Insgesamt": 2444.0
+      }
+    },
+    "15.12.2022 | Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+      "Geschlecht": {
+        "männlich": 56787.0,
+        "weiblich": 172679.0,
+        "Insgesamt": 229466.0
+      }
+    },
+    "15.12.2022 | Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+      "Geschlecht": {
+        "männlich": 6665.0,
+        "weiblich": 24251.0,
+        "Insgesamt": 30916.0
+      }
+    },
+    "15.12.2022 | Personen im Anerkennungsjahr/Berufspraktikum": {
+      "Geschlecht": {
+        "männlich": 681.0,
+        "weiblich": 1956.0,
+        "Insgesamt": 2637.0
+      }
+    },
+    "15.12.2022 | Personen in sonstigem Ausbildungsverhältnis": {
+      "Geschlecht": {
+        "männlich": 1561.0,
+        "weiblich": 3390.0,
+        "Insgesamt": 4951.0
+      }
+    },
+    "15.12.2022 | Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+      "Geschlecht": {
+        "männlich": 758.0,
+        "weiblich": 1367.0,
+        "Insgesamt": 2125.0
+      }
+    },
+    "15.12.2022 | Sonstige": {
+      "Geschlecht": {
+        "männlich": 623.0,
+        "weiblich": 1603.0,
+        "Insgesamt": 2226.0
+      }
+    },
+    "15.12.2022 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 67901.0,
+        "weiblich": 206864.0,
+        "Insgesamt": 274765.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "15.12.2022 | Selbstständige und Freiberufler",
+        "15.12.2022 | Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.",
+        "15.12.2022 | Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.",
+        "15.12.2022 | Personen im Anerkennungsjahr/Berufspraktikum",
+        "15.12.2022 | Personen in sonstigem Ausbildungsverhältnis",
+        "15.12.2022 | Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst",
+        "15.12.2022 | Sonstige",
+        "15.12.2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Selbstständige und Freiberufler']['Geschlecht']['männlich']",
+      "data['15.12.2022 | Personen in sonstigem Ausbildungsverhältnis']['Geschlecht']['weiblich']",
+      "data['15.12.2022 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

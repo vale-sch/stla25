@@ -1,0 +1,869 @@
+{
+  "file_name": "22412-0010_1758633481999_de_flat.csv",
+  "sheet_name": "22412-0010_1758633481999_de_flat",
+  "title": [
+    "Statistik über stationäre Pflegeeinrichtungen",
+    "Stichtag: 15.12.2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 110880
+        },
+        "Pflegeheime": {
+          "Anzahl": 2059
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 110499
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 17972
+        },
+        "Pflegeheime": {
+          "Anzahl": 694
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 10886
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 89416
+        },
+        "Pflegeheime": {
+          "Anzahl": 1526
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 98517
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 3492
+        },
+        "Pflegeheime": {
+          "Anzahl": 223
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 1096
+        }
+      }
+    },
+    "Bayern": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 132382
+        },
+        "Pflegeheime": {
+          "Anzahl": 2146
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 139595
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 21538
+        },
+        "Pflegeheime": {
+          "Anzahl": 846
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 14562
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 108289
+        },
+        "Pflegeheime": {
+          "Anzahl": 1467
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 124563
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 2555
+        },
+        "Pflegeheime": {
+          "Anzahl": 123
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 470
+        }
+      }
+    },
+    "Berlin": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 32506
+        },
+        "Pflegeheime": {
+          "Anzahl": 388
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 32879
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 4807
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 27470
+        },
+        "Pflegeheime": {
+          "Anzahl": 280
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 30178
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 229
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      }
+    },
+    "Brandenburg": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 32500
+        },
+        "Pflegeheime": {
+          "Anzahl": 649
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 32155
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 8807
+        },
+        "Pflegeheime": {
+          "Anzahl": 336
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 5516
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 23237
+        },
+        "Pflegeheime": {
+          "Anzahl": 341
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 26160
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 456
+        },
+        "Pflegeheime": {
+          "Anzahl": 95
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 479
+        }
+      }
+    },
+    "Bremen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 7241
+        },
+        "Pflegeheime": {
+          "Anzahl": 150
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 7609
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1455
+        },
+        "Pflegeheime": {
+          "Anzahl": 52
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 937
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 5621
+        },
+        "Pflegeheime": {
+          "Anzahl": 94
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 6547
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 165
+        },
+        "Pflegeheime": {
+          "Anzahl": 12
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 125
+        }
+      }
+    },
+    "Hamburg": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 16274
+        },
+        "Pflegeheime": {
+          "Anzahl": 206
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 17785
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1858
+        },
+        "Pflegeheime": {
+          "Anzahl": 51
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 1067
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 14137
+        },
+        "Pflegeheime": {
+          "Anzahl": 152
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 16612
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 279
+        },
+        "Pflegeheime": {
+          "Anzahl": 12
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 106
+        }
+      }
+    },
+    "Hessen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 67326
+        },
+        "Pflegeheime": {
+          "Anzahl": 1095
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 68371
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 10004
+        },
+        "Pflegeheime": {
+          "Anzahl": 338
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 5641
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 55197
+        },
+        "Pflegeheime": {
+          "Anzahl": 820
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 62041
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 2125
+        },
+        "Pflegeheime": {
+          "Anzahl": 80
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 689
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 976634
+        },
+        "Pflegeheime": {
+          "Anzahl": 16505
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 988951
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 177043
+        },
+        "Pflegeheime": {
+          "Anzahl": 6208
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 106096
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 775961
+        },
+        "Pflegeheime": {
+          "Anzahl": 11250
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 874562
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 23630
+        },
+        "Pflegeheime": {
+          "Anzahl": 1124
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 8293
+        }
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 25818
+        },
+        "Pflegeheime": {
+          "Anzahl": 531
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 26043
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 6803
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 18832
+        },
+        "Pflegeheime": {
+          "Anzahl": 265
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 20724
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 183
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      }
+    },
+    "Niedersachsen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 118023
+        },
+        "Pflegeheime": {
+          "Anzahl": 2049
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 120050
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 24345
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 90281
+        },
+        "Pflegeheime": {
+          "Anzahl": 1409
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 105539
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 3397
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 209493
+        },
+        "Pflegeheime": {
+          "Anzahl": 3252
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 199000
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 40280
+        },
+        "Pflegeheime": {
+          "Anzahl": 1182
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 18731
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 164126
+        },
+        "Pflegeheime": {
+          "Anzahl": 2244
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 177765
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 5087
+        },
+        "Pflegeheime": {
+          "Anzahl": 240
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 2504
+        }
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 42437
+        },
+        "Pflegeheime": {
+          "Anzahl": 582
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 46559
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 5364
+        },
+        "Pflegeheime": {
+          "Anzahl": 301
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 3707
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 35464
+        },
+        "Pflegeheime": {
+          "Anzahl": 464
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 42791
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1609
+        },
+        "Pflegeheime": {
+          "Anzahl": 4
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 61
+        }
+      }
+    },
+    "Saarland": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 13804
+        },
+        "Pflegeheime": {
+          "Anzahl": 213
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 14638
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 2136
+        },
+        "Pflegeheime": {
+          "Anzahl": 63
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 1234
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 11181
+        },
+        "Pflegeheime": {
+          "Anzahl": 164
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 13177
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 487
+        },
+        "Pflegeheime": {
+          "Anzahl": 31
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 227
+        }
+      }
+    },
+    "Sachsen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 60954
+        },
+        "Pflegeheime": {
+          "Anzahl": 1142
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 63785
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 11278
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 48585
+        },
+        "Pflegeheime": {
+          "Anzahl": 697
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 54837
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1091
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 36850
+        },
+        "Pflegeheime": {
+          "Anzahl": 756
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 37530
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 8592
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 27241
+        },
+        "Pflegeheime": {
+          "Anzahl": 437
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 30900
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1017
+        },
+        "Pflegeheime": {
+          "Anzahl": "."
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "."
+        }
+      }
+    },
+    "Schleswig-Holstein": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 39174
+        },
+        "Pflegeheime": {
+          "Anzahl": 693
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 40802
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 5217
+        },
+        "Pflegeheime": {
+          "Anzahl": 170
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 3090
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 32916
+        },
+        "Pflegeheime": {
+          "Anzahl": 537
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 37394
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 1041
+        },
+        "Pflegeheime": {
+          "Anzahl": 94
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 318
+        }
+      }
+    },
+    "Thüringen": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 30972
+        },
+        "Pflegeheime": {
+          "Anzahl": 594
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 31651
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 6587
+        },
+        "Pflegeheime": {
+          "Anzahl": 245
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 4626
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 23968
+        },
+        "Pflegeheime": {
+          "Anzahl": 353
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 26817
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": 417
+        },
+        "Pflegeheime": {
+          "Anzahl": 20
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": 208
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        },
+        "Pflegeheime": {
+          "Anzahl": "<value>"
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Teilstationäre Pflege": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        },
+        "Pflegeheime": {
+          "Anzahl": "<value>"
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Vollstationäre Dauerpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        },
+        "Pflegeheime": {
+          "Anzahl": "<value>"
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Vollstätionäre Kurzzeitpflege": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        },
+        "Pflegeheime": {
+          "Anzahl": "<value>"
+        },
+        "Verfügbare Plätze in Pflegeheimen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Insgesamt",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Insgesamt']['Pflegebedürftige']['Anzahl']",
+      "data['Mecklenburg-Vorpommern']['Vollstationäre Dauerpflege']['Pflegebedürftige']['Anzahl']",
+      "data['Thüringen']['Vollstätionäre Kurzzeitpflege']['Verfügbare Plätze in Pflegeheimen']['Anzahl']"
+    ]
+  }
+}

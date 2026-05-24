@@ -1,0 +1,83 @@
+{
+  "file_name": "32531-0003.xlsx",
+  "sheet_name": "32531-0003",
+  "title": [
+    "Umweltschutzbezogener Umsatz: Deutschland, Jahre (bis 2010), Umsatzarten",
+    "Erh. der Güter und Leistungen für den Umweltschutz",
+    "Deutschland",
+    "Umweltschutzbezogener Umsatz (Mill. EUR)",
+    "Jahr Umsatzarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:05:28"
+  ],
+  "data": {
+    "2006": {
+      "Umsatzarten": {
+        "Waren": 15354.0,
+        "Bauleistungen": 5430.0,
+        "Dienstleistungen": 1614.0,
+        "Insgesamt": 22398.0
+      }
+    },
+    "2007": {
+      "Umsatzarten": {
+        "Waren": 20267.0,
+        "Bauleistungen": 6062.0,
+        "Dienstleistungen": 1963.0,
+        "Insgesamt": 28292.0
+      }
+    },
+    "2008": {
+      "Umsatzarten": {
+        "Waren": 33699.0,
+        "Bauleistungen": 9134.0,
+        "Dienstleistungen": 2621.0,
+        "Insgesamt": 45454.0
+      }
+    },
+    "2009": {
+      "Umsatzarten": {
+        "Waren": 31749.0,
+        "Bauleistungen": 9578.0,
+        "Dienstleistungen": 3289.0,
+        "Insgesamt": 44616.0
+      }
+    },
+    "2010": {
+      "Umsatzarten": {
+        "Waren": 42100.0,
+        "Bauleistungen": 13923.0,
+        "Dienstleistungen": 5136.0,
+        "Insgesamt": 61159.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Umsatzarten": {
+        "Waren": "<value>",
+        "Bauleistungen": "<value>",
+        "Dienstleistungen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ]
+    },
+    "example_access_paths": [
+      "data['2006']['Umsatzarten']['Waren']",
+      "data['2008']['Umsatzarten']['Dienstleistungen']",
+      "data['2010']['Umsatzarten']['Insgesamt']"
+    ]
+  }
+}

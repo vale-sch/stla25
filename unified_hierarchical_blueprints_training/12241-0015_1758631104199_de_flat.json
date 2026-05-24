@@ -1,0 +1,228 @@
+{
+  "file_name": "12241-0015_1758631104199_de_flat.csv",
+  "sheet_name": "12241-0015_1758631104199_de_flat",
+  "title": [
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "18 bis unter 25 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 19973
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 4819
+        }
+      },
+      "25 bis unter 50 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 46640
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 24795
+        }
+      },
+      "50 bis unter 65 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 47421
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 17473
+        }
+      },
+      "65 Jahre und mehr": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 26314
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 17443
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 39122
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 65007
+        }
+      },
+      "unter 18 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 6047
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 477
+        }
+      }
+    },
+    "männlich": {
+      "18 bis unter 25 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 20639
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 2534
+        }
+      },
+      "25 bis unter 50 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 55176
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 13119
+        }
+      },
+      "50 bis unter 65 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 59382
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 9063
+        }
+      },
+      "65 Jahre und mehr": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 31899
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 7827
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 47709
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 32819
+        }
+      },
+      "unter 18 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 6163
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 275
+        }
+      }
+    },
+    "weiblich": {
+      "18 bis unter 25 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 19234
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 2285
+        }
+      },
+      "25 bis unter 50 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 37049
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 11676
+        }
+      },
+      "50 bis unter 65 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 34532
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 8410
+        }
+      },
+      "65 Jahre und mehr": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 21769
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 9615
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 30366
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 32188
+        }
+      },
+      "unter 18 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": 5888
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": 202
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "18 bis unter 25 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "25 bis unter 50 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "50 bis unter 65 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "65 Jahre und mehr": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "unter 18 Jahre": {
+        "Durchschnittliches Personenbruttoeinkommen": {
+          "EUR/Jahr": "<value>"
+        },
+        "Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['18 bis unter 25 Jahre']['Durchschnittliches Personenbruttoeinkommen']['EUR/Jahr']",
+      "data['männlich']['65 Jahre und mehr']['Durchschnittliches Personenbruttoeinkommen']['EUR/Jahr']",
+      "data['weiblich']['unter 18 Jahre']['Personen ab 16 J.m.Eink. i.Hauptwohnsitzhaushalten']['1000']"
+    ]
+  }
+}

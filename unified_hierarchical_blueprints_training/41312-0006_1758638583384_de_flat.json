@@ -1,0 +1,86 @@
+{
+  "file_name": "41312-0006_1758638583384_de_flat.csv",
+  "sheet_name": "41312-0006_1758638583384_de_flat",
+  "title": [
+    "Viehbestandserhebung Rinder",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "1 bis 9 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 44304
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 174443
+      }
+    },
+    "10 bis 19 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 17332
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 241639
+      }
+    },
+    "100 und mehr Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 5673
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 1187504
+      }
+    },
+    "20 bis 49 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 22492
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 715151
+      }
+    },
+    "50 bis 99 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 10179
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 696596
+      }
+    },
+    "Insgesamt": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 99980
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 3015333
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": "<value>"
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "1 bis 9 Tiere",
+        "10 bis 19 Tiere",
+        "100 und mehr Tiere",
+        "20 bis 49 Tiere",
+        "50 bis 99 Tiere",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['1 bis 9 Tiere']['Haltungen mit Kälbern und Jungrindern']['Anzahl']",
+      "data['20 bis 49 Tiere']['Kälber und Jungrinder']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "file_name": "12612-0023.xlsx",
+  "sheet_name": "12612-0023",
+  "title": [
+    "Durchschnittliches Alter des Vaters bei Geburt des Kindes: Deutschland, Jahre, Lebendgeburtenfolge",
+    "Statistik der Geburten",
+    "Deutschland",
+    "Durchschnittl. Alter d. Vaters bei Geburt d.Kindes (Jahre)",
+    "Jahr Lebendgeburtenfolge"
+  ],
+  "footnotes": [
+    "______________",
+    "Berechnungsgrundlage: ",
+    "Lebendgeborene nach dem Alter des Vaters in vollendeten",
+    "Jahren.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:34:05"
+  ],
+  "data": {
+    "2014": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 32.8,
+        "zweites Kind der Mutter": 35.1,
+        "drittes Kind der Mutter": 36.6
+      }
+    },
+    "2015": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 32.8,
+        "zweites Kind der Mutter": 35.1,
+        "drittes Kind der Mutter": 36.6
+      }
+    },
+    "2016": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 32.8,
+        "zweites Kind der Mutter": 35.0,
+        "drittes Kind der Mutter": 36.4
+      }
+    },
+    "2017": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 32.9,
+        "zweites Kind der Mutter": 35.0,
+        "drittes Kind der Mutter": 36.5
+      }
+    },
+    "2018": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.0,
+        "zweites Kind der Mutter": 35.1,
+        "drittes Kind der Mutter": 36.5
+      }
+    },
+    "2019": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.1,
+        "zweites Kind der Mutter": 35.2,
+        "drittes Kind der Mutter": 36.6
+      }
+    },
+    "2020": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.2,
+        "zweites Kind der Mutter": 35.2,
+        "drittes Kind der Mutter": 36.7
+      }
+    },
+    "2021": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.3,
+        "zweites Kind der Mutter": 35.3,
+        "drittes Kind der Mutter": 36.7
+      }
+    },
+    "2022": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.3,
+        "zweites Kind der Mutter": 35.3,
+        "drittes Kind der Mutter": 36.7
+      }
+    },
+    "2023": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.2,
+        "zweites Kind der Mutter": 35.4,
+        "drittes Kind der Mutter": 36.7
+      }
+    },
+    "2024": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": 33.3,
+        "zweites Kind der Mutter": 35.4,
+        "drittes Kind der Mutter": 36.6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind der Mutter": "<value>",
+        "zweites Kind der Mutter": "<value>",
+        "drittes Kind der Mutter": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014']['Lebendgeburtenfolge']['erstes Kind der Mutter']",
+      "data['2019']['Lebendgeburtenfolge']['zweites Kind der Mutter']",
+      "data['2024']['Lebendgeburtenfolge']['drittes Kind der Mutter']"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "file_name": "62361-0024_1758649983078_de_flat.csv",
+  "sheet_name": "62361-0024_1758649983078_de_flat",
+  "title": [
+    "Verdiensterhebung",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Anerkannter Berufsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 100.0
+        }
+      },
+      "Diplom/Magister/Master/Staatsexamen/Prom./Habil.": {
+        "Nominallohnindex": {
+          "2022=100": 100.0
+        }
+      },
+      "Meister-/Techniker-/Fachschulabschluss/Bachelor": {
+        "Nominallohnindex": {
+          "2022=100": 100.0
+        }
+      },
+      "Ohne beruflichen Ausbildungsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 100.0
+        }
+      }
+    },
+    "2023": {
+      "Anerkannter Berufsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 106.2
+        }
+      },
+      "Diplom/Magister/Master/Staatsexamen/Prom./Habil.": {
+        "Nominallohnindex": {
+          "2022=100": 104.7
+        }
+      },
+      "Meister-/Techniker-/Fachschulabschluss/Bachelor": {
+        "Nominallohnindex": {
+          "2022=100": 106.3
+        }
+      },
+      "Ohne beruflichen Ausbildungsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 108.8
+        }
+      }
+    },
+    "2024": {
+      "Anerkannter Berufsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 111.5
+        }
+      },
+      "Diplom/Magister/Master/Staatsexamen/Prom./Habil.": {
+        "Nominallohnindex": {
+          "2022=100": 111.0
+        }
+      },
+      "Meister-/Techniker-/Fachschulabschluss/Bachelor": {
+        "Nominallohnindex": {
+          "2022=100": 112.5
+        }
+      },
+      "Ohne beruflichen Ausbildungsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": 114.8
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anerkannter Berufsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": "<value>"
+        }
+      },
+      "Diplom/Magister/Master/Staatsexamen/Prom./Habil.": {
+        "Nominallohnindex": {
+          "2022=100": "<value>"
+        }
+      },
+      "Meister-/Techniker-/Fachschulabschluss/Bachelor": {
+        "Nominallohnindex": {
+          "2022=100": "<value>"
+        }
+      },
+      "Ohne beruflichen Ausbildungsabschluss": {
+        "Nominallohnindex": {
+          "2022=100": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Anerkannter Berufsabschluss']['Nominallohnindex']['2022=100']",
+      "data['2023']['Meister-/Techniker-/Fachschulabschluss/Bachelor']['Nominallohnindex']['2022=100']",
+      "data['2024']['Ohne beruflichen Ausbildungsabschluss']['Nominallohnindex']['2022=100']"
+    ]
+  }
+}

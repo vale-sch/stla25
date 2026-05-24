@@ -1,0 +1,4991 @@
+{
+  "file_name": "31131-0006.xlsx",
+  "sheet_name": "31131-0006",
+  "title": [
+    "Bauüberhang an genehmigten Bauvorhaben im Hochbau: Bundesländer, Stichtag, Gebäudeart, Bauherr",
+    "Statistik des Bauüberhangs",
+    "Gebäude/Baumaßnahmen Nutzfläche Rauminhalt in neuen Gebäuden Stichtag Bundesländer Gebäudeart Bauherr Wohnfläche der Wohnungen Wohnungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:34:25"
+  ],
+  "data": {
+    "Baden-Württemberg | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 261.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 809.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 33.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3214.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 150.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8145.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 21460.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1068.0
+      },
+      "Wohnungen": {
+        "Anzahl": 53480.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4202.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 7053.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 19158.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 953.0
+      },
+      "Wohnungen": {
+        "Anzahl": 47307.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3757.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 86.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 240.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 604.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 49.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 205.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 103.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 312.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 33.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 169.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 330.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 21.0
+      },
+      "Wohnungen": {
+        "Anzahl": 812.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 64.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 632.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1628.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 85.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4445.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 299.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 27822.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 15994.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 751.0
+      },
+      "Wohnungen": {
+        "Anzahl": 34977.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4071.0
+      }
+    },
+    "Baden-Württemberg | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 148.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 433.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 28.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1164.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 80.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1528.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 9903.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1560.0
+      },
+      "Wohnungen": {
+        "Anzahl": 42.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8404.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 60991.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9071.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3079.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 241.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 619.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4691.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 894.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1325.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 93.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 100.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2481.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 299.0
+      },
+      "Wohnungen": {
+        "Anzahl": 47.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1958.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5478.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 985.0
+      },
+      "Wohnungen": {
+        "Anzahl": 164.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 16.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2733.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 24453.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3262.0
+      },
+      "Wohnungen": {
+        "Anzahl": 336.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 35.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2994.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 23887.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3632.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1207.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 92.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2851.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2759.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 553.0
+      },
+      "Wohnungen": {
+        "Anzahl": 984.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 109.0
+      }
+    },
+    "Baden-Württemberg | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 632.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1822.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 349.0
+      },
+      "Wohnungen": {
+        "Anzahl": 320.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 17.0
+      }
+    },
+    "Bayern | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 546.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2821.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 124.0
+      },
+      "Wohnungen": {
+        "Anzahl": 9627.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 497.0
+      }
+    },
+    "Bayern | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 16239.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 34202.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1328.0
+      },
+      "Wohnungen": {
+        "Anzahl": 89634.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6828.0
+      }
+    },
+    "Bayern | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 13670.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 30439.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1203.0
+      },
+      "Wohnungen": {
+        "Anzahl": 80508.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6055.0
+      }
+    },
+    "Bayern | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 188.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 485.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1487.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 106.0
+      }
+    },
+    "Bayern | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 998.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 932.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 36.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1382.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 186.0
+      }
+    },
+    "Bayern | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 410.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 623.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 30.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1381.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 114.0
+      }
+    },
+    "Bayern | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 973.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1722.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 52.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4876.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 366.0
+      }
+    },
+    "Bayern | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 63414.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 42232.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1971.0
+      },
+      "Wohnungen": {
+        "Anzahl": 75330.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9248.0
+      }
+    },
+    "Bayern | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 288.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 577.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2308.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 122.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2848.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 16931.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2787.0
+      },
+      "Wohnungen": {
+        "Anzahl": 168.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 17761.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 109370.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 16381.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2951.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 232.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2028.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 9869.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2059.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1177.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 80.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 329.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5081.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 772.0
+      },
+      "Wohnungen": {
+        "Anzahl": 192.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 10.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 7130.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 24384.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3892.0
+      },
+      "Wohnungen": {
+        "Anzahl": 428.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 49.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4002.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 34421.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4517.0
+      },
+      "Wohnungen": {
+        "Anzahl": 380.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 35.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4272.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 35615.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5141.0
+      },
+      "Wohnungen": {
+        "Anzahl": 774.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 58.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8494.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 10428.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1916.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1865.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 190.0
+      }
+    },
+    "Bayern | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1058.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3322.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 644.0
+      },
+      "Wohnungen": {
+        "Anzahl": 399.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 13.0
+      }
+    },
+    "Berlin | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 350.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1939.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 78.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6981.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 415.0
+      }
+    },
+    "Berlin | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3383.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 11043.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 204.0
+      },
+      "Wohnungen": {
+        "Anzahl": 36877.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2521.0
+      }
+    },
+    "Berlin | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2433.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 7874.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 136.0
+      },
+      "Wohnungen": {
+        "Anzahl": 26908.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1839.0
+      }
+    },
+    "Berlin | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 395.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 978.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3407.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 241.0
+      }
+    },
+    "Berlin | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Berlin | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 47.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 72.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 172.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 15.0
+      }
+    },
+    "Berlin | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 508.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2119.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 56.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6390.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 426.0
+      }
+    },
+    "Berlin | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3369.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1825.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 49.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4829.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 537.0
+      }
+    },
+    "Berlin | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 77.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 207.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 867.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 53.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 251.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4766.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 661.0
+      },
+      "Wohnungen": {
+        "Anzahl": 447.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 780.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 16205.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3112.0
+      },
+      "Wohnungen": {
+        "Anzahl": 296.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 27.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 167.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3663.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 746.0
+      },
+      "Wohnungen": {
+        "Anzahl": 74.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 13.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 99.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3044.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 602.0
+      },
+      "Wohnungen": {
+        "Anzahl": 71.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Berlin | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 102.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1019.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 182.0
+      },
+      "Wohnungen": {
+        "Anzahl": -12.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 412.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 8479.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1582.0
+      },
+      "Wohnungen": {
+        "Anzahl": 163.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 94.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 159.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 47.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Berlin | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 129.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 501.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 99.0
+      },
+      "Wohnungen": {
+        "Anzahl": 92.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 198.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 454.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 21.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1587.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 89.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3961.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 6675.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 111.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19668.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1490.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2618.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4632.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 88.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13365.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1022.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 176.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 292.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 735.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 63.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 48.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 54.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 253.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 13.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 161.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 201.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7.0
+      },
+      "Wohnungen": {
+        "Anzahl": 493.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 44.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 958.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1496.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4822.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 348.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 14187.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 7484.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 63.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14949.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1870.0
+      }
+    },
+    "Brandenburg | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 87.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 218.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 888.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 46.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 423.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2457.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 392.0
+      },
+      "Wohnungen": {
+        "Anzahl": -30.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -3.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1924.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 23804.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3019.0
+      },
+      "Wohnungen": {
+        "Anzahl": 605.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 38.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 133.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1145.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 254.0
+      },
+      "Wohnungen": {
+        "Anzahl": 281.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 13.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 52.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3361.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 325.0
+      },
+      "Wohnungen": {
+        "Anzahl": 68.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 348.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3124.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 482.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 554.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5895.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 685.0
+      },
+      "Wohnungen": {
+        "Anzahl": 26.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 837.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 10278.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1273.0
+      },
+      "Wohnungen": {
+        "Anzahl": 208.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 15.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1019.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 869.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 177.0
+      },
+      "Wohnungen": {
+        "Anzahl": 246.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 20.0
+      }
+    },
+    "Brandenburg | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 152.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 470.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 98.0
+      },
+      "Wohnungen": {
+        "Anzahl": -12.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -2.0
+      }
+    },
+    "Bremen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Bremen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 410.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1070.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 43.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3288.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 231.0
+      }
+    },
+    "Bremen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 368.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 928.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 40.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2618.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 187.0
+      }
+    },
+    "Bremen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Bremen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Bremen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 27.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Bremen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 33.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 133.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 624.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 41.0
+      }
+    },
+    "Bremen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1091.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 513.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 10.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1536.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 139.0
+      }
+    },
+    "Bremen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 24.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 25.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 91.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 89.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 657.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 123.0
+      },
+      "Wohnungen": {
+        "Anzahl": -22.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -2.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 352.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4743.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 591.0
+      },
+      "Wohnungen": {
+        "Anzahl": 545.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 29.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 47.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 445.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 67.0
+      },
+      "Wohnungen": {
+        "Anzahl": 523.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 27.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 26.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1317.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 107.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 20.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Bremen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 103.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1148.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 155.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 168.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1813.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 257.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 100.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 41.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 12.0
+      },
+      "Wohnungen": {
+        "Anzahl": 25.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Bremen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 45.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 125.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 33.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Hamburg | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 132.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 573.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 23.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1782.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 110.0
+      }
+    },
+    "Hamburg | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1470.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5439.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 206.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14586.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1045.0
+      }
+    },
+    "Hamburg | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1291.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4683.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 189.0
+      },
+      "Wohnungen": {
+        "Anzahl": 12570.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 906.0
+      }
+    },
+    "Hamburg | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 86.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 312.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1024.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 63.0
+      }
+    },
+    "Hamburg | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Hamburg | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 15.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 11.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 41.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Hamburg | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 76.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 431.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 948.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 71.0
+      }
+    },
+    "Hamburg | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1589.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1315.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 51.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3111.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 310.0
+      }
+    },
+    "Hamburg | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 50.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 146.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 416.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 29.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 49.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 867.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 138.0
+      },
+      "Wohnungen": {
+        "Anzahl": 20.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 207.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4030.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 761.0
+      },
+      "Wohnungen": {
+        "Anzahl": 370.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 25.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 55.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1014.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 189.0
+      },
+      "Wohnungen": {
+        "Anzahl": 320.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 22.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 13.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 912.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 181.0
+      },
+      "Wohnungen": {
+        "Anzahl": 25.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 16.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 129.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 21.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 44.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 554.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 97.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 79.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1421.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 272.0
+      },
+      "Wohnungen": {
+        "Anzahl": 23.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 44.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 122.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 27.0
+      },
+      "Wohnungen": {
+        "Anzahl": 92.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Hamburg | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 27.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 64.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Hessen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 121.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 379.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 14.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1194.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 78.0
+      }
+    },
+    "Hessen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4932.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 12918.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 478.0
+      },
+      "Wohnungen": {
+        "Anzahl": 34681.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2707.0
+      }
+    },
+    "Hessen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4191.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 11050.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 428.0
+      },
+      "Wohnungen": {
+        "Anzahl": 29367.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2309.0
+      }
+    },
+    "Hessen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 113.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 346.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1053.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 81.0
+      }
+    },
+    "Hessen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 71.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 43.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 108.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 12.0
+      }
+    },
+    "Hessen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 89.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 115.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3.0
+      },
+      "Wohnungen": {
+        "Anzahl": 355.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 27.0
+      }
+    },
+    "Hessen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 468.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1365.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 36.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3798.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 278.0
+      }
+    },
+    "Hessen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 15991.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 9223.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 301.0
+      },
+      "Wohnungen": {
+        "Anzahl": 20039.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2421.0
+      }
+    },
+    "Hessen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 134.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 306.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 859.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 65.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1118.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4295.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 681.0
+      },
+      "Wohnungen": {
+        "Anzahl": -12.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -3.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4721.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 30020.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4260.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1475.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 90.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 286.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1913.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 363.0
+      },
+      "Wohnungen": {
+        "Anzahl": 715.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 36.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 235.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 437.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 89.0
+      },
+      "Wohnungen": {
+        "Anzahl": 50.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 725.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2365.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 406.0
+      },
+      "Wohnungen": {
+        "Anzahl": 71.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1011.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5677.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 767.0
+      },
+      "Wohnungen": {
+        "Anzahl": 35.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2464.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 19628.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2634.0
+      },
+      "Wohnungen": {
+        "Anzahl": 604.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 41.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1542.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1427.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 262.0
+      },
+      "Wohnungen": {
+        "Anzahl": 364.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 39.0
+      }
+    },
+    "Hessen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 466.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 822.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 191.0
+      },
+      "Wohnungen": {
+        "Anzahl": 133.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 49.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 190.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 474.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 41.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 852.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2318.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 85.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6367.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 477.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 574.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1700.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 55.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4419.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 346.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 31.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 80.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 238.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 21.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 25.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 30.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 219.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 64.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 130.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 10.0
+      },
+      "Wohnungen": {
+        "Anzahl": 341.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 26.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 158.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 378.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 18.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1150.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 77.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3967.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2420.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 10.0
+      },
+      "Wohnungen": {
+        "Anzahl": 5540.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 603.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 68.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 88.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 282.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 21.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 285.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1629.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 247.0
+      },
+      "Wohnungen": {
+        "Anzahl": 7.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 986.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4954.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 795.0
+      },
+      "Wohnungen": {
+        "Anzahl": 90.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 88.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 360.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 89.0
+      },
+      "Wohnungen": {
+        "Anzahl": 10.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 30.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 435.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 42.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 174.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 898.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 136.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 222.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1499.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 202.0
+      },
+      "Wohnungen": {
+        "Anzahl": 17.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 472.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1763.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 325.0
+      },
+      "Wohnungen": {
+        "Anzahl": 48.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 595.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 596.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 113.0
+      },
+      "Wohnungen": {
+        "Anzahl": 132.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 93.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 286.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 60.0
+      },
+      "Wohnungen": {
+        "Anzahl": 119.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 160.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 302.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 873.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 65.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3812.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 7503.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 296.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18773.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1548.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2783.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 6000.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 246.0
+      },
+      "Wohnungen": {
+        "Anzahl": 15195.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1227.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 136.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 227.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4.0
+      },
+      "Wohnungen": {
+        "Anzahl": 598.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 51.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 218.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 170.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 278.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 40.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 184.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 258.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 586.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 53.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 491.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 848.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 36.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2116.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 177.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 15221.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 10903.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 341.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22712.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2556.0
+      }
+    },
+    "Niedersachsen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 96.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 173.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 519.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 37.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 638.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3887.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 685.0
+      },
+      "Wohnungen": {
+        "Anzahl": -7.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4581.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 37231.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4593.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1212.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 89.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 232.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2014.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 323.0
+      },
+      "Wohnungen": {
+        "Anzahl": 467.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 31.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 87.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1332.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 173.0
+      },
+      "Wohnungen": {
+        "Anzahl": 24.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1534.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 7426.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1190.0
+      },
+      "Wohnungen": {
+        "Anzahl": 125.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 890.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 14860.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1353.0
+      },
+      "Wohnungen": {
+        "Anzahl": 51.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1838.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 11599.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1554.0
+      },
+      "Wohnungen": {
+        "Anzahl": 545.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 38.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1201.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 674.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 140.0
+      },
+      "Wohnungen": {
+        "Anzahl": 105.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      }
+    },
+    "Niedersachsen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 262.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 586.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 137.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 132.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 354.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 9.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1319.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 68.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 11900.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 27782.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 953.0
+      },
+      "Wohnungen": {
+        "Anzahl": 67331.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5421.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 9676.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 23555.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 835.0
+      },
+      "Wohnungen": {
+        "Anzahl": 57059.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4579.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 143.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 504.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 16.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1359.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 92.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 522.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 269.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 580.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 78.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 170.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 286.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 605.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 57.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1389.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3168.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 105.0
+      },
+      "Wohnungen": {
+        "Anzahl": 7728.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 616.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 42467.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 23186.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 426.0
+      },
+      "Wohnungen": {
+        "Anzahl": 51537.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5978.0
+      }
+    },
+    "Nordrhein-Westfalen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 270.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 719.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 30.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2004.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 130.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1175.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 8288.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1455.0
+      },
+      "Wohnungen": {
+        "Anzahl": 188.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8357.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 72698.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 10675.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2628.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 195.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 704.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5446.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1024.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1307.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 90.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 123.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5692.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 613.0
+      },
+      "Wohnungen": {
+        "Anzahl": 187.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 13.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2028.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 9881.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1590.0
+      },
+      "Wohnungen": {
+        "Anzahl": 91.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 10.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2203.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 18866.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2767.0
+      },
+      "Wohnungen": {
+        "Anzahl": 112.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3299.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 32812.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4681.0
+      },
+      "Wohnungen": {
+        "Anzahl": 931.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 75.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2261.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2895.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 545.0
+      },
+      "Wohnungen": {
+        "Anzahl": 970.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 82.0
+      }
+    },
+    "Nordrhein-Westfalen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 757.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1740.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 410.0
+      },
+      "Wohnungen": {
+        "Anzahl": 184.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 7.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 128.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 137.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 495.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 38.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2366.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5944.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 254.0
+      },
+      "Wohnungen": {
+        "Anzahl": 15343.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1250.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1895.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5108.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 232.0
+      },
+      "Wohnungen": {
+        "Anzahl": 12832.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1054.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 63.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 200.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 558.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 44.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 70.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 41.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 124.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 11.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 138.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 148.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 303.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 32.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 200.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 447.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 7.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1526.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 109.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 19257.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 10977.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 333.0
+      },
+      "Wohnungen": {
+        "Anzahl": 21920.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2735.0
+      }
+    },
+    "Rheinland-Pfalz | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 82.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 121.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 427.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 27.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 787.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1926.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 389.0
+      },
+      "Wohnungen": {
+        "Anzahl": 33.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3564.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 19685.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2864.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1038.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 67.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 169.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 997.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 176.0
+      },
+      "Wohnungen": {
+        "Anzahl": 548.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 31.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 43.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1011.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 113.0
+      },
+      "Wohnungen": {
+        "Anzahl": 8.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 809.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2421.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 424.0
+      },
+      "Wohnungen": {
+        "Anzahl": 73.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 931.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 8175.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1009.0
+      },
+      "Wohnungen": {
+        "Anzahl": 55.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1612.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 7081.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1142.0
+      },
+      "Wohnungen": {
+        "Anzahl": 354.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 21.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2005.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1469.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 308.0
+      },
+      "Wohnungen": {
+        "Anzahl": 372.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 35.0
+      }
+    },
+    "Rheinland-Pfalz | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 267.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 369.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 91.0
+      },
+      "Wohnungen": {
+        "Anzahl": 28.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      }
+    },
+    "Saarland | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 3.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Saarland | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 172.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 546.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 26.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1365.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 108.0
+      }
+    },
+    "Saarland | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 142.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 461.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 24.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1167.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 91.0
+      }
+    },
+    "Saarland | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 5.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Saarland | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": "-"
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": "-"
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Saarland | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 22.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Saarland | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 21.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 81.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3.0
+      },
+      "Wohnungen": {
+        "Anzahl": 170.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 16.0
+      }
+    },
+    "Saarland | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1669.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 880.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 35.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1830.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 222.0
+      }
+    },
+    "Saarland | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 10.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 47.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 117.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 132.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 336.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 65.0
+      },
+      "Wohnungen": {
+        "Anzahl": -6.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 230.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1132.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 165.0
+      },
+      "Wohnungen": {
+        "Anzahl": 23.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 22.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 97.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 20.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 5.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "-"
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "-"
+      }
+    },
+    "Saarland | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 18.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 52.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 64.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 323.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 45.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 121.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 661.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 92.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 296.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 302.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 45.0
+      },
+      "Wohnungen": {
+        "Anzahl": 112.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Saarland | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 30.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 84.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 15.0
+      },
+      "Wohnungen": {
+        "Anzahl": -11.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Sachsen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 178.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 355.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 14.0
+      },
+      "Wohnungen": {
+        "Anzahl": 760.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 65.0
+      }
+    },
+    "Sachsen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2744.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 6433.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -27.0
+      },
+      "Wohnungen": {
+        "Anzahl": 18689.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1479.0
+      }
+    },
+    "Sachsen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2158.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 5119.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -52.0
+      },
+      "Wohnungen": {
+        "Anzahl": 15232.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1196.0
+      }
+    },
+    "Sachsen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 78.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 280.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 840.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 64.0
+      }
+    },
+    "Sachsen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 29.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 43.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 113.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 10.0
+      }
+    },
+    "Sachsen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 59.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 76.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3.0
+      },
+      "Wohnungen": {
+        "Anzahl": 163.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 18.0
+      }
+    },
+    "Sachsen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 420.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 916.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 23.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2341.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 192.0
+      }
+    },
+    "Sachsen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 10767.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4793.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 38.0
+      },
+      "Wohnungen": {
+        "Anzahl": 9576.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1305.0
+      }
+    },
+    "Sachsen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 81.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 124.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 362.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 28.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 573.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3437.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 565.0
+      },
+      "Wohnungen": {
+        "Anzahl": -25.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -6.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2261.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 21293.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2850.0
+      },
+      "Wohnungen": {
+        "Anzahl": 452.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 25.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 170.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1090.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 206.0
+      },
+      "Wohnungen": {
+        "Anzahl": 333.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 18.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 50.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2027.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 196.0
+      },
+      "Wohnungen": {
+        "Anzahl": 8.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 304.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1384.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 238.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 778.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 8455.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1031.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 959.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 8337.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1178.0
+      },
+      "Wohnungen": {
+        "Anzahl": 98.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 6.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1851.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1387.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 295.0
+      },
+      "Wohnungen": {
+        "Anzahl": 454.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 30.0
+      }
+    },
+    "Sachsen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 232.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 648.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 122.0
+      },
+      "Wohnungen": {
+        "Anzahl": 126.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 157.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 137.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 106.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 27.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1112.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1556.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -29.0
+      },
+      "Wohnungen": {
+        "Anzahl": 6039.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 433.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 718.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1048.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -13.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4019.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 273.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 59.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 69.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -6.0
+      },
+      "Wohnungen": {
+        "Anzahl": 296.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 24.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 7.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 0.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 53.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 68.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 144.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 275.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 366.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -11.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1569.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 120.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4875.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2129.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -38.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4749.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 610.0
+      }
+    },
+    "Sachsen-Anhalt | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 29.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 68.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 283.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 16.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 291.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1325.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 235.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1133.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 12334.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1406.0
+      },
+      "Wohnungen": {
+        "Anzahl": 271.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 15.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 49.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 204.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 37.0
+      },
+      "Wohnungen": {
+        "Anzahl": 93.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 22.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3161.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 273.0
+      },
+      "Wohnungen": {
+        "Anzahl": 31.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 149.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1108.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 167.0
+      },
+      "Wohnungen": {
+        "Anzahl": 23.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 382.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3475.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 412.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 531.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4386.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 517.0
+      },
+      "Wohnungen": {
+        "Anzahl": 108.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 5.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 510.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 359.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 72.0
+      },
+      "Wohnungen": {
+        "Anzahl": 66.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 9.0
+      }
+    },
+    "Sachsen-Anhalt | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 106.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 218.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 43.0
+      },
+      "Wohnungen": {
+        "Anzahl": -6.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 123.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 220.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 771.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 48.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2960.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 6028.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 275.0
+      },
+      "Wohnungen": {
+        "Anzahl": 16372.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1223.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 2325.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4990.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 234.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13692.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1011.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 70.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 127.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4.0
+      },
+      "Wohnungen": {
+        "Anzahl": 427.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 28.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 162.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 91.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 205.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 25.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 87.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 106.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5.0
+      },
+      "Wohnungen": {
+        "Anzahl": 259.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 22.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 316.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 713.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 34.0
+      },
+      "Wohnungen": {
+        "Anzahl": 1789.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 136.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 8796.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4697.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 97.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11619.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1162.0
+      }
+    },
+    "Schleswig-Holstein | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 92.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 91.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 327.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 22.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 455.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2951.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 524.0
+      },
+      "Wohnungen": {
+        "Anzahl": 47.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1812.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 12487.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1893.0
+      },
+      "Wohnungen": {
+        "Anzahl": 487.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 41.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 152.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1104.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 205.0
+      },
+      "Wohnungen": {
+        "Anzahl": 231.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 18.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 20.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 425.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 48.0
+      },
+      "Wohnungen": {
+        "Anzahl": 11.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 596.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2357.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 430.0
+      },
+      "Wohnungen": {
+        "Anzahl": 44.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 368.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 2330.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 359.0
+      },
+      "Wohnungen": {
+        "Anzahl": 40.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 4.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 676.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 6271.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 851.0
+      },
+      "Wohnungen": {
+        "Anzahl": 161.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 14.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 625.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1173.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 196.0
+      },
+      "Wohnungen": {
+        "Anzahl": 310.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 23.0
+      }
+    },
+    "Schleswig-Holstein | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 136.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 430.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 94.0
+      },
+      "Wohnungen": {
+        "Anzahl": 19.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Thüringen | Wohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 42.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 96.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 5.0
+      },
+      "Wohnungen": {
+        "Anzahl": 399.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 19.0
+      }
+    },
+    "Thüringen | Wohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 567.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1358.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 19.0
+      },
+      "Wohnungen": {
+        "Anzahl": 3784.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 325.0
+      }
+    },
+    "Thüringen | Wohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 374.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 945.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 13.0
+      },
+      "Wohnungen": {
+        "Anzahl": 2531.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 224.0
+      }
+    },
+    "Thüringen | Wohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 21.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 83.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 232.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 19.0
+      }
+    },
+    "Thüringen | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 9.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -1.0
+      },
+      "Wohnungen": {
+        "Anzahl": 44.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 3.0
+      }
+    },
+    "Thüringen | Wohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 21.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 48.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 2.0
+      },
+      "Wohnungen": {
+        "Anzahl": 124.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 14.0
+      }
+    },
+    "Thüringen | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 142.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 278.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 3.0
+      },
+      "Wohnungen": {
+        "Anzahl": 853.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 65.0
+      }
+    },
+    "Thüringen | Wohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 4611.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1834.0
+      },
+      "Nutzfläche": {
+        "1000 qm": -8.0
+      },
+      "Wohnungen": {
+        "Anzahl": 4366.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 566.0
+      }
+    },
+    "Thüringen | Wohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 33.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 98.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 4.0
+      },
+      "Wohnungen": {
+        "Anzahl": 398.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 21.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Öffentliche Bauherren": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 303.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 849.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 154.0
+      },
+      "Wohnungen": {
+        "Anzahl": -25.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -4.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Unternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1067.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 9900.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 1165.0
+      },
+      "Wohnungen": {
+        "Anzahl": 53.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 2.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Wohnungsunternehmen": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 38.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 142.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 32.0
+      },
+      "Wohnungen": {
+        "Anzahl": 20.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Immobilienfonds": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 25.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1773.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 146.0
+      },
+      "Wohnungen": {
+        "Anzahl": -2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 149.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 429.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 76.0
+      },
+      "Wohnungen": {
+        "Anzahl": 8.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Produzierendes Gewerbe": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 369.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 3332.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 447.0
+      },
+      "Wohnungen": {
+        "Anzahl": 13.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 1.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 486.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 4224.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 464.0
+      },
+      "Wohnungen": {
+        "Anzahl": 14.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": -1.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Private Haushalte": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 1249.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 1002.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 188.0
+      },
+      "Wohnungen": {
+        "Anzahl": -2.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 8.0
+      }
+    },
+    "Thüringen | Nichtwohngebäude | Organisationen ohne Erwerbszweck": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": 99.0
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": 577.0
+      },
+      "Nutzfläche": {
+        "1000 qm": 77.0
+      },
+      "Wohnungen": {
+        "Anzahl": 15.0
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": 0.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gebäude/Baumaßnahmen": {
+        "Anzahl": "<value>"
+      },
+      "Rauminhalt in neuen Gebäuden": {
+        "1000 cbm": "<value>"
+      },
+      "Nutzfläche": {
+        "1000 qm": "<value>"
+      },
+      "Wohnungen": {
+        "Anzahl": "<value>"
+      },
+      "Wohnfläche der Wohnungen": {
+        "1000 qm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 288,
+      "sampled_headers": [
+        "Baden-Württemberg | Wohngebäude | Öffentliche Bauherren",
+        "Baden-Württemberg | Wohngebäude | Unternehmen",
+        "Baden-Württemberg | Wohngebäude | Land- und Forstwirtschaft, Tierhaltung, Fischerei",
+        "Baden-Württemberg | Wohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Baden-Württemberg | Nichtwohngebäude | Öffentliche Bauherren",
+        "Baden-Württemberg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Bayern | Wohngebäude | Immobilienfonds",
+        "Bayern | Nichtwohngebäude | Öffentliche Bauherren",
+        "Bayern | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Berlin | Wohngebäude | Immobilienfonds",
+        "Berlin | Nichtwohngebäude | Öffentliche Bauherren",
+        "Berlin | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Brandenburg | Wohngebäude | Immobilienfonds",
+        "Brandenburg | Nichtwohngebäude | Öffentliche Bauherren",
+        "Brandenburg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Bremen | Wohngebäude | Immobilienfonds",
+        "Bremen | Nichtwohngebäude | Öffentliche Bauherren",
+        "Bremen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Hamburg | Wohngebäude | Immobilienfonds",
+        "Hamburg | Nichtwohngebäude | Öffentliche Bauherren",
+        "Hamburg | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Hessen | Wohngebäude | Immobilienfonds",
+        "Hessen | Nichtwohngebäude | Öffentliche Bauherren",
+        "Hessen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Mecklenburg-Vorpommern | Wohngebäude | Immobilienfonds",
+        "Mecklenburg-Vorpommern | Nichtwohngebäude | Öffentliche Bauherren",
+        "Mecklenburg-Vorpommern | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Niedersachsen | Wohngebäude | Immobilienfonds",
+        "Niedersachsen | Nichtwohngebäude | Öffentliche Bauherren",
+        "Niedersachsen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Nordrhein-Westfalen | Wohngebäude | Immobilienfonds",
+        "Nordrhein-Westfalen | Nichtwohngebäude | Öffentliche Bauherren",
+        "Nordrhein-Westfalen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Rheinland-Pfalz | Wohngebäude | Immobilienfonds",
+        "Rheinland-Pfalz | Nichtwohngebäude | Öffentliche Bauherren",
+        "Rheinland-Pfalz | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Saarland | Wohngebäude | Immobilienfonds",
+        "Saarland | Nichtwohngebäude | Öffentliche Bauherren",
+        "Saarland | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Sachsen | Wohngebäude | Immobilienfonds",
+        "Sachsen | Nichtwohngebäude | Öffentliche Bauherren",
+        "Sachsen | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Sachsen-Anhalt | Wohngebäude | Immobilienfonds",
+        "Sachsen-Anhalt | Nichtwohngebäude | Öffentliche Bauherren",
+        "Sachsen-Anhalt | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Schleswig-Holstein | Wohngebäude | Immobilienfonds",
+        "Schleswig-Holstein | Nichtwohngebäude | Öffentliche Bauherren",
+        "Schleswig-Holstein | Nichtwohngebäude | Handel,Kreditinst.,DL,Vers.,Verkehr,Nachrichtenüb.",
+        "Thüringen | Wohngebäude | Immobilienfonds",
+        "Thüringen | Nichtwohngebäude | Öffentliche Bauherren"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg | Wohngebäude | Öffentliche Bauherren']['Gebäude/Baumaßnahmen']['Anzahl']",
+      "data['Niedersachsen | Wohngebäude | Öffentliche Bauherren']['Nutzfläche']['1000 qm']",
+      "data['Thüringen | Nichtwohngebäude | Organisationen ohne Erwerbszweck']['Wohnfläche der Wohnungen']['1000 qm']"
+    ]
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "file_name": "73511-0002.xlsx",
+  "sheet_name": "73511-0002",
+  "title": [
+    "Steuerpflichtige Gewerbebetriebe, Gewinn, Verlust, Abgerundeter Gewerbeertrag, Freibetrag, Positiver Steuermessbetrag: Deutschland, Jahre, Wirtschaftsabschnitte",
+    "Gewerbesteuerstatistik",
+    "Deutschland",
+    "Abgerundeter Gewerbeertrag Freibetrag Gewinn Jahr WZ2008 (Abschnitte) Positiver Steuermessbetrag Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag Steuerpflichtige Gewerbebetriebe Steuerpflichtige Gewerbebetriebe mit Freibetrag Steuerpflichtige Gewerbebetriebe mit Gewinn Steuerpflichtige Gewerbebetriebe mit Verlust Verlust"
+  ],
+  "footnotes": [
+    "______________",
+    "Ohne Organgesellschaften.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:54:09"
+  ],
+  "data": {
+    "2020 | 2020": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 2020
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 2020
+      },
+      "Gewinn": {
+        "Tsd. EUR": 2020
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 2020
+      },
+      "Verlust": {
+        "Tsd. EUR": 2020
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 2020
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 2020
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2020
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 2020
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 2020
+      }
+    },
+    "2020 | 2020 | Land- und Forstwirtschaft, Fischerei": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 37697.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 27165.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 2245363.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 10532.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -533735.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 1480818.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 19147.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 362369.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 14114.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 57233.0
+      }
+    },
+    "2020 | 2020 | Bergbau und Gewinnung von Steinen und Erden": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 2692.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 1993.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 1382201.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 699.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -314131.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 480771.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 935.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 20705.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 1396.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 36561.0
+      }
+    },
+    "2020 | 2020 | Verarbeitendes Gewerbe": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 277210.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 209104.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 84847570.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 68106.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -36774089.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 45437680.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 123295.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2512815.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 134654.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 2747015.0
+      }
+    },
+    "2020 | 2020 | Energieversorgung": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 244535.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 192385.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 14161932.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 52150.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -2891369.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 12152674.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 146699.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 1557268.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 40270.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 458580.0
+      }
+    },
+    "2020 | 2020 | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 11617.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 8783.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 3247416.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 2834.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -930951.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 2194916.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 4216.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 72316.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 6104.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 107288.0
+      }
+    },
+    "2020 | 2020 | Baugewerbe": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 450826.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 392431.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 43410423.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 58395.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -2809810.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 37563081.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 286468.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 6097447.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 270858.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 1202121.0
+      }
+    },
+    "2020 | 2020 | Handel, Instandhaltung und Reparatur von Kfz": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 770575.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 588492.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 83761465.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 182083.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -12552996.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 67895788.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 393330.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 7540372.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 325659.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 2544352.0
+      }
+    },
+    "2020 | 2020 | Verkehr und Lagerei": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 118467.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 97427.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 11185121.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 21040.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -5869915.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 3451925.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 71108.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 1399940.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 57083.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 368707.0
+      }
+    },
+    "2020 | 2020 | Gastgewerbe": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 248226.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 189217.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 10033140.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 59009.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -3052319.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 6462081.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 151872.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2863356.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 97945.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 228455.0
+      }
+    },
+    "2020 | 2020 | Information und Kommunikation": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 178995.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 123995.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 22628745.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 55000.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -9712966.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 15758336.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 59413.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 1069413.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 68221.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 746318.0
+      }
+    },
+    "2020 | 2020 | Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 216439.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 161956.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 69087832.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 54483.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -27315064.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 43554942.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 100176.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2142523.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 98395.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 2199217.0
+      }
+    },
+    "2020 | 2020 | Grundstücks- und Wohnungswesen": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 270385.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 188475.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 42971643.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 81910.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -7620368.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 15455786.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 97974.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 1861053.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 84936.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 720634.0
+      }
+    },
+    "2020 | 2020 | Freiberufliche, wiss. u. techn. Dienstleistungen": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 474978.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 340305.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 44731286.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 134673.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -17227062.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 26206079.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 118641.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2132934.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 138861.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 1335661.0
+      }
+    },
+    "2020 | 2020 | Sonstige wirtschaftliche Dienstleistungen": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 291660.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 227483.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 17726128.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 64177.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -5001451.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 11076886.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 162884.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 3016176.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 122362.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 479362.0
+      }
+    },
+    "2020 | 2020 | Öff. Verwaltung, Verteidigung, Sozialversicherung": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": "-"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": "-"
+      },
+      "Gewinn": {
+        "Tsd. EUR": "-"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": "-"
+      },
+      "Verlust": {
+        "Tsd. EUR": "-"
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": "-"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": "-"
+      },
+      "Freibetrag": {
+        "Tsd. EUR": "-"
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": "-"
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2020 | 2020 | Erziehung und Unterricht": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 33477.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 22644.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 953410.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 10833.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -349000.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 456255.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 13534.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 202518.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 8759.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 20634.0
+      }
+    },
+    "2020 | 2020 | Gesundheits- und Sozialwesen": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 49585.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 35215.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 4139369.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 14370.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -1166942.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 2328739.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 19401.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 262184.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 14353.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 110427.0
+      }
+    },
+    "2020 | 2020 | Kunst, Unterhaltung und Erholung": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 85256.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 56415.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 2947333.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 28841.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -1722142.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 1062144.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 35118.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 533173.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 21667.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 76669.0
+      }
+    },
+    "2020 | WZ08-S | Erbringung von sonstigen Dienstleistungen": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 296824.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 232227.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 11898843.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 64597.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -2670415.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 8320634.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 182414.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 2995080.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 94155.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 277398.0
+      }
+    },
+    "2020 | WZ08-S | Insgesamt": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": 4059444.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": 3095712.0
+      },
+      "Gewinn": {
+        "Tsd. EUR": 471359218.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": 963732.0
+      },
+      "Verlust": {
+        "Tsd. EUR": -138514725.0
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": 301339536.0
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": 1986625.0
+      },
+      "Freibetrag": {
+        "Tsd. EUR": 36641643.0
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": 1599792.0
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": 13716633.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Steuerpflichtige Gewerbebetriebe": {
+        "Anzahl": "<value>"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Gewinn": {
+        "Anzahl": "<value>"
+      },
+      "Gewinn": {
+        "Tsd. EUR": "<value>"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Verlust": {
+        "Anzahl": "<value>"
+      },
+      "Verlust": {
+        "Tsd. EUR": "<value>"
+      },
+      "Abgerundeter Gewerbeertrag": {
+        "Tsd. EUR": "<value>"
+      },
+      "Steuerpflichtige Gewerbebetriebe mit Freibetrag": {
+        "Anzahl": "<value>"
+      },
+      "Freibetrag": {
+        "Tsd. EUR": "<value>"
+      },
+      "Steuerpfl.Gewerbebetriebe mit pos.Steuermessbetrag": {
+        "Anzahl": "<value>"
+      },
+      "Positiver Steuermessbetrag": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 21,
+      "total_count": 21,
+      "sampled_headers": [
+        "2020 | 2020",
+        "2020 | 2020 | Land- und Forstwirtschaft, Fischerei",
+        "2020 | 2020 | Bergbau und Gewinnung von Steinen und Erden",
+        "2020 | 2020 | Verarbeitendes Gewerbe",
+        "2020 | 2020 | Energieversorgung",
+        "2020 | 2020 | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.",
+        "2020 | 2020 | Baugewerbe",
+        "2020 | 2020 | Handel, Instandhaltung und Reparatur von Kfz",
+        "2020 | 2020 | Verkehr und Lagerei",
+        "2020 | 2020 | Gastgewerbe",
+        "2020 | 2020 | Information und Kommunikation",
+        "2020 | 2020 | Erbringung v. Finanz- u. Versicherungsdienstleist.",
+        "2020 | 2020 | Grundstücks- und Wohnungswesen",
+        "2020 | 2020 | Freiberufliche, wiss. u. techn. Dienstleistungen",
+        "2020 | 2020 | Sonstige wirtschaftliche Dienstleistungen",
+        "2020 | 2020 | Öff. Verwaltung, Verteidigung, Sozialversicherung",
+        "2020 | 2020 | Erziehung und Unterricht",
+        "2020 | 2020 | Gesundheits- und Sozialwesen",
+        "2020 | 2020 | Kunst, Unterhaltung und Erholung",
+        "2020 | WZ08-S | Erbringung von sonstigen Dienstleistungen",
+        "2020 | WZ08-S | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020 | 2020']['Steuerpflichtige Gewerbebetriebe']['Anzahl']",
+      "data['2020 | 2020 | Information und Kommunikation']['Abgerundeter Gewerbeertrag']['Tsd. EUR']",
+      "data['2020 | WZ08-S | Insgesamt']['Positiver Steuermessbetrag']['Tsd. EUR']"
+    ]
+  }
+}

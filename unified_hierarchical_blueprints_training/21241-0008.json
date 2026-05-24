@@ -1,0 +1,83 @@
+{
+  "file_name": "21241-0008.xlsx",
+  "sheet_name": "21241-0008",
+  "title": [
+    "Pflegeschulen: Deutschland, Stichtag, Art der Trägerschaft der Pflegeschulen",
+    "Pflegeausbildungsstatistik",
+    "Deutschland",
+    "Pflegeschulen (Anzahl)",
+    "Art der Trägerschaft der Pflegeschulen Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:39:10"
+  ],
+  "data": {
+    "31.12.2020": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 390.0,
+        "Privat": 259.0,
+        "Freigemeinnützig": 618.0,
+        "Insgesamt": 1267.0
+      }
+    },
+    "31.12.2021": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 380.0,
+        "Privat": 283.0,
+        "Freigemeinnützig": 641.0,
+        "Insgesamt": 1304.0
+      }
+    },
+    "31.12.2022": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 381.0,
+        "Privat": 300.0,
+        "Freigemeinnützig": 639.0,
+        "Insgesamt": 1320.0
+      }
+    },
+    "31.12.2023": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 404.0,
+        "Privat": 294.0,
+        "Freigemeinnützig": 623.0,
+        "Insgesamt": 1321.0
+      }
+    },
+    "31.12.2024": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": 372.0,
+        "Privat": 307.0,
+        "Freigemeinnützig": 641.0,
+        "Insgesamt": 1320.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Trägerschaft der Pflegeschulen": {
+        "Öffentlich": "<value>",
+        "Privat": "<value>",
+        "Freigemeinnützig": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Art der Trägerschaft der Pflegeschulen']['Öffentlich']",
+      "data['31.12.2022']['Art der Trägerschaft der Pflegeschulen']['Freigemeinnützig']",
+      "data['31.12.2024']['Art der Trägerschaft der Pflegeschulen']['Insgesamt']"
+    ]
+  }
+}

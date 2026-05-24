@@ -1,0 +1,262 @@
+{
+  "file_name": "41243-0002.xlsx",
+  "sheet_name": "41243-0002",
+  "title": [
+    "Erntemenge (Baumobst): Deutschland, Jahre, Baumobstarten, Art der Verwendung",
+    "Ernte- und Betriebsbericht: Baumobst",
+    "Deutschland",
+    "Art der Verwendung Jahr Baumobstarten",
+    "Jahr Baumobstarten Nicht vermarktet Tafelobst Verwertungs-/Industrieobst",
+    "Anteil der Erntemenge Erntemenge Jahr Baumobstarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:40:08"
+  ],
+  "data": {
+    "2024": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 2024
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 2024
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 2024
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 2024
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 2024
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 2024
+          }
+        }
+      }
+    },
+    "2024 | Äpfel": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 6389370.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 73.2
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 2251991.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 25.8
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 78558.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 0.9
+          }
+        }
+      }
+    },
+    "2024 | Birnen": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 264566.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 67.9
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 110658.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 28.4
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 14417.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 3.7
+          }
+        }
+      }
+    },
+    "2024 | Süßkirschen": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 164856.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 59.1
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 94841.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 34.0
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 19247.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 6.9
+          }
+        }
+      }
+    },
+    "2024 | Sauerkirschen": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 8750.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 11.7
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 64843.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 86.7
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 1197.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 1.6
+          }
+        }
+      }
+    },
+    "2024 | Pflaumen/Zwetschen": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 374324.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 85.5
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 47721.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 10.9
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 15761.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 3.6
+          }
+        }
+      }
+    },
+    "2024 | Mirabellen/Renekloden": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": 26497.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 48.1
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": 25395.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 46.1
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": 3195.0
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": 5.8
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Verwendung": {
+        "Tafelobst": {
+          "Erntemenge": {
+            "dt": "<value>"
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": "<value>"
+          }
+        },
+        "Verwertungs-/Industrieobst": {
+          "Erntemenge": {
+            "dt": "<value>"
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": "<value>"
+          }
+        },
+        "Nicht vermarktet": {
+          "Erntemenge": {
+            "dt": "<value>"
+          },
+          "Anteil der Erntemenge": {
+            "Prozent": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2024",
+        "2024 | Äpfel",
+        "2024 | Birnen",
+        "2024 | Süßkirschen",
+        "2024 | Sauerkirschen",
+        "2024 | Pflaumen/Zwetschen",
+        "2024 | Mirabellen/Renekloden"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Art der Verwendung']['Tafelobst']['Erntemenge']['dt']",
+      "data['2024 | Süßkirschen']['Art der Verwendung']['Verwertungs-/Industrieobst']['Anteil der Erntemenge']['Prozent']",
+      "data['2024 | Mirabellen/Renekloden']['Art der Verwendung']['Nicht vermarktet']['Anteil der Erntemenge']['Prozent']"
+    ]
+  }
+}

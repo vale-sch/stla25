@@ -1,0 +1,167 @@
+{
+  "file_name": "81711-0002_1758651591901_de_flat.csv",
+  "sheet_name": "81711-0002_1758651591901_de_flat",
+  "title": [
+    "Satellitensysteme",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2021"
+  ],
+  "footnotes": [],
+  "data": {
+    "Beherbergungsleistungen": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 27118
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 31447
+      }
+    },
+    "Eisenbahnleistungen": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 2926
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 2926
+      }
+    },
+    "Gaststättenleistungen ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 36726
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 36726
+      }
+    },
+    "Gesundheitsleistungen": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 5478
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 5478
+      }
+    },
+    "Insgesamt": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 165557
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 201426
+      }
+    },
+    "Lebensmittel": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 8699
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 8699
+      }
+    },
+    "Leistungen für Mietfahrzeuge ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 1827
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 1827
+      }
+    },
+    "Luftfahrtleistungen ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 10082
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 10082
+      }
+    },
+    "Reisebüros und -veranstalter ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 3697
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 3697
+      }
+    },
+    "Restliche Dienstleistungen": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 8942
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 11510
+      }
+    },
+    "Restliche Waren ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 28923
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 45677
+      }
+    },
+    "Schifffahrtsleistungen ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 1328
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 1328
+      }
+    },
+    "Sport, Erholung, Freizeit und Kultur": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 11089
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 23306
+      }
+    },
+    "Straßen- und Nahverkehrsleistungen": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 8717
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 8717
+      }
+    },
+    "Treibstoff ": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": 10006
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": 10006
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Touristische Inlandsausgaben": {
+        "Mill. EUR": "<value>"
+      },
+      "Touristischer Inlandskonsum": {
+        "Mill. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "Beherbergungsleistungen",
+        "Eisenbahnleistungen",
+        "Gaststättenleistungen ",
+        "Gesundheitsleistungen",
+        "Insgesamt",
+        "Lebensmittel",
+        "Leistungen für Mietfahrzeuge ",
+        "Luftfahrtleistungen ",
+        "Reisebüros und -veranstalter ",
+        "Restliche Dienstleistungen",
+        "Restliche Waren ",
+        "Schifffahrtsleistungen ",
+        "Sport, Erholung, Freizeit und Kultur",
+        "Straßen- und Nahverkehrsleistungen",
+        "Treibstoff "
+      ]
+    },
+    "example_access_paths": [
+      "data['Beherbergungsleistungen']['Touristische Inlandsausgaben']['Mill. EUR']",
+      "data['Luftfahrtleistungen ']['Touristischer Inlandskonsum']['Mill. EUR']"
+    ]
+  }
+}

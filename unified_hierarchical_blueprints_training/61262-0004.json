@@ -1,0 +1,133 @@
+{
+  "file_name": "61262-0004.xlsx",
+  "sheet_name": "61262-0004",
+  "title": [
+    "Preisindizes für selbst genutztes Wohneigentum: Deutschland, Quartale",
+    "Preisindizes für Wohnimmobilien",
+    "Deutschland",
+    "2024 2025 Einheit Gegenstand der Nachweisung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:51:51"
+  ],
+  "data": {
+    "Preisindex für selbst genutztes Wohneigentum | 2015=100": {
+      "2024": {
+        "1. Quartal": 159.6,
+        "2. Quartal": 160.9,
+        "3. Quartal": 162.3,
+        "4. Quartal": 162.9
+      },
+      "2025": {
+        "1. Quartal": 165.1,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Erwerb von Wohneigentum | 2015=100": {
+      "2024": {
+        "1. Quartal": 160.3,
+        "2. Quartal": 161.5,
+        "3. Quartal": 162.9,
+        "4. Quartal": 163.3
+      },
+      "2025": {
+        "1. Quartal": 165.6,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Schlüsselfertiges Bauen | 2015=100": {
+      "2024": {
+        "1. Quartal": 143.1,
+        "2. Quartal": 145.3,
+        "3. Quartal": 147.5,
+        "4. Quartal": 147.0
+      },
+      "2025": {
+        "1. Quartal": 149.9,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Eigenbau, Fertigteilbau und Umbau | 2015=100": {
+      "2024": {
+        "1. Quartal": 142.3,
+        "2. Quartal": 144.5,
+        "3. Quartal": 145.5,
+        "4. Quartal": 146.4
+      },
+      "2025": {
+        "1. Quartal": 147.5,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Besitz von Wohneigentum | 2015=100": {
+      "2024": {
+        "1. Quartal": 171.1,
+        "2. Quartal": 172.3,
+        "3. Quartal": 177.1,
+        "4. Quartal": 180.5
+      },
+      "2025": {
+        "1. Quartal": 182.4,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    },
+    "Hausverwaltung | 2015=100": {
+      "2024": {
+        "1. Quartal": 125.8,
+        "2. Quartal": 126.9,
+        "3. Quartal": 127.4,
+        "4. Quartal": 127.6
+      },
+      "2025": {
+        "1. Quartal": 129.9,
+        "2. Quartal": "...",
+        "3. Quartal": "...",
+        "4. Quartal": "..."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2024": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      },
+      "2025": {
+        "1. Quartal": "<value>",
+        "2. Quartal": "<value>",
+        "3. Quartal": "<value>",
+        "4. Quartal": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Preisindex für selbst genutztes Wohneigentum | 2015=100",
+        "Erwerb von Wohneigentum | 2015=100",
+        "Schlüsselfertiges Bauen | 2015=100",
+        "Eigenbau, Fertigteilbau und Umbau | 2015=100",
+        "Besitz von Wohneigentum | 2015=100",
+        "Hausverwaltung | 2015=100"
+      ]
+    },
+    "example_access_paths": [
+      "data['Preisindex für selbst genutztes Wohneigentum | 2015=100']['2024']['1. Quartal']",
+      "data['Eigenbau, Fertigteilbau und Umbau | 2015=100']['2025']['1. Quartal']",
+      "data['Hausverwaltung | 2015=100']['2025']['4. Quartal']"
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "file_name": "41244-0003.xlsx",
+  "sheet_name": "41244-0003",
+  "title": [
+    "Rebfläche im Ertrag, Weinmostertrag je Hektar, Erntemenge an Weinmost: Deutschland, Jahre, Rebsorte",
+    "Ernte- und Betriebsbericht: Reben und Weinmost",
+    "Deutschland",
+    "Erntemenge an Weinmost Jahr Rebsorte Rebfläche im Ertrag Weinmostertrag je Hektar"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:21"
+  ],
+  "data": {
+    "2024": {
+      "Rebfläche im Ertrag": {
+        "ha": 2024
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 2024
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 2024
+      }
+    },
+    "2024 | Weißer Riesling": {
+      "Rebfläche im Ertrag": {
+        "ha": 23900.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 78.2
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 1868700.0
+      }
+    },
+    "2024 | Müller-Thurgau": {
+      "Rebfläche im Ertrag": {
+        "ha": 10600.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 90.8
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 964800.0
+      }
+    },
+    "2024 | Grüner Silvaner": {
+      "Rebfläche im Ertrag": {
+        "ha": 4300.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 86.6
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 370900.0
+      }
+    },
+    "2024 | Ruländer (Grauer Burgunder)": {
+      "Rebfläche im Ertrag": {
+        "ha": 8100.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 75.8
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 610800.0
+      }
+    },
+    "2024 | Weißer Burgunder": {
+      "Rebfläche im Ertrag": {
+        "ha": 6100.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 81.1
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 496800.0
+      }
+    },
+    "2024 | Blauer Spätburgunder": {
+      "Rebfläche im Ertrag": {
+        "ha": 10900.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 67.8
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 741300.0
+      }
+    },
+    "2024 | Dornfelder": {
+      "Rebfläche im Ertrag": {
+        "ha": 6600.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 106.6
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 703200.0
+      }
+    },
+    "2024 | Blauer Portugieser": {
+      "Rebfläche im Ertrag": {
+        "ha": 2200.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 100.4
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 217000.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Rebfläche im Ertrag": {
+        "ha": 101200.0
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": 80.8
+      },
+      "Erntemenge an Weinmost": {
+        "hl": 8179200.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rebfläche im Ertrag": {
+        "ha": "<value>"
+      },
+      "Weinmostertrag je Hektar": {
+        "hl": "<value>"
+      },
+      "Erntemenge an Weinmost": {
+        "hl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2024",
+        "2024 | Weißer Riesling",
+        "2024 | Müller-Thurgau",
+        "2024 | Grüner Silvaner",
+        "2024 | Ruländer (Grauer Burgunder)",
+        "2024 | Weißer Burgunder",
+        "2024 | Blauer Spätburgunder",
+        "2024 | Dornfelder",
+        "2024 | Blauer Portugieser",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Rebfläche im Ertrag']['ha']",
+      "data['2024 | Weißer Burgunder']['Weinmostertrag je Hektar']['hl']",
+      "data['2024 | Insgesamt']['Erntemenge an Weinmost']['hl']"
+    ]
+  }
+}

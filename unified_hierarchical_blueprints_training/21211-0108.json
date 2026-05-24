@@ -1,0 +1,700 @@
+{
+  "file_name": "21211-0108.xlsx",
+  "sheet_name": "21211-0108",
+  "title": [
+    "Bestandene Abschlussprüfung: Bundesländer, Jahre, Geschlecht, Altersjahre",
+    "Berufsbildungsstatistik",
+    "Bestandene Abschlussprüfung (Anzahl)",
+    "Bundesländer Jahr Geschlecht Altersjahre"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:38:57"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | männlich | unter 17 Jahre": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | männlich | 17-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 30.0,
+        "Bayern": 147.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 12.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 6.0,
+        "Nordrhein-Westfalen": 3.0,
+        "Rheinland-Pfalz": 15.0,
+        "Saarland": 3.0,
+        "Sachsen": 21.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 6.0,
+        "Thüringen": 12.0
+      }
+    },
+    "2024 | männlich | 18-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 411.0,
+        "Bayern": 1347.0,
+        "Berlin": 39.0,
+        "Brandenburg": 54.0,
+        "Bremen": 12.0,
+        "Hamburg": 30.0,
+        "Hessen": 156.0,
+        "Mecklenburg-Vorpommern": 42.0,
+        "Niedersachsen": 159.0,
+        "Nordrhein-Westfalen": 264.0,
+        "Rheinland-Pfalz": 168.0,
+        "Saarland": 39.0,
+        "Sachsen": 159.0,
+        "Sachsen-Anhalt": 57.0,
+        "Schleswig-Holstein": 120.0,
+        "Thüringen": 111.0
+      }
+    },
+    "2024 | männlich | 19-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2784.0,
+        "Bayern": 6429.0,
+        "Berlin": 264.0,
+        "Brandenburg": 390.0,
+        "Bremen": 87.0,
+        "Hamburg": 201.0,
+        "Hessen": 855.0,
+        "Mecklenburg-Vorpommern": 288.0,
+        "Niedersachsen": 1365.0,
+        "Nordrhein-Westfalen": 2409.0,
+        "Rheinland-Pfalz": 837.0,
+        "Saarland": 147.0,
+        "Sachsen": 987.0,
+        "Sachsen-Anhalt": 438.0,
+        "Schleswig-Holstein": 537.0,
+        "Thüringen": 537.0
+      }
+    },
+    "2024 | männlich | 20-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5574.0,
+        "Bayern": 8763.0,
+        "Berlin": 642.0,
+        "Brandenburg": 930.0,
+        "Bremen": 213.0,
+        "Hamburg": 480.0,
+        "Hessen": 2025.0,
+        "Mecklenburg-Vorpommern": 699.0,
+        "Niedersachsen": 3228.0,
+        "Nordrhein-Westfalen": 5556.0,
+        "Rheinland-Pfalz": 1635.0,
+        "Saarland": 300.0,
+        "Sachsen": 2196.0,
+        "Sachsen-Anhalt": 978.0,
+        "Schleswig-Holstein": 1119.0,
+        "Thüringen": 1179.0
+      }
+    },
+    "2024 | männlich | 21-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5880.0,
+        "Bayern": 6750.0,
+        "Berlin": 798.0,
+        "Brandenburg": 984.0,
+        "Bremen": 273.0,
+        "Hamburg": 726.0,
+        "Hessen": 2388.0,
+        "Mecklenburg-Vorpommern": 765.0,
+        "Niedersachsen": 4278.0,
+        "Nordrhein-Westfalen": 8145.0,
+        "Rheinland-Pfalz": 1728.0,
+        "Saarland": 369.0,
+        "Sachsen": 2085.0,
+        "Sachsen-Anhalt": 1065.0,
+        "Schleswig-Holstein": 1344.0,
+        "Thüringen": 1047.0
+      }
+    },
+    "2024 | männlich | 22-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4674.0,
+        "Bayern": 4434.0,
+        "Berlin": 834.0,
+        "Brandenburg": 717.0,
+        "Bremen": 357.0,
+        "Hamburg": 744.0,
+        "Hessen": 2337.0,
+        "Mecklenburg-Vorpommern": 513.0,
+        "Niedersachsen": 3963.0,
+        "Nordrhein-Westfalen": 8124.0,
+        "Rheinland-Pfalz": 1509.0,
+        "Saarland": 402.0,
+        "Sachsen": 1152.0,
+        "Sachsen-Anhalt": 723.0,
+        "Schleswig-Holstein": 1281.0,
+        "Thüringen": 621.0
+      }
+    },
+    "2024 | männlich | 23-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3519.0,
+        "Bayern": 2922.0,
+        "Berlin": 708.0,
+        "Brandenburg": 501.0,
+        "Bremen": 357.0,
+        "Hamburg": 681.0,
+        "Hessen": 1818.0,
+        "Mecklenburg-Vorpommern": 333.0,
+        "Niedersachsen": 3108.0,
+        "Nordrhein-Westfalen": 6621.0,
+        "Rheinland-Pfalz": 1314.0,
+        "Saarland": 336.0,
+        "Sachsen": 780.0,
+        "Sachsen-Anhalt": 453.0,
+        "Schleswig-Holstein": 1032.0,
+        "Thüringen": 447.0
+      }
+    },
+    "2024 | männlich | 24 Jahre und mehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8763.0,
+        "Bayern": 7644.0,
+        "Berlin": 2256.0,
+        "Brandenburg": 1134.0,
+        "Bremen": 960.0,
+        "Hamburg": 2076.0,
+        "Hessen": 4944.0,
+        "Mecklenburg-Vorpommern": 774.0,
+        "Niedersachsen": 6654.0,
+        "Nordrhein-Westfalen": 17106.0,
+        "Rheinland-Pfalz": 3153.0,
+        "Saarland": 1008.0,
+        "Sachsen": 1713.0,
+        "Sachsen-Anhalt": 990.0,
+        "Schleswig-Holstein": 2673.0,
+        "Thüringen": 870.0
+      }
+    },
+    "2024 | männlich | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 31632.0,
+        "Bayern": 38433.0,
+        "Berlin": 5541.0,
+        "Brandenburg": 4707.0,
+        "Bremen": 2256.0,
+        "Hamburg": 4941.0,
+        "Hessen": 14532.0,
+        "Mecklenburg-Vorpommern": 3414.0,
+        "Niedersachsen": 22758.0,
+        "Nordrhein-Westfalen": 48225.0,
+        "Rheinland-Pfalz": 10359.0,
+        "Saarland": 2604.0,
+        "Sachsen": 9093.0,
+        "Sachsen-Anhalt": 4710.0,
+        "Schleswig-Holstein": 8115.0,
+        "Thüringen": 4821.0
+      }
+    },
+    "2024 | weiblich | unter 17 Jahre": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | weiblich | 17-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9.0,
+        "Bayern": 123.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 6.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 3.0,
+        "Nordrhein-Westfalen": 3.0,
+        "Rheinland-Pfalz": 6.0,
+        "Saarland": 3.0,
+        "Sachsen": 9.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 3.0,
+        "Thüringen": 3.0
+      }
+    },
+    "2024 | weiblich | 18-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 183.0,
+        "Bayern": 942.0,
+        "Berlin": 21.0,
+        "Brandenburg": 18.0,
+        "Bremen": 3.0,
+        "Hamburg": 12.0,
+        "Hessen": 69.0,
+        "Mecklenburg-Vorpommern": 33.0,
+        "Niedersachsen": 72.0,
+        "Nordrhein-Westfalen": 105.0,
+        "Rheinland-Pfalz": 78.0,
+        "Saarland": 18.0,
+        "Sachsen": 66.0,
+        "Sachsen-Anhalt": 30.0,
+        "Schleswig-Holstein": 45.0,
+        "Thüringen": 39.0
+      }
+    },
+    "2024 | weiblich | 19-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1662.0,
+        "Bayern": 4602.0,
+        "Berlin": 198.0,
+        "Brandenburg": 237.0,
+        "Bremen": 54.0,
+        "Hamburg": 159.0,
+        "Hessen": 504.0,
+        "Mecklenburg-Vorpommern": 201.0,
+        "Niedersachsen": 768.0,
+        "Nordrhein-Westfalen": 1314.0,
+        "Rheinland-Pfalz": 462.0,
+        "Saarland": 69.0,
+        "Sachsen": 648.0,
+        "Sachsen-Anhalt": 225.0,
+        "Schleswig-Holstein": 285.0,
+        "Thüringen": 312.0
+      }
+    },
+    "2024 | weiblich | 20-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2409.0,
+        "Bayern": 4713.0,
+        "Berlin": 375.0,
+        "Brandenburg": 312.0,
+        "Bremen": 99.0,
+        "Hamburg": 279.0,
+        "Hessen": 969.0,
+        "Mecklenburg-Vorpommern": 336.0,
+        "Niedersachsen": 1578.0,
+        "Nordrhein-Westfalen": 2256.0,
+        "Rheinland-Pfalz": 729.0,
+        "Saarland": 123.0,
+        "Sachsen": 948.0,
+        "Sachsen-Anhalt": 402.0,
+        "Schleswig-Holstein": 549.0,
+        "Thüringen": 456.0
+      }
+    },
+    "2024 | weiblich | 21-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3003.0,
+        "Bayern": 3561.0,
+        "Berlin": 552.0,
+        "Brandenburg": 414.0,
+        "Bremen": 183.0,
+        "Hamburg": 414.0,
+        "Hessen": 1341.0,
+        "Mecklenburg-Vorpommern": 321.0,
+        "Niedersachsen": 1965.0,
+        "Nordrhein-Westfalen": 4374.0,
+        "Rheinland-Pfalz": 849.0,
+        "Saarland": 201.0,
+        "Sachsen": 759.0,
+        "Sachsen-Anhalt": 402.0,
+        "Schleswig-Holstein": 717.0,
+        "Thüringen": 396.0
+      }
+    },
+    "2024 | weiblich | 22-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 3150.0,
+        "Bayern": 2523.0,
+        "Berlin": 627.0,
+        "Brandenburg": 450.0,
+        "Bremen": 261.0,
+        "Hamburg": 540.0,
+        "Hessen": 1557.0,
+        "Mecklenburg-Vorpommern": 312.0,
+        "Niedersachsen": 2484.0,
+        "Nordrhein-Westfalen": 5616.0,
+        "Rheinland-Pfalz": 1122.0,
+        "Saarland": 261.0,
+        "Sachsen": 642.0,
+        "Sachsen-Anhalt": 357.0,
+        "Schleswig-Holstein": 852.0,
+        "Thüringen": 345.0
+      }
+    },
+    "2024 | weiblich | 23-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2442.0,
+        "Bayern": 1707.0,
+        "Berlin": 516.0,
+        "Brandenburg": 321.0,
+        "Bremen": 234.0,
+        "Hamburg": 552.0,
+        "Hessen": 1242.0,
+        "Mecklenburg-Vorpommern": 213.0,
+        "Niedersachsen": 2028.0,
+        "Nordrhein-Westfalen": 4347.0,
+        "Rheinland-Pfalz": 903.0,
+        "Saarland": 201.0,
+        "Sachsen": 501.0,
+        "Sachsen-Anhalt": 210.0,
+        "Schleswig-Holstein": 732.0,
+        "Thüringen": 276.0
+      }
+    },
+    "2024 | weiblich | 24 Jahre und mehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5145.0,
+        "Bayern": 4497.0,
+        "Berlin": 1479.0,
+        "Brandenburg": 615.0,
+        "Bremen": 540.0,
+        "Hamburg": 1323.0,
+        "Hessen": 2958.0,
+        "Mecklenburg-Vorpommern": 480.0,
+        "Niedersachsen": 3792.0,
+        "Nordrhein-Westfalen": 9303.0,
+        "Rheinland-Pfalz": 1863.0,
+        "Saarland": 522.0,
+        "Sachsen": 972.0,
+        "Sachsen-Anhalt": 471.0,
+        "Schleswig-Holstein": 1497.0,
+        "Thüringen": 498.0
+      }
+    },
+    "2024 | weiblich | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 18003.0,
+        "Bayern": 22668.0,
+        "Berlin": 3765.0,
+        "Brandenburg": 2367.0,
+        "Bremen": 1377.0,
+        "Hamburg": 3276.0,
+        "Hessen": 8643.0,
+        "Mecklenburg-Vorpommern": 1899.0,
+        "Niedersachsen": 12690.0,
+        "Nordrhein-Westfalen": 27318.0,
+        "Rheinland-Pfalz": 6009.0,
+        "Saarland": 1395.0,
+        "Sachsen": 4545.0,
+        "Sachsen-Anhalt": 2103.0,
+        "Schleswig-Holstein": 4683.0,
+        "Thüringen": 2325.0
+      }
+    },
+    "2024 | Insgesamt | unter 17 Jahre": {
+      "Bundesländer": {
+        "Baden-Württemberg": 0.0,
+        "Bayern": 0.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 0.0,
+        "Mecklenburg-Vorpommern": 0.0,
+        "Niedersachsen": 0.0,
+        "Nordrhein-Westfalen": 0.0,
+        "Rheinland-Pfalz": 0.0,
+        "Saarland": 0.0,
+        "Sachsen": 0.0,
+        "Sachsen-Anhalt": 0.0,
+        "Schleswig-Holstein": 0.0,
+        "Thüringen": 0.0
+      }
+    },
+    "2024 | Insgesamt | 17-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 39.0,
+        "Bayern": 267.0,
+        "Berlin": 0.0,
+        "Brandenburg": 0.0,
+        "Bremen": 0.0,
+        "Hamburg": 0.0,
+        "Hessen": 18.0,
+        "Mecklenburg-Vorpommern": 3.0,
+        "Niedersachsen": 9.0,
+        "Nordrhein-Westfalen": 6.0,
+        "Rheinland-Pfalz": 21.0,
+        "Saarland": 6.0,
+        "Sachsen": 30.0,
+        "Sachsen-Anhalt": 6.0,
+        "Schleswig-Holstein": 12.0,
+        "Thüringen": 12.0
+      }
+    },
+    "2024 | Insgesamt | 18-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 594.0,
+        "Bayern": 2289.0,
+        "Berlin": 57.0,
+        "Brandenburg": 72.0,
+        "Bremen": 18.0,
+        "Hamburg": 42.0,
+        "Hessen": 225.0,
+        "Mecklenburg-Vorpommern": 75.0,
+        "Niedersachsen": 228.0,
+        "Nordrhein-Westfalen": 369.0,
+        "Rheinland-Pfalz": 246.0,
+        "Saarland": 57.0,
+        "Sachsen": 225.0,
+        "Sachsen-Anhalt": 87.0,
+        "Schleswig-Holstein": 165.0,
+        "Thüringen": 153.0
+      }
+    },
+    "2024 | Insgesamt | 19-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4446.0,
+        "Bayern": 11031.0,
+        "Berlin": 462.0,
+        "Brandenburg": 627.0,
+        "Bremen": 141.0,
+        "Hamburg": 360.0,
+        "Hessen": 1359.0,
+        "Mecklenburg-Vorpommern": 486.0,
+        "Niedersachsen": 2133.0,
+        "Nordrhein-Westfalen": 3723.0,
+        "Rheinland-Pfalz": 1299.0,
+        "Saarland": 216.0,
+        "Sachsen": 1635.0,
+        "Sachsen-Anhalt": 663.0,
+        "Schleswig-Holstein": 822.0,
+        "Thüringen": 846.0
+      }
+    },
+    "2024 | Insgesamt | 20-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7983.0,
+        "Bayern": 13476.0,
+        "Berlin": 1017.0,
+        "Brandenburg": 1242.0,
+        "Bremen": 312.0,
+        "Hamburg": 759.0,
+        "Hessen": 2991.0,
+        "Mecklenburg-Vorpommern": 1035.0,
+        "Niedersachsen": 4806.0,
+        "Nordrhein-Westfalen": 7809.0,
+        "Rheinland-Pfalz": 2364.0,
+        "Saarland": 423.0,
+        "Sachsen": 3141.0,
+        "Sachsen-Anhalt": 1380.0,
+        "Schleswig-Holstein": 1668.0,
+        "Thüringen": 1635.0
+      }
+    },
+    "2024 | Insgesamt | 21-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8883.0,
+        "Bayern": 10314.0,
+        "Berlin": 1353.0,
+        "Brandenburg": 1398.0,
+        "Bremen": 456.0,
+        "Hamburg": 1140.0,
+        "Hessen": 3729.0,
+        "Mecklenburg-Vorpommern": 1086.0,
+        "Niedersachsen": 6240.0,
+        "Nordrhein-Westfalen": 12516.0,
+        "Rheinland-Pfalz": 2577.0,
+        "Saarland": 570.0,
+        "Sachsen": 2844.0,
+        "Sachsen-Anhalt": 1467.0,
+        "Schleswig-Holstein": 2061.0,
+        "Thüringen": 1443.0
+      }
+    },
+    "2024 | Insgesamt | 22-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 7821.0,
+        "Bayern": 6957.0,
+        "Berlin": 1461.0,
+        "Brandenburg": 1164.0,
+        "Bremen": 618.0,
+        "Hamburg": 1284.0,
+        "Hessen": 3894.0,
+        "Mecklenburg-Vorpommern": 828.0,
+        "Niedersachsen": 6447.0,
+        "Nordrhein-Westfalen": 13740.0,
+        "Rheinland-Pfalz": 2631.0,
+        "Saarland": 663.0,
+        "Sachsen": 1794.0,
+        "Sachsen-Anhalt": 1083.0,
+        "Schleswig-Holstein": 2133.0,
+        "Thüringen": 966.0
+      }
+    },
+    "2024 | Insgesamt | 23-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5961.0,
+        "Bayern": 4629.0,
+        "Berlin": 1224.0,
+        "Brandenburg": 822.0,
+        "Bremen": 591.0,
+        "Hamburg": 1233.0,
+        "Hessen": 3057.0,
+        "Mecklenburg-Vorpommern": 546.0,
+        "Niedersachsen": 5136.0,
+        "Nordrhein-Westfalen": 10968.0,
+        "Rheinland-Pfalz": 2217.0,
+        "Saarland": 537.0,
+        "Sachsen": 1281.0,
+        "Sachsen-Anhalt": 663.0,
+        "Schleswig-Holstein": 1767.0,
+        "Thüringen": 723.0
+      }
+    },
+    "2024 | Insgesamt | 24 Jahre und mehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13908.0,
+        "Bayern": 12141.0,
+        "Berlin": 3735.0,
+        "Brandenburg": 1752.0,
+        "Bremen": 1500.0,
+        "Hamburg": 3399.0,
+        "Hessen": 7902.0,
+        "Mecklenburg-Vorpommern": 1254.0,
+        "Niedersachsen": 10446.0,
+        "Nordrhein-Westfalen": 26409.0,
+        "Rheinland-Pfalz": 5016.0,
+        "Saarland": 1527.0,
+        "Sachsen": 2688.0,
+        "Sachsen-Anhalt": 1461.0,
+        "Schleswig-Holstein": 4170.0,
+        "Thüringen": 1368.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 49632.0,
+        "Bayern": 61101.0,
+        "Berlin": 9306.0,
+        "Brandenburg": 7077.0,
+        "Bremen": 3633.0,
+        "Hamburg": 8217.0,
+        "Hessen": 23178.0,
+        "Mecklenburg-Vorpommern": 5313.0,
+        "Niedersachsen": 35448.0,
+        "Nordrhein-Westfalen": 75543.0,
+        "Rheinland-Pfalz": 16368.0,
+        "Saarland": 3999.0,
+        "Sachsen": 13638.0,
+        "Sachsen-Anhalt": 6813.0,
+        "Schleswig-Holstein": 12798.0,
+        "Thüringen": 7146.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 31,
+      "total_count": 31,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | männlich | unter 17 Jahre",
+        "2024 | männlich | 17-Jährige",
+        "2024 | männlich | 18-Jährige",
+        "2024 | männlich | 19-Jährige",
+        "2024 | männlich | 20-Jährige",
+        "2024 | männlich | 21-Jährige",
+        "2024 | männlich | 22-Jährige",
+        "2024 | männlich | 23-Jährige",
+        "2024 | männlich | 24 Jahre und mehr",
+        "2024 | männlich | Insgesamt",
+        "2024 | weiblich | unter 17 Jahre",
+        "2024 | weiblich | 17-Jährige",
+        "2024 | weiblich | 18-Jährige",
+        "2024 | weiblich | 19-Jährige",
+        "2024 | weiblich | 20-Jährige",
+        "2024 | weiblich | 21-Jährige",
+        "2024 | weiblich | 22-Jährige",
+        "2024 | weiblich | 23-Jährige",
+        "2024 | weiblich | 24 Jahre und mehr",
+        "2024 | weiblich | Insgesamt",
+        "2024 | Insgesamt | unter 17 Jahre",
+        "2024 | Insgesamt | 17-Jährige",
+        "2024 | Insgesamt | 18-Jährige",
+        "2024 | Insgesamt | 19-Jährige",
+        "2024 | Insgesamt | 20-Jährige",
+        "2024 | Insgesamt | 21-Jährige",
+        "2024 | Insgesamt | 22-Jährige",
+        "2024 | Insgesamt | 23-Jährige",
+        "2024 | Insgesamt | 24 Jahre und mehr",
+        "2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | weiblich | 20-Jährige']['Bundesländer']['Niedersachsen']",
+      "data['2024 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

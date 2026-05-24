@@ -1,0 +1,934 @@
+{
+  "file_name": "71311-0001.xlsx",
+  "sheet_name": "71311-0001",
+  "title": [
+    "Schulden beim nicht-öffentlichen Bereich: Deutschland, Stichtag zum Quartalsende, Ebenen des öffentlichen Gesamthaushalts, Haushalte, Schuldenarten",
+    "Vierteljährl. Schulden d. öffentl. Gesamthaushalts",
+    "Deutschland",
+    "Schulden beim nicht-öffentlichen Bereich (Mill. EUR)",
+    "Ebenen des öffentlichen Gesamthaushalts Haushalte Schuldenarten Stichtag zum Quartalsende"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 20:54:39"
+  ],
+  "data": {
+    "Bund | Kernhaushalt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1324116.0,
+        "31.03.2023": 1359164.0,
+        "30.06.2023": 1389573.0,
+        "30.09.2023": 1432454.0,
+        "31.12.2023": 1421838.0,
+        "31.03.2024": 1500862.0,
+        "30.06.2024": 1500033.0,
+        "30.09.2024": 1523652.0,
+        "31.12.2024": 1536905.0,
+        "31.03.2025": 1543336.0
+      }
+    },
+    "Bund | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 34548.0,
+        "31.03.2023": 53536.0,
+        "30.06.2023": 37883.0,
+        "30.09.2023": 30866.0,
+        "31.12.2023": 31908.0,
+        "31.03.2024": 30214.0,
+        "30.06.2024": 26284.0,
+        "30.09.2024": 24538.0,
+        "31.12.2024": 20300.0,
+        "31.03.2025": 20323.0
+      }
+    },
+    "Bund | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 54757.0,
+        "31.03.2023": 18470.0,
+        "30.06.2023": 18619.0,
+        "30.09.2023": 18285.0,
+        "31.12.2023": 18224.0,
+        "31.03.2024": 19856.0,
+        "30.06.2024": 20057.0,
+        "30.09.2024": 20468.0,
+        "31.12.2024": 26178.0,
+        "31.03.2025": 20471.0
+      }
+    },
+    "Bund | Kernhaushalt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1413421.0,
+        "31.03.2023": 1431170.0,
+        "30.06.2023": 1446075.0,
+        "30.09.2023": 1481606.0,
+        "31.12.2023": 1471970.0,
+        "31.03.2024": 1550933.0,
+        "30.06.2024": 1546374.0,
+        "30.09.2024": 1568658.0,
+        "31.12.2024": 1583384.0,
+        "31.03.2025": 1584130.0
+      }
+    },
+    "Bund | Extrahaushalte | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 202556.0,
+        "31.03.2023": 224051.0,
+        "30.06.2023": 219315.0,
+        "30.09.2023": 218221.0,
+        "31.12.2023": 220225.0,
+        "31.03.2024": 148068.0,
+        "30.06.2024": 147008.0,
+        "30.09.2024": 146657.0,
+        "31.12.2024": 145608.0,
+        "31.03.2025": 145437.0
+      }
+    },
+    "Bund | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 372.0,
+        "31.03.2023": 391.0,
+        "30.06.2023": 313.0,
+        "30.09.2023": 250.0,
+        "31.12.2023": 400.0,
+        "31.03.2024": 246.0,
+        "30.06.2024": 258.0,
+        "30.09.2024": 272.0,
+        "31.12.2024": 154.0,
+        "31.03.2025": 186.0
+      }
+    },
+    "Bund | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 4008.0,
+        "31.03.2023": 3989.0,
+        "30.06.2023": 3828.0,
+        "30.09.2023": 3788.0,
+        "31.12.2023": 3788.0,
+        "31.03.2024": 3658.0,
+        "30.06.2024": 3602.0,
+        "30.09.2024": 3518.0,
+        "31.12.2024": 3552.0,
+        "31.03.2025": 3663.0
+      }
+    },
+    "Bund | Extrahaushalte | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 206936.0,
+        "31.03.2023": 228431.0,
+        "30.06.2023": 223456.0,
+        "30.09.2023": 222259.0,
+        "31.12.2023": 224414.0,
+        "31.03.2024": 151972.0,
+        "30.06.2024": 150868.0,
+        "30.09.2024": 150446.0,
+        "31.12.2024": 149314.0,
+        "31.03.2025": 149287.0
+      }
+    },
+    "Bund | Insgesamt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1526672.0,
+        "31.03.2023": 1583215.0,
+        "30.06.2023": 1608888.0,
+        "30.09.2023": 1650675.0,
+        "31.12.2023": 1642063.0,
+        "31.03.2024": 1648931.0,
+        "30.06.2024": 1647040.0,
+        "30.09.2024": 1670309.0,
+        "31.12.2024": 1682514.0,
+        "31.03.2025": 1688773.0
+      }
+    },
+    "Bund | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 34920.0,
+        "31.03.2023": 53927.0,
+        "30.06.2023": 38196.0,
+        "30.09.2023": 31116.0,
+        "31.12.2023": 32308.0,
+        "31.03.2024": 30460.0,
+        "30.06.2024": 26542.0,
+        "30.09.2024": 24810.0,
+        "31.12.2024": 20454.0,
+        "31.03.2025": 20510.0
+      }
+    },
+    "Bund | Insgesamt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 58765.0,
+        "31.03.2023": 22458.0,
+        "30.06.2023": 22447.0,
+        "30.09.2023": 22073.0,
+        "31.12.2023": 22013.0,
+        "31.03.2024": 23514.0,
+        "30.06.2024": 23659.0,
+        "30.09.2024": 23985.0,
+        "31.12.2024": 29730.0,
+        "31.03.2025": 24134.0
+      }
+    },
+    "Bund | Insgesamt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1620357.0,
+        "31.03.2023": 1659600.0,
+        "30.06.2023": 1669531.0,
+        "30.09.2023": 1703865.0,
+        "31.12.2023": 1696384.0,
+        "31.03.2024": 1702905.0,
+        "30.06.2024": 1697241.0,
+        "30.09.2024": 1719104.0,
+        "31.12.2024": 1732698.0,
+        "31.03.2025": 1733417.0
+      }
+    },
+    "Länder | Kernhaushalt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 418013.0,
+        "31.03.2023": 416169.0,
+        "30.06.2023": 411353.0,
+        "30.09.2023": 411754.0,
+        "31.12.2023": 408675.0,
+        "31.03.2024": 421534.0,
+        "30.06.2024": 422213.0,
+        "30.09.2024": 424480.0,
+        "31.12.2024": 425323.0,
+        "31.03.2025": 437675.0
+      }
+    },
+    "Länder | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 3287.0,
+        "31.03.2023": 2813.0,
+        "30.06.2023": 2975.0,
+        "30.09.2023": 2908.0,
+        "31.12.2023": 2370.0,
+        "31.03.2024": 2586.0,
+        "30.06.2024": 2398.0,
+        "30.09.2024": 1985.0,
+        "31.12.2024": 3208.0,
+        "31.03.2025": 3292.0
+      }
+    },
+    "Länder | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 141666.0,
+        "31.03.2023": 139529.0,
+        "30.06.2023": 137970.0,
+        "30.09.2023": 137947.0,
+        "31.12.2023": 137309.0,
+        "31.03.2024": 133286.0,
+        "30.06.2024": 133038.0,
+        "30.09.2024": 133426.0,
+        "31.12.2024": 131098.0,
+        "31.03.2025": 129993.0
+      }
+    },
+    "Länder | Kernhaushalt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 562967.0,
+        "31.03.2023": 558511.0,
+        "30.06.2023": 552299.0,
+        "30.09.2023": 552609.0,
+        "31.12.2023": 548354.0,
+        "31.03.2024": 557406.0,
+        "30.06.2024": 557649.0,
+        "30.09.2024": 559891.0,
+        "31.12.2024": 559629.0,
+        "31.03.2025": 570960.0
+      }
+    },
+    "Länder | Extrahaushalte | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 22997.0,
+        "31.03.2023": 24645.0,
+        "30.06.2023": 22834.0,
+        "30.09.2023": 23075.0,
+        "31.12.2023": 22321.0,
+        "31.03.2024": 22479.0,
+        "30.06.2024": 22515.0,
+        "30.09.2024": 22333.0,
+        "31.12.2024": 22737.0,
+        "31.03.2025": 21566.0
+      }
+    },
+    "Länder | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1116.0,
+        "31.03.2023": 1067.0,
+        "30.06.2023": 1312.0,
+        "30.09.2023": 1329.0,
+        "31.12.2023": 1093.0,
+        "31.03.2024": 1161.0,
+        "30.06.2024": 1235.0,
+        "30.09.2024": 1101.0,
+        "31.12.2024": 1025.0,
+        "31.03.2025": 1035.0
+      }
+    },
+    "Länder | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 20098.0,
+        "31.03.2023": 19918.0,
+        "30.06.2023": 21686.0,
+        "30.09.2023": 21445.0,
+        "31.12.2023": 23650.0,
+        "31.03.2024": 21287.0,
+        "30.06.2024": 22296.0,
+        "30.09.2024": 22761.0,
+        "31.12.2024": 23491.0,
+        "31.03.2025": 21880.0
+      }
+    },
+    "Länder | Extrahaushalte | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 44210.0,
+        "31.03.2023": 45630.0,
+        "30.06.2023": 45832.0,
+        "30.09.2023": 45849.0,
+        "31.12.2023": 47064.0,
+        "31.03.2024": 44928.0,
+        "30.06.2024": 46047.0,
+        "30.09.2024": 46194.0,
+        "31.12.2024": 47253.0,
+        "31.03.2025": 44481.0
+      }
+    },
+    "Länder | Insgesamt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 441009.0,
+        "31.03.2023": 440814.0,
+        "30.06.2023": 434187.0,
+        "30.09.2023": 434830.0,
+        "31.12.2023": 430996.0,
+        "31.03.2024": 444013.0,
+        "30.06.2024": 444729.0,
+        "30.09.2024": 446813.0,
+        "31.12.2024": 448060.0,
+        "31.03.2025": 459241.0
+      }
+    },
+    "Länder | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 4403.0,
+        "31.03.2023": 3880.0,
+        "30.06.2023": 4287.0,
+        "30.09.2023": 4237.0,
+        "31.12.2023": 3463.0,
+        "31.03.2024": 3747.0,
+        "30.06.2024": 3633.0,
+        "30.09.2024": 3086.0,
+        "31.12.2024": 4234.0,
+        "31.03.2025": 4327.0
+      }
+    },
+    "Länder | Insgesamt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 161764.0,
+        "31.03.2023": 159447.0,
+        "30.06.2023": 159657.0,
+        "30.09.2023": 159392.0,
+        "31.12.2023": 160959.0,
+        "31.03.2024": 154574.0,
+        "30.06.2024": 155334.0,
+        "30.09.2024": 156186.0,
+        "31.12.2024": 154588.0,
+        "31.03.2025": 151873.0
+      }
+    },
+    "Länder | Insgesamt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 607177.0,
+        "31.03.2023": 604141.0,
+        "30.06.2023": 598131.0,
+        "30.09.2023": 598458.0,
+        "31.12.2023": 595418.0,
+        "31.03.2024": 602333.0,
+        "30.06.2024": 603695.0,
+        "30.09.2024": 606086.0,
+        "31.12.2024": 606882.0,
+        "31.03.2025": 615441.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Kernhaushalt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2876.0,
+        "31.03.2023": 2876.0,
+        "30.06.2023": 2944.0,
+        "30.09.2023": 2818.0,
+        "31.12.2023": 2877.0,
+        "31.03.2024": 2716.0,
+        "30.06.2024": 2595.0,
+        "30.09.2024": 2916.0,
+        "31.12.2024": 2768.0,
+        "31.03.2025": 2491.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 27495.0,
+        "31.03.2023": 28837.0,
+        "30.06.2023": 29260.0,
+        "30.09.2023": 28964.0,
+        "31.12.2023": 27014.0,
+        "31.03.2024": 29073.0,
+        "30.06.2024": 29335.0,
+        "30.09.2024": 30108.0,
+        "31.12.2024": 29216.0,
+        "31.03.2025": 32867.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 91673.0,
+        "31.03.2023": 92700.0,
+        "30.06.2023": 93784.0,
+        "30.09.2023": 94543.0,
+        "31.12.2023": 98345.0,
+        "31.03.2024": 99900.0,
+        "30.06.2024": 101755.0,
+        "30.09.2024": 103908.0,
+        "31.12.2024": 109983.0,
+        "31.03.2025": 112116.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Kernhaushalt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 122044.0,
+        "31.03.2023": 124413.0,
+        "30.06.2023": 125988.0,
+        "30.09.2023": 126325.0,
+        "31.12.2023": 128236.0,
+        "31.03.2024": 131690.0,
+        "30.06.2024": 133685.0,
+        "30.09.2024": 136932.0,
+        "31.12.2024": 141967.0,
+        "31.03.2025": 147475.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Extrahaushalte | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 7.0,
+        "31.03.2023": 7.0,
+        "30.06.2023": 45.0,
+        "30.09.2023": 7.0,
+        "31.12.2023": 7.0,
+        "31.03.2024": 7.0,
+        "30.06.2024": 7.0,
+        "30.09.2024": 1.0,
+        "31.12.2024": 0.0,
+        "31.03.2025": 2.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 615.0,
+        "31.03.2023": 675.0,
+        "30.06.2023": 2067.0,
+        "30.09.2023": 2095.0,
+        "31.12.2023": 1948.0,
+        "31.03.2024": 1946.0,
+        "30.06.2024": 1859.0,
+        "30.09.2024": 2237.0,
+        "31.12.2024": 2571.0,
+        "31.03.2025": 1880.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 17451.0,
+        "31.03.2023": 17777.0,
+        "30.06.2023": 21721.0,
+        "30.09.2023": 23015.0,
+        "31.12.2023": 23675.0,
+        "31.03.2024": 22567.0,
+        "30.06.2024": 23542.0,
+        "30.09.2024": 24147.0,
+        "31.12.2024": 24827.0,
+        "31.03.2025": 25056.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Extrahaushalte | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 18073.0,
+        "31.03.2023": 18458.0,
+        "30.06.2023": 23832.0,
+        "30.09.2023": 25117.0,
+        "31.12.2023": 25630.0,
+        "31.03.2024": 24520.0,
+        "30.06.2024": 25408.0,
+        "30.09.2024": 26385.0,
+        "31.12.2024": 27399.0,
+        "31.03.2025": 26938.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Insgesamt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2883.0,
+        "31.03.2023": 2883.0,
+        "30.06.2023": 2988.0,
+        "30.09.2023": 2825.0,
+        "31.12.2023": 2884.0,
+        "31.03.2024": 2723.0,
+        "30.06.2024": 2602.0,
+        "30.09.2024": 2917.0,
+        "31.12.2024": 2769.0,
+        "31.03.2025": 2493.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 28110.0,
+        "31.03.2023": 29511.0,
+        "30.06.2023": 31327.0,
+        "30.09.2023": 31059.0,
+        "31.12.2023": 28962.0,
+        "31.03.2024": 31019.0,
+        "30.06.2024": 31193.0,
+        "30.09.2024": 32345.0,
+        "31.12.2024": 31787.0,
+        "31.03.2025": 34747.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Insgesamt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 109124.0,
+        "31.03.2023": 110477.0,
+        "30.06.2023": 115505.0,
+        "30.09.2023": 117557.0,
+        "31.12.2023": 122021.0,
+        "31.03.2024": 122468.0,
+        "30.06.2024": 125297.0,
+        "30.09.2024": 128056.0,
+        "31.12.2024": 134811.0,
+        "31.03.2025": 137172.0
+      }
+    },
+    "Gemeinden / Gemeindeverbände | Insgesamt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 140117.0,
+        "31.03.2023": 142871.0,
+        "30.06.2023": 149820.0,
+        "30.09.2023": 151442.0,
+        "31.12.2023": 153866.0,
+        "31.03.2024": 156210.0,
+        "30.06.2024": 159093.0,
+        "30.09.2024": 163317.0,
+        "31.12.2024": 169366.0,
+        "31.03.2025": 174412.0
+      }
+    },
+    "Sozialversicherung | Kernhaushalt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": "-",
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": "-",
+        "30.09.2024": "-",
+        "31.12.2024": "-",
+        "31.03.2025": "-"
+      }
+    },
+    "Sozialversicherung | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": "-",
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": 19.0,
+        "30.09.2024": 19.0,
+        "31.12.2024": 19.0,
+        "31.03.2025": 19.0
+      }
+    },
+    "Sozialversicherung | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 35.0,
+        "31.03.2023": 35.0,
+        "30.06.2023": 10.0,
+        "30.09.2023": 10.0,
+        "31.12.2023": 10.0,
+        "31.03.2024": 10.0,
+        "30.06.2024": 9.0,
+        "30.09.2024": 9.0,
+        "31.12.2024": 9.0,
+        "31.03.2025": 9.0
+      }
+    },
+    "Sozialversicherung | Kernhaushalt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 35.0,
+        "31.03.2023": 35.0,
+        "30.06.2023": 10.0,
+        "30.09.2023": 10.0,
+        "31.12.2023": 10.0,
+        "31.03.2024": 10.0,
+        "30.06.2024": 28.0,
+        "30.09.2024": 28.0,
+        "31.12.2024": 28.0,
+        "31.03.2025": 28.0
+      }
+    },
+    "Sozialversicherung | Extrahaushalte | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": "-",
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": "-",
+        "30.09.2024": "-",
+        "31.12.2024": "-",
+        "31.03.2025": "-"
+      }
+    },
+    "Sozialversicherung | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 0.0,
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": 11.0,
+        "30.09.2024": 11.0,
+        "31.12.2024": 10.0,
+        "31.03.2025": 10.0
+      }
+    },
+    "Sozialversicherung | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1.0,
+        "31.03.2023": 1.0,
+        "30.06.2023": 1.0,
+        "30.09.2023": 13.0,
+        "31.12.2023": 13.0,
+        "31.03.2024": 12.0,
+        "30.06.2024": 1.0,
+        "30.09.2024": 1.0,
+        "31.12.2024": "-",
+        "31.03.2025": "-"
+      }
+    },
+    "Sozialversicherung | Extrahaushalte | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2.0,
+        "31.03.2023": 1.0,
+        "30.06.2023": 1.0,
+        "30.09.2023": 13.0,
+        "31.12.2023": 13.0,
+        "31.03.2024": 12.0,
+        "30.06.2024": 12.0,
+        "30.09.2024": 12.0,
+        "31.12.2024": 10.0,
+        "31.03.2025": 10.0
+      }
+    },
+    "Sozialversicherung | Insgesamt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": "-",
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": "-",
+        "30.09.2024": "-",
+        "31.12.2024": "-",
+        "31.03.2025": "-"
+      }
+    },
+    "Sozialversicherung | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 0.0,
+        "31.03.2023": "-",
+        "30.06.2023": "-",
+        "30.09.2023": "-",
+        "31.12.2023": "-",
+        "31.03.2024": "-",
+        "30.06.2024": 31.0,
+        "30.09.2024": 30.0,
+        "31.12.2024": 30.0,
+        "31.03.2025": 29.0
+      }
+    },
+    "Sozialversicherung | Insgesamt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 36.0,
+        "31.03.2023": 36.0,
+        "30.06.2023": 11.0,
+        "30.09.2023": 23.0,
+        "31.12.2023": 22.0,
+        "31.03.2024": 22.0,
+        "30.06.2024": 10.0,
+        "30.09.2024": 10.0,
+        "31.12.2024": 9.0,
+        "31.03.2025": 9.0
+      }
+    },
+    "Sozialversicherung | Insgesamt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 36.0,
+        "31.03.2023": 36.0,
+        "30.06.2023": 11.0,
+        "30.09.2023": 23.0,
+        "31.12.2023": 22.0,
+        "31.03.2024": 22.0,
+        "30.06.2024": 41.0,
+        "30.09.2024": 40.0,
+        "31.12.2024": 39.0,
+        "31.03.2025": 38.0
+      }
+    },
+    "Insgesamt | Kernhaushalt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1745005.0,
+        "31.03.2023": 1778209.0,
+        "30.06.2023": 1803870.0,
+        "30.09.2023": 1847027.0,
+        "31.12.2023": 1833390.0,
+        "31.03.2024": 1925113.0,
+        "30.06.2024": 1924841.0,
+        "30.09.2024": 1951049.0,
+        "31.12.2024": 1964997.0,
+        "31.03.2025": 1983502.0
+      }
+    },
+    "Insgesamt | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 65331.0,
+        "31.03.2023": 85186.0,
+        "30.06.2023": 70118.0,
+        "30.09.2023": 62738.0,
+        "31.12.2023": 61291.0,
+        "31.03.2024": 61873.0,
+        "30.06.2024": 58036.0,
+        "30.09.2024": 56651.0,
+        "31.12.2024": 52744.0,
+        "31.03.2025": 56502.0
+      }
+    },
+    "Insgesamt | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 288131.0,
+        "31.03.2023": 250734.0,
+        "30.06.2023": 250383.0,
+        "30.09.2023": 250784.0,
+        "31.12.2023": 253889.0,
+        "31.03.2024": 253053.0,
+        "30.06.2024": 254858.0,
+        "30.09.2024": 257811.0,
+        "31.12.2024": 267268.0,
+        "31.03.2025": 262589.0
+      }
+    },
+    "Insgesamt | Kernhaushalt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2098466.0,
+        "31.03.2023": 2114128.0,
+        "30.06.2023": 2124371.0,
+        "30.09.2023": 2160550.0,
+        "31.12.2023": 2148570.0,
+        "31.03.2024": 2240038.0,
+        "30.06.2024": 2237736.0,
+        "30.09.2024": 2265510.0,
+        "31.12.2024": 2285008.0,
+        "31.03.2025": 2302593.0
+      }
+    },
+    "Insgesamt | Extrahaushalte | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 225560.0,
+        "31.03.2023": 248703.0,
+        "30.06.2023": 242194.0,
+        "30.09.2023": 241303.0,
+        "31.12.2023": 242553.0,
+        "31.03.2024": 170554.0,
+        "30.06.2024": 169529.0,
+        "30.09.2024": 168990.0,
+        "31.12.2024": 168345.0,
+        "31.03.2025": 167005.0
+      }
+    },
+    "Insgesamt | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2103.0,
+        "31.03.2023": 2133.0,
+        "30.06.2023": 3692.0,
+        "30.09.2023": 3674.0,
+        "31.12.2023": 3441.0,
+        "31.03.2024": 3353.0,
+        "30.06.2024": 3363.0,
+        "30.09.2024": 3620.0,
+        "31.12.2024": 3761.0,
+        "31.03.2025": 3111.0
+      }
+    },
+    "Insgesamt | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 41559.0,
+        "31.03.2023": 41685.0,
+        "30.06.2023": 47236.0,
+        "30.09.2023": 48261.0,
+        "31.12.2023": 51126.0,
+        "31.03.2024": 47525.0,
+        "30.06.2024": 49442.0,
+        "30.09.2024": 50427.0,
+        "31.12.2024": 51870.0,
+        "31.03.2025": 50599.0
+      }
+    },
+    "Insgesamt | Extrahaushalte | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 269221.0,
+        "31.03.2023": 292521.0,
+        "30.06.2023": 293122.0,
+        "30.09.2023": 293238.0,
+        "31.12.2023": 297120.0,
+        "31.03.2024": 221433.0,
+        "30.06.2024": 222334.0,
+        "30.09.2024": 223038.0,
+        "31.12.2024": 223976.0,
+        "31.03.2025": 220716.0
+      }
+    },
+    "Insgesamt | Insgesamt | Wertpapierschulden": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 1970565.0,
+        "31.03.2023": 2026911.0,
+        "30.06.2023": 2046063.0,
+        "30.09.2023": 2088330.0,
+        "31.12.2023": 2075943.0,
+        "31.03.2024": 2095667.0,
+        "30.06.2024": 2094371.0,
+        "30.09.2024": 2120039.0,
+        "31.12.2024": 2133342.0,
+        "31.03.2025": 2150507.0
+      }
+    },
+    "Insgesamt | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 67433.0,
+        "31.03.2023": 87319.0,
+        "30.06.2023": 73810.0,
+        "30.09.2023": 66412.0,
+        "31.12.2023": 64732.0,
+        "31.03.2024": 65226.0,
+        "30.06.2024": 61399.0,
+        "30.09.2024": 60271.0,
+        "31.12.2024": 56505.0,
+        "31.03.2025": 59614.0
+      }
+    },
+    "Insgesamt | Insgesamt | Kredite beim nicht-öffentlichen Bereich": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 329689.0,
+        "31.03.2023": 292419.0,
+        "30.06.2023": 297620.0,
+        "30.09.2023": 299045.0,
+        "31.12.2023": 305015.0,
+        "31.03.2024": 300578.0,
+        "30.06.2024": 304301.0,
+        "30.09.2024": 308237.0,
+        "31.12.2024": 319138.0,
+        "31.03.2025": 313188.0
+      }
+    },
+    "Insgesamt | Insgesamt | Insgesamt": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": 2367687.0,
+        "31.03.2023": 2406649.0,
+        "30.06.2023": 2417493.0,
+        "30.09.2023": 2453788.0,
+        "31.12.2023": 2445691.0,
+        "31.03.2024": 2461471.0,
+        "30.06.2024": 2460070.0,
+        "30.09.2024": 2488548.0,
+        "31.12.2024": 2508985.0,
+        "31.03.2025": 2523308.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Stichtag zum Quartalsende": {
+        "31.12.2022": "<value>",
+        "31.03.2023": "<value>",
+        "30.06.2023": "<value>",
+        "30.09.2023": "<value>",
+        "31.12.2023": "<value>",
+        "31.03.2024": "<value>",
+        "30.06.2024": "<value>",
+        "30.09.2024": "<value>",
+        "31.12.2024": "<value>",
+        "31.03.2025": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 60,
+      "sampled_headers": [
+        "Bund | Kernhaushalt | Wertpapierschulden",
+        "Bund | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Bund | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich",
+        "Bund | Kernhaushalt | Insgesamt",
+        "Bund | Extrahaushalte | Wertpapierschulden",
+        "Bund | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Bund | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich",
+        "Bund | Extrahaushalte | Insgesamt",
+        "Bund | Insgesamt | Wertpapierschulden",
+        "Bund | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Bund | Insgesamt | Kredite beim nicht-öffentlichen Bereich",
+        "Bund | Insgesamt | Insgesamt",
+        "Länder | Kernhaushalt | Wertpapierschulden",
+        "Länder | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Länder | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich",
+        "Länder | Kernhaushalt | Insgesamt",
+        "Länder | Extrahaushalte | Wertpapierschulden",
+        "Länder | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Länder | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich",
+        "Länder | Extrahaushalte | Insgesamt",
+        "Länder | Insgesamt | Wertpapierschulden",
+        "Länder | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Länder | Insgesamt | Kredite beim nicht-öffentlichen Bereich",
+        "Länder | Insgesamt | Insgesamt",
+        "Gemeinden / Gemeindeverbände | Kernhaushalt | Wertpapierschulden",
+        "Gemeinden / Gemeindeverbände | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Kernhaushalt | Insgesamt",
+        "Gemeinden / Gemeindeverbände | Extrahaushalte | Wertpapierschulden",
+        "Gemeinden / Gemeindeverbände | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Extrahaushalte | Insgesamt",
+        "Gemeinden / Gemeindeverbände | Insgesamt | Wertpapierschulden",
+        "Gemeinden / Gemeindeverbände | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Insgesamt | Kredite beim nicht-öffentlichen Bereich",
+        "Gemeinden / Gemeindeverbände | Insgesamt | Insgesamt",
+        "Sozialversicherung | Kernhaushalt | Wertpapierschulden",
+        "Sozialversicherung | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Kernhaushalt | Kredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Kernhaushalt | Insgesamt",
+        "Sozialversicherung | Extrahaushalte | Wertpapierschulden",
+        "Sozialversicherung | Extrahaushalte | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Extrahaushalte | Insgesamt",
+        "Sozialversicherung | Insgesamt | Wertpapierschulden",
+        "Sozialversicherung | Insgesamt | Kassenkredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Insgesamt | Kredite beim nicht-öffentlichen Bereich",
+        "Sozialversicherung | Insgesamt | Insgesamt",
+        "Insgesamt | Kernhaushalt | Wertpapierschulden",
+        "Insgesamt | Kernhaushalt | Kassenkredite beim nicht-öffentlichen Bereich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Bund | Kernhaushalt | Wertpapierschulden']['Stichtag zum Quartalsende']['31.12.2022']",
+      "data['Gemeinden / Gemeindeverbände | Extrahaushalte | Kredite beim nicht-öffentlichen Bereich']['Stichtag zum Quartalsende']['31.03.2024']",
+      "data['Insgesamt | Insgesamt | Insgesamt']['Stichtag zum Quartalsende']['31.03.2025']"
+    ]
+  }
+}

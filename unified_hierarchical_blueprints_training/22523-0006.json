@@ -1,0 +1,145 @@
+{
+  "file_name": "22523-0006.xlsx",
+  "sheet_name": "22523-0006",
+  "title": [
+    "Vorläufige Schutzmaßnahmen für Kinder und Jugendliche: Deutschland, Jahre, Rechtliche Voraussetzung für eine Inobhutnahme, Geschlecht",
+    "Statistik der vorläufigen Schutzmaßnahmen",
+    "Deutschland",
+    "Vorläufige Schutzmaßnahmen für Kinder u. Jugendl. (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:52:27"
+  ],
+  "data": {
+    "Inobhutnahme auf eigenen Wunsch | männlich": {
+      "2019": 3045.0,
+      "2020": 2756.0,
+      "2021": 2647.0,
+      "2022": 2910.0,
+      "2023": 2862.0,
+      "2024": 3191.0
+    },
+    "Inobhutnahme auf eigenen Wunsch | weiblich": {
+      "2019": 5351.0,
+      "2020": 4801.0,
+      "2021": 5080.0,
+      "2022": 5122.0,
+      "2023": 5504.0,
+      "2024": 6021.0
+    },
+    "Inobhutnahme auf eigenen Wunsch | Insgesamt": {
+      "2019": 8396.0,
+      "2020": 7557.0,
+      "2021": 7727.0,
+      "2022": 8032.0,
+      "2023": 8366.0,
+      "2024": 9212.0
+    },
+    "Inobhutnahme wegen dringender Kindeswohlgefährdung | männlich": {
+      "2019": 16139.0,
+      "2020": 15044.0,
+      "2021": 13887.0,
+      "2022": 14718.0,
+      "2023": 13615.0,
+      "2024": 14437.0
+    },
+    "Inobhutnahme wegen dringender Kindeswohlgefährdung | weiblich": {
+      "2019": 16328.0,
+      "2020": 15280.0,
+      "2021": 14631.0,
+      "2022": 15130.0,
+      "2023": 13301.0,
+      "2024": 15042.0
+    },
+    "Inobhutnahme wegen dringender Kindeswohlgefährdung | Insgesamt": {
+      "2019": 32467.0,
+      "2020": 30324.0,
+      "2021": 28518.0,
+      "2022": 29848.0,
+      "2023": 26916.0,
+      "2024": 29479.0
+    },
+    "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | männlich": {
+      "2019": 7038.0,
+      "2020": 6367.0,
+      "2021": 10083.0,
+      "2022": 25099.0,
+      "2023": 36967.0,
+      "2024": 28097.0
+    },
+    "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | weiblich": {
+      "2019": 1609.0,
+      "2020": 1196.0,
+      "2021": 1195.0,
+      "2022": 3465.0,
+      "2023": 2341.0,
+      "2024": 2689.0
+    },
+    "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | Insgesamt": {
+      "2019": 8647.0,
+      "2020": 7563.0,
+      "2021": 11278.0,
+      "2022": 28564.0,
+      "2023": 39308.0,
+      "2024": 30786.0
+    },
+    "Insgesamt | männlich": {
+      "2019": 26222.0,
+      "2020": 24167.0,
+      "2021": 26617.0,
+      "2022": 42727.0,
+      "2023": 53444.0,
+      "2024": 45725.0
+    },
+    "Insgesamt | weiblich": {
+      "2019": 23288.0,
+      "2020": 21277.0,
+      "2021": 20906.0,
+      "2022": 23717.0,
+      "2023": 21146.0,
+      "2024": 23752.0
+    },
+    "Insgesamt | Insgesamt": {
+      "2019": 49510.0,
+      "2020": 45444.0,
+      "2021": 47523.0,
+      "2022": 66444.0,
+      "2023": 74590.0,
+      "2024": 69477.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "Inobhutnahme auf eigenen Wunsch | männlich",
+        "Inobhutnahme auf eigenen Wunsch | weiblich",
+        "Inobhutnahme auf eigenen Wunsch | Insgesamt",
+        "Inobhutnahme wegen dringender Kindeswohlgefährdung | männlich",
+        "Inobhutnahme wegen dringender Kindeswohlgefährdung | weiblich",
+        "Inobhutnahme wegen dringender Kindeswohlgefährdung | Insgesamt",
+        "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | männlich",
+        "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | weiblich",
+        "Inobhutn. wegen unbegleit. Einreise aus d. Ausland | Insgesamt",
+        "Insgesamt | männlich",
+        "Insgesamt | weiblich",
+        "Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Inobhutnahme auf eigenen Wunsch | männlich']['2019']",
+      "data['Inobhutn. wegen unbegleit. Einreise aus d. Ausland | männlich']['2022']",
+      "data['Insgesamt | Insgesamt']['2024']"
+    ]
+  }
+}

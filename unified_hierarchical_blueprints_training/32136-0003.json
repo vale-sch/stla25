@@ -1,0 +1,109 @@
+{
+  "file_name": "32136-0003.xlsx",
+  "sheet_name": "32136-0003",
+  "title": [
+    "Erfasste Verkaufsverpackungen von privaten Endverbrauchern: Deutschland, Jahre, Rücknahmearten, Art der Verkaufsverpackungen",
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland",
+    "Erfasste Verkaufsverpack. v. priv. Endverbrauchern (1000 t)",
+    "Jahr Art der Verkaufsverpackungen Rücknahmearten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:04:17"
+  ],
+  "data": {
+    "2020": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 2020,
+        "Systembetreiber": 2020,
+        "Insgesamt": 2020
+      }
+    },
+    "2020 | Gemischte Verpackungen": {
+      "Rücknahmearten": {
+        "Branchenlösungen": ".",
+        "Systembetreiber": ".",
+        "Insgesamt": 2686.3
+      }
+    },
+    "2020 | Verpackungen aus Papier, Pappe, Karton": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 19.6,
+        "Systembetreiber": 1660.1,
+        "Insgesamt": 1679.7
+      }
+    },
+    "2020 | Gemischtes Glas (Bunt-, Mischglas)": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "-",
+        "Systembetreiber": 162.8,
+        "Insgesamt": 162.8
+      }
+    },
+    "2020 | Farblich getrennt gesammeltes Glas": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "-",
+        "Systembetreiber": 1943.4,
+        "Insgesamt": 1943.4
+      }
+    },
+    "2020 | Getrennt gesammelte Kunststoffe": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 0.9,
+        "Systembetreiber": 12.8,
+        "Insgesamt": 13.7
+      }
+    },
+    "2020 | Getrennt gesammelte Metalle": {
+      "Rücknahmearten": {
+        "Branchenlösungen": ".",
+        "Systembetreiber": ".",
+        "Insgesamt": 15.5
+      }
+    },
+    "2020 | Getrennt gesammelte Verbunde": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "-",
+        "Systembetreiber": 1.5,
+        "Insgesamt": 1.5
+      }
+    },
+    "2020 | Insgesamt": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 25.3,
+        "Systembetreiber": 6477.7,
+        "Insgesamt": 6503.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "<value>",
+        "Systembetreiber": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2020",
+        "2020 | Gemischte Verpackungen",
+        "2020 | Verpackungen aus Papier, Pappe, Karton",
+        "2020 | Gemischtes Glas (Bunt-, Mischglas)",
+        "2020 | Farblich getrennt gesammeltes Glas",
+        "2020 | Getrennt gesammelte Kunststoffe",
+        "2020 | Getrennt gesammelte Metalle",
+        "2020 | Getrennt gesammelte Verbunde",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Rücknahmearten']['Branchenlösungen']",
+      "data['2020 | Farblich getrennt gesammeltes Glas']['Rücknahmearten']['Systembetreiber']",
+      "data['2020 | Insgesamt']['Rücknahmearten']['Insgesamt']"
+    ]
+  }
+}

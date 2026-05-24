@@ -1,0 +1,524 @@
+{
+  "file_name": "62111-0101.xlsx",
+  "sheet_name": "62111-0101",
+  "title": [
+    "Arbeiter, Angestellte, Bruttomonatsverdienste (Prod. Gewerbe u.Dienstleistungsbereich):Früheres Bundesgebiet/Neue Länder, Stichmonat (bis 10/2005), Art der Ausbildung, Geschlecht",
+    "Geh.-u.Lohnstrukturerh.i.Prod.Gew.u.i.Dienstl.ber.",
+    "Angestellte Arbeiter Bruttomonatsverdienste der Angestellten Bruttomonatsverdienste der Arbeiter Geschlecht Art der Ausbildung"
+  ],
+  "footnotes": [
+    "______________",
+    "Die ausgewiesenen Daten beziehen sich auf vollzeit-",
+    "beschäftigte Arbeiter bzw. Angestellte.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:56:26"
+  ],
+  "data": {
+    "Früheres Bundesgebiet | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 3206093.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2719.0
+      },
+      "Angestellte": {
+        "Anzahl": 2107539.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3904.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 1052177.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2446.0
+      },
+      "Angestellte": {
+        "Anzahl": 62186.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3367.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Abitur, mit abgeschlossener Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 25755.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2674.0
+      },
+      "Angestellte": {
+        "Anzahl": 274087.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 4349.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Abitur, ohne abgeschlossene Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 12352.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2465.0
+      },
+      "Angestellte": {
+        "Anzahl": 42725.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 4172.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Fachhochschulabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 426846.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 5080.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Fachhochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": 8106.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2684.0
+      },
+      "Angestellte": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": "-"
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Hochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 437970.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 5625.0
+      }
+    },
+    "Früheres Bundesgebiet | männlich | Ohne Angabe des Abschlusses": {
+      "Arbeiter": {
+        "Anzahl": 396927.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2355.0
+      },
+      "Angestellte": {
+        "Anzahl": 161393.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 4305.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 263439.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2071.0
+      },
+      "Angestellte": {
+        "Anzahl": 1304793.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2762.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 350148.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1955.0
+      },
+      "Angestellte": {
+        "Anzahl": 90935.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2652.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Abitur, mit abgeschlossener Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 4609.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2153.0
+      },
+      "Angestellte": {
+        "Anzahl": 185727.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3165.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Abitur, ohne abgeschlossene Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 3260.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2166.0
+      },
+      "Angestellte": {
+        "Anzahl": 24060.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3203.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Fachhochschulabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 60673.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3831.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Fachhochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": 1384.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1962.0
+      },
+      "Angestellte": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": "-"
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Hochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 100147.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 4353.0
+      }
+    },
+    "Früheres Bundesgebiet | weiblich | Ohne Angabe des Abschlusses": {
+      "Arbeiter": {
+        "Anzahl": 92297.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1767.0
+      },
+      "Angestellte": {
+        "Anzahl": 109574.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2797.0
+      }
+    },
+    "Neue Länder | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 627890.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1962.0
+      },
+      "Angestellte": {
+        "Anzahl": 144618.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2734.0
+      }
+    },
+    "Neue Länder | männlich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 37574.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1847.0
+      },
+      "Angestellte": {
+        "Anzahl": 2805.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2643.0
+      }
+    },
+    "Neue Länder | männlich | Abitur, mit abgeschlossener Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 5215.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2171.0
+      },
+      "Angestellte": {
+        "Anzahl": 20329.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3138.0
+      }
+    },
+    "Neue Länder | männlich | Abitur, ohne abgeschlossene Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 677.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2087.0
+      },
+      "Angestellte": {
+        "Anzahl": 1617.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2966.0
+      }
+    },
+    "Neue Länder | männlich | Fachhochschulabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 50826.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3495.0
+      }
+    },
+    "Neue Länder | männlich | Fachhochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": 2670.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 2110.0
+      },
+      "Angestellte": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": "-"
+      }
+    },
+    "Neue Länder | männlich | Hochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 61456.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3877.0
+      }
+    },
+    "Neue Länder | männlich | Ohne Angabe des Abschlusses": {
+      "Arbeiter": {
+        "Anzahl": 75926.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1850.0
+      },
+      "Angestellte": {
+        "Anzahl": 22053.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3044.0
+      }
+    },
+    "Neue Länder | weiblich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 109174.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1588.0
+      },
+      "Angestellte": {
+        "Anzahl": 196409.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2106.0
+      }
+    },
+    "Neue Länder | weiblich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 15972.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1465.0
+      },
+      "Angestellte": {
+        "Anzahl": 3319.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2101.0
+      }
+    },
+    "Neue Länder | weiblich | Abitur, mit abgeschlossener Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 832.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1681.0
+      },
+      "Angestellte": {
+        "Anzahl": 18501.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2481.0
+      }
+    },
+    "Neue Länder | weiblich | Abitur, ohne abgeschlossene Berufsausbildung": {
+      "Arbeiter": {
+        "Anzahl": 182.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1625.0
+      },
+      "Angestellte": {
+        "Anzahl": 1192.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2428.0
+      }
+    },
+    "Neue Länder | weiblich | Fachhochschulabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 23619.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2922.0
+      }
+    },
+    "Neue Länder | weiblich | Fachhochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": 511.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1936.0
+      },
+      "Angestellte": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": "-"
+      }
+    },
+    "Neue Länder | weiblich | Hochschul- oder Universitätsabschluss": {
+      "Arbeiter": {
+        "Anzahl": "-"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "-"
+      },
+      "Angestellte": {
+        "Anzahl": 21247.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 3237.0
+      }
+    },
+    "Neue Länder | weiblich | Ohne Angabe des Abschlusses": {
+      "Arbeiter": {
+        "Anzahl": 19420.0
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": 1375.0
+      },
+      "Angestellte": {
+        "Anzahl": 21442.0
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": 2254.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Arbeiter": {
+        "Anzahl": "<value>"
+      },
+      "Bruttomonatsverdienste der Arbeiter": {
+        "EUR": "<value>"
+      },
+      "Angestellte": {
+        "Anzahl": "<value>"
+      },
+      "Bruttomonatsverdienste der Angestellten": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 32,
+      "total_count": 32,
+      "sampled_headers": [
+        "Früheres Bundesgebiet | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung",
+        "Früheres Bundesgebiet | männlich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung",
+        "Früheres Bundesgebiet | männlich | Abitur, mit abgeschlossener Berufsausbildung",
+        "Früheres Bundesgebiet | männlich | Abitur, ohne abgeschlossene Berufsausbildung",
+        "Früheres Bundesgebiet | männlich | Fachhochschulabschluss",
+        "Früheres Bundesgebiet | männlich | Fachhochschul- oder Universitätsabschluss",
+        "Früheres Bundesgebiet | männlich | Hochschul- oder Universitätsabschluss",
+        "Früheres Bundesgebiet | männlich | Ohne Angabe des Abschlusses",
+        "Früheres Bundesgebiet | weiblich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung",
+        "Früheres Bundesgebiet | weiblich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung",
+        "Früheres Bundesgebiet | weiblich | Abitur, mit abgeschlossener Berufsausbildung",
+        "Früheres Bundesgebiet | weiblich | Abitur, ohne abgeschlossene Berufsausbildung",
+        "Früheres Bundesgebiet | weiblich | Fachhochschulabschluss",
+        "Früheres Bundesgebiet | weiblich | Fachhochschul- oder Universitätsabschluss",
+        "Früheres Bundesgebiet | weiblich | Hochschul- oder Universitätsabschluss",
+        "Früheres Bundesgebiet | weiblich | Ohne Angabe des Abschlusses",
+        "Neue Länder | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung",
+        "Neue Länder | männlich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung",
+        "Neue Länder | männlich | Abitur, mit abgeschlossener Berufsausbildung",
+        "Neue Länder | männlich | Abitur, ohne abgeschlossene Berufsausbildung",
+        "Neue Länder | männlich | Fachhochschulabschluss",
+        "Neue Länder | männlich | Fachhochschul- oder Universitätsabschluss",
+        "Neue Länder | männlich | Hochschul- oder Universitätsabschluss",
+        "Neue Länder | männlich | Ohne Angabe des Abschlusses",
+        "Neue Länder | weiblich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung",
+        "Neue Länder | weiblich | Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung",
+        "Neue Länder | weiblich | Abitur, mit abgeschlossener Berufsausbildung",
+        "Neue Länder | weiblich | Abitur, ohne abgeschlossene Berufsausbildung",
+        "Neue Länder | weiblich | Fachhochschulabschluss",
+        "Neue Länder | weiblich | Fachhochschul- oder Universitätsabschluss",
+        "Neue Länder | weiblich | Hochschul- oder Universitätsabschluss",
+        "Neue Länder | weiblich | Ohne Angabe des Abschlusses"
+      ]
+    },
+    "example_access_paths": [
+      "data['Früheres Bundesgebiet | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung']['Arbeiter']['Anzahl']",
+      "data['Neue Länder | männlich | Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung']['Angestellte']['Anzahl']",
+      "data['Neue Länder | weiblich | Ohne Angabe des Abschlusses']['Bruttomonatsverdienste der Angestellten']['EUR']"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "file_name": "41215-0003.xlsx",
+  "sheet_name": "41215-0003",
+  "title": [
+    "Betriebe mit Gemüseanbau unter Schutzabdeckungen, Anbaufläche, Erntemenge: Deutschland, Jahre, Gemüsearten",
+    "Gemüseerhebung",
+    "Deutschland",
+    "Anbaufläche Gemüse (unter Schutzabdeckungen) Betriebe mit Gemüseanbau unter Schutzabdeckungen Erntemenge Gemüse (unter Schutzabdeckungen) Jahr Gemüsearten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:05:58"
+  ],
+  "data": {
+    "2024": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 2024
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 2024
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 2024
+      }
+    },
+    "2024 | Feldsalat": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 792.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 150.68
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 1206.66
+      }
+    },
+    "2024 | Kopfsalat": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 548.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 61.02
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 2588.53
+      }
+    },
+    "2024 | Sonstige Salate": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 728.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 148.08
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 3552.75
+      }
+    },
+    "2024 | Paprika": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 854.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 118.56
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 16478.41
+      }
+    },
+    "2024 | Salatgurken": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 1154.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 240.53
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 68484.59
+      }
+    },
+    "2024 | Tomaten": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 1305.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 385.06
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 108026.67
+      }
+    },
+    "2024 | Kohlrabi": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": "."
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": "."
+      }
+    },
+    "2024 | Radies": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 454.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 47.45
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 997.11
+      }
+    },
+    "2024 | Rettich": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": "."
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": "."
+      }
+    },
+    "2024 | Sonstige Gemüsearten": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 627.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 90.07
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 8692.48
+      }
+    },
+    "2024 | Insgesamt": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": 1544.0
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": 1241.44
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": 210027.2
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Gemüseanbau unter Schutzabdeckungen": {
+        "Anzahl": "<value>"
+      },
+      "Anbaufläche Gemüse (unter Schutzabdeckungen)": {
+        "ha": "<value>"
+      },
+      "Erntemenge Gemüse (unter Schutzabdeckungen)": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 12,
+      "total_count": 12,
+      "sampled_headers": [
+        "2024",
+        "2024 | Feldsalat",
+        "2024 | Kopfsalat",
+        "2024 | Sonstige Salate",
+        "2024 | Paprika",
+        "2024 | Salatgurken",
+        "2024 | Tomaten",
+        "2024 | Kohlrabi",
+        "2024 | Radies",
+        "2024 | Rettich",
+        "2024 | Sonstige Gemüsearten",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Betriebe mit Gemüseanbau unter Schutzabdeckungen']['Anzahl']",
+      "data['2024 | Tomaten']['Anbaufläche Gemüse (unter Schutzabdeckungen)']['ha']",
+      "data['2024 | Insgesamt']['Erntemenge Gemüse (unter Schutzabdeckungen)']['t']"
+    ]
+  }
+}

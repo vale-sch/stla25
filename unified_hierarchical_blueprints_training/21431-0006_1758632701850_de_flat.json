@@ -1,0 +1,296 @@
+{
+  "file_name": "21431-0006_1758632701850_de_flat.csv",
+  "sheet_name": "21431-0006_1758632701850_de_flat",
+  "title": [
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "1 Monat": {
+        "Stipendiaten": {
+          "Anzahl": 169
+        }
+      },
+      "10 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 196
+        }
+      },
+      "11 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 58
+        }
+      },
+      "12 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 6183
+        }
+      },
+      "2 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 429
+        }
+      },
+      "3 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 11749
+        }
+      },
+      "4 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 1703
+        }
+      },
+      "5 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 255
+        }
+      },
+      "6 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 935
+        }
+      },
+      "7 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 242
+        }
+      },
+      "8 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 1489
+        }
+      },
+      "9 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 9625
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 33033
+        }
+      }
+    },
+    "männlich": {
+      "1 Monat": {
+        "Stipendiaten": {
+          "Anzahl": 76
+        }
+      },
+      "10 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 96
+        }
+      },
+      "11 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 33
+        }
+      },
+      "12 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 2788
+        }
+      },
+      "2 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 205
+        }
+      },
+      "3 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 5630
+        }
+      },
+      "4 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 867
+        }
+      },
+      "5 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 129
+        }
+      },
+      "6 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 466
+        }
+      },
+      "7 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 107
+        }
+      },
+      "8 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 761
+        }
+      },
+      "9 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 4482
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 15640
+        }
+      }
+    },
+    "weiblich": {
+      "1 Monat": {
+        "Stipendiaten": {
+          "Anzahl": 93
+        }
+      },
+      "10 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 100
+        }
+      },
+      "11 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 25
+        }
+      },
+      "12 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 3395
+        }
+      },
+      "2 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 224
+        }
+      },
+      "3 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 6119
+        }
+      },
+      "4 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 836
+        }
+      },
+      "5 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 126
+        }
+      },
+      "6 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 469
+        }
+      },
+      "7 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 135
+        }
+      },
+      "8 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 728
+        }
+      },
+      "9 Monate": {
+        "Stipendiaten": {
+          "Anzahl": 5143
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": 17393
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "1 Monat": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "10 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "11 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "12 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "2 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "3 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "4 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "5 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "6 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "7 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "8 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "9 Monate": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Stipendiaten": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['1 Monat']['Stipendiaten']['Anzahl']",
+      "data['männlich']['4 Monate']['Stipendiaten']['Anzahl']",
+      "data['weiblich']['Insgesamt']['Stipendiaten']['Anzahl']"
+    ]
+  }
+}

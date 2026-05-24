@@ -1,0 +1,74 @@
+{
+  "file_name": "32521-0001.xlsx",
+  "sheet_name": "32521-0001",
+  "title": [
+    "Laufende Aufwendungen für den Umweltschutz im Produzierenden Gewerbe (ohne Baugewerbe): Deutschland, Jahre, Umweltbereiche",
+    "Erh. d. laufenden Aufwendungen f. d. Umweltschutz",
+    "Deutschland",
+    "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew. (Tsd. EUR)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:33:53"
+  ],
+  "data": {
+    "Abfallwirtschaft": {
+      "2022": 19278110.0
+    },
+    "Abwasserwirtschaft": {
+      "2022": 9577528.0
+    },
+    "Lärm- und Erschütterungsschutz": {
+      "2022": 208042.0
+    },
+    "Luftreinhaltung": {
+      "2022": 3556122.0
+    },
+    "Arten- und Landschaftsschutz": {
+      "2022": 160472.0
+    },
+    "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser": {
+      "2022": 827664.0
+    },
+    "Klimaschutz": {
+      "2022": 10217529.0
+    },
+    "Vermeid.u.Vermind.v.Kyoto-Treibhausgasemissionen": {
+      "2022": 1371322.0
+    },
+    "Nutzung erneuerbarer Energien": {
+      "2022": 4910411.0
+    },
+    "Energieeffizienzsteigerung und Energieeinsparung": {
+      "2022": 3935796.0
+    },
+    "Insgesamt": {
+      "2022": 43825467.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2022": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "Abfallwirtschaft",
+        "Abwasserwirtschaft",
+        "Lärm- und Erschütterungsschutz",
+        "Luftreinhaltung",
+        "Arten- und Landschaftsschutz",
+        "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser",
+        "Klimaschutz",
+        "Vermeid.u.Vermind.v.Kyoto-Treibhausgasemissionen",
+        "Nutzung erneuerbarer Energien",
+        "Energieeffizienzsteigerung und Energieeinsparung",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Abfallwirtschaft']['2022']"
+    ]
+  }
+}

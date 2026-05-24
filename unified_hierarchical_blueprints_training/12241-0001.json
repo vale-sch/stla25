@@ -1,0 +1,160 @@
+{
+  "file_name": "12241-0001.xlsx",
+  "sheet_name": "12241-0001",
+  "title": [
+    "EU-SILC - Hauptwohnsitzhaushalte, Haushaltseinkommen: Deutschland, Jahre, Haushaltstyp",
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland",
+    "Durchschnittliches Haushaltsbruttoeinkommen Durchschnittliches Haushaltsnettoeinkommen Hauptwohnsitzhaushalte Jahr Haushaltstyp"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:25:08"
+  ],
+  "data": {
+    "2024": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 2024
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 2024
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 2024
+      }
+    },
+    "2024 | Haushalte ohne Kind(er)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 31664.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 55886.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 39584.0
+      }
+    },
+    "2024 | Alleinlebende": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 17190.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 36392.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 26336.0
+      }
+    },
+    "2024 | Zwei Erwachsene ohne Kind(er)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 12715.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 74891.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 52453.0
+      }
+    },
+    "2024 | Drei oder mehr Erwachsene ohne Kind(er)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 1759.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 109017.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 76032.0
+      }
+    },
+    "2024 | Haushalte mit Kind(ern)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 9808.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 96706.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 66144.0
+      }
+    },
+    "2024 | Alleinerziehende": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 1747.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 47496.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 37115.0
+      }
+    },
+    "2024 | Zwei Erwachsene mit Kind(ern)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 7182.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 106148.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 71172.0
+      }
+    },
+    "2024 | Drei oder mehr Erwachsene mit Kind(ern)": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 879.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 117348.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 82746.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": 41472.0
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": 65539.0
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": 45865.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Hauptwohnsitzhaushalte": {
+        "1000": "<value>"
+      },
+      "Durchschnittliches Haushaltsbruttoeinkommen": {
+        "EUR/Jahr": "<value>"
+      },
+      "Durchschnittliches Haushaltsnettoeinkommen": {
+        "EUR/Jahr": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2024",
+        "2024 | Haushalte ohne Kind(er)",
+        "2024 | Alleinlebende",
+        "2024 | Zwei Erwachsene ohne Kind(er)",
+        "2024 | Drei oder mehr Erwachsene ohne Kind(er)",
+        "2024 | Haushalte mit Kind(ern)",
+        "2024 | Alleinerziehende",
+        "2024 | Zwei Erwachsene mit Kind(ern)",
+        "2024 | Drei oder mehr Erwachsene mit Kind(ern)",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Hauptwohnsitzhaushalte']['1000']",
+      "data['2024 | Haushalte mit Kind(ern)']['Durchschnittliches Haushaltsbruttoeinkommen']['EUR/Jahr']",
+      "data['2024 | Insgesamt']['Durchschnittliches Haushaltsnettoeinkommen']['EUR/Jahr']"
+    ]
+  }
+}

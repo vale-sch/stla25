@@ -1,0 +1,3623 @@
+{
+  "file_name": "85111-0003.xlsx",
+  "sheet_name": "85111-0003",
+  "title": [
+    "Luftemissionen: Deutschland, Jahre, Entstehungsart der Emissionen, Luftemissionsarten, Wirtschaftszweige",
+    "Luftemissionsrechnung",
+    "Deutschland",
+    "Einheit Entstehungsart der Emissionen Jahr Luftemissionen Wirtschaftszweige (WZ 2008) ---------- Luftemissionen aller Wirtschaftszweige ---------- +  Luftemissionen der privaten Haushalte ---------- =  Luftemissionen durch Inländer (Inländerkonzept) ---------- -  Luftemissionen der Inländer im Ausland ---------- +  Luftemissionen der Ausländer im Inland ---------- =  Luftemissionen im Inland (Territorialkonzept) ---------- +  Statistische Differenz (Luftemissionen) ---------- =  Luftemissionen insgesamt gemäß Kyoto-Protokoll",
+    "Einheit Energieverwendung Jahr Luftemissionen Wirtschaftszweige (WZ 2008) ---------- Luftemissionen aller Wirtschaftszweige ---------- +  Luftemissionen der privaten Haushalte ---------- =  Luftemissionen durch Inländer (Inländerkonzept) ---------- -  Luftemissionen der Inländer im Ausland ---------- +  Luftemissionen der Ausländer im Inland ---------- =  Luftemissionen im Inland (Territorialkonzept) ---------- +  Statistische Differenz (Luftemissionen) ---------- =  Luftemissionen insgesamt gemäß Kyoto-Protokoll Sonstige Prozesse Straßenverkehr",
+    "Einheit Jahr Luftemissionen Wirtschaftszweige (WZ 2008) ---------- Luftemissionen aller Wirtschaftszweige ---------- +  Luftemissionen der privaten Haushalte ---------- =  Luftemissionen durch Inländer (Inländerkonzept) ---------- -  Luftemissionen der Inländer im Ausland ---------- +  Luftemissionen der Ausländer im Inland ---------- =  Luftemissionen im Inland (Territorialkonzept) ---------- +  Statistische Differenz (Luftemissionen) ---------- =  Luftemissionen insgesamt gemäß Kyoto-Protokoll Luftemissionsarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:18:41"
+  ],
+  "data": {
+    "2023 | 2023 | 2023 | 2023": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2023,
+            "Methan (CH4)": 2023,
+            "Distickstoffmonoxid (N2O)": 2023,
+            "Ammoniak (NH3)": 2023,
+            "Schwefeloxid (SOx)": 2023,
+            "Stickoxide (NOx)": 2023,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2023,
+            "Feinstaub (10 µm)": 2023,
+            "Feinstaub (2.5 µm)": 2023,
+            "Kohlenmonoxid (CO)": 2023
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2023,
+            "Methan (CH4)": 2023,
+            "Distickstoffmonoxid (N2O)": 2023,
+            "Ammoniak (NH3)": 2023,
+            "Schwefeloxid (SOx)": 2023,
+            "Stickoxide (NOx)": 2023,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2023,
+            "Feinstaub (10 µm)": 2023,
+            "Feinstaub (2.5 µm)": 2023,
+            "Kohlenmonoxid (CO)": 2023
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2023,
+            "Methan (CH4)": 2023,
+            "Distickstoffmonoxid (N2O)": 2023,
+            "Ammoniak (NH3)": 2023,
+            "Schwefeloxid (SOx)": 2023,
+            "Stickoxide (NOx)": 2023,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2023,
+            "Feinstaub (10 µm)": 2023,
+            "Feinstaub (2.5 µm)": 2023,
+            "Kohlenmonoxid (CO)": 2023
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-A | Land- und Forstwirtschaft, Fischerei | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 11591999.616,
+            "Methan (CH4)": 7467.457,
+            "Distickstoffmonoxid (N2O)": 303.134,
+            "Ammoniak (NH3)": 79.428,
+            "Schwefeloxid (SOx)": 2101.309,
+            "Stickoxide (NOx)": 40578.589,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14102.962,
+            "Feinstaub (10 µm)": 3994.175,
+            "Feinstaub (2.5 µm)": 3973.472,
+            "Kohlenmonoxid (CO)": 88690.95
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 529722.941,
+            "Methan (CH4)": 9.304,
+            "Distickstoffmonoxid (N2O)": 25.356,
+            "Ammoniak (NH3)": 11.554,
+            "Schwefeloxid (SOx)": 2.672,
+            "Stickoxide (NOx)": 1366.919,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 83.421,
+            "Feinstaub (10 µm)": 97.074,
+            "Feinstaub (2.5 µm)": 65.671,
+            "Kohlenmonoxid (CO)": 912.401
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2474643.279,
+            "Methan (CH4)": 1216380.154,
+            "Distickstoffmonoxid (N2O)": 69012.095,
+            "Ammoniak (NH3)": 526950.239,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 99509.313,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 305167.232,
+            "Feinstaub (10 µm)": 36611.708,
+            "Feinstaub (2.5 µm)": 5815.993,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-01 | Landwirtschaft, Jagd und verbundene Tätigkeiten | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 10924994.91,
+            "Methan (CH4)": 6791.546,
+            "Distickstoffmonoxid (N2O)": 293.429,
+            "Ammoniak (NH3)": 75.078,
+            "Schwefeloxid (SOx)": 2080.128,
+            "Stickoxide (NOx)": 39740.339,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 5095.117,
+            "Feinstaub (10 µm)": 3715.936,
+            "Feinstaub (2.5 µm)": 3695.859,
+            "Kohlenmonoxid (CO)": 37690.967
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 475937.69,
+            "Methan (CH4)": 8.36,
+            "Distickstoffmonoxid (N2O)": 22.782,
+            "Ammoniak (NH3)": 10.381,
+            "Schwefeloxid (SOx)": 2.401,
+            "Stickoxide (NOx)": 1228.129,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 74.951,
+            "Feinstaub (10 µm)": 87.217,
+            "Feinstaub (2.5 µm)": 59.003,
+            "Kohlenmonoxid (CO)": 819.761
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2474331.825,
+            "Methan (CH4)": 1216224.969,
+            "Distickstoffmonoxid (N2O)": 69012.095,
+            "Ammoniak (NH3)": 526950.239,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 99509.313,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 305141.795,
+            "Feinstaub (10 µm)": 36527.822,
+            "Feinstaub (2.5 µm)": 5788.031,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-02 | Forstwirtschaft und Holzeinschlag | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 623193.034,
+            "Methan (CH4)": 675.573,
+            "Distickstoffmonoxid (N2O)": 8.754,
+            "Ammoniak (NH3)": 3.939,
+            "Schwefeloxid (SOx)": 11.544,
+            "Stickoxide (NOx)": 567.954,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 8993.033,
+            "Feinstaub (10 µm)": 268.601,
+            "Feinstaub (2.5 µm)": 268.598,
+            "Kohlenmonoxid (CO)": 50971.582
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 48869.049,
+            "Methan (CH4)": 0.858,
+            "Distickstoffmonoxid (N2O)": 2.339,
+            "Ammoniak (NH3)": 1.066,
+            "Schwefeloxid (SOx)": 0.247,
+            "Stickoxide (NOx)": 126.104,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7.696,
+            "Feinstaub (10 µm)": 8.955,
+            "Feinstaub (2.5 µm)": 6.058,
+            "Kohlenmonoxid (CO)": 84.173
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 285.643,
+            "Methan (CH4)": 141.0,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 23.496,
+            "Feinstaub (10 µm)": 79.544,
+            "Feinstaub (2.5 µm)": 26.515,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-03 | Fischerei und Aquakultur | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 43811.672,
+            "Methan (CH4)": 0.338,
+            "Distickstoffmonoxid (N2O)": 0.951,
+            "Ammoniak (NH3)": 0.411,
+            "Schwefeloxid (SOx)": 9.636,
+            "Stickoxide (NOx)": 270.296,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14.812,
+            "Feinstaub (10 µm)": 9.637,
+            "Feinstaub (2.5 µm)": 9.014,
+            "Kohlenmonoxid (CO)": 28.4
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4916.202,
+            "Methan (CH4)": 0.086,
+            "Distickstoffmonoxid (N2O)": 0.235,
+            "Ammoniak (NH3)": 0.107,
+            "Schwefeloxid (SOx)": 0.025,
+            "Stickoxide (NOx)": 12.686,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.774,
+            "Feinstaub (10 µm)": 0.901,
+            "Feinstaub (2.5 µm)": 0.609,
+            "Kohlenmonoxid (CO)": 8.468
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 25.81,
+            "Methan (CH4)": 14.185,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1.941,
+            "Feinstaub (10 µm)": 4.341,
+            "Feinstaub (2.5 µm)": 1.447,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-B | Bergbau und Gewinnung von Steinen und Erden | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4487149.06,
+            "Methan (CH4)": 101.547,
+            "Distickstoffmonoxid (N2O)": 361.333,
+            "Ammoniak (NH3)": 7.45,
+            "Schwefeloxid (SOx)": 2870.27,
+            "Stickoxide (NOx)": 2836.472,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 109.001,
+            "Feinstaub (10 µm)": 84.744,
+            "Feinstaub (2.5 µm)": 75.533,
+            "Kohlenmonoxid (CO)": 672.187
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 177273.62,
+            "Methan (CH4)": 1.932,
+            "Distickstoffmonoxid (N2O)": 9.694,
+            "Ammoniak (NH3)": 3.456,
+            "Schwefeloxid (SOx)": 0.894,
+            "Stickoxide (NOx)": 332.625,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 15.249,
+            "Feinstaub (10 µm)": 27.417,
+            "Feinstaub (2.5 µm)": 17.56,
+            "Kohlenmonoxid (CO)": 169.74
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 46081.428,
+            "Methan (CH4)": 3427.301,
+            "Distickstoffmonoxid (N2O)": 2.962,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 112.333,
+            "Stickoxide (NOx)": 26.689,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 696.265,
+            "Feinstaub (10 µm)": 13494.584,
+            "Feinstaub (2.5 µm)": 2223.734,
+            "Kohlenmonoxid (CO)": 7.973
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-05 | Kohlenbergbau | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3856910.791,
+            "Methan (CH4)": 49.111,
+            "Distickstoffmonoxid (N2O)": 349.156,
+            "Ammoniak (NH3)": 7.124,
+            "Schwefeloxid (SOx)": 2410.63,
+            "Stickoxide (NOx)": 2276.976,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 75.866,
+            "Feinstaub (10 µm)": 71.607,
+            "Feinstaub (2.5 µm)": 63.671,
+            "Kohlenmonoxid (CO)": 534.062
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 26276.477,
+            "Methan (CH4)": 0.286,
+            "Distickstoffmonoxid (N2O)": 1.437,
+            "Ammoniak (NH3)": 0.512,
+            "Schwefeloxid (SOx)": 0.132,
+            "Stickoxide (NOx)": 49.303,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2.26,
+            "Feinstaub (10 µm)": 4.064,
+            "Feinstaub (2.5 µm)": 2.603,
+            "Kohlenmonoxid (CO)": 25.16
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 907.584,
+            "Methan (CH4)": 3204.116,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 93.383,
+            "Feinstaub (10 µm)": 1743.278,
+            "Feinstaub (2.5 µm)": 373.978,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-06 | Gewinnung von Erdöl und Erdgas | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 203316.385,
+            "Methan (CH4)": 19.033,
+            "Distickstoffmonoxid (N2O)": 2.91,
+            "Ammoniak (NH3)": 0.006,
+            "Schwefeloxid (SOx)": 0.512,
+            "Stickoxide (NOx)": 153.559,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7.448,
+            "Feinstaub (10 µm)": 0.33,
+            "Feinstaub (2.5 µm)": 0.31,
+            "Kohlenmonoxid (CO)": 27.231
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 11470.548,
+            "Methan (CH4)": 0.125,
+            "Distickstoffmonoxid (N2O)": 0.627,
+            "Ammoniak (NH3)": 0.224,
+            "Schwefeloxid (SOx)": 0.058,
+            "Stickoxide (NOx)": 21.523,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.987,
+            "Feinstaub (10 µm)": 1.774,
+            "Feinstaub (2.5 µm)": 1.136,
+            "Kohlenmonoxid (CO)": 10.983
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 41908.53,
+            "Methan (CH4)": 219.78,
+            "Distickstoffmonoxid (N2O)": 0.279,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 112.333,
+            "Stickoxide (NOx)": 26.689,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 196.999,
+            "Feinstaub (10 µm)": 22.141,
+            "Feinstaub (2.5 µm)": 21.807,
+            "Kohlenmonoxid (CO)": 7.973
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-07-01 | Erzbergbau, Gew.v.Steinen u.Erden, Bergb.,Dienstl. | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 426921.884,
+            "Methan (CH4)": 33.402,
+            "Distickstoffmonoxid (N2O)": 9.267,
+            "Ammoniak (NH3)": 0.32,
+            "Schwefeloxid (SOx)": 459.128,
+            "Stickoxide (NOx)": 405.938,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 25.688,
+            "Feinstaub (10 µm)": 12.807,
+            "Feinstaub (2.5 µm)": 11.552,
+            "Kohlenmonoxid (CO)": 110.894
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 139526.596,
+            "Methan (CH4)": 1.521,
+            "Distickstoffmonoxid (N2O)": 7.63,
+            "Ammoniak (NH3)": 2.72,
+            "Schwefeloxid (SOx)": 0.703,
+            "Stickoxide (NOx)": 261.799,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 12.002,
+            "Feinstaub (10 µm)": 21.579,
+            "Feinstaub (2.5 µm)": 13.821,
+            "Kohlenmonoxid (CO)": 133.597
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3265.314,
+            "Methan (CH4)": 3.404,
+            "Distickstoffmonoxid (N2O)": 2.683,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 405.884,
+            "Feinstaub (10 µm)": 11729.165,
+            "Feinstaub (2.5 µm)": 1827.948,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-C | Verarbeitendes Gewerbe | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 146735016.403,
+            "Methan (CH4)": 11843.322,
+            "Distickstoffmonoxid (N2O)": 2480.473,
+            "Ammoniak (NH3)": 1078.611,
+            "Schwefeloxid (SOx)": 66068.294,
+            "Stickoxide (NOx)": 86171.035,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 8954.726,
+            "Feinstaub (10 µm)": 4478.198,
+            "Feinstaub (2.5 µm)": 4011.058,
+            "Kohlenmonoxid (CO)": 87337.96
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4015552.704,
+            "Methan (CH4)": 106.516,
+            "Distickstoffmonoxid (N2O)": 185.567,
+            "Ammoniak (NH3)": 131.468,
+            "Schwefeloxid (SOx)": 20.273,
+            "Stickoxide (NOx)": 6255.692,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 558.614,
+            "Feinstaub (10 µm)": 620.181,
+            "Feinstaub (2.5 µm)": 389.29,
+            "Kohlenmonoxid (CO)": 6066.219
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 37333914.09,
+            "Methan (CH4)": 16042.287,
+            "Distickstoffmonoxid (N2O)": 936.421,
+            "Ammoniak (NH3)": 6860.649,
+            "Schwefeloxid (SOx)": 60559.73,
+            "Stickoxide (NOx)": 50227.349,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 287296.218,
+            "Feinstaub (10 µm)": 8213.109,
+            "Feinstaub (2.5 µm)": 4873.328,
+            "Kohlenmonoxid (CO)": 672997.373
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-10-03 | H.v. Nahrungsmitteln u. Getränken, Tabakverarb. | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9478565.665,
+            "Methan (CH4)": 1155.848,
+            "Distickstoffmonoxid (N2O)": 173.681,
+            "Ammoniak (NH3)": 8.047,
+            "Schwefeloxid (SOx)": 2231.293,
+            "Stickoxide (NOx)": 7333.838,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 473.298,
+            "Feinstaub (10 µm)": 120.991,
+            "Feinstaub (2.5 µm)": 109.148,
+            "Kohlenmonoxid (CO)": 2059.981
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 490004.737,
+            "Methan (CH4)": 8.901,
+            "Distickstoffmonoxid (N2O)": 24.393,
+            "Ammoniak (NH3)": 12.073,
+            "Schwefeloxid (SOx)": 2.469,
+            "Stickoxide (NOx)": 898.778,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 52.349,
+            "Feinstaub (10 µm)": 79.601,
+            "Feinstaub (2.5 µm)": 49.931,
+            "Kohlenmonoxid (CO)": 689.783
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 23937.161,
+            "Methan (CH4)": 22.044,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 24286.52,
+            "Feinstaub (10 µm)": 417.865,
+            "Feinstaub (2.5 µm)": 230.503,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-13-04 | H.v. Textilien, Bekleidung u. Lederwaren, Schuhen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1045040.667,
+            "Methan (CH4)": 43.648,
+            "Distickstoffmonoxid (N2O)": 11.7,
+            "Ammoniak (NH3)": 12.553,
+            "Schwefeloxid (SOx)": 100.464,
+            "Stickoxide (NOx)": 635.718,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 29.735,
+            "Feinstaub (10 µm)": 7.495,
+            "Feinstaub (2.5 µm)": 7.236,
+            "Kohlenmonoxid (CO)": 176.552
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 61081.727,
+            "Methan (CH4)": 1.562,
+            "Distickstoffmonoxid (N2O)": 2.877,
+            "Ammoniak (NH3)": 1.768,
+            "Schwefeloxid (SOx)": 0.308,
+            "Stickoxide (NOx)": 112.415,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7.411,
+            "Feinstaub (10 µm)": 9.718,
+            "Feinstaub (2.5 µm)": 6.235,
+            "Kohlenmonoxid (CO)": 89.058
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 985.952,
+            "Methan (CH4)": 189.454,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 121.717,
+            "Feinstaub (10 µm)": 54.349,
+            "Feinstaub (2.5 µm)": 18.116,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-16 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9982270.071,
+            "Methan (CH4)": 1384.022,
+            "Distickstoffmonoxid (N2O)": 258.92,
+            "Ammoniak (NH3)": 85.591,
+            "Schwefeloxid (SOx)": 905.115,
+            "Stickoxide (NOx)": 12398.086,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3535.216,
+            "Feinstaub (10 µm)": 1847.179,
+            "Feinstaub (2.5 µm)": 1646.409,
+            "Kohlenmonoxid (CO)": 16644.286
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 65174.872,
+            "Methan (CH4)": 1.667,
+            "Distickstoffmonoxid (N2O)": 3.07,
+            "Ammoniak (NH3)": 1.886,
+            "Schwefeloxid (SOx)": 0.329,
+            "Stickoxide (NOx)": 119.948,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7.907,
+            "Feinstaub (10 µm)": 10.37,
+            "Feinstaub (2.5 µm)": 6.652,
+            "Kohlenmonoxid (CO)": 95.026
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1560.99,
+            "Methan (CH4)": 20.672,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3851.218,
+            "Feinstaub (10 µm)": 1106.741,
+            "Feinstaub (2.5 µm)": 677.472,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-17 | Herstellung von Papier, Pappe und Waren daraus | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 12238746.377,
+            "Methan (CH4)": 1569.393,
+            "Distickstoffmonoxid (N2O)": 207.843,
+            "Ammoniak (NH3)": 47.972,
+            "Schwefeloxid (SOx)": 1974.258,
+            "Stickoxide (NOx)": 7585.885,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1352.401,
+            "Feinstaub (10 µm)": 777.282,
+            "Feinstaub (2.5 µm)": 697.72,
+            "Kohlenmonoxid (CO)": 14242.969
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 68547.011,
+            "Methan (CH4)": 1.753,
+            "Distickstoffmonoxid (N2O)": 3.229,
+            "Ammoniak (NH3)": 1.984,
+            "Schwefeloxid (SOx)": 0.346,
+            "Stickoxide (NOx)": 126.154,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 8.317,
+            "Feinstaub (10 µm)": 10.906,
+            "Feinstaub (2.5 µm)": 6.997,
+            "Kohlenmonoxid (CO)": 99.943
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 5489.95,
+            "Methan (CH4)": 1.913,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 690.771,
+            "Stickoxide (NOx)": 1861.428,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2884.4,
+            "Feinstaub (10 µm)": 288.901,
+            "Feinstaub (2.5 µm)": 136.482,
+            "Kohlenmonoxid (CO)": 546.572
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-18 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 312493.003,
+            "Methan (CH4)": 40.192,
+            "Distickstoffmonoxid (N2O)": 5.073,
+            "Ammoniak (NH3)": 0.117,
+            "Schwefeloxid (SOx)": 12.766,
+            "Stickoxide (NOx)": 226.051,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 10.376,
+            "Feinstaub (10 µm)": 1.34,
+            "Feinstaub (2.5 µm)": 1.249,
+            "Kohlenmonoxid (CO)": 63.469
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 57208.599,
+            "Methan (CH4)": 1.463,
+            "Distickstoffmonoxid (N2O)": 2.695,
+            "Ammoniak (NH3)": 1.655,
+            "Schwefeloxid (SOx)": 0.289,
+            "Stickoxide (NOx)": 105.286,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6.941,
+            "Feinstaub (10 µm)": 9.102,
+            "Feinstaub (2.5 µm)": 5.839,
+            "Kohlenmonoxid (CO)": 83.411
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 65799.965,
+            "Methan (CH4)": 12.244,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 29092.626,
+            "Feinstaub (10 µm)": 9.594,
+            "Feinstaub (2.5 µm)": 3.198,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-19 | Kokerei und Mineralölverarbeitung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 25218388.404,
+            "Methan (CH4)": 601.972,
+            "Distickstoffmonoxid (N2O)": 256.763,
+            "Ammoniak (NH3)": 604.133,
+            "Schwefeloxid (SOx)": 44665.441,
+            "Stickoxide (NOx)": 18789.305,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 917.167,
+            "Feinstaub (10 µm)": 771.615,
+            "Feinstaub (2.5 µm)": 687.101,
+            "Kohlenmonoxid (CO)": 7941.813
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 52792.512,
+            "Methan (CH4)": 0.599,
+            "Distickstoffmonoxid (N2O)": 2.9,
+            "Ammoniak (NH3)": 1.073,
+            "Schwefeloxid (SOx)": 0.266,
+            "Stickoxide (NOx)": 89.627,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.44,
+            "Feinstaub (10 µm)": 7.821,
+            "Feinstaub (2.5 µm)": 4.809,
+            "Kohlenmonoxid (CO)": 51.605
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1669403.42,
+            "Methan (CH4)": 517.195,
+            "Distickstoffmonoxid (N2O)": 2.533,
+            "Ammoniak (NH3)": 1.955,
+            "Schwefeloxid (SOx)": 6319.071,
+            "Stickoxide (NOx)": 1752.141,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4603.43,
+            "Feinstaub (10 µm)": 296.289,
+            "Feinstaub (2.5 µm)": 168.938,
+            "Kohlenmonoxid (CO)": 646.985
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-191 | Kokerei | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4045729.997,
+            "Methan (CH4)": 18.291,
+            "Distickstoffmonoxid (N2O)": 20.078,
+            "Ammoniak (NH3)": 14.241,
+            "Schwefeloxid (SOx)": 1668.44,
+            "Stickoxide (NOx)": 3978.141,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.605,
+            "Feinstaub (10 µm)": 90.66,
+            "Feinstaub (2.5 µm)": 81.59,
+            "Kohlenmonoxid (CO)": 6203.731
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 0.0,
+            "Methan (CH4)": 0.0,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.0,
+            "Feinstaub (10 µm)": 0.0,
+            "Feinstaub (2.5 µm)": 0.0,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 692303.961,
+            "Methan (CH4)": 393.697,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 1.955,
+            "Schwefeloxid (SOx)": 702.728,
+            "Stickoxide (NOx)": 231.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 809.966,
+            "Feinstaub (10 µm)": 42.014,
+            "Feinstaub (2.5 µm)": 33.417,
+            "Kohlenmonoxid (CO)": 162.519
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-192 | Mineralölverarbeitung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 21172658.407,
+            "Methan (CH4)": 583.681,
+            "Distickstoffmonoxid (N2O)": 236.684,
+            "Ammoniak (NH3)": 589.891,
+            "Schwefeloxid (SOx)": 42997.001,
+            "Stickoxide (NOx)": 14811.165,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 916.562,
+            "Feinstaub (10 µm)": 680.955,
+            "Feinstaub (2.5 µm)": 605.511,
+            "Kohlenmonoxid (CO)": 1738.082
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 52792.512,
+            "Methan (CH4)": 0.599,
+            "Distickstoffmonoxid (N2O)": 2.9,
+            "Ammoniak (NH3)": 1.073,
+            "Schwefeloxid (SOx)": 0.266,
+            "Stickoxide (NOx)": 89.627,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.44,
+            "Feinstaub (10 µm)": 7.821,
+            "Feinstaub (2.5 µm)": 4.809,
+            "Kohlenmonoxid (CO)": 51.605
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 977099.459,
+            "Methan (CH4)": 123.499,
+            "Distickstoffmonoxid (N2O)": 2.533,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 5616.343,
+            "Stickoxide (NOx)": 1521.141,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3793.464,
+            "Feinstaub (10 µm)": 254.276,
+            "Feinstaub (2.5 µm)": 135.521,
+            "Kohlenmonoxid (CO)": 484.466
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-20 | Herstellung von chemischen Erzeugnissen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 22397208.429,
+            "Methan (CH4)": 2275.057,
+            "Distickstoffmonoxid (N2O)": 489.388,
+            "Ammoniak (NH3)": 157.665,
+            "Schwefeloxid (SOx)": 4663.131,
+            "Stickoxide (NOx)": 19148.225,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 839.454,
+            "Feinstaub (10 µm)": 235.012,
+            "Feinstaub (2.5 µm)": 210.907,
+            "Kohlenmonoxid (CO)": 4001.716
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 161621.789,
+            "Methan (CH4)": 5.964,
+            "Distickstoffmonoxid (N2O)": 7.903,
+            "Ammoniak (NH3)": 5.964,
+            "Schwefeloxid (SOx)": 0.815,
+            "Stickoxide (NOx)": 166.981,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 19.33,
+            "Feinstaub (10 µm)": 22.061,
+            "Feinstaub (2.5 µm)": 13.295,
+            "Kohlenmonoxid (CO)": 224.499
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4136127.63,
+            "Methan (CH4)": 14791.374,
+            "Distickstoffmonoxid (N2O)": 758.109,
+            "Ammoniak (NH3)": 5012.897,
+            "Schwefeloxid (SOx)": 9583.297,
+            "Stickoxide (NOx)": 2905.193,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 31143.066,
+            "Feinstaub (10 µm)": 403.027,
+            "Feinstaub (2.5 µm)": 263.76,
+            "Kohlenmonoxid (CO)": 14583.214
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-21 | Herstellung von pharmazeutischen Erzeugnissen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 756604.96,
+            "Methan (CH4)": 79.387,
+            "Distickstoffmonoxid (N2O)": 14.338,
+            "Ammoniak (NH3)": 4.643,
+            "Schwefeloxid (SOx)": 47.687,
+            "Stickoxide (NOx)": 638.606,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 50.035,
+            "Feinstaub (10 µm)": 15.626,
+            "Feinstaub (2.5 µm)": 13.961,
+            "Kohlenmonoxid (CO)": 154.12
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 65482.745,
+            "Methan (CH4)": 2.416,
+            "Distickstoffmonoxid (N2O)": 3.202,
+            "Ammoniak (NH3)": 2.416,
+            "Schwefeloxid (SOx)": 0.33,
+            "Stickoxide (NOx)": 67.654,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7.832,
+            "Feinstaub (10 µm)": 8.938,
+            "Feinstaub (2.5 µm)": 5.386,
+            "Kohlenmonoxid (CO)": 90.958
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4660.291,
+            "Methan (CH4)": 0.318,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 906.952,
+            "Feinstaub (10 µm)": 0.264,
+            "Feinstaub (2.5 µm)": 0.088,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-22 | Herstellung von Gummi- und Kunststoffwaren | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1423281.305,
+            "Methan (CH4)": 149.467,
+            "Distickstoffmonoxid (N2O)": 22.078,
+            "Ammoniak (NH3)": 0.68,
+            "Schwefeloxid (SOx)": 89.953,
+            "Stickoxide (NOx)": 1055.928,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 64.87,
+            "Feinstaub (10 µm)": 12.118,
+            "Feinstaub (2.5 µm)": 10.98,
+            "Kohlenmonoxid (CO)": 249.014
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 217917.365,
+            "Methan (CH4)": 5.573,
+            "Distickstoffmonoxid (N2O)": 10.264,
+            "Ammoniak (NH3)": 6.306,
+            "Schwefeloxid (SOx)": 1.1,
+            "Stickoxide (NOx)": 401.054,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 26.439,
+            "Feinstaub (10 µm)": 34.672,
+            "Feinstaub (2.5 µm)": 22.243,
+            "Kohlenmonoxid (CO)": 317.727
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 44236.685,
+            "Methan (CH4)": 10.368,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 17390.752,
+            "Feinstaub (10 µm)": 8.124,
+            "Feinstaub (2.5 µm)": 2.708,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-23 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 14745591.513,
+            "Methan (CH4)": 676.919,
+            "Distickstoffmonoxid (N2O)": 384.96,
+            "Ammoniak (NH3)": 24.677,
+            "Schwefeloxid (SOx)": 2535.444,
+            "Stickoxide (NOx)": 2242.542,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 202.012,
+            "Feinstaub (10 µm)": 90.202,
+            "Feinstaub (2.5 µm)": 80.459,
+            "Kohlenmonoxid (CO)": 1723.553
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 120358.128,
+            "Methan (CH4)": 3.078,
+            "Distickstoffmonoxid (N2O)": 5.669,
+            "Ammoniak (NH3)": 3.483,
+            "Schwefeloxid (SOx)": 0.608,
+            "Stickoxide (NOx)": 221.507,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14.603,
+            "Feinstaub (10 µm)": 19.15,
+            "Feinstaub (2.5 µm)": 12.285,
+            "Kohlenmonoxid (CO)": 175.484
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 16086471.071,
+            "Methan (CH4)": 16.698,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 1764.003,
+            "Schwefeloxid (SOx)": 14025.845,
+            "Stickoxide (NOx)": 25084.699,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4320.218,
+            "Feinstaub (10 µm)": 1538.0,
+            "Feinstaub (2.5 µm)": 1050.594,
+            "Kohlenmonoxid (CO)": 10356.63
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-231 | Herstellung von Glas und Glaswaren | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2838444.205,
+            "Methan (CH4)": 129.061,
+            "Distickstoffmonoxid (N2O)": 47.918,
+            "Ammoniak (NH3)": 0.021,
+            "Schwefeloxid (SOx)": 3.691,
+            "Stickoxide (NOx)": 22.969,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1.131,
+            "Feinstaub (10 µm)": 0.339,
+            "Feinstaub (2.5 µm)": 0.31,
+            "Kohlenmonoxid (CO)": 9.144
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 31286.33,
+            "Methan (CH4)": 0.8,
+            "Distickstoffmonoxid (N2O)": 1.474,
+            "Ammoniak (NH3)": 0.905,
+            "Schwefeloxid (SOx)": 0.158,
+            "Stickoxide (NOx)": 57.579,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.796,
+            "Feinstaub (10 µm)": 4.978,
+            "Feinstaub (2.5 µm)": 3.193,
+            "Kohlenmonoxid (CO)": 45.616
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 720780.574,
+            "Methan (CH4)": 1.709,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 371.843,
+            "Schwefeloxid (SOx)": 6111.909,
+            "Stickoxide (NOx)": 9164.495,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1679.866,
+            "Feinstaub (10 µm)": 62.664,
+            "Feinstaub (2.5 µm)": 36.981,
+            "Kohlenmonoxid (CO)": 393.26
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-232-02 | H.v. Keramik, Verarbeitung von Steinen und Erden | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 11907147.308,
+            "Methan (CH4)": 547.857,
+            "Distickstoffmonoxid (N2O)": 337.042,
+            "Ammoniak (NH3)": 24.655,
+            "Schwefeloxid (SOx)": 2531.753,
+            "Stickoxide (NOx)": 2219.573,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 200.881,
+            "Feinstaub (10 µm)": 89.863,
+            "Feinstaub (2.5 µm)": 80.149,
+            "Kohlenmonoxid (CO)": 1714.41
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 89071.798,
+            "Methan (CH4)": 2.278,
+            "Distickstoffmonoxid (N2O)": 4.195,
+            "Ammoniak (NH3)": 2.577,
+            "Schwefeloxid (SOx)": 0.45,
+            "Stickoxide (NOx)": 163.927,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 10.807,
+            "Feinstaub (10 µm)": 14.172,
+            "Feinstaub (2.5 µm)": 9.092,
+            "Kohlenmonoxid (CO)": 129.868
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 15365690.496,
+            "Methan (CH4)": 14.989,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 1392.161,
+            "Schwefeloxid (SOx)": 7913.936,
+            "Stickoxide (NOx)": 15920.204,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2640.351,
+            "Feinstaub (10 µm)": 1475.336,
+            "Feinstaub (2.5 µm)": 1013.613,
+            "Kohlenmonoxid (CO)": 9963.37
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-24 | Metallerzeugung und -bearbeitung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 37700822.102,
+            "Methan (CH4)": 2569.544,
+            "Distickstoffmonoxid (N2O)": 409.943,
+            "Ammoniak (NH3)": 115.951,
+            "Schwefeloxid (SOx)": 6250.06,
+            "Stickoxide (NOx)": 6709.721,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 421.229,
+            "Feinstaub (10 µm)": 101.941,
+            "Feinstaub (2.5 µm)": 98.968,
+            "Kohlenmonoxid (CO)": 31506.837
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 113168.248,
+            "Methan (CH4)": 3.708,
+            "Distickstoffmonoxid (N2O)": 5.131,
+            "Ammoniak (NH3)": 3.605,
+            "Schwefeloxid (SOx)": 0.572,
+            "Stickoxide (NOx)": 207.276,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 13.876,
+            "Feinstaub (10 µm)": 18.073,
+            "Feinstaub (2.5 µm)": 11.763,
+            "Kohlenmonoxid (CO)": 169.998
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 14872722.513,
+            "Methan (CH4)": 240.964,
+            "Distickstoffmonoxid (N2O)": 45.993,
+            "Ammoniak (NH3)": 81.795,
+            "Schwefeloxid (SOx)": 29940.747,
+            "Stickoxide (NOx)": 18623.887,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6631.191,
+            "Feinstaub (10 µm)": 3927.482,
+            "Feinstaub (2.5 µm)": 2265.912,
+            "Kohlenmonoxid (CO)": 646863.971
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-241-02 | Erzeugung und erste Berarbeitung von Eisen, Stahl | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 35000595.831,
+            "Methan (CH4)": 2417.746,
+            "Distickstoffmonoxid (N2O)": 355.014,
+            "Ammoniak (NH3)": 102.705,
+            "Schwefeloxid (SOx)": 4652.353,
+            "Stickoxide (NOx)": 4735.34,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 285.362,
+            "Feinstaub (10 µm)": 77.133,
+            "Feinstaub (2.5 µm)": 76.831,
+            "Kohlenmonoxid (CO)": 31156.879
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 54094.172,
+            "Methan (CH4)": 1.772,
+            "Distickstoffmonoxid (N2O)": 2.452,
+            "Ammoniak (NH3)": 1.723,
+            "Schwefeloxid (SOx)": 0.273,
+            "Stickoxide (NOx)": 99.077,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6.633,
+            "Feinstaub (10 µm)": 8.639,
+            "Feinstaub (2.5 µm)": 5.623,
+            "Kohlenmonoxid (CO)": 81.259
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 14538723.328,
+            "Methan (CH4)": 219.859,
+            "Distickstoffmonoxid (N2O)": 45.993,
+            "Ammoniak (NH3)": 21.226,
+            "Schwefeloxid (SOx)": 25188.851,
+            "Stickoxide (NOx)": 17818.718,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4553.409,
+            "Feinstaub (10 µm)": 3615.25,
+            "Feinstaub (2.5 µm)": 2031.301,
+            "Kohlenmonoxid (CO)": 624127.535
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-244 | Erzeugung und erste Bearb. von NE-Metallen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1800609.564,
+            "Methan (CH4)": 80.667,
+            "Distickstoffmonoxid (N2O)": 37.151,
+            "Ammoniak (NH3)": 13.215,
+            "Schwefeloxid (SOx)": 657.67,
+            "Stickoxide (NOx)": 1251.693,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 88.971,
+            "Feinstaub (10 µm)": 8.787,
+            "Feinstaub (2.5 µm)": 7.796,
+            "Kohlenmonoxid (CO)": 178.417
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 28731.287,
+            "Methan (CH4)": 0.941,
+            "Distickstoffmonoxid (N2O)": 1.303,
+            "Ammoniak (NH3)": 0.915,
+            "Schwefeloxid (SOx)": 0.145,
+            "Stickoxide (NOx)": 52.623,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.523,
+            "Feinstaub (10 µm)": 4.588,
+            "Feinstaub (2.5 µm)": 2.987,
+            "Kohlenmonoxid (CO)": 43.159
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 331514.29,
+            "Methan (CH4)": 1.132,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 4175.626,
+            "Stickoxide (NOx)": 189.47,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 870.821,
+            "Feinstaub (10 µm)": 208.015,
+            "Feinstaub (2.5 µm)": 171.109,
+            "Kohlenmonoxid (CO)": 22736.436
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-245 | Gießereien | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 899616.708,
+            "Methan (CH4)": 71.131,
+            "Distickstoffmonoxid (N2O)": 17.778,
+            "Ammoniak (NH3)": 0.03,
+            "Schwefeloxid (SOx)": 940.037,
+            "Stickoxide (NOx)": 722.687,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 46.896,
+            "Feinstaub (10 µm)": 16.021,
+            "Feinstaub (2.5 µm)": 14.341,
+            "Kohlenmonoxid (CO)": 171.541
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 30342.79,
+            "Methan (CH4)": 0.994,
+            "Distickstoffmonoxid (N2O)": 1.376,
+            "Ammoniak (NH3)": 0.967,
+            "Schwefeloxid (SOx)": 0.153,
+            "Stickoxide (NOx)": 55.575,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.72,
+            "Feinstaub (10 µm)": 4.846,
+            "Feinstaub (2.5 µm)": 3.154,
+            "Kohlenmonoxid (CO)": 45.58
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2484.895,
+            "Methan (CH4)": 19.973,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 60.569,
+            "Schwefeloxid (SOx)": 576.27,
+            "Stickoxide (NOx)": 615.699,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1206.961,
+            "Feinstaub (10 µm)": 104.217,
+            "Feinstaub (2.5 µm)": 63.502,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-25 | Herstellung von Metallerzeugnissen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2311743.004,
+            "Methan (CH4)": 187.179,
+            "Distickstoffmonoxid (N2O)": 32.638,
+            "Ammoniak (NH3)": 1.711,
+            "Schwefeloxid (SOx)": 140.946,
+            "Stickoxide (NOx)": 1674.57,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 119.223,
+            "Feinstaub (10 µm)": 26.358,
+            "Feinstaub (2.5 µm)": 23.698,
+            "Kohlenmonoxid (CO)": 357.463
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 377741.276,
+            "Methan (CH4)": 12.377,
+            "Distickstoffmonoxid (N2O)": 17.126,
+            "Ammoniak (NH3)": 12.035,
+            "Schwefeloxid (SOx)": 1.908,
+            "Stickoxide (NOx)": 691.86,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 46.316,
+            "Feinstaub (10 µm)": 60.326,
+            "Feinstaub (2.5 µm)": 39.265,
+            "Kohlenmonoxid (CO)": 567.433
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 226101.278,
+            "Methan (CH4)": 85.686,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 95246.995,
+            "Feinstaub (10 µm)": 32.839,
+            "Feinstaub (2.5 µm)": 12.346,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-26 | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 322526.609,
+            "Methan (CH4)": 33.902,
+            "Distickstoffmonoxid (N2O)": 5.065,
+            "Ammoniak (NH3)": 0.192,
+            "Schwefeloxid (SOx)": 38.884,
+            "Stickoxide (NOx)": 242.289,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14.603,
+            "Feinstaub (10 µm)": 3.157,
+            "Feinstaub (2.5 µm)": 2.872,
+            "Kohlenmonoxid (CO)": 62.328
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 196977.4,
+            "Methan (CH4)": 5.037,
+            "Distickstoffmonoxid (N2O)": 9.278,
+            "Ammoniak (NH3)": 5.7,
+            "Schwefeloxid (SOx)": 0.994,
+            "Stickoxide (NOx)": 362.516,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 23.898,
+            "Feinstaub (10 µm)": 31.34,
+            "Feinstaub (2.5 µm)": 20.106,
+            "Kohlenmonoxid (CO)": 287.196
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 47199.386,
+            "Methan (CH4)": 14.753,
+            "Distickstoffmonoxid (N2O)": 129.787,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 19742.062,
+            "Feinstaub (10 µm)": 5.008,
+            "Feinstaub (2.5 µm)": 1.669,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-27 | Herstellung von elektrischen Ausrüstungen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 500529.625,
+            "Methan (CH4)": 50.059,
+            "Distickstoffmonoxid (N2O)": 7.49,
+            "Ammoniak (NH3)": 0.24,
+            "Schwefeloxid (SOx)": 54.026,
+            "Stickoxide (NOx)": 364.359,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 21.279,
+            "Feinstaub (10 µm)": 3.411,
+            "Feinstaub (2.5 µm)": 3.108,
+            "Kohlenmonoxid (CO)": 82.692
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 270964.298,
+            "Methan (CH4)": 6.929,
+            "Distickstoffmonoxid (N2O)": 12.763,
+            "Ammoniak (NH3)": 7.841,
+            "Schwefeloxid (SOx)": 1.368,
+            "Stickoxide (NOx)": 498.682,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 32.875,
+            "Feinstaub (10 µm)": 43.112,
+            "Feinstaub (2.5 µm)": 27.657,
+            "Kohlenmonoxid (CO)": 395.07
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 6582.973,
+            "Methan (CH4)": 10.879,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 830.938,
+            "Feinstaub (10 µm)": 3.693,
+            "Feinstaub (2.5 µm)": 1.231,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-28 | Maschinenbau | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1628164.362,
+            "Methan (CH4)": 144.968,
+            "Distickstoffmonoxid (N2O)": 24.28,
+            "Ammoniak (NH3)": 0.946,
+            "Schwefeloxid (SOx)": 208.62,
+            "Stickoxide (NOx)": 1242.337,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 81.005,
+            "Feinstaub (10 µm)": 17.464,
+            "Feinstaub (2.5 µm)": 15.93,
+            "Kohlenmonoxid (CO)": 278.823
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 524072.123,
+            "Methan (CH4)": 17.172,
+            "Distickstoffmonoxid (N2O)": 23.76,
+            "Ammoniak (NH3)": 16.697,
+            "Schwefeloxid (SOx)": 2.647,
+            "Stickoxide (NOx)": 959.875,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 64.258,
+            "Feinstaub (10 µm)": 83.695,
+            "Feinstaub (2.5 µm)": 54.475,
+            "Kohlenmonoxid (CO)": 787.248
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 16256.018,
+            "Methan (CH4)": 31.767,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2118.973,
+            "Feinstaub (10 µm)": 10.783,
+            "Feinstaub (2.5 µm)": 3.594,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-29 | Herstellung von Kraftwagen und Kraftwagenteilen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4333898.355,
+            "Methan (CH4)": 451.034,
+            "Distickstoffmonoxid (N2O)": 139.412,
+            "Ammoniak (NH3)": 3.441,
+            "Schwefeloxid (SOx)": 1918.415,
+            "Stickoxide (NOx)": 3802.707,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 174.57,
+            "Feinstaub (10 µm)": 63.005,
+            "Feinstaub (2.5 µm)": 57.061,
+            "Kohlenmonoxid (CO)": 1058.571
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 722845.974,
+            "Methan (CH4)": 17.066,
+            "Distickstoffmonoxid (N2O)": 30.708,
+            "Ammoniak (NH3)": 32.048,
+            "Schwefeloxid (SOx)": 3.656,
+            "Stickoxide (NOx)": 536.053,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 156.394,
+            "Feinstaub (10 µm)": 102.012,
+            "Feinstaub (2.5 µm)": 59.016,
+            "Kohlenmonoxid (CO)": 1251.997
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 42719.84,
+            "Methan (CH4)": 4.871,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 11759.935,
+            "Feinstaub (10 µm)": 1.653,
+            "Feinstaub (2.5 µm)": 0.551,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-30 | Sonstiger Fahrzeugbau | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 317343.612,
+            "Methan (CH4)": 50.02,
+            "Distickstoffmonoxid (N2O)": 5.248,
+            "Ammoniak (NH3)": 0.303,
+            "Schwefeloxid (SOx)": 48.773,
+            "Stickoxide (NOx)": 238.717,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14.054,
+            "Feinstaub (10 µm)": 3.204,
+            "Feinstaub (2.5 µm)": 2.925,
+            "Kohlenmonoxid (CO)": 65.556
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 125047.893,
+            "Methan (CH4)": 2.952,
+            "Distickstoffmonoxid (N2O)": 5.312,
+            "Ammoniak (NH3)": 5.544,
+            "Schwefeloxid (SOx)": 0.632,
+            "Stickoxide (NOx)": 92.734,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 27.055,
+            "Feinstaub (10 µm)": 17.647,
+            "Feinstaub (2.5 µm)": 10.209,
+            "Kohlenmonoxid (CO)": 216.588
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 18919.585,
+            "Methan (CH4)": 1.942,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7538.021,
+            "Feinstaub (10 µm)": 0.73,
+            "Feinstaub (2.5 µm)": 0.243,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-31-02 | Herstellung von Möbeln und sonstigen Waren | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1777905.725,
+            "Methan (CH4)": 354.357,
+            "Distickstoffmonoxid (N2O)": 27.801,
+            "Ammoniak (NH3)": 9.525,
+            "Schwefeloxid (SOx)": 151.492,
+            "Stickoxide (NOx)": 1663.171,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 624.213,
+            "Feinstaub (10 µm)": 378.585,
+            "Feinstaub (2.5 µm)": 339.307,
+            "Kohlenmonoxid (CO)": 6619.891
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 195503.439,
+            "Methan (CH4)": 4.999,
+            "Distickstoffmonoxid (N2O)": 9.209,
+            "Ammoniak (NH3)": 5.657,
+            "Schwefeloxid (SOx)": 0.987,
+            "Stickoxide (NOx)": 359.804,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 23.72,
+            "Feinstaub (10 µm)": 31.106,
+            "Feinstaub (2.5 µm)": 19.955,
+            "Kohlenmonoxid (CO)": 285.047
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 57619.868,
+            "Methan (CH4)": 54.498,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 23855.746,
+            "Feinstaub (10 µm)": 100.144,
+            "Feinstaub (2.5 µm)": 33.381,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-33 | Reparatur u.Installation von Masch.u.Ausrüstungen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 243892.615,
+            "Methan (CH4)": 26.353,
+            "Distickstoffmonoxid (N2O)": 3.85,
+            "Ammoniak (NH3)": 0.224,
+            "Schwefeloxid (SOx)": 31.526,
+            "Stickoxide (NOx)": 178.98,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 9.986,
+            "Feinstaub (10 µm)": 2.215,
+            "Feinstaub (2.5 µm)": 2.019,
+            "Kohlenmonoxid (CO)": 48.327
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 129042.569,
+            "Methan (CH4)": 3.3,
+            "Distickstoffmonoxid (N2O)": 6.078,
+            "Ammoniak (NH3)": 3.734,
+            "Schwefeloxid (SOx)": 0.651,
+            "Stickoxide (NOx)": 237.489,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 15.656,
+            "Feinstaub (10 µm)": 20.531,
+            "Feinstaub (2.5 µm)": 13.171,
+            "Kohlenmonoxid (CO)": 188.146
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 7119.514,
+            "Methan (CH4)": 14.649,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 971.458,
+            "Feinstaub (10 µm)": 7.624,
+            "Feinstaub (2.5 µm)": 2.541,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-D | Energieversorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 208629013.378,
+            "Methan (CH4)": 93092.346,
+            "Distickstoffmonoxid (N2O)": 4982.609,
+            "Ammoniak (NH3)": 579.464,
+            "Schwefeloxid (SOx)": 69122.137,
+            "Stickoxide (NOx)": 168615.322,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6054.655,
+            "Feinstaub (10 µm)": 3373.482,
+            "Feinstaub (2.5 µm)": 3136.769,
+            "Kohlenmonoxid (CO)": 82189.824
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 512806.387,
+            "Methan (CH4)": 18.668,
+            "Distickstoffmonoxid (N2O)": 20.791,
+            "Ammoniak (NH3)": 15.115,
+            "Schwefeloxid (SOx)": 2.554,
+            "Stickoxide (NOx)": 1121.853,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 50.273,
+            "Feinstaub (10 µm)": 89.128,
+            "Feinstaub (2.5 µm)": 60.257,
+            "Kohlenmonoxid (CO)": 1013.564
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 10557.481,
+            "Methan (CH4)": 2088.077,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1372.501,
+            "Feinstaub (10 µm)": 91.705,
+            "Feinstaub (2.5 µm)": 30.568,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-351-01 | Elektrizitätsversorgung, Wärme- u. Kälteversorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 208523415.32,
+            "Methan (CH4)": 93005.766,
+            "Distickstoffmonoxid (N2O)": 4981.77,
+            "Ammoniak (NH3)": 579.195,
+            "Schwefeloxid (SOx)": 69095.954,
+            "Stickoxide (NOx)": 168509.615,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6049.922,
+            "Feinstaub (10 µm)": 3371.581,
+            "Feinstaub (2.5 µm)": 3134.868,
+            "Kohlenmonoxid (CO)": 82100.15
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 471975.341,
+            "Methan (CH4)": 17.182,
+            "Distickstoffmonoxid (N2O)": 19.136,
+            "Ammoniak (NH3)": 13.911,
+            "Schwefeloxid (SOx)": 2.351,
+            "Stickoxide (NOx)": 1032.528,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 46.27,
+            "Feinstaub (10 µm)": 82.031,
+            "Feinstaub (2.5 µm)": 55.459,
+            "Kohlenmonoxid (CO)": 932.861
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9357.492,
+            "Methan (CH4)": 100.889,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1149.744,
+            "Feinstaub (10 µm)": 80.116,
+            "Feinstaub (2.5 µm)": 26.705,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-352 | Gasversorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 105598.059,
+            "Methan (CH4)": 86.58,
+            "Distickstoffmonoxid (N2O)": 0.839,
+            "Ammoniak (NH3)": 0.269,
+            "Schwefeloxid (SOx)": 26.183,
+            "Stickoxide (NOx)": 105.707,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4.733,
+            "Feinstaub (10 µm)": 1.901,
+            "Feinstaub (2.5 µm)": 1.901,
+            "Kohlenmonoxid (CO)": 89.674
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40831.046,
+            "Methan (CH4)": 1.486,
+            "Distickstoffmonoxid (N2O)": 1.655,
+            "Ammoniak (NH3)": 1.203,
+            "Schwefeloxid (SOx)": 0.203,
+            "Stickoxide (NOx)": 89.325,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4.003,
+            "Feinstaub (10 µm)": 7.097,
+            "Feinstaub (2.5 µm)": 4.798,
+            "Kohlenmonoxid (CO)": 80.703
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1199.989,
+            "Methan (CH4)": 1987.188,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 222.757,
+            "Feinstaub (10 µm)": 11.589,
+            "Feinstaub (2.5 µm)": 3.863,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-E | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm. | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 5843628.755,
+            "Methan (CH4)": 5509.348,
+            "Distickstoffmonoxid (N2O)": 101.161,
+            "Ammoniak (NH3)": 61.194,
+            "Schwefeloxid (SOx)": 1631.84,
+            "Stickoxide (NOx)": 7816.083,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1238.778,
+            "Feinstaub (10 µm)": 749.877,
+            "Feinstaub (2.5 µm)": 683.482,
+            "Kohlenmonoxid (CO)": 17448.49
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3536547.692,
+            "Methan (CH4)": 12.01,
+            "Distickstoffmonoxid (N2O)": 194.169,
+            "Ammoniak (NH3)": 60.478,
+            "Schwefeloxid (SOx)": 17.822,
+            "Stickoxide (NOx)": 6955.494,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 192.859,
+            "Feinstaub (10 µm)": 569.313,
+            "Feinstaub (2.5 µm)": 351.372,
+            "Kohlenmonoxid (CO)": 3533.674
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 12984.681,
+            "Methan (CH4)": 146935.245,
+            "Distickstoffmonoxid (N2O)": 5204.413,
+            "Ammoniak (NH3)": 3796.541,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1385.629,
+            "Feinstaub (10 µm)": 420.581,
+            "Feinstaub (2.5 µm)": 138.627,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-36 | Wasserversorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 21510.132,
+            "Methan (CH4)": 0.05,
+            "Distickstoffmonoxid (N2O)": 0.13,
+            "Ammoniak (NH3)": 0.111,
+            "Schwefeloxid (SOx)": 0.239,
+            "Stickoxide (NOx)": 8.866,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.192,
+            "Feinstaub (10 µm)": 0.033,
+            "Feinstaub (2.5 µm)": 0.033,
+            "Kohlenmonoxid (CO)": 4.377
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 90984.566,
+            "Methan (CH4)": 0.984,
+            "Distickstoffmonoxid (N2O)": 4.7,
+            "Ammoniak (NH3)": 1.784,
+            "Schwefeloxid (SOx)": 0.456,
+            "Stickoxide (NOx)": 182.683,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6.057,
+            "Feinstaub (10 µm)": 15.033,
+            "Feinstaub (2.5 µm)": 9.465,
+            "Kohlenmonoxid (CO)": 110.376
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1077.078,
+            "Methan (CH4)": 15.516,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 113.574,
+            "Feinstaub (10 µm)": 51.924,
+            "Feinstaub (2.5 µm)": 17.308,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-37-01 | Abwasser-, Abfallentsorgung, Rückgewinnung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 5822118.623,
+            "Methan (CH4)": 5509.298,
+            "Distickstoffmonoxid (N2O)": 101.031,
+            "Ammoniak (NH3)": 61.083,
+            "Schwefeloxid (SOx)": 1631.601,
+            "Stickoxide (NOx)": 7807.217,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1238.586,
+            "Feinstaub (10 µm)": 749.844,
+            "Feinstaub (2.5 µm)": 683.449,
+            "Kohlenmonoxid (CO)": 17444.113
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3445563.126,
+            "Methan (CH4)": 11.026,
+            "Distickstoffmonoxid (N2O)": 189.47,
+            "Ammoniak (NH3)": 58.695,
+            "Schwefeloxid (SOx)": 17.366,
+            "Stickoxide (NOx)": 6772.812,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 186.803,
+            "Feinstaub (10 µm)": 554.28,
+            "Feinstaub (2.5 µm)": 341.907,
+            "Kohlenmonoxid (CO)": 3423.298
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 11907.603,
+            "Methan (CH4)": 146919.729,
+            "Distickstoffmonoxid (N2O)": 5204.413,
+            "Ammoniak (NH3)": 3796.541,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1272.055,
+            "Feinstaub (10 µm)": 368.657,
+            "Feinstaub (2.5 µm)": 121.319,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-37 | Abwasserentsorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2023274.091,
+            "Methan (CH4)": 4544.241,
+            "Distickstoffmonoxid (N2O)": 28.433,
+            "Ammoniak (NH3)": 4.566,
+            "Schwefeloxid (SOx)": 1346.707,
+            "Stickoxide (NOx)": 4481.762,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 225.883,
+            "Feinstaub (10 µm)": 96.649,
+            "Feinstaub (2.5 µm)": 96.649,
+            "Kohlenmonoxid (CO)": 4198.988
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 133089.034,
+            "Methan (CH4)": 1.44,
+            "Distickstoffmonoxid (N2O)": 6.875,
+            "Ammoniak (NH3)": 2.609,
+            "Schwefeloxid (SOx)": 0.668,
+            "Stickoxide (NOx)": 267.222,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 8.859,
+            "Feinstaub (10 µm)": 21.989,
+            "Feinstaub (2.5 µm)": 13.845,
+            "Kohlenmonoxid (CO)": 161.454
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 500.295,
+            "Methan (CH4)": 34677.335,
+            "Distickstoffmonoxid (N2O)": 4381.806,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 148.348,
+            "Feinstaub (10 µm)": 131.972,
+            "Feinstaub (2.5 µm)": 43.991,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-38-02 | Abfallentsorgung, Rückgewinnung, sonst.Entsorgung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3798844.532,
+            "Methan (CH4)": 965.057,
+            "Distickstoffmonoxid (N2O)": 72.598,
+            "Ammoniak (NH3)": 56.517,
+            "Schwefeloxid (SOx)": 284.894,
+            "Stickoxide (NOx)": 3325.456,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1012.703,
+            "Feinstaub (10 µm)": 653.195,
+            "Feinstaub (2.5 µm)": 586.8,
+            "Kohlenmonoxid (CO)": 13245.125
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3312474.091,
+            "Methan (CH4)": 9.586,
+            "Distickstoffmonoxid (N2O)": 182.595,
+            "Ammoniak (NH3)": 56.086,
+            "Schwefeloxid (SOx)": 16.698,
+            "Stickoxide (NOx)": 6505.59,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 177.943,
+            "Feinstaub (10 µm)": 532.291,
+            "Feinstaub (2.5 µm)": 328.062,
+            "Kohlenmonoxid (CO)": 3261.844
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 11407.308,
+            "Methan (CH4)": 112242.394,
+            "Distickstoffmonoxid (N2O)": 822.607,
+            "Ammoniak (NH3)": 3796.541,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1123.707,
+            "Feinstaub (10 µm)": 236.685,
+            "Feinstaub (2.5 µm)": 77.328,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-F | Baugewerbe | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3001344.564,
+            "Methan (CH4)": 119.121,
+            "Distickstoffmonoxid (N2O)": 79.585,
+            "Ammoniak (NH3)": 14.499,
+            "Schwefeloxid (SOx)": 39.408,
+            "Stickoxide (NOx)": 5568.457,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 4016.08,
+            "Feinstaub (10 µm)": 277.061,
+            "Feinstaub (2.5 µm)": 277.051,
+            "Kohlenmonoxid (CO)": 180711.018
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4698691.542,
+            "Methan (CH4)": 96.162,
+            "Distickstoffmonoxid (N2O)": 219.135,
+            "Ammoniak (NH3)": 107.462,
+            "Schwefeloxid (SOx)": 23.716,
+            "Stickoxide (NOx)": 10864.277,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 420.536,
+            "Feinstaub (10 µm)": 804.127,
+            "Feinstaub (2.5 µm)": 534.014,
+            "Kohlenmonoxid (CO)": 5944.635
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 126275.386,
+            "Methan (CH4)": 535.466,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 50261.93,
+            "Feinstaub (10 µm)": 13252.873,
+            "Feinstaub (2.5 µm)": 1424.195,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-41-01 | Hoch- und Tiefbau | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1280916.006,
+            "Methan (CH4)": 59.133,
+            "Distickstoffmonoxid (N2O)": 38.399,
+            "Ammoniak (NH3)": 4.84,
+            "Schwefeloxid (SOx)": 12.86,
+            "Stickoxide (NOx)": 2686.188,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2005.272,
+            "Feinstaub (10 µm)": 137.68,
+            "Feinstaub (2.5 µm)": 137.677,
+            "Kohlenmonoxid (CO)": 90312.704
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1240247.341,
+            "Methan (CH4)": 25.383,
+            "Distickstoffmonoxid (N2O)": 57.842,
+            "Ammoniak (NH3)": 28.365,
+            "Schwefeloxid (SOx)": 6.26,
+            "Stickoxide (NOx)": 2867.69,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 111.003,
+            "Feinstaub (10 µm)": 212.254,
+            "Feinstaub (2.5 µm)": 140.956,
+            "Kohlenmonoxid (CO)": 1569.121
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 74725.922,
+            "Methan (CH4)": 141.339,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 32111.843,
+            "Feinstaub (10 µm)": 12990.098,
+            "Feinstaub (2.5 µm)": 1336.603,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-43 | Vorb.Baustellenarbeiten, Bauinstall., sonst.Ausbau | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1720428.557,
+            "Methan (CH4)": 59.988,
+            "Distickstoffmonoxid (N2O)": 41.187,
+            "Ammoniak (NH3)": 9.659,
+            "Schwefeloxid (SOx)": 26.548,
+            "Stickoxide (NOx)": 2882.269,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2010.808,
+            "Feinstaub (10 µm)": 139.381,
+            "Feinstaub (2.5 µm)": 139.374,
+            "Kohlenmonoxid (CO)": 90398.314
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3458444.201,
+            "Methan (CH4)": 70.779,
+            "Distickstoffmonoxid (N2O)": 161.293,
+            "Ammoniak (NH3)": 79.097,
+            "Schwefeloxid (SOx)": 17.456,
+            "Stickoxide (NOx)": 7996.587,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 309.533,
+            "Feinstaub (10 µm)": 591.873,
+            "Feinstaub (2.5 µm)": 393.058,
+            "Kohlenmonoxid (CO)": 4375.514
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 51549.464,
+            "Methan (CH4)": 394.127,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 18150.086,
+            "Feinstaub (10 µm)": 262.775,
+            "Feinstaub (2.5 µm)": 87.592,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-G | Handel, Instandhaltung und Reparatur von Kfz | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3887503.09,
+            "Methan (CH4)": 49.901,
+            "Distickstoffmonoxid (N2O)": 27.761,
+            "Ammoniak (NH3)": 36.469,
+            "Schwefeloxid (SOx)": 265.259,
+            "Stickoxide (NOx)": 1723.935,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 57.471,
+            "Feinstaub (10 µm)": 20.607,
+            "Feinstaub (2.5 µm)": 19.698,
+            "Kohlenmonoxid (CO)": 1662.943
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 8837149.206,
+            "Methan (CH4)": 170.843,
+            "Distickstoffmonoxid (N2O)": 434.859,
+            "Ammoniak (NH3)": 207.101,
+            "Schwefeloxid (SOx)": 44.447,
+            "Stickoxide (NOx)": 15975.944,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 967.929,
+            "Feinstaub (10 µm)": 1445.643,
+            "Feinstaub (2.5 µm)": 921.133,
+            "Kohlenmonoxid (CO)": 15841.541
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 110424.104,
+            "Methan (CH4)": 2354.473,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 51941.692,
+            "Feinstaub (10 µm)": 847.707,
+            "Feinstaub (2.5 µm)": 282.569,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-45 | Kfz-Handel, Instandhaltung und Reparatur von Kfz | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 510071.313,
+            "Methan (CH4)": 1.115,
+            "Distickstoffmonoxid (N2O)": 3.143,
+            "Ammoniak (NH3)": 3.735,
+            "Schwefeloxid (SOx)": 9.472,
+            "Stickoxide (NOx)": 216.675,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 5.244,
+            "Feinstaub (10 µm)": 1.226,
+            "Feinstaub (2.5 µm)": 1.221,
+            "Kohlenmonoxid (CO)": 102.147
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 397878.721,
+            "Methan (CH4)": 8.816,
+            "Distickstoffmonoxid (N2O)": 19.15,
+            "Ammoniak (NH3)": 12.826,
+            "Schwefeloxid (SOx)": 2.009,
+            "Stickoxide (NOx)": 552.237,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 60.889,
+            "Feinstaub (10 µm)": 60.594,
+            "Feinstaub (2.5 µm)": 37.99,
+            "Kohlenmonoxid (CO)": 591.591
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 81989.413,
+            "Methan (CH4)": 340.215,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 36641.654,
+            "Feinstaub (10 µm)": 114.477,
+            "Feinstaub (2.5 µm)": 38.159,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-46 | Großhandel (ohne Handel mit Kraftfahrzeugen) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 983626.704,
+            "Methan (CH4)": 22.661,
+            "Distickstoffmonoxid (N2O)": 8.109,
+            "Ammoniak (NH3)": 14.114,
+            "Schwefeloxid (SOx)": 124.906,
+            "Stickoxide (NOx)": 471.167,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 20.715,
+            "Feinstaub (10 µm)": 9.168,
+            "Feinstaub (2.5 µm)": 8.72,
+            "Kohlenmonoxid (CO)": 634.823
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3907085.354,
+            "Methan (CH4)": 54.185,
+            "Distickstoffmonoxid (N2O)": 202.027,
+            "Ammoniak (NH3)": 85.177,
+            "Schwefeloxid (SOx)": 19.666,
+            "Stickoxide (NOx)": 6640.571,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 391.686,
+            "Feinstaub (10 µm)": 629.167,
+            "Feinstaub (2.5 µm)": 390.739,
+            "Kohlenmonoxid (CO)": 6390.343
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 13502.67,
+            "Methan (CH4)": 463.438,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 908.813,
+            "Feinstaub (10 µm)": 247.518,
+            "Feinstaub (2.5 µm)": 82.506,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-47 | Einzelhandel (ohne Handel mit Kraftfahrzeugen) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2393805.073,
+            "Methan (CH4)": 26.125,
+            "Distickstoffmonoxid (N2O)": 16.509,
+            "Ammoniak (NH3)": 18.619,
+            "Schwefeloxid (SOx)": 130.881,
+            "Stickoxide (NOx)": 1036.094,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 31.512,
+            "Feinstaub (10 µm)": 10.213,
+            "Feinstaub (2.5 µm)": 9.757,
+            "Kohlenmonoxid (CO)": 925.972
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4532185.131,
+            "Methan (CH4)": 107.842,
+            "Distickstoffmonoxid (N2O)": 213.683,
+            "Ammoniak (NH3)": 109.098,
+            "Schwefeloxid (SOx)": 22.772,
+            "Stickoxide (NOx)": 8783.137,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 515.354,
+            "Feinstaub (10 µm)": 755.883,
+            "Feinstaub (2.5 µm)": 492.405,
+            "Kohlenmonoxid (CO)": 8859.608
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 14932.021,
+            "Methan (CH4)": 1550.82,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14391.225,
+            "Feinstaub (10 µm)": 485.712,
+            "Feinstaub (2.5 µm)": 161.904,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-H | Verkehr und Lagerei | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40203536.476,
+            "Methan (CH4)": 743.996,
+            "Distickstoffmonoxid (N2O)": 1273.913,
+            "Ammoniak (NH3)": 1483.815,
+            "Schwefeloxid (SOx)": 11510.999,
+            "Stickoxide (NOx)": 304715.277,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 18219.02,
+            "Feinstaub (10 µm)": 21046.097,
+            "Feinstaub (2.5 µm)": 18112.863,
+            "Kohlenmonoxid (CO)": 49482.071
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 21916887.662,
+            "Methan (CH4)": 339.19,
+            "Distickstoffmonoxid (N2O)": 1184.178,
+            "Ammoniak (NH3)": 415.116,
+            "Schwefeloxid (SOx)": 109.661,
+            "Stickoxide (NOx)": 31965.728,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1190.278,
+            "Feinstaub (10 µm)": 3036.756,
+            "Feinstaub (2.5 µm)": 1860.316,
+            "Kohlenmonoxid (CO)": 14001.421
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 80341.15,
+            "Methan (CH4)": 21538.657,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 21884.838,
+            "Feinstaub (10 µm)": 36994.477,
+            "Feinstaub (2.5 µm)": 7450.211,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-491-01 | Personen- u. Güterbeförderung im Eisenbahnverkehr | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 344153.758,
+            "Methan (CH4)": 2.33,
+            "Distickstoffmonoxid (N2O)": 2.333,
+            "Ammoniak (NH3)": 1.93,
+            "Schwefeloxid (SOx)": 1.952,
+            "Stickoxide (NOx)": 1646.735,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 79.333,
+            "Feinstaub (10 µm)": 1576.557,
+            "Feinstaub (2.5 µm)": 800.793,
+            "Kohlenmonoxid (CO)": 236.312
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 155512.724,
+            "Methan (CH4)": 3.986,
+            "Distickstoffmonoxid (N2O)": 7.252,
+            "Ammoniak (NH3)": 4.999,
+            "Schwefeloxid (SOx)": 0.785,
+            "Stickoxide (NOx)": 198.015,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 15.908,
+            "Feinstaub (10 µm)": 23.569,
+            "Feinstaub (2.5 µm)": 15.218,
+            "Kohlenmonoxid (CO)": 171.723
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 667.38,
+            "Methan (CH4)": 129.351,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 65.113,
+            "Feinstaub (10 µm)": 52.617,
+            "Feinstaub (2.5 µm)": 17.539,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-493-01 | Sonst. Landverkehr, Transport in Rohrfernleitungen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2902137.054,
+            "Methan (CH4)": 225.196,
+            "Distickstoffmonoxid (N2O)": 44.603,
+            "Ammoniak (NH3)": 9.356,
+            "Schwefeloxid (SOx)": 229.018,
+            "Stickoxide (NOx)": 7705.5,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 340.579,
+            "Feinstaub (10 µm)": 1714.048,
+            "Feinstaub (2.5 µm)": 937.626,
+            "Kohlenmonoxid (CO)": 1216.689
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 8119269.282,
+            "Methan (CH4)": 89.266,
+            "Distickstoffmonoxid (N2O)": 416.75,
+            "Ammoniak (NH3)": 157.466,
+            "Schwefeloxid (SOx)": 40.861,
+            "Stickoxide (NOx)": 14733.871,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 503.69,
+            "Feinstaub (10 µm)": 1098.623,
+            "Feinstaub (2.5 µm)": 693.169,
+            "Kohlenmonoxid (CO)": 6075.958
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 26803.185,
+            "Methan (CH4)": 18420.331,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 9353.88,
+            "Feinstaub (10 µm)": 85.372,
+            "Feinstaub (2.5 µm)": 28.457,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-50 | Schifffahrt | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9423104.803,
+            "Methan (CH4)": 303.031,
+            "Distickstoffmonoxid (N2O)": 360.916,
+            "Ammoniak (NH3)": 38.646,
+            "Schwefeloxid (SOx)": 4225.686,
+            "Stickoxide (NOx)": 155652.936,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 14750.349,
+            "Feinstaub (10 µm)": 16336.784,
+            "Feinstaub (2.5 µm)": 14955.742,
+            "Kohlenmonoxid (CO)": 20410.951
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 26662.739,
+            "Methan (CH4)": 0.287,
+            "Distickstoffmonoxid (N2O)": 1.418,
+            "Ammoniak (NH3)": 0.576,
+            "Schwefeloxid (SOx)": 0.134,
+            "Stickoxide (NOx)": 41.657,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1.836,
+            "Feinstaub (10 µm)": 3.745,
+            "Feinstaub (2.5 µm)": 2.298,
+            "Kohlenmonoxid (CO)": 24.316
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 177.735,
+            "Methan (CH4)": 9.252,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 465.677,
+            "Feinstaub (10 µm)": 3.541,
+            "Feinstaub (2.5 µm)": 1.18,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-51 | Luftfahrt | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 26299241.062,
+            "Methan (CH4)": 183.676,
+            "Distickstoffmonoxid (N2O)": 835.89,
+            "Ammoniak (NH3)": 1423.632,
+            "Schwefeloxid (SOx)": 7033.671,
+            "Stickoxide (NOx)": 133837.594,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2463.583,
+            "Feinstaub (10 µm)": 1307.559,
+            "Feinstaub (2.5 µm)": 1307.558,
+            "Kohlenmonoxid (CO)": 26278.953
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 84270.329,
+            "Methan (CH4)": 0.908,
+            "Distickstoffmonoxid (N2O)": 4.482,
+            "Ammoniak (NH3)": 1.821,
+            "Schwefeloxid (SOx)": 0.424,
+            "Stickoxide (NOx)": 131.661,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 5.802,
+            "Feinstaub (10 µm)": 11.836,
+            "Feinstaub (2.5 µm)": 7.263,
+            "Kohlenmonoxid (CO)": 76.852
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 8374.35,
+            "Methan (CH4)": 24.457,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3655.829,
+            "Feinstaub (10 µm)": 10.298,
+            "Feinstaub (2.5 µm)": 3.433,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-52 | Lagerei, sonstige Dienstleistungen für den Verkehr | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 990317.73,
+            "Methan (CH4)": 29.296,
+            "Distickstoffmonoxid (N2O)": 28.613,
+            "Ammoniak (NH3)": 7.435,
+            "Schwefeloxid (SOx)": 12.59,
+            "Stickoxide (NOx)": 5762.605,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 582.009,
+            "Feinstaub (10 µm)": 110.148,
+            "Feinstaub (2.5 µm)": 110.145,
+            "Kohlenmonoxid (CO)": 1291.728
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9437516.46,
+            "Methan (CH4)": 131.176,
+            "Distickstoffmonoxid (N2O)": 553.994,
+            "Ammoniak (NH3)": 170.087,
+            "Schwefeloxid (SOx)": 47.073,
+            "Stickoxide (NOx)": 9238.093,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 450.695,
+            "Feinstaub (10 µm)": 1277.351,
+            "Feinstaub (2.5 µm)": 745.512,
+            "Kohlenmonoxid (CO)": 4669.388
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 31068.794,
+            "Methan (CH4)": 2817.99,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 8310.388,
+            "Feinstaub (10 µm)": 36777.417,
+            "Feinstaub (2.5 µm)": 7377.858,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-53 | Post-, Kurier- und Expressdienste | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 244582.069,
+            "Methan (CH4)": 0.467,
+            "Distickstoffmonoxid (N2O)": 1.558,
+            "Ammoniak (NH3)": 2.817,
+            "Schwefeloxid (SOx)": 8.082,
+            "Stickoxide (NOx)": 109.906,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3.166,
+            "Feinstaub (10 µm)": 1.001,
+            "Feinstaub (2.5 µm)": 0.998,
+            "Kohlenmonoxid (CO)": 47.438
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4093656.128,
+            "Methan (CH4)": 113.567,
+            "Distickstoffmonoxid (N2O)": 200.282,
+            "Ammoniak (NH3)": 80.167,
+            "Schwefeloxid (SOx)": 20.383,
+            "Stickoxide (NOx)": 7622.431,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 212.348,
+            "Feinstaub (10 µm)": 621.632,
+            "Feinstaub (2.5 µm)": 396.856,
+            "Kohlenmonoxid (CO)": 2983.185
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 13249.705,
+            "Methan (CH4)": 137.274,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 33.951,
+            "Feinstaub (10 µm)": 65.231,
+            "Feinstaub (2.5 µm)": 21.744,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-I | Gastgewerbe | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3500791.852,
+            "Methan (CH4)": 40.396,
+            "Distickstoffmonoxid (N2O)": 24.121,
+            "Ammoniak (NH3)": 23.601,
+            "Schwefeloxid (SOx)": 186.441,
+            "Stickoxide (NOx)": 1495.164,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 44.353,
+            "Feinstaub (10 µm)": 13.85,
+            "Feinstaub (2.5 µm)": 13.145,
+            "Kohlenmonoxid (CO)": 1401.363
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 229811.535,
+            "Methan (CH4)": 10.841,
+            "Distickstoffmonoxid (N2O)": 7.29,
+            "Ammoniak (NH3)": 12.968,
+            "Schwefeloxid (SOx)": 1.163,
+            "Stickoxide (NOx)": 469.087,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 87.888,
+            "Feinstaub (10 µm)": 36.393,
+            "Feinstaub (2.5 µm)": 23.726,
+            "Kohlenmonoxid (CO)": 993.946
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 920.278,
+            "Methan (CH4)": 2357.763,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 139.103,
+            "Feinstaub (10 µm)": 772.731,
+            "Feinstaub (2.5 µm)": 257.577,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-J | Information und Kommunikation | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 586206.609,
+            "Methan (CH4)": 1.343,
+            "Distickstoffmonoxid (N2O)": 3.566,
+            "Ammoniak (NH3)": 3.353,
+            "Schwefeloxid (SOx)": 7.643,
+            "Stickoxide (NOx)": 243.512,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 5.43,
+            "Feinstaub (10 µm)": 1.031,
+            "Feinstaub (2.5 µm)": 1.026,
+            "Kohlenmonoxid (CO)": 118.806
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1134227.804,
+            "Methan (CH4)": 35.568,
+            "Distickstoffmonoxid (N2O)": 50.197,
+            "Ammoniak (NH3)": 39.486,
+            "Schwefeloxid (SOx)": 5.718,
+            "Stickoxide (NOx)": 1918.242,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 170.352,
+            "Feinstaub (10 µm)": 174.328,
+            "Feinstaub (2.5 µm)": 111.347,
+            "Kohlenmonoxid (CO)": 2011.851
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4448.376,
+            "Methan (CH4)": 414.686,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 183.589,
+            "Feinstaub (10 µm)": 593.735,
+            "Feinstaub (2.5 µm)": 197.912,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-K | Erbringung v. Finanz- u. Versicherungsdienstleist. | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 350938.66,
+            "Methan (CH4)": 0.597,
+            "Distickstoffmonoxid (N2O)": 2.292,
+            "Ammoniak (NH3)": 5.163,
+            "Schwefeloxid (SOx)": 15.467,
+            "Stickoxide (NOx)": 164.268,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 5.255,
+            "Feinstaub (10 µm)": 1.888,
+            "Feinstaub (2.5 µm)": 1.883,
+            "Kohlenmonoxid (CO)": 66.381
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 799199.28,
+            "Methan (CH4)": 25.403,
+            "Distickstoffmonoxid (N2O)": 33.079,
+            "Ammoniak (NH3)": 32.896,
+            "Schwefeloxid (SOx)": 4.037,
+            "Stickoxide (NOx)": 1200.431,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 157.892,
+            "Feinstaub (10 µm)": 118.699,
+            "Feinstaub (2.5 µm)": 74.519,
+            "Kohlenmonoxid (CO)": 1617.3
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3088.453,
+            "Methan (CH4)": 168.699,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 145.569,
+            "Feinstaub (10 µm)": 62.306,
+            "Feinstaub (2.5 µm)": 20.769,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-L | Grundstücks- und Wohnungswesen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 250753.348,
+            "Methan (CH4)": 0.516,
+            "Distickstoffmonoxid (N2O)": 1.569,
+            "Ammoniak (NH3)": 2.32,
+            "Schwefeloxid (SOx)": 6.326,
+            "Stickoxide (NOx)": 109.353,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2.885,
+            "Feinstaub (10 µm)": 0.798,
+            "Feinstaub (2.5 µm)": 0.795,
+            "Kohlenmonoxid (CO)": 49.489
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 465072.666,
+            "Methan (CH4)": 15.332,
+            "Distickstoffmonoxid (N2O)": 18.993,
+            "Ammoniak (NH3)": 17.738,
+            "Schwefeloxid (SOx)": 2.349,
+            "Stickoxide (NOx)": 816.438,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 92.305,
+            "Feinstaub (10 µm)": 73.923,
+            "Feinstaub (2.5 µm)": 47.93,
+            "Kohlenmonoxid (CO)": 1120.801
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2995.859,
+            "Methan (CH4)": 155.054,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 254.369,
+            "Feinstaub (10 µm)": 382.716,
+            "Feinstaub (2.5 µm)": 265.38,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1568055.188,
+            "Methan (CH4)": 3.23,
+            "Distickstoffmonoxid (N2O)": 9.814,
+            "Ammoniak (NH3)": 14.508,
+            "Schwefeloxid (SOx)": 39.562,
+            "Stickoxide (NOx)": 683.823,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 18.043,
+            "Feinstaub (10 µm)": 4.987,
+            "Feinstaub (2.5 µm)": 4.971,
+            "Kohlenmonoxid (CO)": 309.47
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 6473954.719,
+            "Methan (CH4)": 286.289,
+            "Distickstoffmonoxid (N2O)": 247.187,
+            "Ammoniak (NH3)": 347.353,
+            "Schwefeloxid (SOx)": 32.757,
+            "Stickoxide (NOx)": 8362.277,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1772.543,
+            "Feinstaub (10 µm)": 852.55,
+            "Feinstaub (2.5 µm)": 506.653,
+            "Kohlenmonoxid (CO)": 16733.541
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 24879.759,
+            "Methan (CH4)": 969.608,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3905.836,
+            "Feinstaub (10 µm)": 408.279,
+            "Feinstaub (2.5 µm)": 136.093,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 1752852.135,
+            "Methan (CH4)": 3.542,
+            "Distickstoffmonoxid (N2O)": 11.023,
+            "Ammoniak (NH3)": 17.266,
+            "Schwefeloxid (SOx)": 47.843,
+            "Stickoxide (NOx)": 770.556,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 20.835,
+            "Feinstaub (10 µm)": 5.997,
+            "Feinstaub (2.5 µm)": 5.979,
+            "Kohlenmonoxid (CO)": 344.365
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3806354.654,
+            "Methan (CH4)": 99.189,
+            "Distickstoffmonoxid (N2O)": 170.791,
+            "Ammoniak (NH3)": 120.785,
+            "Schwefeloxid (SOx)": 19.208,
+            "Stickoxide (NOx)": 6717.427,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 541.977,
+            "Feinstaub (10 µm)": 603.438,
+            "Feinstaub (2.5 µm)": 387.38,
+            "Kohlenmonoxid (CO)": 6409.278
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 12306.597,
+            "Methan (CH4)": 1057.439,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 195.516,
+            "Feinstaub (10 µm)": 445.109,
+            "Feinstaub (2.5 µm)": 148.37,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-O | Öff. Verwaltung, Verteidigung, Sozialversicherung | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2091875.416,
+            "Methan (CH4)": 143.737,
+            "Distickstoffmonoxid (N2O)": 19.049,
+            "Ammoniak (NH3)": 34.448,
+            "Schwefeloxid (SOx)": 85.011,
+            "Stickoxide (NOx)": 3452.759,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1470.506,
+            "Feinstaub (10 µm)": 124.139,
+            "Feinstaub (2.5 µm)": 120.034,
+            "Kohlenmonoxid (CO)": 11507.757
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 2672602.01,
+            "Methan (CH4)": 63.643,
+            "Distickstoffmonoxid (N2O)": 115.623,
+            "Ammoniak (NH3)": 75.551,
+            "Schwefeloxid (SOx)": 13.471,
+            "Stickoxide (NOx)": 6183.577,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 440.611,
+            "Feinstaub (10 µm)": 478.795,
+            "Feinstaub (2.5 µm)": 315.431,
+            "Kohlenmonoxid (CO)": 6145.222
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9156.059,
+            "Methan (CH4)": 1008.104,
+            "Distickstoffmonoxid (N2O)": 2.683,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 9.66,
+            "Stickoxide (NOx)": 444.366,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 666.472,
+            "Feinstaub (10 µm)": 1739.961,
+            "Feinstaub (2.5 µm)": 1347.431,
+            "Kohlenmonoxid (CO)": 15713.824
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-P | Erziehung und Unterricht | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3119753.024,
+            "Methan (CH4)": 6.703,
+            "Distickstoffmonoxid (N2O)": 19.314,
+            "Ammoniak (NH3)": 24.63,
+            "Schwefeloxid (SOx)": 64.094,
+            "Stickoxide (NOx)": 1335.702,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 33.208,
+            "Feinstaub (10 µm)": 8.217,
+            "Feinstaub (2.5 µm)": 8.188,
+            "Kohlenmonoxid (CO)": 622.08
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 923178.558,
+            "Methan (CH4)": 21.222,
+            "Distickstoffmonoxid (N2O)": 44.216,
+            "Ammoniak (NH3)": 27.422,
+            "Schwefeloxid (SOx)": 4.656,
+            "Stickoxide (NOx)": 1501.379,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 124.655,
+            "Feinstaub (10 µm)": 139.391,
+            "Feinstaub (2.5 µm)": 87.76,
+            "Kohlenmonoxid (CO)": 1388.445
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3439.798,
+            "Methan (CH4)": 2035.876,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 167.047,
+            "Feinstaub (10 µm)": 546.046,
+            "Feinstaub (2.5 µm)": 182.015,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-Q | Gesundheits- und Sozialwesen | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 3503382.219,
+            "Methan (CH4)": 43.61,
+            "Distickstoffmonoxid (N2O)": 22.012,
+            "Ammoniak (NH3)": 32.337,
+            "Schwefeloxid (SOx)": 99.069,
+            "Stickoxide (NOx)": 1554.259,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 41.935,
+            "Feinstaub (10 µm)": 11.891,
+            "Feinstaub (2.5 µm)": 11.857,
+            "Kohlenmonoxid (CO)": 720.111
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4092105.056,
+            "Methan (CH4)": 119.725,
+            "Distickstoffmonoxid (N2O)": 171.643,
+            "Ammoniak (NH3)": 150.69,
+            "Schwefeloxid (SOx)": 20.651,
+            "Stickoxide (NOx)": 7391.659,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 757.926,
+            "Feinstaub (10 µm)": 632.233,
+            "Feinstaub (2.5 µm)": 403.302,
+            "Kohlenmonoxid (CO)": 8628.565
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 12571.59,
+            "Methan (CH4)": 2136.887,
+            "Distickstoffmonoxid (N2O)": 246.573,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 261.016,
+            "Feinstaub (10 µm)": 736.529,
+            "Feinstaub (2.5 µm)": 245.51,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen | WZ08-R-T | Kunst,Unterhaltung,Erholung, sonstige DL, priv.HH | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 917455.555,
+            "Methan (CH4)": 59.9,
+            "Distickstoffmonoxid (N2O)": 6.048,
+            "Ammoniak (NH3)": 11.735,
+            "Schwefeloxid (SOx)": 51.867,
+            "Stickoxide (NOx)": 462.159,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 15.295,
+            "Feinstaub (10 µm)": 5.474,
+            "Feinstaub (2.5 µm)": 5.463,
+            "Kohlenmonoxid (CO)": 221.899
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 960312.391,
+            "Methan (CH4)": 24.063,
+            "Distickstoffmonoxid (N2O)": 44.761,
+            "Ammoniak (NH3)": 25.661,
+            "Schwefeloxid (SOx)": 4.839,
+            "Stickoxide (NOx)": 1986.391,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 108.145,
+            "Feinstaub (10 µm)": 155.181,
+            "Feinstaub (2.5 µm)": 101.189,
+            "Kohlenmonoxid (CO)": 1357.401
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 6386.273,
+            "Methan (CH4)": 435.247,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 100.929,
+            "Stickoxide (NOx)": 645.772,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 1370.091,
+            "Feinstaub (10 µm)": 485.435,
+            "Feinstaub (2.5 µm)": 287.636,
+            "Kohlenmonoxid (CO)": 139.295
+          }
+        }
+      }
+    },
+    "2023 | Luftemissionen aller Wirtschaftszweige | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 442021255.347,
+            "Methan (CH4)": 119230.613,
+            "Distickstoffmonoxid (N2O)": 9728.777,
+            "Ammoniak (NH3)": 3510.291,
+            "Schwefeloxid (SOx)": 154212.839,
+            "Stickoxide (NOx)": 628296.724,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 54410.437,
+            "Feinstaub (10 µm)": 34202.513,
+            "Feinstaub (2.5 µm)": 30463.267,
+            "Kohlenmonoxid (CO)": 523557.164
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 65781450.427,
+            "Methan (CH4)": 1455.902,
+            "Distickstoffmonoxid (N2O)": 3177.531,
+            "Ammoniak (NH3)": 1802.301,
+            "Schwefeloxid (SOx)": 330.888,
+            "Stickoxide (NOx)": 111385.441,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 7733.454,
+            "Feinstaub (10 µm)": 9954.569,
+            "Feinstaub (2.5 µm)": 6258.85,
+            "Kohlenmonoxid (CO)": 93889.546
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40275414.641,
+            "Methan (CH4)": 1420041.02,
+            "Distickstoffmonoxid (N2O)": 75405.148,
+            "Ammoniak (NH3)": 537607.43,
+            "Schwefeloxid (SOx)": 60782.653,
+            "Stickoxide (NOx)": 150853.489,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 727294.913,
+            "Feinstaub (10 µm)": 116099.592,
+            "Feinstaub (2.5 µm)": 25327.918,
+            "Kohlenmonoxid (CO)": 688858.466
+          }
+        }
+      }
+    },
+    "2023 | +  Luftemissionen der privaten Haushalte | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 100969952.174,
+            "Methan (CH4)": 30119.985,
+            "Distickstoffmonoxid (N2O)": 878.241,
+            "Ammoniak (NH3)": 1201.003,
+            "Schwefeloxid (SOx)": 11149.907,
+            "Stickoxide (NOx)": 52867.691,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 39802.078,
+            "Feinstaub (10 µm)": 14777.191,
+            "Feinstaub (2.5 µm)": 14052.701,
+            "Kohlenmonoxid (CO)": 440799.402
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 88907332.454,
+            "Methan (CH4)": 7122.684,
+            "Distickstoffmonoxid (N2O)": 1885.766,
+            "Ammoniak (NH3)": 8092.808,
+            "Schwefeloxid (SOx)": 452.18,
+            "Stickoxide (NOx)": 176843.234,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 78468.47,
+            "Feinstaub (10 µm)": 13236.36,
+            "Feinstaub (2.5 µm)": 8492.968,
+            "Kohlenmonoxid (CO)": 738428.673
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 719886.799,
+            "Methan (CH4)": 27390.847,
+            "Distickstoffmonoxid (N2O)": 408.862,
+            "Ammoniak (NH3)": 18698.385,
+            "Schwefeloxid (SOx)": 86.78,
+            "Stickoxide (NOx)": 186.452,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 87358.456,
+            "Feinstaub (10 µm)": 7003.966,
+            "Feinstaub (2.5 µm)": 6786.338,
+            "Kohlenmonoxid (CO)": 11393.083
+          }
+        }
+      }
+    },
+    "2023 | =  Luftemissionen durch Inländer (Inländerkonzept) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 542991207.521,
+            "Methan (CH4)": 149350.598,
+            "Distickstoffmonoxid (N2O)": 10607.018,
+            "Ammoniak (NH3)": 4711.294,
+            "Schwefeloxid (SOx)": 165362.747,
+            "Stickoxide (NOx)": 681164.416,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 94212.515,
+            "Feinstaub (10 µm)": 48979.703,
+            "Feinstaub (2.5 µm)": 44515.968,
+            "Kohlenmonoxid (CO)": 964356.567
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 154688782.881,
+            "Methan (CH4)": 8578.586,
+            "Distickstoffmonoxid (N2O)": 5063.297,
+            "Ammoniak (NH3)": 9895.109,
+            "Schwefeloxid (SOx)": 783.068,
+            "Stickoxide (NOx)": 288228.675,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 86201.924,
+            "Feinstaub (10 µm)": 23190.93,
+            "Feinstaub (2.5 µm)": 14751.817,
+            "Kohlenmonoxid (CO)": 832318.219
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40995301.44,
+            "Methan (CH4)": 1447431.867,
+            "Distickstoffmonoxid (N2O)": 75814.01,
+            "Ammoniak (NH3)": 556305.815,
+            "Schwefeloxid (SOx)": 60869.432,
+            "Stickoxide (NOx)": 151039.942,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 814653.369,
+            "Feinstaub (10 µm)": 123103.557,
+            "Feinstaub (2.5 µm)": 32114.256,
+            "Kohlenmonoxid (CO)": 700251.549
+          }
+        }
+      }
+    },
+    "2023 | -  Luftemissionen der Inländer im Ausland | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 29302413.165,
+            "Methan (CH4)": 364.54,
+            "Distickstoffmonoxid (N2O)": 987.718,
+            "Ammoniak (NH3)": 1154.936,
+            "Schwefeloxid (SOx)": 9467.449,
+            "Stickoxide (NOx)": 249664.443,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 15244.898,
+            "Feinstaub (10 µm)": 16565.39,
+            "Feinstaub (2.5 µm)": 15243.01,
+            "Kohlenmonoxid (CO)": 31877.222
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 4861140.499,
+            "Methan (CH4)": 290.791,
+            "Distickstoffmonoxid (N2O)": 147.173,
+            "Ammoniak (NH3)": 302.913,
+            "Schwefeloxid (SOx)": 24.567,
+            "Stickoxide (NOx)": 11606.205,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 2393.614,
+            "Feinstaub (10 µm)": 416.556,
+            "Feinstaub (2.5 µm)": 305.632,
+            "Kohlenmonoxid (CO)": 23984.608
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 0.0,
+            "Methan (CH4)": 0.0,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.0,
+            "Feinstaub (10 µm)": 0.0,
+            "Feinstaub (2.5 µm)": 0.0,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | +  Luftemissionen der Ausländer im Inland | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 9495883.091,
+            "Methan (CH4)": 157.677,
+            "Distickstoffmonoxid (N2O)": 340.238,
+            "Ammoniak (NH3)": 311.26,
+            "Schwefeloxid (SOx)": 3437.048,
+            "Stickoxide (NOx)": 93981.883,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 6877.376,
+            "Feinstaub (10 µm)": 7038.572,
+            "Feinstaub (2.5 µm)": 6470.769,
+            "Kohlenmonoxid (CO)": 15555.414
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 16279744.35,
+            "Methan (CH4)": 500.113,
+            "Distickstoffmonoxid (N2O)": 779.775,
+            "Ammoniak (NH3)": 559.166,
+            "Schwefeloxid (SOx)": 81.814,
+            "Stickoxide (NOx)": 26823.186,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 3916.171,
+            "Feinstaub (10 µm)": 2095.084,
+            "Feinstaub (2.5 µm)": 1322.466,
+            "Kohlenmonoxid (CO)": 37956.042
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 0.0,
+            "Methan (CH4)": 0.0,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.0,
+            "Feinstaub (10 µm)": 0.0,
+            "Feinstaub (2.5 µm)": 0.0,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | =  Luftemissionen im Inland (Territorialkonzept) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 523184677.447,
+            "Methan (CH4)": 149143.736,
+            "Distickstoffmonoxid (N2O)": 9959.537,
+            "Ammoniak (NH3)": 3867.618,
+            "Schwefeloxid (SOx)": 159332.346,
+            "Stickoxide (NOx)": 525481.855,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 85844.992,
+            "Feinstaub (10 µm)": 39452.885,
+            "Feinstaub (2.5 µm)": 35743.728,
+            "Kohlenmonoxid (CO)": 948034.758
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 166107386.732,
+            "Methan (CH4)": 8787.908,
+            "Distickstoffmonoxid (N2O)": 5695.899,
+            "Ammoniak (NH3)": 10151.362,
+            "Schwefeloxid (SOx)": 840.315,
+            "Stickoxide (NOx)": 303445.656,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 87724.481,
+            "Feinstaub (10 µm)": 24869.458,
+            "Feinstaub (2.5 µm)": 15768.652,
+            "Kohlenmonoxid (CO)": 846289.653
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40995301.44,
+            "Methan (CH4)": 1447431.867,
+            "Distickstoffmonoxid (N2O)": 75814.01,
+            "Ammoniak (NH3)": 556305.815,
+            "Schwefeloxid (SOx)": 60869.432,
+            "Stickoxide (NOx)": 151039.942,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 814653.369,
+            "Feinstaub (10 µm)": 123103.557,
+            "Feinstaub (2.5 µm)": 32114.256,
+            "Kohlenmonoxid (CO)": 700251.549
+          }
+        }
+      }
+    },
+    "2023 | +  Statistische Differenz (Luftemissionen) | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": -13359154.628,
+            "Methan (CH4)": 36.122,
+            "Distickstoffmonoxid (N2O)": -472.953,
+            "Ammoniak (NH3)": -493.785,
+            "Schwefeloxid (SOx)": -4337.188,
+            "Stickoxide (NOx)": -103395.379,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": -6614.905,
+            "Feinstaub (10 µm)": -7303.028,
+            "Feinstaub (2.5 µm)": -6711.46,
+            "Kohlenmonoxid (CO)": -16179.251
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": -16884585.977,
+            "Methan (CH4)": -631.332,
+            "Distickstoffmonoxid (N2O)": -710.221,
+            "Ammoniak (NH3)": -828.024,
+            "Schwefeloxid (SOx)": -88.461,
+            "Stickoxide (NOx)": -31694.379,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": -6788.75,
+            "Feinstaub (10 µm)": 1428.058,
+            "Feinstaub (2.5 µm)": 557.086,
+            "Kohlenmonoxid (CO)": -69053.354
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 0.0,
+            "Methan (CH4)": 0.0,
+            "Distickstoffmonoxid (N2O)": 0.0,
+            "Ammoniak (NH3)": 0.0,
+            "Schwefeloxid (SOx)": 0.0,
+            "Stickoxide (NOx)": 0.0,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 0.0,
+            "Feinstaub (10 µm)": 0.0,
+            "Feinstaub (2.5 µm)": 0.0,
+            "Kohlenmonoxid (CO)": 0.0
+          }
+        }
+      }
+    },
+    "2023 | =  Luftemissionen insgesamt gemäß Kyoto-Protokoll | t": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 509825522.819,
+            "Methan (CH4)": 149179.858,
+            "Distickstoffmonoxid (N2O)": 9486.584,
+            "Ammoniak (NH3)": 3373.832,
+            "Schwefeloxid (SOx)": 154995.158,
+            "Stickoxide (NOx)": 422086.475,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 79230.087,
+            "Feinstaub (10 µm)": 32149.857,
+            "Feinstaub (2.5 µm)": 29032.268,
+            "Kohlenmonoxid (CO)": 931855.506
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 149222800.755,
+            "Methan (CH4)": 8156.576,
+            "Distickstoffmonoxid (N2O)": 4985.678,
+            "Ammoniak (NH3)": 9323.338,
+            "Schwefeloxid (SOx)": 751.854,
+            "Stickoxide (NOx)": 271751.277,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 80935.73,
+            "Feinstaub (10 µm)": 26297.516,
+            "Feinstaub (2.5 µm)": 16325.738,
+            "Kohlenmonoxid (CO)": 777236.299
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": 40995301.44,
+            "Methan (CH4)": 1447431.867,
+            "Distickstoffmonoxid (N2O)": 75814.01,
+            "Ammoniak (NH3)": 556305.815,
+            "Schwefeloxid (SOx)": 60869.432,
+            "Stickoxide (NOx)": 151039.942,
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": 814653.369,
+            "Feinstaub (10 µm)": 123103.557,
+            "Feinstaub (2.5 µm)": 32114.256,
+            "Kohlenmonoxid (CO)": 700251.549
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Entstehungsart der Emissionen": {
+        "Energieverwendung": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": "<value>",
+            "Methan (CH4)": "<value>",
+            "Distickstoffmonoxid (N2O)": "<value>",
+            "Ammoniak (NH3)": "<value>",
+            "Schwefeloxid (SOx)": "<value>",
+            "Stickoxide (NOx)": "<value>",
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": "<value>",
+            "Feinstaub (10 µm)": "<value>",
+            "Feinstaub (2.5 µm)": "<value>",
+            "Kohlenmonoxid (CO)": "<value>"
+          }
+        },
+        "Straßenverkehr": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": "<value>",
+            "Methan (CH4)": "<value>",
+            "Distickstoffmonoxid (N2O)": "<value>",
+            "Ammoniak (NH3)": "<value>",
+            "Schwefeloxid (SOx)": "<value>",
+            "Stickoxide (NOx)": "<value>",
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": "<value>",
+            "Feinstaub (10 µm)": "<value>",
+            "Feinstaub (2.5 µm)": "<value>",
+            "Kohlenmonoxid (CO)": "<value>"
+          }
+        },
+        "Sonstige Prozesse": {
+          "Luftemissionsarten": {
+            "Kohlendioxid (CO2)": "<value>",
+            "Methan (CH4)": "<value>",
+            "Distickstoffmonoxid (N2O)": "<value>",
+            "Ammoniak (NH3)": "<value>",
+            "Schwefeloxid (SOx)": "<value>",
+            "Stickoxide (NOx)": "<value>",
+            "Flüchtige Kohlenwasserstoffe ohne Methan (NMVOC)": "<value>",
+            "Feinstaub (10 µm)": "<value>",
+            "Feinstaub (2.5 µm)": "<value>",
+            "Kohlenmonoxid (CO)": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 76,
+      "sampled_headers": [
+        "2023 | 2023 | 2023 | 2023",
+        "2023 | Luftemissionen | WZ08-A | Land- und Forstwirtschaft, Fischerei | t",
+        "2023 | Luftemissionen | WZ08-01 | Landwirtschaft, Jagd und verbundene Tätigkeiten | t",
+        "2023 | Luftemissionen | WZ08-03 | Fischerei und Aquakultur | t",
+        "2023 | Luftemissionen | WZ08-05 | Kohlenbergbau | t",
+        "2023 | Luftemissionen | WZ08-07-01 | Erzbergbau, Gew.v.Steinen u.Erden, Bergb.,Dienstl. | t",
+        "2023 | Luftemissionen | WZ08-C | Verarbeitendes Gewerbe | t",
+        "2023 | Luftemissionen | WZ08-10-03 | H.v. Nahrungsmitteln u. Getränken, Tabakverarb. | t",
+        "2023 | Luftemissionen | WZ08-13-04 | H.v. Textilien, Bekleidung u. Lederwaren, Schuhen | t",
+        "2023 | Luftemissionen | WZ08-16 | H.v. Holz-, Flecht-, Korb-u.Korkwaren (ohne Möbel) | t",
+        "2023 | Luftemissionen | WZ08-17 | Herstellung von Papier, Pappe und Waren daraus | t",
+        "2023 | Luftemissionen | WZ08-18 | H.v. Druckerz., Vervielf.v.Ton-,Bild-,Datenträgern | t",
+        "2023 | Luftemissionen | WZ08-191 | Kokerei | t",
+        "2023 | Luftemissionen | WZ08-20 | Herstellung von chemischen Erzeugnissen | t",
+        "2023 | Luftemissionen | WZ08-22 | Herstellung von Gummi- und Kunststoffwaren | t",
+        "2023 | Luftemissionen | WZ08-23 | H.v.Glas,-waren,Keramik,Verarb. v.Steinen u.Erden | t",
+        "2023 | Luftemissionen | WZ08-232-02 | H.v. Keramik, Verarbeitung von Steinen und Erden | t",
+        "2023 | Luftemissionen | WZ08-24 | Metallerzeugung und -bearbeitung | t",
+        "2023 | Luftemissionen | WZ08-241-02 | Erzeugung und erste Berarbeitung von Eisen, Stahl | t",
+        "2023 | Luftemissionen | WZ08-245 | Gießereien | t",
+        "2023 | Luftemissionen | WZ08-26 | H.v. DV-Geräten, elektron. u. opt. Erzeugnissen | t",
+        "2023 | Luftemissionen | WZ08-27 | Herstellung von elektrischen Ausrüstungen | t",
+        "2023 | Luftemissionen | WZ08-29 | Herstellung von Kraftwagen und Kraftwagenteilen | t",
+        "2023 | Luftemissionen | WZ08-31-02 | Herstellung von Möbeln und sonstigen Waren | t",
+        "2023 | Luftemissionen | WZ08-D | Energieversorgung | t",
+        "2023 | Luftemissionen | WZ08-351-01 | Elektrizitätsversorgung, Wärme- u. Kälteversorgung | t",
+        "2023 | Luftemissionen | WZ08-E | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm. | t",
+        "2023 | Luftemissionen | WZ08-36 | Wasserversorgung | t",
+        "2023 | Luftemissionen | WZ08-37-01 | Abwasser-, Abfallentsorgung, Rückgewinnung | t",
+        "2023 | Luftemissionen | WZ08-38-02 | Abfallentsorgung, Rückgewinnung, sonst.Entsorgung | t",
+        "2023 | Luftemissionen | WZ08-F | Baugewerbe | t",
+        "2023 | Luftemissionen | WZ08-43 | Vorb.Baustellenarbeiten, Bauinstall., sonst.Ausbau | t",
+        "2023 | Luftemissionen | WZ08-G | Handel, Instandhaltung und Reparatur von Kfz | t",
+        "2023 | Luftemissionen | WZ08-45 | Kfz-Handel, Instandhaltung und Reparatur von Kfz | t",
+        "2023 | Luftemissionen | WZ08-46 | Großhandel (ohne Handel mit Kraftfahrzeugen) | t",
+        "2023 | Luftemissionen | WZ08-H | Verkehr und Lagerei | t",
+        "2023 | Luftemissionen | WZ08-493-01 | Sonst. Landverkehr, Transport in Rohrfernleitungen | t",
+        "2023 | Luftemissionen | WZ08-50 | Schifffahrt | t",
+        "2023 | Luftemissionen | WZ08-52 | Lagerei, sonstige Dienstleistungen für den Verkehr | t",
+        "2023 | Luftemissionen | WZ08-53 | Post-, Kurier- und Expressdienste | t",
+        "2023 | Luftemissionen | WZ08-I | Gastgewerbe | t",
+        "2023 | Luftemissionen | WZ08-K | Erbringung v. Finanz- u. Versicherungsdienstleist. | t",
+        "2023 | Luftemissionen | WZ08-M | Freiberufliche, wiss. u. techn. Dienstleistungen | t",
+        "2023 | Luftemissionen | WZ08-N | Sonstige wirtschaftliche Dienstleistungen | t",
+        "2023 | Luftemissionen | WZ08-O | Öff. Verwaltung, Verteidigung, Sozialversicherung | t",
+        "2023 | Luftemissionen | WZ08-Q | Gesundheits- und Sozialwesen | t",
+        "2023 | Luftemissionen | WZ08-R-T | Kunst,Unterhaltung,Erholung, sonstige DL, priv.HH | t",
+        "2023 | +  Luftemissionen der privaten Haushalte | t",
+        "2023 | =  Luftemissionen durch Inländer (Inländerkonzept) | t",
+        "2023 | +  Luftemissionen der Ausländer im Inland | t"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023 | 2023 | 2023']['Entstehungsart der Emissionen']['Energieverwendung']['Luftemissionsarten']['Kohlendioxid (CO2)']",
+      "data['2023 | Luftemissionen | WZ08-352 | Gasversorgung | t']['Entstehungsart der Emissionen']['Straßenverkehr']['Luftemissionsarten']['Stickoxide (NOx)']",
+      "data['2023 | =  Luftemissionen insgesamt gemäß Kyoto-Protokoll | t']['Entstehungsart der Emissionen']['Sonstige Prozesse']['Luftemissionsarten']['Kohlenmonoxid (CO)']"
+    ]
+  }
+}

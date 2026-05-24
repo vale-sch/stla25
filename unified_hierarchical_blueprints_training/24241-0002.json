@@ -1,0 +1,106 @@
+{
+  "file_name": "24241-0002.xlsx",
+  "sheet_name": "24241-0002",
+  "title": [
+    "Familiensachen vor dem Amtsgericht: Deutschland, Jahre, Stand der Erledigung",
+    "Statistik über Familiensachen",
+    "Deutschland",
+    "Familiensachen vor dem Amtsgericht (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:40"
+  ],
+  "data": {
+    "Anhängige Verfahren zu Jahresbeginn": {
+      "2014": 409150.0,
+      "2015": 389106.0,
+      "2016": 385888.0,
+      "2017": 351864.0,
+      "2018": 340175.0,
+      "2019": 342786.0,
+      "2020": 343889.0,
+      "2021": 341780.0,
+      "2022": 330768.0,
+      "2023": 321859.0
+    },
+    "Neuzugänge (ohne Abgaben innerhalb des Gerichts)": {
+      "2014": 628886.0,
+      "2015": 654382.0,
+      "2016": 617859.0,
+      "2017": 575744.0,
+      "2018": 567129.0,
+      "2019": 569742.0,
+      "2020": 549863.0,
+      "2021": 533157.0,
+      "2022": 519335.0,
+      "2023": 522559.0
+    },
+    "Abgaben innerhalb des Gerichts": {
+      "2014": 101844.0,
+      "2015": 99991.0,
+      "2016": 97581.0,
+      "2017": 92364.0,
+      "2018": 92493.0,
+      "2019": 97096.0,
+      "2020": 90903.0,
+      "2021": 87851.0,
+      "2022": 83040.0,
+      "2023": 83093.0
+    },
+    "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)": {
+      "2014": 648930.0,
+      "2015": 657600.0,
+      "2016": 651883.0,
+      "2017": 587476.0,
+      "2018": 564458.0,
+      "2019": 568588.0,
+      "2020": 551929.0,
+      "2021": 544154.0,
+      "2022": 528259.0,
+      "2023": 526694.0
+    },
+    "Anhängige Verfahren am Jahresende": {
+      "2014": 389106.0,
+      "2015": 385888.0,
+      "2016": 351864.0,
+      "2017": 340132.0,
+      "2018": 342764.0,
+      "2019": 343889.0,
+      "2020": 341784.0,
+      "2021": 330766.0,
+      "2022": 321878.0,
+      "2023": 317709.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2014": "<value>",
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anhängige Verfahren zu Jahresbeginn",
+        "Neuzugänge (ohne Abgaben innerhalb des Gerichts)",
+        "Abgaben innerhalb des Gerichts",
+        "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)",
+        "Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anhängige Verfahren zu Jahresbeginn']['2014']",
+      "data['Abgaben innerhalb des Gerichts']['2019']",
+      "data['Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

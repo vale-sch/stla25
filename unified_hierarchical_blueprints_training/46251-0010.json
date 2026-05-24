@@ -1,0 +1,453 @@
+{
+  "file_name": "46251-0010.xlsx",
+  "sheet_name": "46251-0010",
+  "title": [
+    "Kraftfahrzeugbestand: Bundesländer, Stichtag, Kraftfahrzeugarten",
+    "Statistik des Kraftfahrzeug- und Anhängerbestandes",
+    "Kraftfahrzeugbestand (Anzahl)",
+    "Bundesländer Stichtag Kraftfahrzeugarten"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle: Kraftfahrt-Bundesamt, Flensburg",
+    "Ab 1.1.2008:",
+    "Ohne vorübergehend stillgelegte Fahrzeuge (etwa 12 %).",
+    "Die Werte vom 1.1.2008 sind daher mit den früheren Werten",
+    "nicht mehr vergleichbar.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:24:33"
+  ],
+  "data": {
+    "01.01.2025 | Kfz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 8662899.0,
+        "Bayern": 10907517.0,
+        "Berlin": 1492346.0,
+        "Brandenburg": 1891574.0,
+        "Bremen": 349764.0,
+        "Hamburg": 955423.0,
+        "Hessen": 4746592.0,
+        "Mecklenburg-Vorpommern": 1124068.0,
+        "Niedersachsen": 6144748.0,
+        "Nordrhein-Westfalen": 12737736.0,
+        "Rheinland-Pfalz": 3298482.0,
+        "Saarland": 788741.0,
+        "Sachsen": 2723098.0,
+        "Sachsen-Anhalt": 1521611.0,
+        "Schleswig-Holstein": 2170085.0,
+        "Thüringen": 1518372.0
+      }
+    },
+    "01.01.2025 | Krafträder": {
+      "Bundesländer": {
+        "Baden-Württemberg": 784427.0,
+        "Bayern": 1079282.0,
+        "Berlin": 121743.0,
+        "Brandenburg": 162319.0,
+        "Bremen": 21146.0,
+        "Hamburg": 61084.0,
+        "Hessen": 368859.0,
+        "Mecklenburg-Vorpommern": 85587.0,
+        "Niedersachsen": 468155.0,
+        "Nordrhein-Westfalen": 947291.0,
+        "Rheinland-Pfalz": 280216.0,
+        "Saarland": 67060.0,
+        "Sachsen": 213129.0,
+        "Sachsen-Anhalt": 110232.0,
+        "Schleswig-Holstein": 166543.0,
+        "Thüringen": 117870.0
+      }
+    },
+    "01.01.2025 | Leichtkrafträder": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Motorräder": {
+      "Bundesländer": {
+        "Baden-Württemberg": 763428.0,
+        "Bayern": 1039862.0,
+        "Berlin": 119260.0,
+        "Brandenburg": 158211.0,
+        "Bremen": 20686.0,
+        "Hamburg": 59976.0,
+        "Hessen": 356179.0,
+        "Mecklenburg-Vorpommern": 83162.0,
+        "Niedersachsen": 454632.0,
+        "Nordrhein-Westfalen": 922563.0,
+        "Rheinland-Pfalz": 269427.0,
+        "Saarland": 64763.0,
+        "Sachsen": 207892.0,
+        "Sachsen-Anhalt": 106756.0,
+        "Schleswig-Holstein": 161823.0,
+        "Thüringen": 113672.0
+      }
+    },
+    "01.01.2025 | Pkw": {
+      "Bundesländer": {
+        "Baden-Württemberg": 6970720.0,
+        "Bayern": 8413688.0,
+        "Berlin": 1232689.0,
+        "Brandenburg": 1492188.0,
+        "Bremen": 300985.0,
+        "Hamburg": 810635.0,
+        "Hessen": 3907435.0,
+        "Mecklenburg-Vorpommern": 888254.0,
+        "Niedersachsen": 4982509.0,
+        "Nordrhein-Westfalen": 10630608.0,
+        "Rheinland-Pfalz": 2647477.0,
+        "Saarland": 653594.0,
+        "Sachsen": 2190467.0,
+        "Sachsen-Anhalt": 1223609.0,
+        "Schleswig-Holstein": 1754018.0,
+        "Thüringen": 1192603.0
+      }
+    },
+    "01.01.2025 | Pkw mit Ottomotor": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4177227.0,
+        "Bayern": 4855264.0,
+        "Berlin": 807328.0,
+        "Brandenburg": 957429.0,
+        "Bremen": 183047.0,
+        "Hamburg": 478299.0,
+        "Hessen": 2345451.0,
+        "Mecklenburg-Vorpommern": 540303.0,
+        "Niedersachsen": 2905054.0,
+        "Nordrhein-Westfalen": 6606683.0,
+        "Rheinland-Pfalz": 1613658.0,
+        "Saarland": 414698.0,
+        "Sachsen": 1438755.0,
+        "Sachsen-Anhalt": 797042.0,
+        "Schleswig-Holstein": 1023264.0,
+        "Thüringen": 752426.0
+      }
+    },
+    "01.01.2025 | Pkw mit Dieselmotor": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1946584.0,
+        "Bayern": 2555943.0,
+        "Berlin": 251438.0,
+        "Brandenburg": 394472.0,
+        "Bremen": 84405.0,
+        "Hamburg": 207988.0,
+        "Hessen": 1057076.0,
+        "Mecklenburg-Vorpommern": 278713.0,
+        "Niedersachsen": 1571851.0,
+        "Nordrhein-Westfalen": 2740517.0,
+        "Rheinland-Pfalz": 761536.0,
+        "Saarland": 171960.0,
+        "Sachsen": 563717.0,
+        "Sachsen-Anhalt": 329130.0,
+        "Schleswig-Holstein": 557285.0,
+        "Thüringen": 337400.0
+      }
+    },
+    "01.01.2025 | Kraftomnibusse": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9697.0,
+        "Bayern": 14820.0,
+        "Berlin": 2432.0,
+        "Brandenburg": 2609.0,
+        "Bremen": 492.0,
+        "Hamburg": 2601.0,
+        "Hessen": 5853.0,
+        "Mecklenburg-Vorpommern": 1947.0,
+        "Niedersachsen": 8206.0,
+        "Nordrhein-Westfalen": 17894.0,
+        "Rheinland-Pfalz": 6497.0,
+        "Saarland": 1191.0,
+        "Sachsen": 3995.0,
+        "Sachsen-Anhalt": 2362.0,
+        "Schleswig-Holstein": 2648.0,
+        "Thüringen": 2238.0
+      }
+    },
+    "01.01.2025 | Lkw": {
+      "Bundesländer": {
+        "Baden-Württemberg": 456869.0,
+        "Bayern": 607223.0,
+        "Berlin": 118766.0,
+        "Brandenburg": 161461.0,
+        "Bremen": 21063.0,
+        "Hamburg": 67036.0,
+        "Hessen": 279705.0,
+        "Mecklenburg-Vorpommern": 96814.0,
+        "Niedersachsen": 370358.0,
+        "Nordrhein-Westfalen": 799913.0,
+        "Rheinland-Pfalz": 186018.0,
+        "Saarland": 43083.0,
+        "Sachsen": 222720.0,
+        "Sachsen-Anhalt": 122447.0,
+        "Schleswig-Holstein": 148319.0,
+        "Thüringen": 124324.0
+      }
+    },
+    "01.01.2025 | Lkw mit Spezialaufbau": {
+      "Bundesländer": {
+        "Baden-Württemberg": 155453.0,
+        "Bayern": 193618.0,
+        "Berlin": 38366.0,
+        "Brandenburg": 58703.0,
+        "Bremen": 6869.0,
+        "Hamburg": 19681.0,
+        "Hessen": 87368.0,
+        "Mecklenburg-Vorpommern": 31164.0,
+        "Niedersachsen": 122314.0,
+        "Nordrhein-Westfalen": 274890.0,
+        "Rheinland-Pfalz": 64485.0,
+        "Saarland": 15514.0,
+        "Sachsen": 81835.0,
+        "Sachsen-Anhalt": 43681.0,
+        "Schleswig-Holstein": 45593.0,
+        "Thüringen": 44270.0
+      }
+    },
+    "01.01.2025 | Zugmaschinen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 402161.0,
+        "Bayern": 730213.0,
+        "Berlin": 7122.0,
+        "Brandenburg": 58340.0,
+        "Bremen": 3778.0,
+        "Hamburg": 8312.0,
+        "Hessen": 159164.0,
+        "Mecklenburg-Vorpommern": 41573.0,
+        "Niedersachsen": 276644.0,
+        "Nordrhein-Westfalen": 281824.0,
+        "Rheinland-Pfalz": 161082.0,
+        "Saarland": 20301.0,
+        "Sachsen": 74145.0,
+        "Sachsen-Anhalt": 50770.0,
+        "Schleswig-Holstein": 83017.0,
+        "Thüringen": 69904.0
+      }
+    },
+    "01.01.2025 | Gewöhnliche Zugmaschinen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "01.01.2025 | Sattelzugmaschinen": {
+      "Bundesländer": {
+        "Baden-Württemberg": 26026.0,
+        "Bayern": 33811.0,
+        "Berlin": 3303.0,
+        "Brandenburg": 7657.0,
+        "Bremen": 2148.0,
+        "Hamburg": 3776.0,
+        "Hessen": 13865.0,
+        "Mecklenburg-Vorpommern": 5670.0,
+        "Niedersachsen": 31072.0,
+        "Nordrhein-Westfalen": 52614.0,
+        "Rheinland-Pfalz": 11764.0,
+        "Saarland": 1904.0,
+        "Sachsen": 9741.0,
+        "Sachsen-Anhalt": 8525.0,
+        "Schleswig-Holstein": 9364.0,
+        "Thüringen": 4838.0
+      }
+    },
+    "01.01.2025 | Ackerschlepper": {
+      "Bundesländer": {
+        "Baden-Württemberg": 376135.0,
+        "Bayern": 696402.0,
+        "Berlin": 3819.0,
+        "Brandenburg": 50683.0,
+        "Bremen": 1630.0,
+        "Hamburg": 4536.0,
+        "Hessen": 145299.0,
+        "Mecklenburg-Vorpommern": 35903.0,
+        "Niedersachsen": 245572.0,
+        "Nordrhein-Westfalen": 229210.0,
+        "Rheinland-Pfalz": 149318.0,
+        "Saarland": 18397.0,
+        "Sachsen": 64404.0,
+        "Sachsen-Anhalt": 42245.0,
+        "Schleswig-Holstein": 73653.0,
+        "Thüringen": 65066.0
+      }
+    },
+    "01.01.2025 | Übrige Kfz": {
+      "Bundesländer": {
+        "Baden-Württemberg": 39025.0,
+        "Bayern": 62291.0,
+        "Berlin": 9594.0,
+        "Brandenburg": 14657.0,
+        "Bremen": 2300.0,
+        "Hamburg": 5756.0,
+        "Hessen": 25580.0,
+        "Mecklenburg-Vorpommern": 9893.0,
+        "Niedersachsen": 38876.0,
+        "Nordrhein-Westfalen": 60206.0,
+        "Rheinland-Pfalz": 17192.0,
+        "Saarland": 3512.0,
+        "Sachsen": 18642.0,
+        "Sachsen-Anhalt": 12191.0,
+        "Schleswig-Holstein": 15540.0,
+        "Thüringen": 11433.0
+      }
+    },
+    "01.01.2025 | Wohnmobile": {
+      "Bundesländer": {
+        "Baden-Württemberg": 148275.0,
+        "Bayern": 181107.0,
+        "Berlin": 20008.0,
+        "Brandenburg": 25649.0,
+        "Bremen": 6158.0,
+        "Hamburg": 19643.0,
+        "Hessen": 70513.0,
+        "Mecklenburg-Vorpommern": 17044.0,
+        "Niedersachsen": 112423.0,
+        "Nordrhein-Westfalen": 197906.0,
+        "Rheinland-Pfalz": 46082.0,
+        "Saarland": 10244.0,
+        "Sachsen": 31432.0,
+        "Sachsen-Anhalt": 15087.0,
+        "Schleswig-Holstein": 61085.0,
+        "Thüringen": 17605.0
+      }
+    },
+    "01.01.2025 | Kfz-Anhänger": {
+      "Bundesländer": {
+        "Baden-Württemberg": 1158827.0,
+        "Bayern": 1554994.0,
+        "Berlin": 101841.0,
+        "Brandenburg": 392261.0,
+        "Bremen": 37365.0,
+        "Hamburg": 78386.0,
+        "Hessen": 516894.0,
+        "Mecklenburg-Vorpommern": 262409.0,
+        "Niedersachsen": 1105686.0,
+        "Nordrhein-Westfalen": 1417934.0,
+        "Rheinland-Pfalz": 475218.0,
+        "Saarland": 113392.0,
+        "Sachsen": 418337.0,
+        "Sachsen-Anhalt": 281793.0,
+        "Schleswig-Holstein": 369104.0,
+        "Thüringen": 266025.0
+      }
+    },
+    "01.01.2025 | Kfz-Anhänger zur Lastenbeförderung": {
+      "Bundesländer": {
+        "Baden-Württemberg": 601943.0,
+        "Bayern": 786690.0,
+        "Berlin": 37663.0,
+        "Brandenburg": 195851.0,
+        "Bremen": 14650.0,
+        "Hamburg": 25439.0,
+        "Hessen": 245764.0,
+        "Mecklenburg-Vorpommern": 116770.0,
+        "Niedersachsen": 539829.0,
+        "Nordrhein-Westfalen": 612667.0,
+        "Rheinland-Pfalz": 232568.0,
+        "Saarland": 54598.0,
+        "Sachsen": 216957.0,
+        "Sachsen-Anhalt": 139630.0,
+        "Schleswig-Holstein": 163916.0,
+        "Thüringen": 135095.0
+      }
+    },
+    "01.01.2025 | Sattelanhänger": {
+      "Bundesländer": {
+        "Baden-Württemberg": 45757.0,
+        "Bayern": 58031.0,
+        "Berlin": 2629.0,
+        "Brandenburg": 10482.0,
+        "Bremen": 4124.0,
+        "Hamburg": 11158.0,
+        "Hessen": 24728.0,
+        "Mecklenburg-Vorpommern": 22095.0,
+        "Niedersachsen": 55414.0,
+        "Nordrhein-Westfalen": 96860.0,
+        "Rheinland-Pfalz": 17793.0,
+        "Saarland": 3158.0,
+        "Sachsen": 14202.0,
+        "Sachsen-Anhalt": 12754.0,
+        "Schleswig-Holstein": 15933.0,
+        "Thüringen": 8303.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 19,
+      "total_count": 19,
+      "sampled_headers": [
+        "01.01.2025 | Kfz",
+        "01.01.2025 | Krafträder",
+        "01.01.2025 | Leichtkrafträder",
+        "01.01.2025 | Motorräder",
+        "01.01.2025 | Pkw",
+        "01.01.2025 | Pkw mit Ottomotor",
+        "01.01.2025 | Pkw mit Dieselmotor",
+        "01.01.2025 | Kraftomnibusse",
+        "01.01.2025 | Lkw",
+        "01.01.2025 | Lkw mit Spezialaufbau",
+        "01.01.2025 | Zugmaschinen",
+        "01.01.2025 | Gewöhnliche Zugmaschinen",
+        "01.01.2025 | Sattelzugmaschinen",
+        "01.01.2025 | Ackerschlepper",
+        "01.01.2025 | Übrige Kfz",
+        "01.01.2025 | Wohnmobile",
+        "01.01.2025 | Kfz-Anhänger",
+        "01.01.2025 | Kfz-Anhänger zur Lastenbeförderung",
+        "01.01.2025 | Sattelanhänger"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.01.2025 | Kfz']['Bundesländer']['Baden-Württemberg']",
+      "data['01.01.2025 | Lkw mit Spezialaufbau']['Bundesländer']['Niedersachsen']",
+      "data['01.01.2025 | Sattelanhänger']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

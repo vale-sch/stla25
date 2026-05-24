@@ -1,0 +1,113 @@
+{
+  "file_name": "21621-0002.xlsx",
+  "sheet_name": "21621-0002",
+  "title": [
+    "Öffentliche Ausgaben für Kultur: Deutschland, Jahre, Körperschaftsgruppen, Kulturbereiche",
+    "Berichterstattung über öffentliche Kulturausgaben",
+    "Deutschland",
+    "Öffentliche Ausgaben für Kultur (Mill. EUR)",
+    "Kulturbereiche Körperschaftsgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:32:36"
+  ],
+  "data": {
+    "2021": {
+      "Kulturbereiche": {
+        "Theater und Musik": 2021,
+        "Bibliotheken und Archive": 2021,
+        "Museen, Sammlungen, Ausstellungen": 2021,
+        "Denkmalschutz und -pflege": 2021,
+        "Kulturelle Angelegenheiten im Ausland": 2021,
+        "Öffentliche Kunsthochschulen": 2021,
+        "Sonstige Kulturpflege": 2021,
+        "Verwaltung für kulturelle Angelegenheiten": 2021,
+        "Insgesamt": 2021
+      }
+    },
+    "2021 | Bund": {
+      "Kulturbereiche": {
+        "Theater und Musik": 253.8,
+        "Bibliotheken und Archive": 355.1,
+        "Museen, Sammlungen, Ausstellungen": 721.2,
+        "Denkmalschutz und -pflege": 196.9,
+        "Kulturelle Angelegenheiten im Ausland": 723.5,
+        "Öffentliche Kunsthochschulen": "-",
+        "Sonstige Kulturpflege": 1248.3,
+        "Verwaltung für kulturelle Angelegenheiten": "-",
+        "Insgesamt": 3498.8
+      }
+    },
+    "2021 | Länder": {
+      "Kulturbereiche": {
+        "Theater und Musik": 2043.7,
+        "Bibliotheken und Archive": 498.3,
+        "Museen, Sammlungen, Ausstellungen": 773.7,
+        "Denkmalschutz und -pflege": 307.8,
+        "Kulturelle Angelegenheiten im Ausland": 7.7,
+        "Öffentliche Kunsthochschulen": 712.1,
+        "Sonstige Kulturpflege": 978.2,
+        "Verwaltung für kulturelle Angelegenheiten": 291.4,
+        "Insgesamt": 5612.8
+      }
+    },
+    "2021 | Gemeinden": {
+      "Kulturbereiche": {
+        "Theater und Musik": 2316.5,
+        "Bibliotheken und Archive": 938.4,
+        "Museen, Sammlungen, Ausstellungen": 1384.1,
+        "Denkmalschutz und -pflege": 234.3,
+        "Kulturelle Angelegenheiten im Ausland": "-",
+        "Öffentliche Kunsthochschulen": "-",
+        "Sonstige Kulturpflege": 883.1,
+        "Verwaltung für kulturelle Angelegenheiten": 72.0,
+        "Insgesamt": 5828.5
+      }
+    },
+    "2021 | Insgesamt": {
+      "Kulturbereiche": {
+        "Theater und Musik": 4614.0,
+        "Bibliotheken und Archive": 1791.8,
+        "Museen, Sammlungen, Ausstellungen": 2879.0,
+        "Denkmalschutz und -pflege": 739.0,
+        "Kulturelle Angelegenheiten im Ausland": 731.2,
+        "Öffentliche Kunsthochschulen": 712.1,
+        "Sonstige Kulturpflege": 3109.7,
+        "Verwaltung für kulturelle Angelegenheiten": 363.4,
+        "Insgesamt": 14940.1
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Kulturbereiche": {
+        "Theater und Musik": "<value>",
+        "Bibliotheken und Archive": "<value>",
+        "Museen, Sammlungen, Ausstellungen": "<value>",
+        "Denkmalschutz und -pflege": "<value>",
+        "Kulturelle Angelegenheiten im Ausland": "<value>",
+        "Öffentliche Kunsthochschulen": "<value>",
+        "Sonstige Kulturpflege": "<value>",
+        "Verwaltung für kulturelle Angelegenheiten": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2021",
+        "2021 | Bund",
+        "2021 | Länder",
+        "2021 | Gemeinden",
+        "2021 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2021']['Kulturbereiche']['Theater und Musik']",
+      "data['2021 | Länder']['Kulturbereiche']['Kulturelle Angelegenheiten im Ausland']",
+      "data['2021 | Insgesamt']['Kulturbereiche']['Insgesamt']"
+    ]
+  }
+}

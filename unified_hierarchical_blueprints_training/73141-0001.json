@@ -1,0 +1,178 @@
+{
+  "file_name": "73141-0001.xlsx",
+  "sheet_name": "73141-0001",
+  "title": [
+    "Rentenempfänger, Rentenleistungen, Steuerpflichtiger Teil der Rentenleistungen, Durchschnittlicher Besteuerungsanteil der Rentenleistungen: Deutschland, Jahre",
+    "Statistik der Rentenbezugsmitteilungen",
+    "Deutschland",
+    "Durchschnittl. Besteuerungsanteil d. Rentenleist. Jahr Rentenempfänger mit Wohnsitz im Inland Rentenleistungen Steuerpflichtiger Teil der Rentenleistungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:19:02"
+  ],
+  "data": {
+    "2015": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21288061.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 279315314.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 154571094.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 55.34
+      }
+    },
+    "2016": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21304281.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 289086100.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 165091034.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 57.11
+      }
+    },
+    "2017": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21366391.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 300191058.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 176878630.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 58.92
+      }
+    },
+    "2018": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21552708.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 311188961.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 187824114.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 60.36
+      }
+    },
+    "2019": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21643771.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 327532340.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 203841002.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 62.24
+      }
+    },
+    "2020": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21789322.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 341046061.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 218030323.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 63.93
+      }
+    },
+    "2021": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 21918090.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 349506768.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 227167491.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 65.0
+      }
+    },
+    "2022": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 22023863.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 363112201.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 241185315.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 66.42
+      }
+    },
+    "2023": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": 22144849.0
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": 380794933.0
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": 260521852.0
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": 68.42
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rentenempfänger mit Wohnsitz im Inland": {
+        "Anzahl": "<value>"
+      },
+      "Rentenleistungen": {
+        "Tsd. EUR": "<value>"
+      },
+      "Steuerpflichtiger Teil der Rentenleistungen": {
+        "Tsd. EUR": "<value>"
+      },
+      "Durchschnittl. Besteuerungsanteil d. Rentenleist.": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2015']['Rentenempfänger mit Wohnsitz im Inland']['Anzahl']",
+      "data['2019']['Steuerpflichtiger Teil der Rentenleistungen']['Tsd. EUR']",
+      "data['2023']['Durchschnittl. Besteuerungsanteil d. Rentenleist.']['Prozent']"
+    ]
+  }
+}

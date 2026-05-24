@@ -1,0 +1,113 @@
+{
+  "file_name": "22545-0001.xlsx",
+  "sheet_name": "22545-0001",
+  "title": [
+    "Großtagespflegestellen: Deutschland, Stichtag, Anzahl der betreuten Kinder, Tagespflegepersonen in Großtagespflegestellen",
+    "Pers. in Großtagespflegestellen u. betreute Kinder",
+    "Deutschland",
+    "Großtagespflegestellen (Anzahl)",
+    "Anzahl der betreuten Kinder Stichtag Tagespflegepersonen in Großtagespflegestellen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:29:08"
+  ],
+  "data": {
+    "01.03.2024 | 1 Tagespflegeperson": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": 138.0,
+        "6 - 8 betreute Kinder": 5.0,
+        "9 - 11 betreute Kinder": ".",
+        "12 - 15 betreute Kinder": "-",
+        "16 - 19 betreute Kinder": "-",
+        "20 und mehr betreute Kinder": "-",
+        "Insgesamt": 144.0
+      }
+    },
+    "01.03.2024 | 2 Tagespflegepersonen": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": 292.0,
+        "6 - 8 betreute Kinder": 1053.0,
+        "9 - 11 betreute Kinder": 2372.0,
+        "12 - 15 betreute Kinder": 110.0,
+        "16 - 19 betreute Kinder": 23.0,
+        "20 und mehr betreute Kinder": 3.0,
+        "Insgesamt": 3853.0
+      }
+    },
+    "01.03.2024 | 3 Tagespflegepersonen": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": 40.0,
+        "6 - 8 betreute Kinder": 202.0,
+        "9 - 11 betreute Kinder": 537.0,
+        "12 - 15 betreute Kinder": 100.0,
+        "16 - 19 betreute Kinder": 19.0,
+        "20 und mehr betreute Kinder": 7.0,
+        "Insgesamt": 905.0
+      }
+    },
+    "01.03.2024 | 4 Tagespflegepersonen": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": ".",
+        "6 - 8 betreute Kinder": 42.0,
+        "9 - 11 betreute Kinder": 71.0,
+        "12 - 15 betreute Kinder": 18.0,
+        "16 - 19 betreute Kinder": ".",
+        "20 und mehr betreute Kinder": 12.0,
+        "Insgesamt": 163.0
+      }
+    },
+    "01.03.2024 | 5 und mehr Tagespflegepersonen": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": ".",
+        "6 - 8 betreute Kinder": 22.0,
+        "9 - 11 betreute Kinder": ".",
+        "12 - 15 betreute Kinder": 13.0,
+        "16 - 19 betreute Kinder": ".",
+        "20 und mehr betreute Kinder": 7.0,
+        "Insgesamt": 80.0
+      }
+    },
+    "01.03.2024 | Insgesamt": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": 480.0,
+        "6 - 8 betreute Kinder": 1324.0,
+        "9 - 11 betreute Kinder": 3016.0,
+        "12 - 15 betreute Kinder": 241.0,
+        "16 - 19 betreute Kinder": 55.0,
+        "20 und mehr betreute Kinder": 29.0,
+        "Insgesamt": 5145.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anzahl der betreuten Kinder": {
+        "Bis zu 5 betreute Kinder": "<value>",
+        "6 - 8 betreute Kinder": "<value>",
+        "9 - 11 betreute Kinder": "<value>",
+        "12 - 15 betreute Kinder": "<value>",
+        "16 - 19 betreute Kinder": "<value>",
+        "20 und mehr betreute Kinder": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "01.03.2024 | 1 Tagespflegeperson",
+        "01.03.2024 | 2 Tagespflegepersonen",
+        "01.03.2024 | 3 Tagespflegepersonen",
+        "01.03.2024 | 4 Tagespflegepersonen",
+        "01.03.2024 | 5 und mehr Tagespflegepersonen",
+        "01.03.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.03.2024 | 1 Tagespflegeperson']['Anzahl der betreuten Kinder']['Bis zu 5 betreute Kinder']",
+      "data['01.03.2024 | 4 Tagespflegepersonen']['Anzahl der betreuten Kinder']['12 - 15 betreute Kinder']",
+      "data['01.03.2024 | Insgesamt']['Anzahl der betreuten Kinder']['Insgesamt']"
+    ]
+  }
+}

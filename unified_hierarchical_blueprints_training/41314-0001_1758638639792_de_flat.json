@@ -1,0 +1,95 @@
+{
+  "file_name": "41314-0001_1758638639792_de_flat.csv",
+  "sheet_name": "41314-0001_1758638639792_de_flat",
+  "title": [
+    "Viehbestandserhebung Schafe",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2024-11P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "Andere Schafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 1790
+      },
+      "Schafe": {
+        "Anzahl": 19500
+      }
+    },
+    "Insgesamt": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9670
+      },
+      "Schafe": {
+        "Anzahl": 1510900
+      }
+    },
+    "Schafböcke zur Zucht": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 7930
+      },
+      "Schafe": {
+        "Anzahl": 25600
+      }
+    },
+    "Schafe unter 1 Jahr": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 8310
+      },
+      "Schafe": {
+        "Anzahl": 379900
+      }
+    },
+    "Weibliche Schafe zur Zucht": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9560
+      },
+      "Schafe": {
+        "Anzahl": 1085800
+      }
+    },
+    "Weibliche Schafe zur Zucht: Andere Mutterschafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 9490
+      },
+      "Schafe": {
+        "Anzahl": 1073100
+      }
+    },
+    "Weibliche Schafe zur Zucht: Milchschafe": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": 170
+      },
+      "Schafe": {
+        "Anzahl": 12700
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Schafhaltung": {
+        "Anzahl": "<value>"
+      },
+      "Schafe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "Andere Schafe",
+        "Insgesamt",
+        "Schafböcke zur Zucht",
+        "Schafe unter 1 Jahr",
+        "Weibliche Schafe zur Zucht",
+        "Weibliche Schafe zur Zucht: Andere Mutterschafe",
+        "Weibliche Schafe zur Zucht: Milchschafe"
+      ]
+    },
+    "example_access_paths": [
+      "data['Andere Schafe']['Betriebe mit Schafhaltung']['Anzahl']",
+      "data['Schafe unter 1 Jahr']['Schafe']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "file_name": "73151-0002.xlsx",
+  "sheet_name": "73151-0002",
+  "title": [
+    "Arbeitgeber, Arbeitnehmer (BAV-Förderbetrag): Deutschland, Jahre, Betriebsgrößenklassen",
+    "Lohnsteuerstatistik (Anmeldungen)",
+    "Deutschland",
+    "Betriebsgrößenklassen Einheit Gegenstand der Nachweisung"
+  ],
+  "footnotes": [
+    "______________",
+    "Arbeitnehmer:",
+    "Sind Arbeitnehmer zeitgleich oder nacheinander bei mehreren",
+    "Arbeitgebern angestellt, werden sie mehrfach gezählt.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:52:50"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": 2024,
+        "11 bis 50 Arbeitnehmer": 2024,
+        "51 bis 250 Arbeitnehmer": 2024,
+        "251 und mehr Arbeitnehmer": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | 2024 | Anzahl": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": 6485317.0,
+        "11 bis 50 Arbeitnehmer": 10458790.0,
+        "51 bis 250 Arbeitnehmer": 10261608.0,
+        "251 und mehr Arbeitnehmer": 29929966.0,
+        "Insgesamt": 57135681.0
+      }
+    },
+    "2024 | Arbeitgeber, die BAV-Förderbetrag auszahlen | Anzahl": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": 45828.0,
+        "11 bis 50 Arbeitnehmer": 29351.0,
+        "51 bis 250 Arbeitnehmer": 8759.0,
+        "251 und mehr Arbeitnehmer": 3647.0,
+        "Insgesamt": 87585.0
+      }
+    },
+    "2024 | Arbeitnehmer mit BAV-Förderbetrag | Anzahl": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": 79269.0,
+        "11 bis 50 Arbeitnehmer": 118501.0,
+        "51 bis 250 Arbeitnehmer": 168236.0,
+        "251 und mehr Arbeitnehmer": 587908.0,
+        "Insgesamt": 953914.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebsgrößenklassen": {
+        "bis 10 Arbeitnehmer": "<value>",
+        "11 bis 50 Arbeitnehmer": "<value>",
+        "51 bis 250 Arbeitnehmer": "<value>",
+        "251 und mehr Arbeitnehmer": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | 2024 | Anzahl",
+        "2024 | Arbeitgeber, die BAV-Förderbetrag auszahlen | Anzahl",
+        "2024 | Arbeitnehmer mit BAV-Förderbetrag | Anzahl"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Betriebsgrößenklassen']['bis 10 Arbeitnehmer']",
+      "data['2024 | Arbeitgeber, die BAV-Förderbetrag auszahlen | Anzahl']['Betriebsgrößenklassen']['51 bis 250 Arbeitnehmer']",
+      "data['2024 | Arbeitnehmer mit BAV-Förderbetrag | Anzahl']['Betriebsgrößenklassen']['Insgesamt']"
+    ]
+  }
+}

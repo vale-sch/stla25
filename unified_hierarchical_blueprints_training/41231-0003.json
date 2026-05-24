@@ -1,0 +1,156 @@
+{
+  "file_name": "41231-0003.xlsx",
+  "sheet_name": "41231-0003",
+  "title": [
+    "Betriebe mit Baumobstflächen, Anbaufläche: Deutschland, Jahre, Verwertungs-Kernobstarten, Pflanzdichteklassen",
+    "Baumobstanbauerhebung",
+    "Deutschland",
+    "Jahr Pflanzdichteklassen Verwertungs-Kernobstarten",
+    "Jahr Pflanzdichteklassen Verwertungsbirnen Verwertungsäpfel",
+    "Anbaufläche Betriebe mit Baumobstflächen Jahr Pflanzdichteklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:05"
+  ],
+  "data": {
+    "2022": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 2022
+          },
+          "Anbaufläche": {
+            "ha": 2022
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 2022
+          },
+          "Anbaufläche": {
+            "ha": 2022
+          }
+        }
+      }
+    },
+    "2022 | unter 400 Bäume/ha": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 1661.0
+          },
+          "Anbaufläche": {
+            "ha": 1845.0
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 879.0
+          },
+          "Anbaufläche": {
+            "ha": 336.0
+          }
+        }
+      }
+    },
+    "2022 | 400 bis 1599 Bäume/ha": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 745.0
+          },
+          "Anbaufläche": {
+            "ha": 3336.0
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 501.0
+          },
+          "Anbaufläche": {
+            "ha": 224.0
+          }
+        }
+      }
+    },
+    "2022 | 1600 bis 3199 Bäume/ha": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 245.0
+          },
+          "Anbaufläche": {
+            "ha": 450.0
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 169.0
+          },
+          "Anbaufläche": {
+            "ha": 72.0
+          }
+        }
+      }
+    },
+    "2022 | 3200 und mehr Bäume/ha": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 39.0
+          },
+          "Anbaufläche": {
+            "ha": 54.0
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": 17.0
+          },
+          "Anbaufläche": {
+            "ha": 11.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verwertungs-Kernobstarten": {
+        "Verwertungsäpfel": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": "<value>"
+          },
+          "Anbaufläche": {
+            "ha": "<value>"
+          }
+        },
+        "Verwertungsbirnen": {
+          "Betriebe mit Baumobstflächen": {
+            "Anzahl": "<value>"
+          },
+          "Anbaufläche": {
+            "ha": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2022",
+        "2022 | unter 400 Bäume/ha",
+        "2022 | 400 bis 1599 Bäume/ha",
+        "2022 | 1600 bis 3199 Bäume/ha",
+        "2022 | 3200 und mehr Bäume/ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Verwertungs-Kernobstarten']['Verwertungsäpfel']['Betriebe mit Baumobstflächen']['Anzahl']",
+      "data['2022 | 400 bis 1599 Bäume/ha']['Verwertungs-Kernobstarten']['Verwertungsbirnen']['Betriebe mit Baumobstflächen']['Anzahl']",
+      "data['2022 | 3200 und mehr Bäume/ha']['Verwertungs-Kernobstarten']['Verwertungsbirnen']['Anbaufläche']['ha']"
+    ]
+  }
+}

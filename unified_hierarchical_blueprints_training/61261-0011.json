@@ -1,0 +1,1862 @@
+{
+  "file_name": "61261-0011.xlsx",
+  "sheet_name": "61261-0011",
+  "title": [
+    "Wiederherstellungswerte für 1913/14 erstellte Wohngebäude: Deutschland, Jahre, Basisjahr, Währung",
+    "Preisindizes für die Bauwirtschaft",
+    "Deutschland",
+    "Wiederherstellungswert f.1913/14 erst. Wohngebäude (WÄHRG)",
+    "Basisjahr Jahr",
+    "1913 = 1 Mark 1914 = 1 Mark Jahr",
+    "Jahr Währung"
+  ],
+  "footnotes": [
+    "______________",
+    "Diese Tabelle erlaubt die Ermittlung von aktuellen Wieder-",
+    "herstellungswerten für Wohngebäude in DM bzw. Euro aus 1913",
+    "bzw. 1914 entstandenen Herstellungskosten in Mark bzw.",
+    "umgekehrt die Ermittlung von vergleichbaren Herstellungs-",
+    "werten in Mark für das Jahr 1913 bzw. 1914 aus aktuellen",
+    "Herstellungskosten in DM bzw. Euro.",
+    "1913 bis 1944: Reichsgebiet (jeweiliger Gebietsstand).",
+    "1945 bis 1990: Früheres Bundesgebiet.",
+    "August und November 2013 Hamburg und Schleswig-Holstein,",
+    "Februar 2020 Mecklenburg-Vorpommern und Februar 2021 ",
+    "Baden-Württemberg geschätzt.",
+    "Die Relation der in DM und EUR vorliegenden Werte beträgt",
+    "einheitlich 1,95583.",
+    "1922 und 1923: ",
+    "Wegen der sprunghaften Entwertung der Mark wurden keine",
+    "Jahresdurchschnitte veröffentlicht.",
+    "1948:",
+    "Für den Jahresdurchschnitt wurden 2,810 (1913 = 1 M) bzw.",
+    "2,631 (1914 = 1 M) als Mittelwert der Ergebnisse auf Basis",
+    "der Reichsmark bzw. Deutsche Mark ermittelt.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:50:33"
+  ],
+  "data": {
+    "1913": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.0,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 0.936,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1914": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.068,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.0,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1915": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.197,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.121,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1916": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.32,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.236,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1917": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.639,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.535,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1918": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.272,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.127,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1919": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.735,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.497,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1920": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 10.68,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 10.0,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1921": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 18.03,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 16.88,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1924": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.381,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.293,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1925": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.701,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.592,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1926": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.653,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.548,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1927": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.673,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.567,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1928": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.748,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.637,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1929": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.776,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.662,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1930": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.701,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.592,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1931": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.558,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.459,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1932": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.32,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.236,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1933": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.252,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.172,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1934": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.313,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.229,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1935": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.313,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.229,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1936": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.313,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.229,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1937": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.34,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.255,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1938": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.354,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.268,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1939": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.374,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.287,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1940": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.395,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.306,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1941": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.463,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.369,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1942": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.585,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.484,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1943": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.619,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.516,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1944": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.653,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.548,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1945": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.707,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.599,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1946": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 1.823,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.707,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1947": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.129,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 1.994,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1949": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.626,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.459,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1950": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.503,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.344,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1951": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.898,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.713,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1952": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.088,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.892,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1953": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 2.986,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.796,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1954": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.0,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.809,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1955": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.163,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 2.962,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1956": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.245,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.038,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1957": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.361,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.146,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1958": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.469,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.248,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1959": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.653,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.42,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1960": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 3.925,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.675,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1961": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 4.224,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 3.955,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1962": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 4.571,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 4.28,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1963": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 4.81,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 4.503,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1964": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.034,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 4.713,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1965": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.245,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 4.911,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1966": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.415,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 5.07,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1967": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.299,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 4.962,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1968": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.524,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 5.172,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1969": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 5.84,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 5.468,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1970": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 6.803,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 6.369,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1971": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 7.505,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 7.027,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1972": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 8.012,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 7.502,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1973": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 8.6,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 8.053,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1974": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 9.226,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 8.639,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1975": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 9.446,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 8.844,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1976": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 9.771,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 9.15,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1977": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 10.245,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 9.593,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1978": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 10.878,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 10.186,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1979": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 11.833,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 11.08,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1980": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 13.097,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 12.263,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1981": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 13.863,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 12.981,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1982": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 14.263,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 13.355,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1983": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 14.564,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 13.637,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1984": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 14.924,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 13.974,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1985": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 14.987,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 14.033,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1986": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 15.193,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 14.226,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1987": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 15.482,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 14.496,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1988": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 15.811,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 14.805,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1989": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 16.389,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 15.345,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1990": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 17.445,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 16.334,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1991": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 18.656,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 17.469,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1992": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 19.85,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 18.587,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1993": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 20.83,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 19.504,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1994": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.329,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 19.971,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1995": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.829,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.44,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1996": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.791,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.405,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1997": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.627,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.252,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1998": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.551,
+            "EUR": "-"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.18,
+            "EUR": "-"
+          }
+        }
+      }
+    },
+    "1999": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.474,
+            "EUR": 10.98
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.108,
+            "EUR": 10.281
+          }
+        }
+      }
+    },
+    "2000": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.545,
+            "EUR": 11.016
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.174,
+            "EUR": 10.315
+          }
+        }
+      }
+    },
+    "2001": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.529,
+            "EUR": 11.007
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.159,
+            "EUR": 10.307
+          }
+        }
+      }
+    },
+    "2002": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.518,
+            "EUR": 11.002
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.149,
+            "EUR": 10.302
+          }
+        }
+      }
+    },
+    "2003": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.529,
+            "EUR": 11.008
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.159,
+            "EUR": 10.307
+          }
+        }
+      }
+    },
+    "2004": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 21.809,
+            "EUR": 11.151
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.422,
+            "EUR": 10.442
+          }
+        }
+      }
+    },
+    "2005": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 22.003,
+            "EUR": 11.25
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.603,
+            "EUR": 10.534
+          }
+        }
+      }
+    },
+    "2006": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 22.421,
+            "EUR": 11.464
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 20.995,
+            "EUR": 10.735
+          }
+        }
+      }
+    },
+    "2007": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 23.917,
+            "EUR": 12.229
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 22.395,
+            "EUR": 11.451
+          }
+        }
+      }
+    },
+    "2008": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 24.599,
+            "EUR": 12.577
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 23.034,
+            "EUR": 11.777
+          }
+        }
+      }
+    },
+    "2009": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 24.808,
+            "EUR": 12.684
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 23.23,
+            "EUR": 11.877
+          }
+        }
+      }
+    },
+    "2010": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 25.064,
+            "EUR": 12.815
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 23.469,
+            "EUR": 11.999
+          }
+        }
+      }
+    },
+    "2011": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 25.753,
+            "EUR": 13.167
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 24.114,
+            "EUR": 12.329
+          }
+        }
+      }
+    },
+    "2012": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 26.411,
+            "EUR": 13.503
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 24.73,
+            "EUR": 12.644
+          }
+        }
+      }
+    },
+    "2013": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 26.95,
+            "EUR": 13.779
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 25.235,
+            "EUR": 12.902
+          }
+        }
+      }
+    },
+    "2014": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 27.413,
+            "EUR": 14.016
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 25.669,
+            "EUR": 13.124
+          }
+        }
+      }
+    },
+    "2015": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 27.832,
+            "EUR": 14.23
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 26.06,
+            "EUR": 13.324
+          }
+        }
+      }
+    },
+    "2016": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 28.402,
+            "EUR": 14.522
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 26.595,
+            "EUR": 13.597
+          }
+        }
+      }
+    },
+    "2017": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 29.293,
+            "EUR": 14.977
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 27.429,
+            "EUR": 14.024
+          }
+        }
+      }
+    },
+    "2018": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 30.58,
+            "EUR": 15.635
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 28.634,
+            "EUR": 14.64
+          }
+        }
+      }
+    },
+    "2019": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 31.902,
+            "EUR": 16.311
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 29.872,
+            "EUR": 15.273
+          }
+        }
+      }
+    },
+    "2020": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 32.396,
+            "EUR": 16.564
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 30.334,
+            "EUR": 15.51
+          }
+        }
+      }
+    },
+    "2021": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 35.39,
+            "EUR": 18.095
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 33.138,
+            "EUR": 16.943
+          }
+        }
+      }
+    },
+    "2022": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 41.167,
+            "EUR": 21.048
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 38.548,
+            "EUR": 19.709
+          }
+        }
+      }
+    },
+    "2023": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 44.617,
+            "EUR": 22.813
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 41.779,
+            "EUR": 21.361
+          }
+        }
+      }
+    },
+    "2024": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": 45.918,
+            "EUR": 23.478
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": 42.996,
+            "EUR": 21.984
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Basisjahr": {
+        "1913 = 1 Mark": {
+          "Währung": {
+            "DM": "<value>",
+            "EUR": "<value>"
+          }
+        },
+        "1914 = 1 Mark": {
+          "Währung": {
+            "DM": "<value>",
+            "EUR": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 109,
+      "sampled_headers": [
+        "1913",
+        "1914",
+        "1916",
+        "1918",
+        "1920",
+        "1924",
+        "1926",
+        "1928",
+        "1930",
+        "1932",
+        "1934",
+        "1936",
+        "1938",
+        "1940",
+        "1942",
+        "1944",
+        "1946",
+        "1949",
+        "1951",
+        "1953",
+        "1955",
+        "1957",
+        "1959",
+        "1961",
+        "1963",
+        "1965",
+        "1967",
+        "1969",
+        "1971",
+        "1973",
+        "1975",
+        "1977",
+        "1979",
+        "1981",
+        "1983",
+        "1985",
+        "1987",
+        "1989",
+        "1991",
+        "1993",
+        "1995",
+        "1997",
+        "1999",
+        "2001",
+        "2003",
+        "2005",
+        "2007",
+        "2009",
+        "2011",
+        "2013"
+      ]
+    },
+    "example_access_paths": [
+      "data['1913']['Basisjahr']['1913 = 1 Mark']['Währung']['DM']",
+      "data['1970']['Basisjahr']['1914 = 1 Mark']['Währung']['DM']",
+      "data['2024']['Basisjahr']['1914 = 1 Mark']['Währung']['EUR']"
+    ]
+  }
+}

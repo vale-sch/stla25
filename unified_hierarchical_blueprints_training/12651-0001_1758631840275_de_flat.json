@@ -1,0 +1,113 @@
+{
+  "file_name": "12651-0001_1758631840275_de_flat.csv",
+  "sheet_name": "12651-0001_1758631840275_de_flat",
+  "title": [
+    "Begründung von Lebenspartnerschaften",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2014": {
+      "Insgesamt": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 7112
+        }
+      },
+      "männlich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3558
+        }
+      },
+      "weiblich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3554
+        }
+      }
+    },
+    "2015": {
+      "Insgesamt": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 7401
+        }
+      },
+      "männlich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3602
+        }
+      },
+      "weiblich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3799
+        }
+      }
+    },
+    "2016": {
+      "Insgesamt": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 7733
+        }
+      },
+      "männlich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3727
+        }
+      },
+      "weiblich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 4006
+        }
+      }
+    },
+    "2017": {
+      "Insgesamt": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 5918
+        }
+      },
+      "männlich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 2762
+        }
+      },
+      "weiblich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": 3156
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": "<value>"
+        }
+      },
+      "männlich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": "<value>"
+        }
+      },
+      "weiblich": {
+        "Begründungen von Lebenspartnerschaften": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014']['Insgesamt']['Begründungen von Lebenspartnerschaften']['Anzahl']",
+      "data['2016']['männlich']['Begründungen von Lebenspartnerschaften']['Anzahl']",
+      "data['2017']['weiblich']['Begründungen von Lebenspartnerschaften']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "file_name": "24321-0003_1758634837497_de_flat.csv",
+  "sheet_name": "24321-0003_1758634837497_de_flat",
+  "title": [
+    "Strafvollzugsstatistik",
+    "Stichtag: 30.11.2015"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Belegung": {
+        "Anzahl": 6264
+      },
+      "Belegungskapazität": {
+        "Anzahl": 7438
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 19
+      }
+    },
+    "Bayern": {
+      "Belegung": {
+        "Anzahl": 11080
+      },
+      "Belegungskapazität": {
+        "Anzahl": 12062
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 36
+      }
+    },
+    "Berlin": {
+      "Belegung": {
+        "Anzahl": 3748
+      },
+      "Belegungskapazität": {
+        "Anzahl": 4573
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 7
+      }
+    },
+    "Brandenburg": {
+      "Belegung": {
+        "Anzahl": 1289
+      },
+      "Belegungskapazität": {
+        "Anzahl": 1810
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 5
+      }
+    },
+    "Bremen": {
+      "Belegung": {
+        "Anzahl": 511
+      },
+      "Belegungskapazität": {
+        "Anzahl": 724
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 1
+      }
+    },
+    "Deutschland": {
+      "Belegung": {
+        "Anzahl": 61737
+      },
+      "Belegungskapazität": {
+        "Anzahl": 73916
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 183
+      }
+    },
+    "Hamburg": {
+      "Belegung": {
+        "Anzahl": 1580
+      },
+      "Belegungskapazität": {
+        "Anzahl": 2001
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 6
+      }
+    },
+    "Hessen": {
+      "Belegung": {
+        "Anzahl": 4507
+      },
+      "Belegungskapazität": {
+        "Anzahl": 5441
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 16
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Belegung": {
+        "Anzahl": 1028
+      },
+      "Belegungskapazität": {
+        "Anzahl": 1351
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 5
+      }
+    },
+    "Niedersachsen": {
+      "Belegung": {
+        "Anzahl": 4807
+      },
+      "Belegungskapazität": {
+        "Anzahl": 6024
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 13
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Belegung": {
+        "Anzahl": 15266
+      },
+      "Belegungskapazität": {
+        "Anzahl": 18588
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 36
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Belegung": {
+        "Anzahl": 3051
+      },
+      "Belegungskapazität": {
+        "Anzahl": 3403
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 10
+      }
+    },
+    "Saarland": {
+      "Belegung": {
+        "Anzahl": 733
+      },
+      "Belegungskapazität": {
+        "Anzahl": 973
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 2
+      }
+    },
+    "Sachsen": {
+      "Belegung": {
+        "Anzahl": 3475
+      },
+      "Belegungskapazität": {
+        "Anzahl": 3959
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 10
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Belegung": {
+        "Anzahl": 1600
+      },
+      "Belegungskapazität": {
+        "Anzahl": 1951
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 5
+      }
+    },
+    "Schleswig-Holstein": {
+      "Belegung": {
+        "Anzahl": 1134
+      },
+      "Belegungskapazität": {
+        "Anzahl": 1589
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 6
+      }
+    },
+    "Thüringen": {
+      "Belegung": {
+        "Anzahl": 1664
+      },
+      "Belegungskapazität": {
+        "Anzahl": 2029
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": 6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Belegung": {
+        "Anzahl": "<value>"
+      },
+      "Belegungskapazität": {
+        "Anzahl": "<value>"
+      },
+      "Justizvollzugsanstalten": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Deutschland",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Belegung']['Anzahl']",
+      "data['Mecklenburg-Vorpommern']['Belegungskapazität']['Anzahl']",
+      "data['Thüringen']['Justizvollzugsanstalten']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "file_name": "63511-0001_1758650273900_de_flat.csv",
+  "sheet_name": "63511-0001_1758650273900_de_flat",
+  "title": [
+    "Überschuldungsstatistik",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Arbeitslosigkeit": {
+      "Beratene Personen": {
+        "Anzahl": 80208.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 17.4
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 22214.0
+      }
+    },
+    "Erkrankung, Sucht, Unfall": {
+      "Beratene Personen": {
+        "Anzahl": 83263.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 18.1
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 27898.0
+      }
+    },
+    "Gescheiterte Immobilienfinanzierung": {
+      "Beratene Personen": {
+        "Anzahl": 4963.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 1.1
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 170322.0
+      }
+    },
+    "Gescheiterte Selbstständigkeit": {
+      "Beratene Personen": {
+        "Anzahl": 37287.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 8.1
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 79929.0
+      }
+    },
+    "Haushaltsgründung / Geburt eines Kindes": {
+      "Beratene Personen": {
+        "Anzahl": 10057.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 2.2
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 22483.0
+      }
+    },
+    "Insgesamt": {
+      "Beratene Personen": {
+        "Anzahl": 577436.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 100.0
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 32976.0
+      }
+    },
+    "Längerfristiges Niedrigeinkommen": {
+      "Beratene Personen": {
+        "Anzahl": 49530.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 10.8
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 22019.0
+      }
+    },
+    "Nichtinanspruchnahme von Sozialleistungen": {
+      "Beratene Personen": {
+        "Anzahl": 3481.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 0.8
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 19248.0
+      }
+    },
+    "Schadenersatz wegen unerlaubter Handlungen": {
+      "Beratene Personen": {
+        "Anzahl": 6015.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 1.3
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 46865.0
+      }
+    },
+    "Sonstiges": {
+      "Beratene Personen": {
+        "Anzahl": 54026.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 11.7
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 27446.0
+      }
+    },
+    "Trennung, Scheidung, Tod des Partners": {
+      "Beratene Personen": {
+        "Anzahl": 52914.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 11.5
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 37558.0
+      }
+    },
+    "Unwirtschaftliche Haushaltsführung": {
+      "Beratene Personen": {
+        "Anzahl": 63101.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 13.7
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 27213.0
+      }
+    },
+    "Unzureichende Kredit- oder Bürgschaftsberatung": {
+      "Beratene Personen": {
+        "Anzahl": 6643.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 1.4
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 42915.0
+      }
+    },
+    "Zahlungsverpfl. a. Bürgsch., Übernahme o.Mithaft.": {
+      "Beratene Personen": {
+        "Anzahl": 9128.0
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": 2.0
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": 47215.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beratene Personen": {
+        "Anzahl": "<value>"
+      },
+      "Beratene Personen (Anteilswerte)": {
+        "Prozent": "<value>"
+      },
+      "Durchschnittliche Schulden der beratenen Personen": {
+        "EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Arbeitslosigkeit",
+        "Erkrankung, Sucht, Unfall",
+        "Gescheiterte Immobilienfinanzierung",
+        "Gescheiterte Selbstständigkeit",
+        "Haushaltsgründung / Geburt eines Kindes",
+        "Insgesamt",
+        "Längerfristiges Niedrigeinkommen",
+        "Nichtinanspruchnahme von Sozialleistungen",
+        "Schadenersatz wegen unerlaubter Handlungen",
+        "Sonstiges",
+        "Trennung, Scheidung, Tod des Partners",
+        "Unwirtschaftliche Haushaltsführung",
+        "Unzureichende Kredit- oder Bürgschaftsberatung",
+        "Zahlungsverpfl. a. Bürgsch., Übernahme o.Mithaft."
+      ]
+    },
+    "example_access_paths": [
+      "data['Arbeitslosigkeit']['Beratene Personen']['Anzahl']",
+      "data['Nichtinanspruchnahme von Sozialleistungen']['Beratene Personen (Anteilswerte)']['Prozent']",
+      "data['Zahlungsverpfl. a. Bürgsch., Übernahme o.Mithaft.']['Durchschnittliche Schulden der beratenen Personen']['EUR']"
+    ]
+  }
+}

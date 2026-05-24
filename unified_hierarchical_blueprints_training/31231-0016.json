@@ -1,0 +1,161 @@
+{
+  "file_name": "31231-0016.xlsx",
+  "sheet_name": "31231-0016",
+  "title": [
+    "Wohnungen in Nichtwohngebäuden, Wohnfläche: Bundesländer, Stichtag, Bestandsveränderungen",
+    "Fortschreibung Wohngebäude- und Wohnungsbestand",
+    "Bundesländer Stichtag Bestandsveränderungen Wohnfläche Wohnungen in Nichtwohngebäuden"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:35:02"
+  ],
+  "data": {
+    "31.12.2023 | Zugang durch Neubau": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 44.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 3.0
+      }
+    },
+    "31.12.2023 | Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 224.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 15.0
+      }
+    },
+    "31.12.2023 | Sonstiger Zugang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche": {
+        "1000 qm": "-"
+      }
+    },
+    "31.12.2023 | Totalabgang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 46.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 4.0
+      }
+    },
+    "31.12.2023 | Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 89.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 5.0
+      }
+    },
+    "31.12.2023 | Sonstiger Abgang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche": {
+        "1000 qm": "-"
+      }
+    },
+    "31.12.2023 | Insgesamt": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 29382.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 2490.0
+      }
+    },
+    "31.12.2024 | Zugang durch Neubau": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 32.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 2.0
+      }
+    },
+    "31.12.2024 | Zugang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 83.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 8.0
+      }
+    },
+    "31.12.2024 | Sonstiger Zugang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche": {
+        "1000 qm": "-"
+      }
+    },
+    "31.12.2024 | Totalabgang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 26.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 2.0
+      }
+    },
+    "31.12.2024 | Abgang durch Baumaßnahmen an bestehenden Gebäuden": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 53.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 5.0
+      }
+    },
+    "31.12.2024 | Sonstiger Abgang": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": "-"
+      },
+      "Wohnfläche": {
+        "1000 qm": "-"
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": 29418.0
+      },
+      "Wohnfläche": {
+        "1000 qm": 2494.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Wohnungen in Nichtwohngebäuden": {
+        "Anzahl": "<value>"
+      },
+      "Wohnfläche": {
+        "1000 qm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "31.12.2023 | Zugang durch Neubau",
+        "31.12.2023 | Zugang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2023 | Sonstiger Zugang",
+        "31.12.2023 | Totalabgang",
+        "31.12.2023 | Abgang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2023 | Sonstiger Abgang",
+        "31.12.2023 | Insgesamt",
+        "31.12.2024 | Zugang durch Neubau",
+        "31.12.2024 | Zugang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2024 | Sonstiger Zugang",
+        "31.12.2024 | Totalabgang",
+        "31.12.2024 | Abgang durch Baumaßnahmen an bestehenden Gebäuden",
+        "31.12.2024 | Sonstiger Abgang",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2023 | Zugang durch Neubau']['Wohnungen in Nichtwohngebäuden']['Anzahl']",
+      "data['31.12.2024 | Zugang durch Neubau']['Wohnfläche']['1000 qm']"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "file_name": "41261-0005_1758638492640_de_flat.csv",
+  "sheet_name": "41261-0005_1758638492640_de_flat",
+  "title": [
+    "Holzeinschlagsstatistik (forstl. Erzeugerbetriebe)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Buntlaubholz": {
+      "Bundeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 6.1
+        }
+      },
+      "Insgesamt": {
+        "Holzeinschlag": {
+          "1000 cbm": 353.5
+        }
+      },
+      "Körperschaftswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 110.0
+        }
+      },
+      "Landeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 48.5
+        }
+      },
+      "Privatwald": {
+        "Holzeinschlag": {
+          "1000 cbm": 189.0
+        }
+      }
+    },
+    "Rotbuche": {
+      "Bundeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 12.3
+        }
+      },
+      "Insgesamt": {
+        "Holzeinschlag": {
+          "1000 cbm": 1705.3
+        }
+      },
+      "Körperschaftswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 518.7
+        }
+      },
+      "Landeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": 568.4
+        }
+      },
+      "Privatwald": {
+        "Holzeinschlag": {
+          "1000 cbm": 606.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Holzeinschlag": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Körperschaftswald": {
+        "Holzeinschlag": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Landeswald": {
+        "Holzeinschlag": {
+          "1000 cbm": "<value>"
+        }
+      },
+      "Privatwald": {
+        "Holzeinschlag": {
+          "1000 cbm": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Buntlaubholz",
+        "Rotbuche"
+      ]
+    },
+    "example_access_paths": [
+      "data['Buntlaubholz']['Bundeswald']['Holzeinschlag']['1000 cbm']",
+      "data['Rotbuche']['Körperschaftswald']['Holzeinschlag']['1000 cbm']"
+    ]
+  }
+}

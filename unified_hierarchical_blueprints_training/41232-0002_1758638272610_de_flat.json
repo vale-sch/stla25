@@ -1,0 +1,349 @@
+{
+  "file_name": "41232-0002_1758638272610_de_flat.csv",
+  "sheet_name": "41232-0002_1758638272610_de_flat",
+  "title": [
+    "Erhebung über Strauchbeeren",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Freiland": {
+      "Aroniabeeren": {
+        "Anbaufläche": {
+          "ha": 1019.25
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 195.0
+        },
+        "Erntemenge": {
+          "t": 697.2
+        }
+      },
+      "Brombeeren": {
+        "Anbaufläche": {
+          "ha": 116.68
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 173.0
+        },
+        "Erntemenge": {
+          "t": 722.8
+        }
+      },
+      "Himbeeren": {
+        "Anbaufläche": {
+          "ha": 381.81
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 321.0
+        },
+        "Erntemenge": {
+          "t": 1658.0
+        }
+      },
+      "Holunderbeeren": {
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 73.0
+        },
+        "Erntemenge": {
+          "t": 516.9
+        }
+      },
+      "Holunderblüten": {
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 52.0
+        },
+        "Erntemenge": {
+          "t": 27.3
+        }
+      },
+      "Insgesamt": {
+        "Anbaufläche": {
+          "ha": 8624.59
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 1148.0
+        },
+        "Erntemenge": {
+          "t": 30403.5
+        }
+      },
+      "Kulturheidelbeeren": {
+        "Anbaufläche": {
+          "ha": 3499.51
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 444.0
+        },
+        "Erntemenge": {
+          "t": 15093.6
+        }
+      },
+      "Rote und Weiße Johannisbeeren": {
+        "Anbaufläche": {
+          "ha": 957.49
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 444.0
+        },
+        "Erntemenge": {
+          "t": 6790.8
+        }
+      },
+      "Sanddorn (abgeerntet)": {
+        "Anbaufläche": {
+          "ha": 177.13
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 15.0
+        },
+        "Erntemenge": {
+          "t": 641.7
+        }
+      },
+      "Sanddorn (nicht abgeerntet)": {
+        "Anbaufläche": {
+          "ha": 396.1
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 25.0
+        }
+      },
+      "Schwarze Johannisbeeren": {
+        "Anbaufläche": {
+          "ha": 1242.56
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 334.0
+        },
+        "Erntemenge": {
+          "t": 2832.4
+        }
+      },
+      "Schwarzer Holunder": {
+        "Anbaufläche": {
+          "ha": 354.87
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 98.0
+        }
+      },
+      "Sonstige Strauchbeeren": {
+        "Anbaufläche": {
+          "ha": 226.26
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 78.0
+        },
+        "Erntemenge": {
+          "t": 133.8
+        }
+      },
+      "Stachelbeeren": {
+        "Anbaufläche": {
+          "ha": 252.95
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 216.0
+        },
+        "Erntemenge": {
+          "t": 1316.4
+        }
+      }
+    },
+    "Unter hohen begehbaren Schutzabdeckungen": {
+      "Himbeeren": {
+        "Anbaufläche": {
+          "ha": 454.42
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 177.0
+        },
+        "Erntemenge": {
+          "t": 5297.4
+        }
+      },
+      "Insgesamt": {
+        "Anbaufläche": {
+          "ha": 572.62
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 217.0
+        },
+        "Erntemenge": {
+          "t": 6641.3
+        }
+      },
+      "Sonstige Strauchbeeren": {
+        "Anbaufläche": {
+          "ha": 118.2
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": 101.0
+        },
+        "Erntemenge": {
+          "t": 1343.9
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aroniabeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Brombeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Himbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Holunderbeeren": {
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Holunderblüten": {
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Kulturheidelbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Rote und Weiße Johannisbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Sanddorn (abgeerntet)": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Sanddorn (nicht abgeerntet)": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Schwarze Johannisbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Schwarzer Holunder": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige Strauchbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Stachelbeeren": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Strauchbeerenanbau": {
+          "Anzahl": "<value>"
+        },
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Freiland",
+        "Unter hohen begehbaren Schutzabdeckungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freiland']['Aroniabeeren']['Anbaufläche']['ha']",
+      "data['Unter hohen begehbaren Schutzabdeckungen']['Rote und Weiße Johannisbeeren']['Anbaufläche']['ha']"
+    ]
+  }
+}

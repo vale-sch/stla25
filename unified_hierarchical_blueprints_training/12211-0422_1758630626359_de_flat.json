@@ -1,0 +1,239 @@
+{
+  "file_name": "12211-0422_1758630626359_de_flat.csv",
+  "sheet_name": "12211-0422_1758630626359_de_flat",
+  "title": [
+    "Mikrozensus",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Alleinerziehende": {
+      "10 bis unter 15 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 497
+        }
+      },
+      "15 bis unter 18 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 320
+        }
+      },
+      "18 bis unter 27 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 660
+        }
+      },
+      "27 Jahre und mehr": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 578
+        }
+      },
+      "3 bis unter 6 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 231
+        }
+      },
+      "6 bis unter 10 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 366
+        }
+      },
+      "Insgesamt": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 2814
+        }
+      },
+      "unter 3 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 163
+        }
+      }
+    },
+    "Ehepaare": {
+      "10 bis unter 15 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1255
+        }
+      },
+      "15 bis unter 18 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 744
+        }
+      },
+      "18 bis unter 27 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1440
+        }
+      },
+      "27 Jahre und mehr": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 625
+        }
+      },
+      "3 bis unter 6 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1154
+        }
+      },
+      "6 bis unter 10 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1205
+        }
+      },
+      "Insgesamt": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 7873
+        }
+      },
+      "unter 3 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1449
+        }
+      }
+    },
+    "Insgesamt": {
+      "10 bis unter 15 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1917
+        }
+      },
+      "15 bis unter 18 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1147
+        }
+      },
+      "18 bis unter 27 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 2215
+        }
+      },
+      "27 Jahre und mehr": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1228
+        }
+      },
+      "3 bis unter 6 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1595
+        }
+      },
+      "6 bis unter 10 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1753
+        }
+      },
+      "Insgesamt": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 11831
+        }
+      },
+      "unter 3 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1977
+        }
+      }
+    },
+    "Lebensgemeinschaften": {
+      "10 bis unter 15 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 165
+        }
+      },
+      "15 bis unter 18 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 83
+        }
+      },
+      "18 bis unter 27 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 115
+        }
+      },
+      "27 Jahre und mehr": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 25
+        }
+      },
+      "3 bis unter 6 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 209
+        }
+      },
+      "6 bis unter 10 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 181
+        }
+      },
+      "Insgesamt": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 1143
+        }
+      },
+      "unter 3 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": 364
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "10 bis unter 15 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "15 bis unter 18 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "18 bis unter 27 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "27 Jahre und mehr": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "3 bis unter 6 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "6 bis unter 10 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "unter 3 Jahre": {
+        "Familien in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Alleinerziehende",
+        "Ehepaare",
+        "Insgesamt",
+        "Lebensgemeinschaften"
+      ]
+    },
+    "example_access_paths": [
+      "data['Alleinerziehende']['10 bis unter 15 Jahre']['Familien in Hauptwohnsitzhaushalten']['1000']",
+      "data['Insgesamt']['3 bis unter 6 Jahre']['Familien in Hauptwohnsitzhaushalten']['1000']",
+      "data['Lebensgemeinschaften']['unter 3 Jahre']['Familien in Hauptwohnsitzhaushalten']['1000']"
+    ]
+  }
+}

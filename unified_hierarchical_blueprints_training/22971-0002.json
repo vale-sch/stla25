@@ -1,0 +1,1015 @@
+{
+  "file_name": "22971-0002.xlsx",
+  "sheet_name": "22971-0002",
+  "title": [
+    "Untergebrachte wohnungslose Personen: Deutschland, Stichtag, Nationalität, Geschlecht, Altersgruppen, Haushaltstyp",
+    "Statistik untergebrachter wohnungsloser Personen",
+    "Deutschland",
+    "Untergebrachte wohnungslose Personen (Anzahl)",
+    "Haushaltstyp Stichtag Nationalität Geschlecht Altersgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:35:22"
+  ],
+  "data": {
+    "31.01.2025 | Deutsche | männlich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 5.0,
+        "Alleinerziehende": 2330.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 1570.0,
+        "Sonstige Mehrpersonenhaushalte": 270.0,
+        "unbekannt": 95.0,
+        "Insgesamt": 4270.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 2325.0,
+        "Alleinerziehende": 445.0,
+        "Ehepaare / Paare ohne Kind": 45.0,
+        "Ehepaare / Paare mit Kind(ern)": 360.0,
+        "Sonstige Mehrpersonenhaushalte": 220.0,
+        "unbekannt": 45.0,
+        "Insgesamt": 3440.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 8570.0,
+        "Alleinerziehende": 180.0,
+        "Ehepaare / Paare ohne Kind": 185.0,
+        "Ehepaare / Paare mit Kind(ern)": 420.0,
+        "Sonstige Mehrpersonenhaushalte": 260.0,
+        "unbekannt": 130.0,
+        "Insgesamt": 9740.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 15500.0,
+        "Alleinerziehende": 205.0,
+        "Ehepaare / Paare ohne Kind": 455.0,
+        "Ehepaare / Paare mit Kind(ern)": 615.0,
+        "Sonstige Mehrpersonenhaushalte": 355.0,
+        "unbekannt": 215.0,
+        "Insgesamt": 17350.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 9020.0,
+        "Alleinerziehende": 45.0,
+        "Ehepaare / Paare ohne Kind": 415.0,
+        "Ehepaare / Paare mit Kind(ern)": 150.0,
+        "Sonstige Mehrpersonenhaushalte": 210.0,
+        "unbekannt": 115.0,
+        "Insgesamt": 9955.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 210.0,
+        "Alleinerziehende": 5.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 10.0,
+        "Sonstige Mehrpersonenhaushalte": 15.0,
+        "unbekannt": 5.0,
+        "Insgesamt": 255.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 35630.0,
+        "Alleinerziehende": 3215.0,
+        "Ehepaare / Paare ohne Kind": 1110.0,
+        "Ehepaare / Paare mit Kind(ern)": 3125.0,
+        "Sonstige Mehrpersonenhaushalte": 1330.0,
+        "unbekannt": 605.0,
+        "Insgesamt": 45015.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 5.0,
+        "Alleinerziehende": 2285.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 1435.0,
+        "Sonstige Mehrpersonenhaushalte": 300.0,
+        "unbekannt": 95.0,
+        "Insgesamt": 4120.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 1085.0,
+        "Alleinerziehende": 420.0,
+        "Ehepaare / Paare ohne Kind": 70.0,
+        "Ehepaare / Paare mit Kind(ern)": 335.0,
+        "Sonstige Mehrpersonenhaushalte": 175.0,
+        "unbekannt": 35.0,
+        "Insgesamt": 2125.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 2140.0,
+        "Alleinerziehende": 695.0,
+        "Ehepaare / Paare ohne Kind": 195.0,
+        "Ehepaare / Paare mit Kind(ern)": 465.0,
+        "Sonstige Mehrpersonenhaushalte": 120.0,
+        "unbekannt": 75.0,
+        "Insgesamt": 3690.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 4075.0,
+        "Alleinerziehende": 820.0,
+        "Ehepaare / Paare ohne Kind": 475.0,
+        "Ehepaare / Paare mit Kind(ern)": 550.0,
+        "Sonstige Mehrpersonenhaushalte": 260.0,
+        "unbekannt": 110.0,
+        "Insgesamt": 6290.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 2780.0,
+        "Alleinerziehende": 90.0,
+        "Ehepaare / Paare ohne Kind": 335.0,
+        "Ehepaare / Paare mit Kind(ern)": 60.0,
+        "Sonstige Mehrpersonenhaushalte": 200.0,
+        "unbekannt": 45.0,
+        "Insgesamt": 3505.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 75.0,
+        "Alleinerziehende": 10.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 15.0,
+        "Sonstige Mehrpersonenhaushalte": 15.0,
+        "unbekannt": 5.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 10160.0,
+        "Alleinerziehende": 4325.0,
+        "Ehepaare / Paare ohne Kind": 1080.0,
+        "Ehepaare / Paare mit Kind(ern)": 2865.0,
+        "Sonstige Mehrpersonenhaushalte": 1070.0,
+        "unbekannt": 360.0,
+        "Insgesamt": 19860.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": 10.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 5.0,
+        "Sonstige Mehrpersonenhaushalte": "-",
+        "unbekannt": "-",
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": "-",
+        "unbekannt": "-",
+        "Insgesamt": 5.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 5.0,
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": "-",
+        "unbekannt": 5.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": "-",
+        "unbekannt": 10.0,
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 5.0,
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": "-",
+        "unbekannt": 5.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": 285.0,
+        "Ehepaare / Paare ohne Kind": 50.0,
+        "Ehepaare / Paare mit Kind(ern)": 215.0,
+        "Sonstige Mehrpersonenhaushalte": 45.0,
+        "unbekannt": 135.0,
+        "Insgesamt": 735.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 10.0,
+        "Alleinerziehende": 295.0,
+        "Ehepaare / Paare ohne Kind": 50.0,
+        "Ehepaare / Paare mit Kind(ern)": 220.0,
+        "Sonstige Mehrpersonenhaushalte": 50.0,
+        "unbekannt": 165.0,
+        "Insgesamt": 790.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 10.0,
+        "Alleinerziehende": 4625.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 3015.0,
+        "Sonstige Mehrpersonenhaushalte": 570.0,
+        "unbekannt": 190.0,
+        "Insgesamt": 8410.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 3410.0,
+        "Alleinerziehende": 865.0,
+        "Ehepaare / Paare ohne Kind": 115.0,
+        "Ehepaare / Paare mit Kind(ern)": 700.0,
+        "Sonstige Mehrpersonenhaushalte": 395.0,
+        "unbekannt": 80.0,
+        "Insgesamt": 5570.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 10715.0,
+        "Alleinerziehende": 875.0,
+        "Ehepaare / Paare ohne Kind": 380.0,
+        "Ehepaare / Paare mit Kind(ern)": 885.0,
+        "Sonstige Mehrpersonenhaushalte": 380.0,
+        "unbekannt": 210.0,
+        "Insgesamt": 13445.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 19575.0,
+        "Alleinerziehende": 1025.0,
+        "Ehepaare / Paare ohne Kind": 930.0,
+        "Ehepaare / Paare mit Kind(ern)": 1165.0,
+        "Sonstige Mehrpersonenhaushalte": 620.0,
+        "unbekannt": 335.0,
+        "Insgesamt": 23650.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 11800.0,
+        "Alleinerziehende": 135.0,
+        "Ehepaare / Paare ohne Kind": 750.0,
+        "Ehepaare / Paare mit Kind(ern)": 210.0,
+        "Sonstige Mehrpersonenhaushalte": 410.0,
+        "unbekannt": 165.0,
+        "Insgesamt": 13470.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 290.0,
+        "Alleinerziehende": 305.0,
+        "Ehepaare / Paare ohne Kind": 60.0,
+        "Ehepaare / Paare mit Kind(ern)": 240.0,
+        "Sonstige Mehrpersonenhaushalte": 80.0,
+        "unbekannt": 145.0,
+        "Insgesamt": 1115.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 45805.0,
+        "Alleinerziehende": 7830.0,
+        "Ehepaare / Paare ohne Kind": 2240.0,
+        "Ehepaare / Paare mit Kind(ern)": 6215.0,
+        "Sonstige Mehrpersonenhaushalte": 2445.0,
+        "unbekannt": 1130.0,
+        "Insgesamt": 65665.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 270.0,
+        "Alleinerziehende": 19365.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 40350.0,
+        "Sonstige Mehrpersonenhaushalte": 4880.0,
+        "unbekannt": 2345.0,
+        "Insgesamt": 67205.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 17170.0,
+        "Alleinerziehende": 3515.0,
+        "Ehepaare / Paare ohne Kind": 435.0,
+        "Ehepaare / Paare mit Kind(ern)": 7215.0,
+        "Sonstige Mehrpersonenhaushalte": 2755.0,
+        "unbekannt": 1480.0,
+        "Insgesamt": 32580.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 41780.0,
+        "Alleinerziehende": 1365.0,
+        "Ehepaare / Paare ohne Kind": 1630.0,
+        "Ehepaare / Paare mit Kind(ern)": 14235.0,
+        "Sonstige Mehrpersonenhaushalte": 3160.0,
+        "unbekannt": 2760.0,
+        "Insgesamt": 64930.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 19730.0,
+        "Alleinerziehende": 1515.0,
+        "Ehepaare / Paare ohne Kind": 2140.0,
+        "Ehepaare / Paare mit Kind(ern)": 16725.0,
+        "Sonstige Mehrpersonenhaushalte": 2445.0,
+        "unbekannt": 1610.0,
+        "Insgesamt": 44165.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 5325.0,
+        "Alleinerziehende": 250.0,
+        "Ehepaare / Paare ohne Kind": 3305.0,
+        "Ehepaare / Paare mit Kind(ern)": 1560.0,
+        "Sonstige Mehrpersonenhaushalte": 1060.0,
+        "unbekannt": 625.0,
+        "Insgesamt": 12125.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 515.0,
+        "Alleinerziehende": 65.0,
+        "Ehepaare / Paare ohne Kind": 30.0,
+        "Ehepaare / Paare mit Kind(ern)": 305.0,
+        "Sonstige Mehrpersonenhaushalte": 40.0,
+        "unbekannt": 410.0,
+        "Insgesamt": 1370.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 84790.0,
+        "Alleinerziehende": 26075.0,
+        "Ehepaare / Paare ohne Kind": 7550.0,
+        "Ehepaare / Paare mit Kind(ern)": 80390.0,
+        "Sonstige Mehrpersonenhaushalte": 14340.0,
+        "unbekannt": 9230.0,
+        "Insgesamt": 222370.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 100.0,
+        "Alleinerziehende": 17635.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 35860.0,
+        "Sonstige Mehrpersonenhaushalte": 4580.0,
+        "unbekannt": 2245.0,
+        "Insgesamt": 60430.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 3635.0,
+        "Alleinerziehende": 3745.0,
+        "Ehepaare / Paare ohne Kind": 650.0,
+        "Ehepaare / Paare mit Kind(ern)": 6620.0,
+        "Sonstige Mehrpersonenhaushalte": 1920.0,
+        "unbekannt": 810.0,
+        "Insgesamt": 17380.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 6425.0,
+        "Alleinerziehende": 11425.0,
+        "Ehepaare / Paare ohne Kind": 1375.0,
+        "Ehepaare / Paare mit Kind(ern)": 18460.0,
+        "Sonstige Mehrpersonenhaushalte": 3030.0,
+        "unbekannt": 1890.0,
+        "Insgesamt": 42605.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 9580.0,
+        "Alleinerziehende": 10865.0,
+        "Ehepaare / Paare ohne Kind": 2650.0,
+        "Ehepaare / Paare mit Kind(ern)": 12565.0,
+        "Sonstige Mehrpersonenhaushalte": 3980.0,
+        "unbekannt": 1775.0,
+        "Insgesamt": 41415.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 8840.0,
+        "Alleinerziehende": 695.0,
+        "Ehepaare / Paare ohne Kind": 2705.0,
+        "Ehepaare / Paare mit Kind(ern)": 690.0,
+        "Sonstige Mehrpersonenhaushalte": 2740.0,
+        "unbekannt": 800.0,
+        "Insgesamt": 16465.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 205.0,
+        "Alleinerziehende": 115.0,
+        "Ehepaare / Paare ohne Kind": 30.0,
+        "Ehepaare / Paare mit Kind(ern)": 280.0,
+        "Sonstige Mehrpersonenhaushalte": 40.0,
+        "unbekannt": 130.0,
+        "Insgesamt": 800.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 28790.0,
+        "Alleinerziehende": 44480.0,
+        "Ehepaare / Paare ohne Kind": 7415.0,
+        "Ehepaare / Paare mit Kind(ern)": 74475.0,
+        "Sonstige Mehrpersonenhaushalte": 16285.0,
+        "unbekannt": 7650.0,
+        "Insgesamt": 179090.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": 150.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 810.0,
+        "Sonstige Mehrpersonenhaushalte": 20.0,
+        "unbekannt": 100.0,
+        "Insgesamt": 1080.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 60.0,
+        "Alleinerziehende": 10.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 15.0,
+        "Sonstige Mehrpersonenhaushalte": 15.0,
+        "unbekannt": 45.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 115.0,
+        "Alleinerziehende": 10.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 30.0,
+        "Sonstige Mehrpersonenhaushalte": 10.0,
+        "unbekannt": 145.0,
+        "Insgesamt": 330.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 65.0,
+        "Alleinerziehende": 5.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 15.0,
+        "Sonstige Mehrpersonenhaushalte": 10.0,
+        "unbekannt": 265.0,
+        "Insgesamt": 370.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 15.0,
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": 5.0,
+        "unbekannt": 65.0,
+        "Insgesamt": 95.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 200.0,
+        "Alleinerziehende": 480.0,
+        "Ehepaare / Paare ohne Kind": 35.0,
+        "Ehepaare / Paare mit Kind(ern)": 1410.0,
+        "Sonstige Mehrpersonenhaushalte": 225.0,
+        "unbekannt": 3180.0,
+        "Insgesamt": 5525.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 460.0,
+        "Alleinerziehende": 660.0,
+        "Ehepaare / Paare ohne Kind": 65.0,
+        "Ehepaare / Paare mit Kind(ern)": 2280.0,
+        "Sonstige Mehrpersonenhaushalte": 285.0,
+        "unbekannt": 3800.0,
+        "Insgesamt": 7550.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 370.0,
+        "Alleinerziehende": 37150.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 77020.0,
+        "Sonstige Mehrpersonenhaushalte": 9480.0,
+        "unbekannt": 4690.0,
+        "Insgesamt": 128715.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 20865.0,
+        "Alleinerziehende": 7270.0,
+        "Ehepaare / Paare ohne Kind": 1090.0,
+        "Ehepaare / Paare mit Kind(ern)": 13850.0,
+        "Sonstige Mehrpersonenhaushalte": 4690.0,
+        "unbekannt": 2335.0,
+        "Insgesamt": 50105.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 48320.0,
+        "Alleinerziehende": 12800.0,
+        "Ehepaare / Paare ohne Kind": 3015.0,
+        "Ehepaare / Paare mit Kind(ern)": 32730.0,
+        "Sonstige Mehrpersonenhaushalte": 6205.0,
+        "unbekannt": 4795.0,
+        "Insgesamt": 107860.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 29380.0,
+        "Alleinerziehende": 12390.0,
+        "Ehepaare / Paare ohne Kind": 4800.0,
+        "Ehepaare / Paare mit Kind(ern)": 29300.0,
+        "Sonstige Mehrpersonenhaushalte": 6435.0,
+        "unbekannt": 3650.0,
+        "Insgesamt": 85955.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 14175.0,
+        "Alleinerziehende": 945.0,
+        "Ehepaare / Paare ohne Kind": 6020.0,
+        "Ehepaare / Paare mit Kind(ern)": 2250.0,
+        "Sonstige Mehrpersonenhaushalte": 3805.0,
+        "unbekannt": 1490.0,
+        "Insgesamt": 28685.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 920.0,
+        "Alleinerziehende": 660.0,
+        "Ehepaare / Paare ohne Kind": 95.0,
+        "Ehepaare / Paare mit Kind(ern)": 1995.0,
+        "Sonstige Mehrpersonenhaushalte": 305.0,
+        "unbekannt": 3720.0,
+        "Insgesamt": 7695.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 114035.0,
+        "Alleinerziehende": 71215.0,
+        "Ehepaare / Paare ohne Kind": 15030.0,
+        "Ehepaare / Paare mit Kind(ern)": 157140.0,
+        "Sonstige Mehrpersonenhaushalte": 30915.0,
+        "unbekannt": 20675.0,
+        "Insgesamt": 409010.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 275.0,
+        "Alleinerziehende": 21695.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 41920.0,
+        "Sonstige Mehrpersonenhaushalte": 5145.0,
+        "unbekannt": 2440.0,
+        "Insgesamt": 71475.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 19495.0,
+        "Alleinerziehende": 3960.0,
+        "Ehepaare / Paare ohne Kind": 480.0,
+        "Ehepaare / Paare mit Kind(ern)": 7580.0,
+        "Sonstige Mehrpersonenhaushalte": 2975.0,
+        "unbekannt": 1525.0,
+        "Insgesamt": 36020.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 50350.0,
+        "Alleinerziehende": 1545.0,
+        "Ehepaare / Paare ohne Kind": 1815.0,
+        "Ehepaare / Paare mit Kind(ern)": 14655.0,
+        "Sonstige Mehrpersonenhaushalte": 3420.0,
+        "unbekannt": 2885.0,
+        "Insgesamt": 74670.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 35230.0,
+        "Alleinerziehende": 1720.0,
+        "Ehepaare / Paare ohne Kind": 2600.0,
+        "Ehepaare / Paare mit Kind(ern)": 17335.0,
+        "Sonstige Mehrpersonenhaushalte": 2800.0,
+        "unbekannt": 1825.0,
+        "Insgesamt": 61515.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 14345.0,
+        "Alleinerziehende": 295.0,
+        "Ehepaare / Paare ohne Kind": 3720.0,
+        "Ehepaare / Paare mit Kind(ern)": 1710.0,
+        "Sonstige Mehrpersonenhaushalte": 1270.0,
+        "unbekannt": 740.0,
+        "Insgesamt": 22080.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 725.0,
+        "Alleinerziehende": 75.0,
+        "Ehepaare / Paare ohne Kind": 35.0,
+        "Ehepaare / Paare mit Kind(ern)": 315.0,
+        "Sonstige Mehrpersonenhaushalte": 55.0,
+        "unbekannt": 415.0,
+        "Insgesamt": 1625.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 120420.0,
+        "Alleinerziehende": 29290.0,
+        "Ehepaare / Paare ohne Kind": 8660.0,
+        "Ehepaare / Paare mit Kind(ern)": 83515.0,
+        "Sonstige Mehrpersonenhaushalte": 15670.0,
+        "unbekannt": 9835.0,
+        "Insgesamt": 267385.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 105.0,
+        "Alleinerziehende": 19920.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 37295.0,
+        "Sonstige Mehrpersonenhaushalte": 4880.0,
+        "unbekannt": 2340.0,
+        "Insgesamt": 64550.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 4720.0,
+        "Alleinerziehende": 4165.0,
+        "Ehepaare / Paare ohne Kind": 720.0,
+        "Ehepaare / Paare mit Kind(ern)": 6955.0,
+        "Sonstige Mehrpersonenhaushalte": 2095.0,
+        "unbekannt": 845.0,
+        "Insgesamt": 19505.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 8565.0,
+        "Alleinerziehende": 12120.0,
+        "Ehepaare / Paare ohne Kind": 1570.0,
+        "Ehepaare / Paare mit Kind(ern)": 18930.0,
+        "Sonstige Mehrpersonenhaushalte": 3150.0,
+        "unbekannt": 1965.0,
+        "Insgesamt": 46295.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 13655.0,
+        "Alleinerziehende": 11685.0,
+        "Ehepaare / Paare ohne Kind": 3125.0,
+        "Ehepaare / Paare mit Kind(ern)": 13115.0,
+        "Sonstige Mehrpersonenhaushalte": 4240.0,
+        "unbekannt": 1885.0,
+        "Insgesamt": 47705.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 11620.0,
+        "Alleinerziehende": 785.0,
+        "Ehepaare / Paare ohne Kind": 3040.0,
+        "Ehepaare / Paare mit Kind(ern)": 750.0,
+        "Sonstige Mehrpersonenhaushalte": 2940.0,
+        "unbekannt": 840.0,
+        "Insgesamt": 19970.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 280.0,
+        "Alleinerziehende": 130.0,
+        "Ehepaare / Paare ohne Kind": 35.0,
+        "Ehepaare / Paare mit Kind(ern)": 295.0,
+        "Sonstige Mehrpersonenhaushalte": 55.0,
+        "unbekannt": 135.0,
+        "Insgesamt": 925.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 38950.0,
+        "Alleinerziehende": 48805.0,
+        "Ehepaare / Paare ohne Kind": 8495.0,
+        "Ehepaare / Paare mit Kind(ern)": 77340.0,
+        "Sonstige Mehrpersonenhaushalte": 17360.0,
+        "unbekannt": 8010.0,
+        "Insgesamt": 198955.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": "-",
+        "Alleinerziehende": 160.0,
+        "Ehepaare / Paare ohne Kind": "-",
+        "Ehepaare / Paare mit Kind(ern)": 820.0,
+        "Sonstige Mehrpersonenhaushalte": 20.0,
+        "unbekannt": 100.0,
+        "Insgesamt": 1100.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 60.0,
+        "Alleinerziehende": 10.0,
+        "Ehepaare / Paare ohne Kind": 5.0,
+        "Ehepaare / Paare mit Kind(ern)": 15.0,
+        "Sonstige Mehrpersonenhaushalte": 15.0,
+        "unbekannt": 45.0,
+        "Insgesamt": 150.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 125.0,
+        "Alleinerziehende": 15.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 30.0,
+        "Sonstige Mehrpersonenhaushalte": 10.0,
+        "unbekannt": 155.0,
+        "Insgesamt": 340.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 70.0,
+        "Alleinerziehende": 5.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 15.0,
+        "Sonstige Mehrpersonenhaushalte": 10.0,
+        "unbekannt": 275.0,
+        "Insgesamt": 385.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 15.0,
+        "Alleinerziehende": "-",
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": "-",
+        "Sonstige Mehrpersonenhaushalte": 5.0,
+        "unbekannt": 75.0,
+        "Insgesamt": 105.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 200.0,
+        "Alleinerziehende": 765.0,
+        "Ehepaare / Paare ohne Kind": 85.0,
+        "Ehepaare / Paare mit Kind(ern)": 1625.0,
+        "Sonstige Mehrpersonenhaushalte": 270.0,
+        "unbekannt": 3315.0,
+        "Insgesamt": 6260.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 470.0,
+        "Alleinerziehende": 955.0,
+        "Ehepaare / Paare ohne Kind": 115.0,
+        "Ehepaare / Paare mit Kind(ern)": 2505.0,
+        "Sonstige Mehrpersonenhaushalte": 335.0,
+        "unbekannt": 3965.0,
+        "Insgesamt": 8340.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | unter 18 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 380.0,
+        "Alleinerziehende": 41775.0,
+        "Ehepaare / Paare ohne Kind": 10.0,
+        "Ehepaare / Paare mit Kind(ern)": 80035.0,
+        "Sonstige Mehrpersonenhaushalte": 10045.0,
+        "unbekannt": 4880.0,
+        "Insgesamt": 137125.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 18 bis unter 25 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 24275.0,
+        "Alleinerziehende": 8140.0,
+        "Ehepaare / Paare ohne Kind": 1210.0,
+        "Ehepaare / Paare mit Kind(ern)": 14550.0,
+        "Sonstige Mehrpersonenhaushalte": 5085.0,
+        "unbekannt": 2420.0,
+        "Insgesamt": 55675.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 25 bis unter 40 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 59035.0,
+        "Alleinerziehende": 13675.0,
+        "Ehepaare / Paare ohne Kind": 3395.0,
+        "Ehepaare / Paare mit Kind(ern)": 33615.0,
+        "Sonstige Mehrpersonenhaushalte": 6580.0,
+        "unbekannt": 5005.0,
+        "Insgesamt": 121310.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 40 bis unter 60 Jahre": {
+      "Haushaltstyp": {
+        "Alleinstehende": 48960.0,
+        "Alleinerziehende": 13415.0,
+        "Ehepaare / Paare ohne Kind": 5730.0,
+        "Ehepaare / Paare mit Kind(ern)": 30465.0,
+        "Sonstige Mehrpersonenhaushalte": 7055.0,
+        "unbekannt": 3985.0,
+        "Insgesamt": 109605.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 60 Jahre und mehr": {
+      "Haushaltstyp": {
+        "Alleinstehende": 25980.0,
+        "Alleinerziehende": 1075.0,
+        "Ehepaare / Paare ohne Kind": 6770.0,
+        "Ehepaare / Paare mit Kind(ern)": 2460.0,
+        "Sonstige Mehrpersonenhaushalte": 4215.0,
+        "unbekannt": 1655.0,
+        "Insgesamt": 42155.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | unbekannt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 1210.0,
+        "Alleinerziehende": 965.0,
+        "Ehepaare / Paare ohne Kind": 155.0,
+        "Ehepaare / Paare mit Kind(ern)": 2235.0,
+        "Sonstige Mehrpersonenhaushalte": 380.0,
+        "unbekannt": 3865.0,
+        "Insgesamt": 8810.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | Insgesamt": {
+      "Haushaltstyp": {
+        "Alleinstehende": 159840.0,
+        "Alleinerziehende": 79045.0,
+        "Ehepaare / Paare ohne Kind": 17270.0,
+        "Ehepaare / Paare mit Kind(ern)": 163355.0,
+        "Sonstige Mehrpersonenhaushalte": 33360.0,
+        "unbekannt": 21805.0,
+        "Insgesamt": 474675.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haushaltstyp": {
+        "Alleinstehende": "<value>",
+        "Alleinerziehende": "<value>",
+        "Ehepaare / Paare ohne Kind": "<value>",
+        "Ehepaare / Paare mit Kind(ern)": "<value>",
+        "Sonstige Mehrpersonenhaushalte": "<value>",
+        "unbekannt": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 84,
+      "sampled_headers": [
+        "31.01.2025 | Deutsche | männlich | unter 18 Jahre",
+        "31.01.2025 | Deutsche | männlich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | männlich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | männlich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | männlich | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | männlich | unbekannt",
+        "31.01.2025 | Deutsche | männlich | Insgesamt",
+        "31.01.2025 | Deutsche | weiblich | unter 18 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | weiblich | unbekannt",
+        "31.01.2025 | Deutsche | weiblich | Insgesamt",
+        "31.01.2025 | Deutsche | unbekannt | unter 18 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | unbekannt | unbekannt",
+        "31.01.2025 | Deutsche | unbekannt | Insgesamt",
+        "31.01.2025 | Deutsche | Insgesamt | unter 18 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | Insgesamt | unbekannt",
+        "31.01.2025 | Deutsche | Insgesamt | Insgesamt",
+        "31.01.2025 | Ausländer | männlich | unter 18 Jahre",
+        "31.01.2025 | Ausländer | männlich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | männlich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | männlich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | männlich | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | männlich | unbekannt",
+        "31.01.2025 | Ausländer | männlich | Insgesamt",
+        "31.01.2025 | Ausländer | weiblich | unter 18 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | weiblich | unbekannt",
+        "31.01.2025 | Ausländer | weiblich | Insgesamt",
+        "31.01.2025 | Ausländer | unbekannt | unter 18 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | unbekannt | unbekannt",
+        "31.01.2025 | Ausländer | unbekannt | Insgesamt",
+        "31.01.2025 | Ausländer | Insgesamt | unter 18 Jahre"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.01.2025 | Deutsche | männlich | unter 18 Jahre']['Haushaltstyp']['Alleinstehende']",
+      "data['31.01.2025 | Ausländer | unbekannt | unter 18 Jahre']['Haushaltstyp']['Ehepaare / Paare mit Kind(ern)']",
+      "data['31.01.2025 | Insgesamt | Insgesamt | Insgesamt']['Haushaltstyp']['Insgesamt']"
+    ]
+  }
+}

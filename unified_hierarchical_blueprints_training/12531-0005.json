@@ -1,0 +1,997 @@
+{
+  "file_name": "12531-0005.xlsx",
+  "sheet_name": "12531-0005",
+  "title": [
+    "Schutzsuchende: Deutschland, Stichtag, Geschlecht, Familienstand, Ländergruppierungen/Staatsangehörigkeit",
+    "Statistik über Schutzsuchende",
+    "Deutschland",
+    "Schutzsuchende (Anzahl)",
+    "Stichtag Ländergruppierungen männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:32:02"
+  ],
+  "data": {
+    "31.12.2024 | Insgesamt": {
+      "männlich": {
+        "ledig": 1052155.0,
+        "verheiratet": 556830.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150420.0
+      },
+      "weiblich": {
+        "ledig": 706525.0,
+        "verheiratet": 483750.0,
+        "verwitwet": 65410.0,
+        "geschieden": 79810.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | und zwar:": {},
+    "31.12.2024 | Europa": {
+      "männlich": {
+        "ledig": 353005.0,
+        "verheiratet": 209580.0,
+        "verwitwet": 6675.0,
+        "geschieden": 18115.0,
+        "Lebenspartnerschaft": 3285.0,
+        "Lebenspartnerschaft aufgehoben": 30.0,
+        "Lebenspartner verstorben": 35.0,
+        "unbekannt": 60900.0
+      },
+      "weiblich": {
+        "ledig": 342325.0,
+        "verheiratet": 250580.0,
+        "verwitwet": 45160.0,
+        "geschieden": 59495.0,
+        "Lebenspartnerschaft": 3515.0,
+        "Lebenspartnerschaft aufgehoben": 50.0,
+        "Lebenspartner verstorben": 80.0,
+        "unbekannt": 109770.0
+      }
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020)": {
+      "männlich": {
+        "ledig": 35.0,
+        "verheiratet": 40.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 20.0,
+        "verheiratet": 20.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020)": {
+      "männlich": {
+        "ledig": 1052120.0,
+        "verheiratet": 556790.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35150.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706510.0,
+        "verheiratet": 483730.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020)": {
+      "männlich": {
+        "ledig": 70.0,
+        "verheiratet": 55.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 40.0,
+        "verheiratet": 25.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020)": {
+      "männlich": {
+        "ledig": 1052085.0,
+        "verheiratet": 556780.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35150.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150410.0
+      },
+      "weiblich": {
+        "ledig": 706485.0,
+        "verheiratet": 483725.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013)": {
+      "männlich": {
+        "ledig": 65.0,
+        "verheiratet": 50.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 40.0,
+        "verheiratet": 25.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013)": {
+      "männlich": {
+        "ledig": 1052090.0,
+        "verheiratet": 556780.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35150.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150410.0
+      },
+      "weiblich": {
+        "ledig": 706485.0,
+        "verheiratet": 483725.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006)": {
+      "männlich": {
+        "ledig": 55.0,
+        "verheiratet": 45.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 35.0,
+        "verheiratet": 25.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006)": {
+      "männlich": {
+        "ledig": 1052100.0,
+        "verheiratet": 556785.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706490.0,
+        "verheiratet": 483725.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004)": {
+      "männlich": {
+        "ledig": 50.0,
+        "verheiratet": 45.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 35.0,
+        "verheiratet": 20.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004)": {
+      "männlich": {
+        "ledig": 1052105.0,
+        "verheiratet": 556790.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706495.0,
+        "verheiratet": 483730.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994)": {
+      "männlich": {
+        "ledig": 45.0,
+        "verheiratet": 40.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 30.0,
+        "verheiratet": 20.0,
+        "verwitwet": "-",
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994)": {
+      "männlich": {
+        "ledig": 1052110.0,
+        "verheiratet": 556790.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706495.0,
+        "verheiratet": 483730.0,
+        "verwitwet": 65405.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985)": {
+      "männlich": {
+        "ledig": 45.0,
+        "verheiratet": 40.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 30.0,
+        "verheiratet": 20.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985)": {
+      "männlich": {
+        "ledig": 1052110.0,
+        "verheiratet": 556795.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706495.0,
+        "verheiratet": 483730.0,
+        "verwitwet": 65410.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980)": {
+      "männlich": {
+        "ledig": 45.0,
+        "verheiratet": 40.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 30.0,
+        "verheiratet": 20.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980)": {
+      "männlich": {
+        "ledig": 1052110.0,
+        "verheiratet": 556795.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706495.0,
+        "verheiratet": 483730.0,
+        "verwitwet": 65410.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972)": {
+      "männlich": {
+        "ledig": 10.0,
+        "verheiratet": 25.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      },
+      "weiblich": {
+        "ledig": 10.0,
+        "verheiratet": 15.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972)": {
+      "männlich": {
+        "ledig": 1052145.0,
+        "verheiratet": 556805.0,
+        "verwitwet": 10375.0,
+        "geschieden": 35155.0,
+        "Lebenspartnerschaft": 4660.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 65.0,
+        "unbekannt": 150415.0
+      },
+      "weiblich": {
+        "ledig": 706520.0,
+        "verheiratet": 483735.0,
+        "verwitwet": 65410.0,
+        "geschieden": 79805.0,
+        "Lebenspartnerschaft": 4505.0,
+        "Lebenspartnerschaft aufgehoben": 80.0,
+        "Lebenspartner verstorben": 100.0,
+        "unbekannt": 154785.0
+      }
+    },
+    "31.12.2024 | Afrika": {
+      "männlich": {
+        "ledig": 121745.0,
+        "verheiratet": 32395.0,
+        "verwitwet": 550.0,
+        "geschieden": 2580.0,
+        "Lebenspartnerschaft": 380.0,
+        "Lebenspartnerschaft aufgehoben": 15.0,
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 15985.0
+      },
+      "weiblich": {
+        "ledig": 68300.0,
+        "verheiratet": 22295.0,
+        "verwitwet": 1835.0,
+        "geschieden": 2975.0,
+        "Lebenspartnerschaft": 280.0,
+        "Lebenspartnerschaft aufgehoben": 10.0,
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 7330.0
+      }
+    },
+    "31.12.2024 | Nordafrika": {
+      "männlich": {
+        "ledig": 15450.0,
+        "verheiratet": 4500.0,
+        "verwitwet": 60.0,
+        "geschieden": 680.0,
+        "Lebenspartnerschaft": 40.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 2020.0
+      },
+      "weiblich": {
+        "ledig": 3945.0,
+        "verheiratet": 2755.0,
+        "verwitwet": 135.0,
+        "geschieden": 425.0,
+        "Lebenspartnerschaft": 10.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 365.0
+      }
+    },
+    "31.12.2024 | Westafrika": {
+      "männlich": {
+        "ledig": 39570.0,
+        "verheiratet": 6835.0,
+        "verwitwet": 185.0,
+        "geschieden": 730.0,
+        "Lebenspartnerschaft": 165.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 4985.0
+      },
+      "weiblich": {
+        "ledig": 22355.0,
+        "verheiratet": 4250.0,
+        "verwitwet": 355.0,
+        "geschieden": 690.0,
+        "Lebenspartnerschaft": 140.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 1785.0
+      }
+    },
+    "31.12.2024 | Zentralafrika": {
+      "männlich": {
+        "ledig": 9485.0,
+        "verheiratet": 2725.0,
+        "verwitwet": 65.0,
+        "geschieden": 250.0,
+        "Lebenspartnerschaft": 40.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 1390.0
+      },
+      "weiblich": {
+        "ledig": 4965.0,
+        "verheiratet": 1580.0,
+        "verwitwet": 270.0,
+        "geschieden": 245.0,
+        "Lebenspartnerschaft": 30.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 695.0
+      }
+    },
+    "31.12.2024 | Ostafrika": {
+      "männlich": {
+        "ledig": 55660.0,
+        "verheiratet": 17790.0,
+        "verwitwet": 225.0,
+        "geschieden": 855.0,
+        "Lebenspartnerschaft": 115.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 7435.0
+      },
+      "weiblich": {
+        "ledig": 35445.0,
+        "verheiratet": 13170.0,
+        "verwitwet": 1005.0,
+        "geschieden": 1550.0,
+        "Lebenspartnerschaft": 90.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 4355.0
+      }
+    },
+    "31.12.2024 | Südafrika": {
+      "männlich": {
+        "ledig": 1585.0,
+        "verheiratet": 550.0,
+        "verwitwet": 15.0,
+        "geschieden": 65.0,
+        "Lebenspartnerschaft": 15.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 155.0
+      },
+      "weiblich": {
+        "ledig": 1595.0,
+        "verheiratet": 540.0,
+        "verwitwet": 75.0,
+        "geschieden": 65.0,
+        "Lebenspartnerschaft": 10.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 130.0
+      }
+    },
+    "31.12.2024 | Amerika": {
+      "männlich": {
+        "ledig": 7905.0,
+        "verheiratet": 2705.0,
+        "verwitwet": 35.0,
+        "geschieden": 245.0,
+        "Lebenspartnerschaft": 385.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 485.0
+      },
+      "weiblich": {
+        "ledig": 6610.0,
+        "verheiratet": 2535.0,
+        "verwitwet": 180.0,
+        "geschieden": 320.0,
+        "Lebenspartnerschaft": 310.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 420.0
+      }
+    },
+    "31.12.2024 | Nordamerika": {
+      "männlich": {
+        "ledig": 145.0,
+        "verheiratet": 40.0,
+        "verwitwet": "-",
+        "geschieden": 10.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 10.0
+      },
+      "weiblich": {
+        "ledig": 105.0,
+        "verheiratet": 15.0,
+        "verwitwet": 5.0,
+        "geschieden": 5.0,
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 5.0
+      }
+    },
+    "31.12.2024 | Mittelamerika und Karibik": {
+      "männlich": {
+        "ledig": 950.0,
+        "verheiratet": 370.0,
+        "verwitwet": 5.0,
+        "geschieden": 80.0,
+        "Lebenspartnerschaft": 20.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 70.0
+      },
+      "weiblich": {
+        "ledig": 680.0,
+        "verheiratet": 290.0,
+        "verwitwet": 20.0,
+        "geschieden": 45.0,
+        "Lebenspartnerschaft": 15.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 70.0
+      }
+    },
+    "31.12.2024 | Südamerika": {
+      "männlich": {
+        "ledig": 6810.0,
+        "verheiratet": 2295.0,
+        "verwitwet": 25.0,
+        "geschieden": 150.0,
+        "Lebenspartnerschaft": 365.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 405.0
+      },
+      "weiblich": {
+        "ledig": 5830.0,
+        "verheiratet": 2230.0,
+        "verwitwet": 155.0,
+        "geschieden": 270.0,
+        "Lebenspartnerschaft": 295.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 340.0
+      }
+    },
+    "31.12.2024 | Asien": {
+      "männlich": {
+        "ledig": 544840.0,
+        "verheiratet": 300355.0,
+        "verwitwet": 2890.0,
+        "geschieden": 13175.0,
+        "Lebenspartnerschaft": 595.0,
+        "Lebenspartnerschaft aufgehoben": 25.0,
+        "Lebenspartner verstorben": 25.0,
+        "unbekannt": 70620.0
+      },
+      "weiblich": {
+        "ledig": 275595.0,
+        "verheiratet": 200510.0,
+        "verwitwet": 17250.0,
+        "geschieden": 16035.0,
+        "Lebenspartnerschaft": 385.0,
+        "Lebenspartnerschaft aufgehoben": 20.0,
+        "Lebenspartner verstorben": 20.0,
+        "unbekannt": 35970.0
+      }
+    },
+    "31.12.2024 | Vorderasien": {
+      "männlich": {
+        "ledig": 373910.0,
+        "verheiratet": 224695.0,
+        "verwitwet": 1775.0,
+        "geschieden": 9795.0,
+        "Lebenspartnerschaft": 380.0,
+        "Lebenspartnerschaft aufgehoben": 15.0,
+        "Lebenspartner verstorben": 15.0,
+        "unbekannt": 45840.0
+      },
+      "weiblich": {
+        "ledig": 203515.0,
+        "verheiratet": 146090.0,
+        "verwitwet": 11545.0,
+        "geschieden": 12115.0,
+        "Lebenspartnerschaft": 275.0,
+        "Lebenspartnerschaft aufgehoben": 15.0,
+        "Lebenspartner verstorben": 10.0,
+        "unbekannt": 25875.0
+      }
+    },
+    "31.12.2024 | Süd- und Südostasien": {
+      "männlich": {
+        "ledig": 19045.0,
+        "verheiratet": 14610.0,
+        "verwitwet": 270.0,
+        "geschieden": 1505.0,
+        "Lebenspartnerschaft": 35.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 2705.0
+      },
+      "weiblich": {
+        "ledig": 5700.0,
+        "verheiratet": 7925.0,
+        "verwitwet": 970.0,
+        "geschieden": 1280.0,
+        "Lebenspartnerschaft": 20.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 955.0
+      }
+    },
+    "31.12.2024 | Ost- und Zentralasien": {
+      "männlich": {
+        "ledig": 151885.0,
+        "verheiratet": 61050.0,
+        "verwitwet": 845.0,
+        "geschieden": 1875.0,
+        "Lebenspartnerschaft": 180.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 22080.0
+      },
+      "weiblich": {
+        "ledig": 66380.0,
+        "verheiratet": 46495.0,
+        "verwitwet": 4735.0,
+        "geschieden": 2635.0,
+        "Lebenspartnerschaft": 90.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": 10.0,
+        "unbekannt": 9135.0
+      }
+    },
+    "31.12.2024 | Australien und Ozeanien": {
+      "männlich": {
+        "ledig": 10.0,
+        "verheiratet": 5.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      },
+      "weiblich": {
+        "ledig": 5.0,
+        "verheiratet": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Gastarbeiterländer": {
+      "männlich": {
+        "ledig": 88190.0,
+        "verheiratet": 66120.0,
+        "verwitwet": 1155.0,
+        "geschieden": 5555.0,
+        "Lebenspartnerschaft": 160.0,
+        "Lebenspartnerschaft aufgehoben": 15.0,
+        "Lebenspartner verstorben": 10.0,
+        "unbekannt": 7060.0
+      },
+      "weiblich": {
+        "ledig": 46745.0,
+        "verheiratet": 52795.0,
+        "verwitwet": 4385.0,
+        "geschieden": 4955.0,
+        "Lebenspartnerschaft": 150.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 3565.0
+      }
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien": {
+      "männlich": {
+        "ledig": 24740.0,
+        "verheiratet": 28705.0,
+        "verwitwet": 775.0,
+        "geschieden": 2230.0,
+        "Lebenspartnerschaft": 80.0,
+        "Lebenspartnerschaft aufgehoben": 10.0,
+        "Lebenspartner verstorben": 5.0,
+        "unbekannt": 2415.0
+      },
+      "weiblich": {
+        "ledig": 20070.0,
+        "verheiratet": 26365.0,
+        "verwitwet": 2825.0,
+        "geschieden": 2390.0,
+        "Lebenspartnerschaft": 85.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 2045.0
+      }
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro": {
+      "männlich": {
+        "ledig": 17570.0,
+        "verheiratet": 21135.0,
+        "verwitwet": 545.0,
+        "geschieden": 1605.0,
+        "Lebenspartnerschaft": 55.0,
+        "Lebenspartnerschaft aufgehoben": 5.0,
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 1560.0
+      },
+      "weiblich": {
+        "ledig": 14310.0,
+        "verheiratet": 18855.0,
+        "verwitwet": 1865.0,
+        "geschieden": 1595.0,
+        "Lebenspartnerschaft": 60.0,
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": 1280.0
+      }
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion": {
+      "männlich": {
+        "ledig": 282155.0,
+        "verheiratet": 156610.0,
+        "verwitwet": 5765.0,
+        "geschieden": 13705.0,
+        "Lebenspartnerschaft": 3275.0,
+        "Lebenspartnerschaft aufgehoben": 20.0,
+        "Lebenspartner verstorben": 25.0,
+        "unbekannt": 56310.0
+      },
+      "weiblich": {
+        "ledig": 305655.0,
+        "verheiratet": 209235.0,
+        "verwitwet": 42120.0,
+        "geschieden": 56015.0,
+        "Lebenspartnerschaft": 3435.0,
+        "Lebenspartnerschaft aufgehoben": 50.0,
+        "Lebenspartner verstorben": 80.0,
+        "unbekannt": 107950.0
+      }
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei": {
+      "männlich": {
+        "ledig": "-",
+        "verheiratet": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      },
+      "weiblich": {
+        "ledig": "-",
+        "verheiratet": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete": {
+      "männlich": {
+        "ledig": 35.0,
+        "verheiratet": 10.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      },
+      "weiblich": {
+        "ledig": 20.0,
+        "verheiratet": 5.0,
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Lebenspartnerschaft": "-",
+        "Lebenspartnerschaft aufgehoben": "-",
+        "Lebenspartner verstorben": "-",
+        "unbekannt": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": {
+        "ledig": "<value>",
+        "verheiratet": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>",
+        "Lebenspartnerschaft": "<value>",
+        "Lebenspartnerschaft aufgehoben": "<value>",
+        "Lebenspartner verstorben": "<value>",
+        "unbekannt": "<value>"
+      },
+      "weiblich": {
+        "ledig": "<value>",
+        "verheiratet": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>",
+        "Lebenspartnerschaft": "<value>",
+        "Lebenspartnerschaft aufgehoben": "<value>",
+        "Lebenspartner verstorben": "<value>",
+        "unbekannt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 42,
+      "total_count": 42,
+      "sampled_headers": [
+        "31.12.2024 | Insgesamt",
+        "31.12.2024 | und zwar:",
+        "31.12.2024 | Europa",
+        "31.12.2024 | EU-27 (seit 01.02.2020)",
+        "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020)",
+        "31.12.2024 | EU-28 (bis 31.01.2020)",
+        "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020)",
+        "31.12.2024 | EU-27 (bis 30.06.2013)",
+        "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013)",
+        "31.12.2024 | EU-25 (bis 31.12.2006)",
+        "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006)",
+        "31.12.2024 | EU-15 (bis 30.04.2004)",
+        "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004)",
+        "31.12.2024 | EG-12 (bis 31.12.1994)",
+        "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994)",
+        "31.12.2024 | EG-10 (bis 31.12.1985)",
+        "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985)",
+        "31.12.2024 | EG-9 (bis 31.12.1980)",
+        "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980)",
+        "31.12.2024 | EWG-6 (bis 31.12.1972)",
+        "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972)",
+        "31.12.2024 | Afrika",
+        "31.12.2024 | Nordafrika",
+        "31.12.2024 | Westafrika",
+        "31.12.2024 | Zentralafrika",
+        "31.12.2024 | Ostafrika",
+        "31.12.2024 | Südafrika",
+        "31.12.2024 | Amerika",
+        "31.12.2024 | Nordamerika",
+        "31.12.2024 | Mittelamerika und Karibik",
+        "31.12.2024 | Südamerika",
+        "31.12.2024 | Asien",
+        "31.12.2024 | Vorderasien",
+        "31.12.2024 | Süd- und Südostasien",
+        "31.12.2024 | Ost- und Zentralasien",
+        "31.12.2024 | Australien und Ozeanien",
+        "31.12.2024 | Gastarbeiterländer",
+        "31.12.2024 | Gebiet des ehemaligen Jugoslawien",
+        "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro",
+        "31.12.2024 | Gebiet der ehemaligen Sowjetunion",
+        "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei",
+        "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Insgesamt']['männlich']['ledig']",
+      "data['31.12.2024 | Afrika']['weiblich']['ledig']",
+      "data['31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete']['weiblich']['unbekannt']"
+    ]
+  }
+}

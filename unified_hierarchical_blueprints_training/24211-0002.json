@@ -1,0 +1,99 @@
+{
+  "file_name": "24211-0002.xlsx",
+  "sheet_name": "24211-0002",
+  "title": [
+    "Von der Staats- und Amtsanwaltschaft erledigte Ermittlungsverfahren: Deutschland, Jahre, Einleitungsbehörde",
+    "Statistik bei den Staats- und Amtsanwaltschaften",
+    "Deutschland",
+    "V. Staats- u. Amtsanwaltsch. erl.Ermittlungsverf. (Anzahl)",
+    "Einleitungsbehörde Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:28"
+  ],
+  "data": {
+    "2018": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 4029418.0,
+        "Staats- bzw. Amtsanwaltschaft": 730101.0,
+        "Steuer- bzw. Zollfahndungsstelle": 123701.0,
+        "Verwaltungsbehörde": 55954.0,
+        "Insgesamt": 4939174.0
+      }
+    },
+    "2019": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 4041350.0,
+        "Staats- bzw. Amtsanwaltschaft": 705936.0,
+        "Steuer- bzw. Zollfahndungsstelle": 135094.0,
+        "Verwaltungsbehörde": 56271.0,
+        "Insgesamt": 4938651.0
+      }
+    },
+    "2020": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 4078539.0,
+        "Staats- bzw. Amtsanwaltschaft": 731078.0,
+        "Steuer- bzw. Zollfahndungsstelle": 133733.0,
+        "Verwaltungsbehörde": 53144.0,
+        "Insgesamt": 4996494.0
+      }
+    },
+    "2021": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 3911765.0,
+        "Staats- bzw. Amtsanwaltschaft": 773648.0,
+        "Steuer- bzw. Zollfahndungsstelle": 145548.0,
+        "Verwaltungsbehörde": 48825.0,
+        "Insgesamt": 4879786.0
+      }
+    },
+    "2022": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 4162539.0,
+        "Staats- bzw. Amtsanwaltschaft": 737461.0,
+        "Steuer- bzw. Zollfahndungsstelle": 149106.0,
+        "Verwaltungsbehörde": 51963.0,
+        "Insgesamt": 5101069.0
+      }
+    },
+    "2023": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": 4555338.0,
+        "Staats- bzw. Amtsanwaltschaft": 760064.0,
+        "Steuer- bzw. Zollfahndungsstelle": 134422.0,
+        "Verwaltungsbehörde": 53607.0,
+        "Insgesamt": 5503431.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Einleitungsbehörde": {
+        "Polizeibehörde": "<value>",
+        "Staats- bzw. Amtsanwaltschaft": "<value>",
+        "Steuer- bzw. Zollfahndungsstelle": "<value>",
+        "Verwaltungsbehörde": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2018']['Einleitungsbehörde']['Polizeibehörde']",
+      "data['2021']['Einleitungsbehörde']['Steuer- bzw. Zollfahndungsstelle']",
+      "data['2023']['Einleitungsbehörde']['Insgesamt']"
+    ]
+  }
+}

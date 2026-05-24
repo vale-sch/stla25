@@ -1,0 +1,92 @@
+{
+  "file_name": "32521-0006.xlsx",
+  "sheet_name": "32521-0006",
+  "title": [
+    "Laufende Aufwendungen für den Umweltschutz im Produzierenden Gewerbe (ohne Baugewerbe): Deutschland, Jahre (bis 2019), Beschäftigtengrößenklassen, Wirtschaftszweige",
+    "Erh. d. laufenden Aufwendungen f. d. Umweltschutz",
+    "Deutschland",
+    "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew. (Tsd. EUR)",
+    "Beschäftigtengrößenklassen Jahr WZ2008 (Abschnitte)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:37:36"
+  ],
+  "data": {
+    "2019 | 2019": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 2019,
+        "250-499 Beschäftigte": 2019,
+        "500 und mehr Beschäftigte": 2019,
+        "Insgesamt": 2019
+      }
+    },
+    "2019 | 2019 | Bergbau und Gewinnung von Steinen und Erden": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 53628.0,
+        "250-499 Beschäftigte": 13472.0,
+        "500 und mehr Beschäftigte": 245280.0,
+        "Insgesamt": 312380.0
+      }
+    },
+    "2019 | 2019 | Verarbeitendes Gewerbe": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 3453837.0,
+        "250-499 Beschäftigte": 2088382.0,
+        "500 und mehr Beschäftigte": 9674036.0,
+        "Insgesamt": 15216255.0
+      }
+    },
+    "2019 | 2019 | Energieversorgung": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 2126902.0,
+        "250-499 Beschäftigte": 778509.0,
+        "500 und mehr Beschäftigte": 2754024.0,
+        "Insgesamt": 5659434.0
+      }
+    },
+    "2019 | WZ08-E | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 9369560.0,
+        "250-499 Beschäftigte": 3011634.0,
+        "500 und mehr Beschäftigte": 7710990.0,
+        "Insgesamt": 20092184.0
+      }
+    },
+    "2019 | WZ08-E | Insgesamt": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": 15003927.0,
+        "250-499 Beschäftigte": 5891997.0,
+        "500 und mehr Beschäftigte": 20384329.0,
+        "Insgesamt": 41280253.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beschäftigtengrößenklassen": {
+        "50-249 Beschäftigte": "<value>",
+        "250-499 Beschäftigte": "<value>",
+        "500 und mehr Beschäftigte": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2019 | 2019",
+        "2019 | 2019 | Bergbau und Gewinnung von Steinen und Erden",
+        "2019 | 2019 | Verarbeitendes Gewerbe",
+        "2019 | 2019 | Energieversorgung",
+        "2019 | WZ08-E | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.",
+        "2019 | WZ08-E | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019 | 2019']['Beschäftigtengrößenklassen']['50-249 Beschäftigte']",
+      "data['2019 | 2019 | Energieversorgung']['Beschäftigtengrößenklassen']['500 und mehr Beschäftigte']",
+      "data['2019 | WZ08-E | Insgesamt']['Beschäftigtengrößenklassen']['Insgesamt']"
+    ]
+  }
+}

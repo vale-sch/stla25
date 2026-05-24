@@ -1,0 +1,207 @@
+{
+  "file_name": "63911-0004.xlsx",
+  "sheet_name": "63911-0004",
+  "title": [
+    "Erfasste und hochgerechnete Personen ab 10 Jahren (ZVE): Deutschland, Jahre, Geschlecht, Haushaltstyp",
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland",
+    "Erfasste Personen ab 10 Jahren Hochgerechnete Personen ab 10 Jahren Jahr Haushaltstyp Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:53:35"
+  ],
+  "data": {
+    "2022 | 2022": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2022
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 2022
+      }
+    },
+    "2022 | Alleinlebende | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1036.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 8024.0
+      }
+    },
+    "2022 | Alleinlebende | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1431.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 8835.0
+      }
+    },
+    "2022 | Alleinlebende | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2467.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 16859.0
+      }
+    },
+    "2022 | Paare ohne Kind | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2075.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 11348.0
+      }
+    },
+    "2022 | Paare ohne Kind | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2050.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 11262.0
+      }
+    },
+    "2022 | Paare ohne Kind | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 4125.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 22611.0
+      }
+    },
+    "2022 | Alleinerziehende | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 77.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 173.0
+      }
+    },
+    "2022 | Alleinerziehende | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 718.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 1282.0
+      }
+    },
+    "2022 | Alleinerziehende | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 795.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 1455.0
+      }
+    },
+    "2022 | Paare mit Kindern | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2803.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 6679.0
+      }
+    },
+    "2022 | Paare mit Kindern | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 2873.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 6486.0
+      }
+    },
+    "2022 | Paare mit Kindern | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 5676.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 13166.0
+      }
+    },
+    "2022 | Sonstige Haushalte | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1815.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 6851.0
+      }
+    },
+    "2022 | Sonstige Haushalte | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 1785.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 6609.0
+      }
+    },
+    "2022 | Sonstige Haushalte | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 3600.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 13460.0
+      }
+    },
+    "2022 | Insgesamt | männlich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 9270.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 36427.0
+      }
+    },
+    "2022 | Insgesamt | weiblich": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 10256.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 37680.0
+      }
+    },
+    "2022 | Insgesamt | Insgesamt": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": 19526.0
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": 74106.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erfasste Personen ab 10 Jahren": {
+        "Anzahl": "<value>"
+      },
+      "Hochgerechnete Personen ab 10 Jahren": {
+        "1000": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 19,
+      "total_count": 19,
+      "sampled_headers": [
+        "2022 | 2022",
+        "2022 | Alleinlebende | männlich",
+        "2022 | Alleinlebende | weiblich",
+        "2022 | Alleinlebende | Insgesamt",
+        "2022 | Paare ohne Kind | männlich",
+        "2022 | Paare ohne Kind | weiblich",
+        "2022 | Paare ohne Kind | Insgesamt",
+        "2022 | Alleinerziehende | männlich",
+        "2022 | Alleinerziehende | weiblich",
+        "2022 | Alleinerziehende | Insgesamt",
+        "2022 | Paare mit Kindern | männlich",
+        "2022 | Paare mit Kindern | weiblich",
+        "2022 | Paare mit Kindern | Insgesamt",
+        "2022 | Sonstige Haushalte | männlich",
+        "2022 | Sonstige Haushalte | weiblich",
+        "2022 | Sonstige Haushalte | Insgesamt",
+        "2022 | Insgesamt | männlich",
+        "2022 | Insgesamt | weiblich",
+        "2022 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022 | 2022']['Erfasste Personen ab 10 Jahren']['Anzahl']",
+      "data['2022 | Alleinerziehende | Insgesamt']['Hochgerechnete Personen ab 10 Jahren']['1000']"
+    ]
+  }
+}

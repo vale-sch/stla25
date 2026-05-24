@@ -1,0 +1,176 @@
+{
+  "file_name": "21521-0004_1758632741023_de_flat.csv",
+  "sheet_name": "21521-0004_1758632741023_de_flat",
+  "title": [
+    "Europ. Erheb. über betriebl. Weiterbildung (CVTS)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "10-19 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 33.7
+        }
+      },
+      "1000 und mehr Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 60.8
+        }
+      },
+      "20-49 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 31.5
+        }
+      },
+      "250-499 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 38.0
+        }
+      },
+      "50-249 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 29.5
+        }
+      },
+      "500-999 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 45.7
+        }
+      },
+      "Insgesamt": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 43.7
+        }
+      }
+    },
+    "männlich": {
+      "10-19 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 31.4
+        }
+      },
+      "1000 und mehr Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 64.3
+        }
+      },
+      "20-49 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 29.0
+        }
+      },
+      "250-499 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 38.0
+        }
+      },
+      "50-249 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 31.9
+        }
+      },
+      "500-999 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 45.9
+        }
+      },
+      "Insgesamt": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 45.2
+        }
+      }
+    },
+    "weiblich": {
+      "10-19 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 37.2
+        }
+      },
+      "1000 und mehr Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 55.1
+        }
+      },
+      "20-49 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 35.6
+        }
+      },
+      "250-499 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 38.1
+        }
+      },
+      "50-249 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 25.7
+        }
+      },
+      "500-999 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 45.2
+        }
+      },
+      "Insgesamt": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": 41.2
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "10-19 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "1000 und mehr Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "20-49 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "250-499 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "50-249 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "500-999 Beschäftigte": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Teilnahmequote an Lehrveranstaltungen in Untern.": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['10-19 Beschäftigte']['Teilnahmequote an Lehrveranstaltungen in Untern.']['Prozent']",
+      "data['männlich']['250-499 Beschäftigte']['Teilnahmequote an Lehrveranstaltungen in Untern.']['Prozent']",
+      "data['weiblich']['Insgesamt']['Teilnahmequote an Lehrveranstaltungen in Untern.']['Prozent']"
+    ]
+  }
+}

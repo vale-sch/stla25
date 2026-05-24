@@ -1,0 +1,95 @@
+{
+  "file_name": "21521-0012_1758632763711_de_flat.csv",
+  "sheet_name": "21521-0012_1758632763711_de_flat",
+  "title": [
+    "Europ. Erheb. über betriebl. Weiterbildung (CVTS)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "10-19 Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 5.9
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 50.1
+      }
+    },
+    "1000 und mehr Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 64.2
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 95.5
+      }
+    },
+    "20-49 Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 7.9
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 56.1
+      }
+    },
+    "250-499 Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 29.4
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 94.0
+      }
+    },
+    "50-249 Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 11.0
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 73.0
+      }
+    },
+    "500-999 Beschäftigte": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 42.9
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 91.9
+      }
+    },
+    "Insgesamt": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": 9.5
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": 58.6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Unternehmen mit Vereinbarungen zur Weiterbildung": {
+        "Prozent": "<value>"
+      },
+      "Unternehmen mit betrieblicher Erstausbildung": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "10-19 Beschäftigte",
+        "1000 und mehr Beschäftigte",
+        "20-49 Beschäftigte",
+        "250-499 Beschäftigte",
+        "50-249 Beschäftigte",
+        "500-999 Beschäftigte",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['10-19 Beschäftigte']['Unternehmen mit Vereinbarungen zur Weiterbildung']['Prozent']",
+      "data['250-499 Beschäftigte']['Unternehmen mit betrieblicher Erstausbildung']['Prozent']"
+    ]
+  }
+}

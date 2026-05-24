@@ -1,0 +1,113 @@
+{
+  "file_name": "61243-0016_1758649336646_de_flat.csv",
+  "sheet_name": "61243-0016_1758649336646_de_flat",
+  "title": [
+    "Durchschnittspreise für Strom und Gas",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2019": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 84.86
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 15.14
+        }
+      }
+    },
+    "2020": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 84.15
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 15.85
+        }
+      }
+    },
+    "2021": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 86.5
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 13.5
+        }
+      }
+    },
+    "2022": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 78.4
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 21.6
+        }
+      }
+    },
+    "2023": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 82.29
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 17.71
+        }
+      }
+    },
+    "2024": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 82.44
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": 17.56
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Vertriebskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": "<value>"
+        }
+      },
+      "Übertragungskosten": {
+        "Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Vertriebskosten']['Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten']['Prozent']",
+      "data['2022']['Übertragungskosten']['Netzkosten f.d. Erdgasverbrauch v.Nicht-Haushalten']['Prozent']"
+    ]
+  }
+}

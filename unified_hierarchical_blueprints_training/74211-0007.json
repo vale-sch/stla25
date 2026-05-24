@@ -1,0 +1,164 @@
+{
+  "file_name": "74211-0007.xlsx",
+  "sheet_name": "74211-0007",
+  "title": [
+    "Versorgungsausgaben des öffentlichen Dienstes: Deutschland, Jahre, Körperschaftsebenen, Art der Versorgung",
+    "Versorgungsempfängerstatistik",
+    "Deutschland",
+    "Versorgungsausgaben des öffentlichen Dienstes (Mrd. EUR)",
+    "Art der Versorgung Jahr Körperschaftsebenen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 17:20:10"
+  ],
+  "data": {
+    "2023": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 2023,
+        "Witwen-/ Witwergeld": 2023,
+        "Waisengeld": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "2023 | Bundesbereich": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 14.1,
+        "Witwen-/ Witwergeld": 2.9,
+        "Waisengeld": 0.0,
+        "Insgesamt": 17.1
+      }
+    },
+    "2023 | Bundesbeamte und -richter": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 2.9,
+        "Witwen-/ Witwergeld": 0.6,
+        "Waisengeld": 0.0,
+        "Insgesamt": 3.5
+      }
+    },
+    "2023 | Berufssoldaten": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 2.8,
+        "Witwen-/ Witwergeld": 0.5,
+        "Waisengeld": 0.0,
+        "Insgesamt": 3.3
+      }
+    },
+    "2023 | Bundeseisenbahnvermögen": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 2.5,
+        "Witwen-/ Witwergeld": 0.8,
+        "Waisengeld": 0.0,
+        "Insgesamt": 3.3
+      }
+    },
+    "2023 | Postnachfolgeunternehmen": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 5.7,
+        "Witwen-/ Witwergeld": 1.0,
+        "Waisengeld": 0.0,
+        "Insgesamt": 6.7
+      }
+    },
+    "2023 | Rechtlich selbständige Einrichtungen des Bundes": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 0.3,
+        "Witwen-/ Witwergeld": 0.0,
+        "Waisengeld": 0.0,
+        "Insgesamt": 0.3
+      }
+    },
+    "2023 | Landesbereich": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 35.3,
+        "Witwen-/ Witwergeld": 4.6,
+        "Waisengeld": 0.1,
+        "Insgesamt": 39.9
+      }
+    },
+    "2023 | Schuldienst des Landesbereichs": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 19.6,
+        "Witwen-/ Witwergeld": 2.0,
+        "Waisengeld": 0.0,
+        "Insgesamt": 21.6
+      }
+    },
+    "2023 | Vollzugsdienst des Landesbereichs": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 5.6,
+        "Witwen-/ Witwergeld": 0.9,
+        "Waisengeld": 0.0,
+        "Insgesamt": 6.5
+      }
+    },
+    "2023 | Übrige Landesbereiche": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 10.0,
+        "Witwen-/ Witwergeld": 1.7,
+        "Waisengeld": 0.0,
+        "Insgesamt": 11.8
+      }
+    },
+    "2023 | Kommunaler Bereich": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 4.6,
+        "Witwen-/ Witwergeld": 0.8,
+        "Waisengeld": 0.0,
+        "Insgesamt": 5.4
+      }
+    },
+    "2023 | Sozialversicherung": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 0.8,
+        "Witwen-/ Witwergeld": 0.1,
+        "Waisengeld": 0.0,
+        "Insgesamt": 1.0
+      }
+    },
+    "2023 | Insgesamt": {
+      "Art der Versorgung": {
+        "Ruhegehalt": 54.8,
+        "Witwen-/ Witwergeld": 8.5,
+        "Waisengeld": 0.1,
+        "Insgesamt": 63.4
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Versorgung": {
+        "Ruhegehalt": "<value>",
+        "Witwen-/ Witwergeld": "<value>",
+        "Waisengeld": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "2023",
+        "2023 | Bundesbereich",
+        "2023 | Bundesbeamte und -richter",
+        "2023 | Berufssoldaten",
+        "2023 | Bundeseisenbahnvermögen",
+        "2023 | Postnachfolgeunternehmen",
+        "2023 | Rechtlich selbständige Einrichtungen des Bundes",
+        "2023 | Landesbereich",
+        "2023 | Schuldienst des Landesbereichs",
+        "2023 | Vollzugsdienst des Landesbereichs",
+        "2023 | Übrige Landesbereiche",
+        "2023 | Kommunaler Bereich",
+        "2023 | Sozialversicherung",
+        "2023 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Art der Versorgung']['Ruhegehalt']",
+      "data['2023 | Landesbereich']['Art der Versorgung']['Waisengeld']",
+      "data['2023 | Insgesamt']['Art der Versorgung']['Insgesamt']"
+    ]
+  }
+}

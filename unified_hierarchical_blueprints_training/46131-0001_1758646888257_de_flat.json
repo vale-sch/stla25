@@ -1,0 +1,275 @@
+{
+  "file_name": "46131-0001_1758646888257_de_flat.csv",
+  "sheet_name": "46131-0001_1758646888257_de_flat",
+  "title": [
+    "Güterverkehrsstatistik der Eisenbahn",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2005": {
+      "Beförderte Güter": {
+        "t": 315575665
+      },
+      "Beförderungsleistung": {
+        "tkm": 95420493145
+      },
+      "in": {
+        "%": "."
+      }
+    },
+    "2006": {
+      "Beförderte Güter": {
+        "t": 344269654
+      },
+      "Beförderungsleistung": {
+        "tkm": 107007169751
+      },
+      "in": {
+        "%": 12.1
+      }
+    },
+    "2007": {
+      "Beförderte Güter": {
+        "t": 359299060
+      },
+      "Beförderungsleistung": {
+        "tkm": 114614826747
+      },
+      "in": {
+        "%": 7.1
+      }
+    },
+    "2008": {
+      "Beförderte Güter": {
+        "t": 369524594
+      },
+      "Beförderungsleistung": {
+        "tkm": 115651864816
+      },
+      "in": {
+        "%": 0.9
+      }
+    },
+    "2009": {
+      "Beförderte Güter": {
+        "t": 311013540
+      },
+      "Beförderungsleistung": {
+        "tkm": 95834460393
+      },
+      "in": {
+        "%": -17.1
+      }
+    },
+    "2010": {
+      "Beförderte Güter": {
+        "t": 354328370
+      },
+      "Beförderungsleistung": {
+        "tkm": 107316946775
+      },
+      "in": {
+        "%": 12.0
+      }
+    },
+    "2011": {
+      "Beförderte Güter": {
+        "t": 374027079
+      },
+      "Beförderungsleistung": {
+        "tkm": 113317396574
+      },
+      "in": {
+        "%": 5.6
+      }
+    },
+    "2012": {
+      "Beförderte Güter": {
+        "t": 365035845
+      },
+      "Beförderungsleistung": {
+        "tkm": 110064793364
+      },
+      "in": {
+        "%": -2.9
+      }
+    },
+    "2013": {
+      "Beförderte Güter": {
+        "t": 372768247
+      },
+      "Beförderungsleistung": {
+        "tkm": 112612553576
+      },
+      "in": {
+        "%": 2.3
+      }
+    },
+    "2014": {
+      "Beförderte Güter": {
+        "t": 363974507
+      },
+      "Beförderungsleistung": {
+        "tkm": 112628798911
+      },
+      "in": {
+        "%": 0.0
+      }
+    },
+    "2015": {
+      "Beförderte Güter": {
+        "t": 366317818
+      },
+      "Beförderungsleistung": {
+        "tkm": 116632120807
+      },
+      "in": {
+        "%": 3.6
+      }
+    },
+    "2016": {
+      "Beförderte Güter": {
+        "t": 346740545
+      },
+      "Beförderungsleistung": {
+        "tkm": 119561717747
+      },
+      "in": {
+        "%": 2.5
+      }
+    },
+    "2017": {
+      "Beförderte Güter": {
+        "t": 333270617
+      },
+      "Beförderungsleistung": {
+        "tkm": 115576235549
+      },
+      "in": {
+        "%": -3.3
+      }
+    },
+    "2018": {
+      "Beförderte Güter": {
+        "t": 340625612
+      },
+      "Beförderungsleistung": {
+        "tkm": 120356540671
+      },
+      "in": {
+        "%": 4.1
+      }
+    },
+    "2019": {
+      "Beförderte Güter": {
+        "t": 339061705
+      },
+      "Beförderungsleistung": {
+        "tkm": 122189889275
+      },
+      "in": {
+        "%": 1.5
+      }
+    },
+    "2020": {
+      "Beförderte Güter": {
+        "t": 320305547
+      },
+      "Beförderungsleistung": {
+        "tkm": 116625802047
+      },
+      "in": {
+        "%": -4.6
+      }
+    },
+    "2021": {
+      "Beförderte Güter": {
+        "t": 357877363
+      },
+      "Beförderungsleistung": {
+        "tkm": 133053259745
+      },
+      "in": {
+        "%": 14.1
+      }
+    },
+    "2022": {
+      "Beförderte Güter": {
+        "t": 359025933
+      },
+      "Beförderungsleistung": {
+        "tkm": 134107069509
+      },
+      "in": {
+        "%": 0.8
+      }
+    },
+    "2023": {
+      "Beförderte Güter": {
+        "t": 337111173
+      },
+      "Beförderungsleistung": {
+        "tkm": 125363888319
+      },
+      "in": {
+        "%": -6.5
+      }
+    },
+    "2024": {
+      "Beförderte Güter": {
+        "t": 337515115
+      },
+      "Beförderungsleistung": {
+        "tkm": 126319807860
+      },
+      "in": {
+        "%": 0.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beförderte Güter": {
+        "t": "<value>"
+      },
+      "Beförderungsleistung": {
+        "tkm": "<value>"
+      },
+      "in": {
+        "%": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2005']['Beförderte Güter']['t']",
+      "data['2015']['Beförderungsleistung']['tkm']",
+      "data['2024']['in']['%']"
+    ]
+  }
+}

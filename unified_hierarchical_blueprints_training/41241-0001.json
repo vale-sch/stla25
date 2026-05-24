@@ -1,0 +1,631 @@
+{
+  "file_name": "41241-0001.xlsx",
+  "sheet_name": "41241-0001",
+  "title": [
+    "Anbaufläche (Feldfrüchte und Grünland): Deutschland, Jahre (bis 2009), Fruchtarten",
+    "Ernte-u.Betriebsbericht: Feldfrüchte und Grünland",
+    "Deutschland",
+    "Anbaufläche (ha)",
+    "Fruchtarten Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "Bis 1990: Früheres Bundesgebiet.",
+    "Infolge der Einführung einer unteren Erfassungsgrenze bei",
+    "der Bodennutzungshaupterhebung sind die Ergebnisse ab 1979",
+    "mit denen der Vorjahre nicht voll vergleichbar. Im Jahr 1999",
+    "wurde die Erfassungsgrenze von 1 ha auf 2 ha heraufgesetzt.",
+    "Sommerweizen: bis 1987 z. T. einschließlich Hartweizen.",
+    "Sommermenggetreide: bis 1987 z. T. einschließlich Triticale.",
+    "Körnermais: 1987 bis 1989 einschließlich Corn-Cob-Mix.",
+    "Mittelfrühe und späte Kartoffeln:",
+    "einschließlich frühe Industrie-, Futter- und",
+    "Pflanzkartoffeln.",
+    "Klee, Kleegras und Klee-Luzerne-Gemisch:",
+    "bis 1989 einschließlich Luzerne, vor 1969 ohne",
+    "Klee-Luzerne-Gemisch.",
+    "Gemüse, Spargel, Erdbeeren (ohne Samenbau):",
+    "Freiland und unter Glas, 1965 bis 1968 ohne Erdbeeren.",
+    "Gartenbausämereien, Vermehrungsanbau von Blumenzwiebeln und",
+    "-knollen:",
+    "auch unter Glas, 1965 bis 1968 einschließlich Erdbeeren.",
+    "Repräsentative Ergebnisse ab 2005 auf 1000 gerundet.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:34:48"
+  ],
+  "data": {
+    "Getreide (einschl. Körnermais und CCM)": {
+      "Jahr": {
+        "2005": 6839000.0,
+        "2006": 6702200.0,
+        "2007": 6571689.0,
+        "2008": 7038500.0,
+        "2009": 6908400.0
+      }
+    },
+    "Getreide (ohne Körnermais und CCM)": {
+      "Jahr": {
+        "2005": 6395800.0,
+        "2006": 6301200.0,
+        "2007": 6168480.0,
+        "2008": 6518000.0,
+        "2009": 6444100.0
+      }
+    },
+    "Brotgetreide": {
+      "Jahr": {
+        "2005": 3732200.0,
+        "2006": 3662800.0,
+        "2007": 3672766.0,
+        "2008": 3960200.0,
+        "2009": 3985400.0
+      }
+    },
+    "Weizen": {
+      "Jahr": {
+        "2005": 3173800.0,
+        "2006": 3114700.0,
+        "2007": 2992075.0,
+        "2008": 3213500.0,
+        "2009": 3226000.0
+      }
+    },
+    "Weichweizen": {
+      "Jahr": {
+        "2005": 3163500.0,
+        "2006": 3102900.0,
+        "2007": 2984501.0,
+        "2008": 3207000.0,
+        "2009": 3214800.0
+      }
+    },
+    "Winterweizen": {
+      "Jahr": {
+        "2005": 3110100.0,
+        "2006": 3058300.0,
+        "2007": 2954771.0,
+        "2008": 3163900.0,
+        "2009": 3178400.0
+      }
+    },
+    "Sommerweizen": {
+      "Jahr": {
+        "2005": 53300.0,
+        "2006": 44600.0,
+        "2007": 29730.0,
+        "2008": 43100.0,
+        "2009": 36400.0
+      }
+    },
+    "Hartweizen (Durum)": {
+      "Jahr": {
+        "2005": 10300.0,
+        "2006": 11700.0,
+        "2007": 7574.0,
+        "2008": 6500.0,
+        "2009": 11200.0
+      }
+    },
+    "Roggen": {
+      "Jahr": {
+        "2005": 549100.0,
+        "2006": 538900.0,
+        "2007": 670939.0,
+        "2008": 736900.0,
+        "2009": 749400.0
+      }
+    },
+    "Wintermenggetreide": {
+      "Jahr": {
+        "2005": 9400.0,
+        "2006": 9200.0,
+        "2007": 9753.0,
+        "2008": 9700.0,
+        "2009": 10000.0
+      }
+    },
+    "Futter- und Industriegetreide": {
+      "Jahr": {
+        "2005": 2663700.0,
+        "2006": 2638400.0,
+        "2007": 2495713.0,
+        "2008": 2557800.0,
+        "2009": 2458700.0
+      }
+    },
+    "Gerste": {
+      "Jahr": {
+        "2005": 1946800.0,
+        "2006": 2025300.0,
+        "2007": 1916871.0,
+        "2008": 1961700.0,
+        "2009": 1877900.0
+      }
+    },
+    "Wintergerste": {
+      "Jahr": {
+        "2005": 1344500.0,
+        "2006": 1483300.0,
+        "2007": 1424052.0,
+        "2008": 1418200.0,
+        "2009": 1451700.0
+      }
+    },
+    "Sommergerste": {
+      "Jahr": {
+        "2005": 602300.0,
+        "2006": 542000.0,
+        "2007": 492819.0,
+        "2008": 543500.0,
+        "2009": 426200.0
+      }
+    },
+    "Hafer": {
+      "Jahr": {
+        "2005": 209900.0,
+        "2006": 183700.0,
+        "2007": 177831.0,
+        "2008": 179500.0,
+        "2009": 162600.0
+      }
+    },
+    "Sommermenggetreide": {
+      "Jahr": {
+        "2005": 26200.0,
+        "2006": 24800.0,
+        "2007": 19974.0,
+        "2008": 17800.0,
+        "2009": 17200.0
+      }
+    },
+    "Triticale": {
+      "Jahr": {
+        "2005": 480800.0,
+        "2006": 404600.0,
+        "2007": 381036.0,
+        "2008": 398800.0,
+        "2009": 401100.0
+      }
+    },
+    "Körnermais (einschl. CCM)": {
+      "Jahr": {
+        "2005": 443100.0,
+        "2006": 401000.0,
+        "2007": 403210.0,
+        "2008": 520500.0,
+        "2009": 464300.0
+      }
+    },
+    "Körnermais": {
+      "Jahr": {
+        "2005": 343500.0,
+        "2006": 301800.0,
+        "2007": 307483.0,
+        "2008": 415300.0,
+        "2009": 359800.0
+      }
+    },
+    "Corn-Cob-Mix": {
+      "Jahr": {
+        "2005": 99600.0,
+        "2006": 99200.0,
+        "2007": 95727.0,
+        "2008": 105100.0,
+        "2009": 104600.0
+      }
+    },
+    "Hülsenfrüchte": {
+      "Jahr": {
+        "2005": 168700.0,
+        "2006": 143800.0,
+        "2007": 109007.0,
+        "2008": 84400.0,
+        "2009": 83000.0
+      }
+    },
+    "Futtererbsen": {
+      "Jahr": {
+        "2005": 110300.0,
+        "2006": 92100.0,
+        "2007": 67668.0,
+        "2008": 48000.0,
+        "2009": 48300.0
+      }
+    },
+    "Ackerbohnen": {
+      "Jahr": {
+        "2005": 15700.0,
+        "2006": 15000.0,
+        "2007": 12216.0,
+        "2008": 11100.0,
+        "2009": 12000.0
+      }
+    },
+    "Lupinen": {
+      "Jahr": {
+        "2005": 38600.0,
+        "2006": 32800.0,
+        "2007": 25246.0,
+        "2008": 19900.0,
+        "2009": 19400.0
+      }
+    },
+    "Alle anderen Hülsenfrüchte": {
+      "Jahr": {
+        "2005": 4200.0,
+        "2006": 3900.0,
+        "2007": 3877.0,
+        "2008": 5300.0,
+        "2009": 3300.0
+      }
+    },
+    "Hackfrüchte": {
+      "Jahr": {
+        "2005": 705400.0,
+        "2006": 640500.0,
+        "2007": 686300.0,
+        "2008": 636400.0,
+        "2009": 653900.0
+      }
+    },
+    "Kartoffeln": {
+      "Jahr": {
+        "2005": 276900.0,
+        "2006": 274300.0,
+        "2007": 274961.0,
+        "2008": 259800.0,
+        "2009": 263700.0
+      }
+    },
+    "Frühe Speisekartoffeln": {
+      "Jahr": {
+        "2005": 15300.0,
+        "2006": 15000.0,
+        "2007": 15864.0,
+        "2008": 14500.0,
+        "2009": 14200.0
+      }
+    },
+    "Mittelfrühe und späte Kartoffeln": {
+      "Jahr": {
+        "2005": 261600.0,
+        "2006": 259300.0,
+        "2007": 259097.0,
+        "2008": 245300.0,
+        "2009": 249500.0
+      }
+    },
+    "Speisekartoffeln": {
+      "Jahr": {
+        "2005": 92200.0,
+        "2006": 93100.0,
+        "2007": 96399.0,
+        "2008": ".",
+        "2009": "."
+      }
+    },
+    "Industriekartoffeln": {
+      "Jahr": {
+        "2005": 169300.0,
+        "2006": 166200.0,
+        "2007": 162698.0,
+        "2008": ".",
+        "2009": "."
+      }
+    },
+    "Zuckerrüben": {
+      "Jahr": {
+        "2005": 420100.0,
+        "2006": 357600.0,
+        "2007": 402697.0,
+        "2008": 369300.0,
+        "2009": 383600.0
+      }
+    },
+    "Runkelrüben": {
+      "Jahr": {
+        "2005": 4700.0,
+        "2006": 4500.0,
+        "2007": 5085.0,
+        "2008": 4100.0,
+        "2009": 3600.0
+      }
+    },
+    "Alle anderen Hackfrüchte": {
+      "Jahr": {
+        "2005": 3700.0,
+        "2006": 4100.0,
+        "2007": 3558.0,
+        "2008": 3200.0,
+        "2009": 2900.0
+      }
+    },
+    "Handelsgewächse": {
+      "Jahr": {
+        "2005": 1461700.0,
+        "2006": 1551300.0,
+        "2007": 1644337.0,
+        "2008": 1471600.0,
+        "2009": 1578100.0
+      }
+    },
+    "Ölfrüchte": {
+      "Jahr": {
+        "2005": 1392400.0,
+        "2006": 1483200.0,
+        "2007": 1578624.0,
+        "2008": 1404700.0,
+        "2009": 1506800.0
+      }
+    },
+    "Raps und Rübsen": {
+      "Jahr": {
+        "2005": 1343900.0,
+        "2006": 1429000.0,
+        "2007": 1548177.0,
+        "2008": 1370700.0,
+        "2009": 1471200.0
+      }
+    },
+    "Winterraps": {
+      "Jahr": {
+        "2005": 1323100.0,
+        "2006": 1409900.0,
+        "2007": 1538610.0,
+        "2008": 1363400.0,
+        "2009": 1464400.0
+      }
+    },
+    "Sommerraps, Winter- und Sommerrübsen": {
+      "Jahr": {
+        "2005": 20900.0,
+        "2006": 19000.0,
+        "2007": 9567.0,
+        "2008": 7300.0,
+        "2009": 6800.0
+      }
+    },
+    "Körnersonnenblumen": {
+      "Jahr": {
+        "2005": 27100.0,
+        "2006": 32000.0,
+        "2007": 19161.0,
+        "2008": 24900.0,
+        "2009": 23600.0
+      }
+    },
+    "Flachs (Lein)": {
+      "Jahr": {
+        "2005": 14400.0,
+        "2006": 13700.0,
+        "2007": 6087.0,
+        "2008": 4200.0,
+        "2009": 4100.0
+      }
+    },
+    "Andere Ölfrüchte": {
+      "Jahr": {
+        "2005": 6900.0,
+        "2006": 8500.0,
+        "2007": 5199.0,
+        "2008": 4900.0,
+        "2009": 7900.0
+      }
+    },
+    "Hopfen": {
+      "Jahr": {
+        "2005": 17300.0,
+        "2006": 18100.0,
+        "2007": 17834.0,
+        "2008": 19200.0,
+        "2009": 19000.0
+      }
+    },
+    "Tabak": {
+      "Jahr": {
+        "2005": 4600.0,
+        "2006": 3300.0,
+        "2007": 3166.0,
+        "2008": 3300.0,
+        "2009": 3300.0
+      }
+    },
+    "Rüben und Gräser zur Samengewinnung": {
+      "Jahr": {
+        "2005": 32400.0,
+        "2006": 30700.0,
+        "2007": 29054.0,
+        "2008": 25800.0,
+        "2009": 27000.0
+      }
+    },
+    "Heil- und Gewürzpflanzen": {
+      "Jahr": {
+        "2005": 6300.0,
+        "2006": 6000.0,
+        "2007": 6089.0,
+        "2008": 5700.0,
+        "2009": 5700.0
+      }
+    },
+    "Alle anderen Handelsgewächse": {
+      "Jahr": {
+        "2005": 8700.0,
+        "2006": 10100.0,
+        "2007": 9568.0,
+        "2008": 13000.0,
+        "2009": 16200.0
+      }
+    },
+    "Futterpflanzen": {
+      "Jahr": {
+        "2005": 1805000.0,
+        "2006": 1955500.0,
+        "2007": 2087549.0,
+        "2008": 2261200.0,
+        "2009": 2347300.0
+      }
+    },
+    "Raufutter": {
+      "Jahr": {
+        "2005": 4628100.0,
+        "2006": 4667000.0,
+        "2007": 4671403.0,
+        "2008": 4689800.0,
+        "2009": 4653800.0
+      }
+    },
+    "Klee, Kleegras und Klee-Luzerne-Gemisch": {
+      "Jahr": {
+        "2005": 193600.0,
+        "2006": 209800.0,
+        "2007": 205658.0,
+        "2008": 205600.0,
+        "2009": 213400.0
+      }
+    },
+    "Luzerne": {
+      "Jahr": {
+        "2005": 32400.0,
+        "2006": 37600.0,
+        "2007": 39777.0,
+        "2008": 38800.0,
+        "2009": 41300.0
+      }
+    },
+    "Feldgras/Grasanbau auf dem Ackerland": {
+      "Jahr": {
+        "2005": 279400.0,
+        "2006": 321300.0,
+        "2007": 328662.0,
+        "2008": 392500.0,
+        "2009": 400500.0
+      }
+    },
+    "Silomais (einschl. Lieschkolbenschrot)": {
+      "Jahr": {
+        "2005": 1262500.0,
+        "2006": 1345900.0,
+        "2007": 1470872.0,
+        "2008": 1566600.0,
+        "2009": 1646700.0
+      }
+    },
+    "Alle anderen Futterpflanzen": {
+      "Jahr": {
+        "2005": 37200.0,
+        "2006": 40900.0,
+        "2007": 42580.0,
+        "2008": 57800.0,
+        "2009": 45400.0
+      }
+    },
+    "Gemüse, Erdbeeren u. a. Gartengewächse": {
+      "Jahr": {
+        "2005": 129800.0,
+        "2006": 131700.0,
+        "2007": 129902.0,
+        "2008": 131000.0,
+        "2009": 128900.0
+      }
+    },
+    "Gemüse, Spargel, Erdbeeren (ohne Samenbau)": {
+      "Jahr": {
+        "2005": 120500.0,
+        "2006": 121800.0,
+        "2007": 119480.0,
+        "2008": 121000.0,
+        "2009": 119600.0
+      }
+    },
+    "Blumen u. Zierpflanzen einschl.Jungpfl.(o.Samenb.)": {
+      "Jahr": {
+        "2005": 8800.0,
+        "2006": 9200.0,
+        "2007": 9601.0,
+        "2008": 8900.0,
+        "2009": 8500.0
+      }
+    },
+    "Gartenbausämereien,Vermehrungsanbau v.Blumenzwieb.": {
+      "Jahr": {
+        "2005": 500.0,
+        "2006": 600.0,
+        "2007": 821.0,
+        "2008": 1100.0,
+        "2009": 900.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Jahr": {
+        "2005": "<value>",
+        "2006": "<value>",
+        "2007": "<value>",
+        "2008": "<value>",
+        "2009": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 58,
+      "sampled_headers": [
+        "Getreide (einschl. Körnermais und CCM)",
+        "Getreide (ohne Körnermais und CCM)",
+        "Brotgetreide",
+        "Weizen",
+        "Weichweizen",
+        "Winterweizen",
+        "Sommerweizen",
+        "Hartweizen (Durum)",
+        "Roggen",
+        "Wintermenggetreide",
+        "Futter- und Industriegetreide",
+        "Gerste",
+        "Wintergerste",
+        "Sommergerste",
+        "Hafer",
+        "Sommermenggetreide",
+        "Triticale",
+        "Körnermais (einschl. CCM)",
+        "Körnermais",
+        "Corn-Cob-Mix",
+        "Hülsenfrüchte",
+        "Futtererbsen",
+        "Ackerbohnen",
+        "Lupinen",
+        "Alle anderen Hülsenfrüchte",
+        "Hackfrüchte",
+        "Kartoffeln",
+        "Frühe Speisekartoffeln",
+        "Mittelfrühe und späte Kartoffeln",
+        "Speisekartoffeln",
+        "Industriekartoffeln",
+        "Zuckerrüben",
+        "Runkelrüben",
+        "Alle anderen Hackfrüchte",
+        "Handelsgewächse",
+        "Ölfrüchte",
+        "Raps und Rübsen",
+        "Winterraps",
+        "Sommerraps, Winter- und Sommerrübsen",
+        "Körnersonnenblumen",
+        "Flachs (Lein)",
+        "Andere Ölfrüchte",
+        "Hopfen",
+        "Tabak",
+        "Rüben und Gräser zur Samengewinnung",
+        "Heil- und Gewürzpflanzen",
+        "Alle anderen Handelsgewächse",
+        "Futterpflanzen",
+        "Raufutter",
+        "Klee, Kleegras und Klee-Luzerne-Gemisch"
+      ]
+    },
+    "example_access_paths": [
+      "data['Getreide (einschl. Körnermais und CCM)']['Jahr']['2005']",
+      "data['Speisekartoffeln']['Jahr']['2007']",
+      "data['Gartenbausämereien,Vermehrungsanbau v.Blumenzwieb.']['Jahr']['2009']"
+    ]
+  }
+}

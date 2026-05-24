@@ -1,0 +1,139 @@
+{
+  "file_name": "22521-0010.xlsx",
+  "sheet_name": "22521-0010",
+  "title": [
+    "Adoptierte Kinder und Jugendliche: Deutschland, Jahre, Kontinente, Art der Adoption, Geschlecht",
+    "Statistik der Adoptionen",
+    "Deutschland",
+    "Adoptierte Kinder und Jugendliche (Anzahl)",
+    "Jahr Art der Adoption Geschlecht Kontinente"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:51:55"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "Kontinente": {
+        "Europa": 2023,
+        "Afrika": 2023,
+        "Amerika": 2023,
+        "Asien": 2023,
+        "Sonstige": 2023
+      }
+    },
+    "2023 | Nationale Adoption | männlich": {
+      "Kontinente": {
+        "Europa": 1686.0,
+        "Afrika": 5.0,
+        "Amerika": 5.0,
+        "Asien": 24.0,
+        "Sonstige": 6.0
+      }
+    },
+    "2023 | Nationale Adoption | weiblich": {
+      "Kontinente": {
+        "Europa": 1631.0,
+        "Afrika": 14.0,
+        "Amerika": 7.0,
+        "Asien": 30.0,
+        "Sonstige": 4.0
+      }
+    },
+    "2023 | Internationale Adoption | männlich": {
+      "Kontinente": {
+        "Europa": 0.0,
+        "Afrika": 7.0,
+        "Amerika": 5.0,
+        "Asien": 6.0,
+        "Sonstige": 0.0
+      }
+    },
+    "2023 | Internationale Adoption | weiblich": {
+      "Kontinente": {
+        "Europa": 0.0,
+        "Afrika": 9.0,
+        "Amerika": 11.0,
+        "Asien": 19.0,
+        "Sonstige": 0.0
+      }
+    },
+    "2024 | 2024": {
+      "Kontinente": {
+        "Europa": 2024,
+        "Afrika": 2024,
+        "Amerika": 2024,
+        "Asien": 2024,
+        "Sonstige": 2024
+      }
+    },
+    "2024 | Nationale Adoption | männlich": {
+      "Kontinente": {
+        "Europa": 1797.0,
+        "Afrika": 5.0,
+        "Amerika": ".",
+        "Asien": 30.0,
+        "Sonstige": "."
+      }
+    },
+    "2024 | Nationale Adoption | weiblich": {
+      "Kontinente": {
+        "Europa": 1699.0,
+        "Afrika": 3.0,
+        "Amerika": ".",
+        "Asien": 34.0,
+        "Sonstige": 3.0
+      }
+    },
+    "2024 | Internationale Adoption | männlich": {
+      "Kontinente": {
+        "Europa": 0.0,
+        "Afrika": 12.0,
+        "Amerika": ".",
+        "Asien": 17.0,
+        "Sonstige": 0.0
+      }
+    },
+    "2024 | Internationale Adoption | weiblich": {
+      "Kontinente": {
+        "Europa": 3.0,
+        "Afrika": 12.0,
+        "Amerika": ".",
+        "Asien": 21.0,
+        "Sonstige": 0.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Kontinente": {
+        "Europa": "<value>",
+        "Afrika": "<value>",
+        "Amerika": "<value>",
+        "Asien": "<value>",
+        "Sonstige": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2023 | 2023",
+        "2023 | Nationale Adoption | männlich",
+        "2023 | Nationale Adoption | weiblich",
+        "2023 | Internationale Adoption | männlich",
+        "2023 | Internationale Adoption | weiblich",
+        "2024 | 2024",
+        "2024 | Nationale Adoption | männlich",
+        "2024 | Nationale Adoption | weiblich",
+        "2024 | Internationale Adoption | männlich",
+        "2024 | Internationale Adoption | weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['Kontinente']['Europa']",
+      "data['2024 | 2024']['Kontinente']['Amerika']",
+      "data['2024 | Internationale Adoption | weiblich']['Kontinente']['Sonstige']"
+    ]
+  }
+}

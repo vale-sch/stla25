@@ -1,0 +1,3257 @@
+{
+  "file_name": "23131-0005_1758634386008_de_flat.csv",
+  "sheet_name": "23131-0005_1758634386008_de_flat",
+  "title": [
+    "Diagnosen der Krankenhauspatienten",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2014": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 99951
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2160478
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2952840
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 753858
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 663020
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 147194
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19531669
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 383219
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1421024
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 420237
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1847827
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4583818
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1020518
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 268920
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1007731
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 637790
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 661804
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 601391
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 1144
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 56083
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1029064
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1403870
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 349799
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 321575
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 68609
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9241703
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 175384
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 667526
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 207020
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 872328
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2136728
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 483811
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 127385
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 486531
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 309992
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 311559
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 290522
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 772
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 43868
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1131406
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1548970
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 404059
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 341445
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 78585
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10289948
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 207835
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 753497
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 213217
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 975498
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2447090
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 536700
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 141535
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 521199
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 327798
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 350245
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 310869
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 372
+          }
+        }
+      }
+    },
+    "2015": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 102880
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2177730
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2974346
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 766747
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 666834
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 147436
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19654144
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 387204
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1434398
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 422252
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1863569
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4613226
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1018438
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 272757
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1006762
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 634476
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 665872
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 602097
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 1237
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 58185
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1041363
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1418202
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 358558
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 325055
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 68980
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9344535
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 178330
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 676561
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 209466
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 883677
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2157569
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 485299
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 129842
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 490640
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 309449
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 317443
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 294101
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 758
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 44695
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1136367
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1556144
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 408189
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 341779
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 78456
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10309604
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 208874
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 757837
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 212786
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 979892
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2455657
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 533139
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 142910
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 516122
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 325027
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 348429
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 307996
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 479
+          }
+        }
+      }
+    },
+    "2016": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 103023
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2208383
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 3018774
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 789177
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 680151
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 147714
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19960117
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 389540
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1459171
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 425655
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1895394
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4705353
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1038986
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 278748
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1006239
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 640052
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 671481
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 605299
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 549
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 58826
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1057850
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1440257
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 369123
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 331858
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 69413
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9496908
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 179716
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 688052
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 210884
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 900144
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2205085
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 496240
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 132362
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 490071
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 313035
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 317578
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 295240
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 349
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 44197
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1150533
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1578517
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 420054
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 348293
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 78301
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10463180
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 209810
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 771115
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 214771
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 995245
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2500268
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 542744
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 146384
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 516168
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 327017
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 353901
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 310059
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 200
+          }
+        }
+      }
+    },
+    "2017": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 99034
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2202625
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 3014020
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 793176
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 680239
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 147073
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19853165
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 380379
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1453941
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 424738
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1884128
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4675959
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1032672
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 274116
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 984880
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 629390
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 675183
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 600646
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 536
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 57371
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1060154
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1434148
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 373179
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 332537
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 69714
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9465908
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 175510
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 689108
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 211839
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 896267
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2195342
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 492939
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 130465
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 479681
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 309347
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 320826
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 294852
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 375
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 41663
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1142447
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1579872
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 419996
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 347702
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 77359
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10387108
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 204857
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 764825
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 212893
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 987860
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2480617
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 539730
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 143644
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 505198
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 320043
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 354271
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 305794
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 161
+          }
+        }
+      }
+    },
+    "2018": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 99635
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2189487
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 3019106
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 800608
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 679724
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 147355
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19708391
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 372748
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1406364
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 420279
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1860866
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4655842
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1020288
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 274037
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 982768
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 620056
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 663334
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 595529
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 661
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 58216
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1055209
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1440826
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 379188
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 334661
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 69359
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9427596
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 172435
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 667242
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 209363
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 889810
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2191376
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 489320
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 130885
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 482308
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 305703
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 316780
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 293131
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 456
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 41418
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1134278
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1578280
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 421420
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 345063
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 77996
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10280787
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 200313
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 739121
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 210916
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 971056
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2464466
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 530968
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 143145
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 500460
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 314353
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 346554
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 302398
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 205
+          }
+        }
+      }
+    },
+    "2019": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 96977
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 2183268
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 3024249
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 798886
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 678315
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 140713
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 19758486
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 375815
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1442622
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 421215
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1859633
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4673602
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 1026900
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 273816
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 980017
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 615669
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 669196
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 594570
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 321
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 57264
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1054995
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1450804
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 379958
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 335253
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 66366
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9478367
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 173990
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 685198
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 211514
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 890855
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2205160
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 492063
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 130351
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 483548
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 304289
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 320216
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 293807
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 239
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 39713
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1128266
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1573442
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 418928
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 343062
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 74347
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 10280052
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 201822
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 757384
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 209700
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 968774
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2468442
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 534837
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 143460
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 496469
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 311380
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 348976
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 300763
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 82
+          }
+        }
+      }
+    },
+    "2020": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 64360
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1915153
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2602697
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 701164
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 586814
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 123381
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 17200556
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 330995
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1253185
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 376726
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1623110
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4034324
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 887772
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 236036
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 874082
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 543870
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 593435
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 517812
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 226
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 39199
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 928662
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1251384
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 333904
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 291238
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 58159
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8283048
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 153181
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 597609
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 189823
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 776729
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1914067
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 428083
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 114446
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 433660
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 270598
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 284078
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 257427
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 175
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 25160
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 986476
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1351313
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 367260
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 295576
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 65222
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8917491
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 177814
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 655574
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 186903
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 846381
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2120257
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 459689
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 121590
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 440422
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 273272
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 309357
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 260385
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 51
+          }
+        }
+      }
+    },
+    "2021": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 62250
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1922360
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2580153
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 670861
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 565781
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 123224
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 17095260
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 332926
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1261615
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 369763
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1638848
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4078303
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 880195
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 233508
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 827182
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 513757
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 599040
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 497744
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 39
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 38635
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 924478
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1231564
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 318068
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 280867
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 58062
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8193677
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 152911
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 598864
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 185873
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 781532
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1925116
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 423474
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 111897
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 409882
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 256703
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 285460
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 248926
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 29
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 23615
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 997882
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1348589
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 352793
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 284914
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 65162
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8901579
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 180015
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 662747
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 183890
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 857316
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2153187
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 456721
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 121611
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 417300
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 257054
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 313580
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 248818
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 10
+          }
+        }
+      }
+    },
+    "2022": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 72342
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1898772
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2604066
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 681923
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 569828
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 118230
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 17132419
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 325477
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1278291
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 371528
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1627669
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4090087
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 888836
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 230757
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 837477
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 514539
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 584347
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 510592
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 824
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 44009
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 920134
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1256663
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 325611
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 284516
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 55194
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8264728
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 150728
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 610683
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 187923
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 779955
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1941110
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 430192
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 111422
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 417704
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 257818
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 278728
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 256347
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 527
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 28332
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 978636
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1347403
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 356312
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 285312
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 63036
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8867687
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 174749
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 667606
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 183605
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 847714
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2148977
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 458644
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 119335
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 419773
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 256721
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 305619
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 254245
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 297
+          }
+        }
+      }
+    },
+    "2023": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 74086
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1929416
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 2658254
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 689941
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 592712
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 122610
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 17523022
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 336498
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1292016
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 387491
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1670406
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 4191314
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 907687
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 233428
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 853251
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 526760
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 600466
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 530772
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 17
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 44489
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 906387
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1285599
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 330605
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 296116
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 57761
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 8435461
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 155946
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 617964
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 196295
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 802342
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 1990837
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 439754
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 112288
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 427279
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 264031
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 286132
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 266125
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 9
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": 29597
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": 1023029
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": 1372655
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": 359336
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 296596
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": 64849
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": 9087559
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": 180552
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": 674051
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": 191196
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 868064
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": 2200476
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": 467933
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": 121140
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": 425972
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": 262729
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": 314334
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": 264647
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": 8
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "männlich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "weiblich": {
+        "Ausland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Baden-Württemberg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bayern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Berlin": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Brandenburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Bremen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Deutschland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hamburg": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Hessen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Mecklenburg-Vorpommern": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Niedersachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Nordrhein-Westfalen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Rheinland-Pfalz": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Saarland": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Sachsen-Anhalt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Schleswig-Holstein": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Thüringen": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unbekannt": {
+          "Entlassene Patienten": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2014']['Insgesamt']['Ausland']['Entlassene Patienten']['Anzahl']",
+      "data['2019']['männlich']['Mecklenburg-Vorpommern']['Entlassene Patienten']['Anzahl']",
+      "data['2023']['weiblich']['unbekannt']['Entlassene Patienten']['Anzahl']"
+    ]
+  }
+}

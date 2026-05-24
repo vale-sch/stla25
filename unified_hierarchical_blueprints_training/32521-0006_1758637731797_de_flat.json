@@ -1,0 +1,164 @@
+{
+  "file_name": "32521-0006_1758637731797_de_flat.csv",
+  "sheet_name": "32521-0006_1758637731797_de_flat",
+  "title": [
+    "Erh. der laufenden Aufwendungen f.d. Umweltschutz",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2019"
+  ],
+  "footnotes": [],
+  "data": {
+    "250-499 Beschäftigte": {
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 13472
+        }
+      },
+      "Energieversorgung": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 778509
+        }
+      },
+      "Insgesamt": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 5891997
+        }
+      },
+      "Verarbeitendes Gewerbe": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 2088382
+        }
+      },
+      "Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 3011634
+        }
+      }
+    },
+    "50-249 Beschäftigte": {
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 53628
+        }
+      },
+      "Energieversorgung": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 2126902
+        }
+      },
+      "Insgesamt": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 15003927
+        }
+      },
+      "Verarbeitendes Gewerbe": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 3453837
+        }
+      },
+      "Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 9369560
+        }
+      }
+    },
+    "500 und mehr Beschäftigte": {
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 245280
+        }
+      },
+      "Energieversorgung": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 2754024
+        }
+      },
+      "Insgesamt": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 20384329
+        }
+      },
+      "Verarbeitendes Gewerbe": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 9674036
+        }
+      },
+      "Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 7710990
+        }
+      }
+    },
+    "Insgesamt": {
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 312380
+        }
+      },
+      "Energieversorgung": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 5659434
+        }
+      },
+      "Insgesamt": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 41280253
+        }
+      },
+      "Verarbeitendes Gewerbe": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 15216255
+        }
+      },
+      "Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 20092184
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bergbau und Gewinnung von Steinen und Erden": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Energieversorgung": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Verarbeitendes Gewerbe": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "250-499 Beschäftigte",
+        "50-249 Beschäftigte",
+        "500 und mehr Beschäftigte",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['250-499 Beschäftigte']['Bergbau und Gewinnung von Steinen und Erden']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']",
+      "data['500 und mehr Beschäftigte']['Insgesamt']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']",
+      "data['Insgesamt']['Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']"
+    ]
+  }
+}

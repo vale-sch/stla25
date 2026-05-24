@@ -1,0 +1,236 @@
+{
+  "file_name": "21121-0002_1758632209581_de_flat.csv",
+  "sheet_name": "21121-0002_1758632209581_de_flat",
+  "title": [
+    "Statistik der beruflichen Schulen",
+    "Deutschland insgesamt: Deutschland",
+    "Schuljahr: 2023/24"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Berufsfachschulen": {
+        "Schüler": {
+          "Anzahl": 376710
+        }
+      },
+      "Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form": {
+        "Schüler": {
+          "Anzahl": 4795
+        }
+      },
+      "Berufsoberschulen/Technische Oberschulen": {
+        "Schüler": {
+          "Anzahl": 8243
+        }
+      },
+      "Berufsvorbereitungsjahr (BVJ)": {
+        "Schüler": {
+          "Anzahl": 122936
+        }
+      },
+      "Fach-/Berufsakademien": {
+        "Schüler": {
+          "Anzahl": 14703
+        }
+      },
+      "Fachgymnasien": {
+        "Schüler": {
+          "Anzahl": 161631
+        }
+      },
+      "Fachoberschulen": {
+        "Schüler": {
+          "Anzahl": 115971
+        }
+      },
+      "Fachschulen": {
+        "Schüler": {
+          "Anzahl": 159758
+        }
+      },
+      "Insgesamt": {
+        "Schüler": {
+          "Anzahl": 2255599
+        }
+      },
+      "Teilzeit-Berufsschulen": {
+        "Schüler": {
+          "Anzahl": 1290857
+        }
+      }
+    },
+    "männlich": {
+      "Berufsfachschulen": {
+        "Schüler": {
+          "Anzahl": 162263
+        }
+      },
+      "Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form": {
+        "Schüler": {
+          "Anzahl": 3663
+        }
+      },
+      "Berufsoberschulen/Technische Oberschulen": {
+        "Schüler": {
+          "Anzahl": 4609
+        }
+      },
+      "Berufsvorbereitungsjahr (BVJ)": {
+        "Schüler": {
+          "Anzahl": 79848
+        }
+      },
+      "Fach-/Berufsakademien": {
+        "Schüler": {
+          "Anzahl": 2566
+        }
+      },
+      "Fachgymnasien": {
+        "Schüler": {
+          "Anzahl": 72625
+        }
+      },
+      "Fachoberschulen": {
+        "Schüler": {
+          "Anzahl": 53044
+        }
+      },
+      "Fachschulen": {
+        "Schüler": {
+          "Anzahl": 67625
+        }
+      },
+      "Insgesamt": {
+        "Schüler": {
+          "Anzahl": 1287354
+        }
+      },
+      "Teilzeit-Berufsschulen": {
+        "Schüler": {
+          "Anzahl": 841108
+        }
+      }
+    },
+    "weiblich": {
+      "Berufsfachschulen": {
+        "Schüler": {
+          "Anzahl": 214447
+        }
+      },
+      "Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form": {
+        "Schüler": {
+          "Anzahl": 1132
+        }
+      },
+      "Berufsoberschulen/Technische Oberschulen": {
+        "Schüler": {
+          "Anzahl": 3634
+        }
+      },
+      "Berufsvorbereitungsjahr (BVJ)": {
+        "Schüler": {
+          "Anzahl": 43088
+        }
+      },
+      "Fach-/Berufsakademien": {
+        "Schüler": {
+          "Anzahl": 12137
+        }
+      },
+      "Fachgymnasien": {
+        "Schüler": {
+          "Anzahl": 89006
+        }
+      },
+      "Fachoberschulen": {
+        "Schüler": {
+          "Anzahl": 62927
+        }
+      },
+      "Fachschulen": {
+        "Schüler": {
+          "Anzahl": 92133
+        }
+      },
+      "Insgesamt": {
+        "Schüler": {
+          "Anzahl": 968245
+        }
+      },
+      "Teilzeit-Berufsschulen": {
+        "Schüler": {
+          "Anzahl": 449744
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Berufsfachschulen": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Berufsoberschulen/Technische Oberschulen": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Berufsvorbereitungsjahr (BVJ)": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Fach-/Berufsakademien": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Fachgymnasien": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Fachoberschulen": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Fachschulen": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Teilzeit-Berufsschulen": {
+        "Schüler": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Berufsfachschulen']['Schüler']['Anzahl']",
+      "data['männlich']['Fachgymnasien']['Schüler']['Anzahl']",
+      "data['weiblich']['Teilzeit-Berufsschulen']['Schüler']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "file_name": "32136-0001.xlsx",
+  "sheet_name": "32136-0001",
+  "title": [
+    "Unternehmen, Erfasste Verkaufsverpackungen von privaten Endverbrauchern, Verkaufsverpackungen nach der Sortierung: Deutschland, Jahre",
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:32:43"
+  ],
+  "data": {
+    "Anzahl": {
+      "2010": 40.0,
+      "2011": 41.0,
+      "2012": 41.0,
+      "2013": 41.0,
+      "2014": 42.0,
+      "2015": 32.0,
+      "2016": 32.0,
+      "2017": 28.0,
+      "2018": 21.0,
+      "2019": 20.0,
+      "2020": 16.0
+    },
+    "Erfasste Verkaufsverpack. v. priv. Endverbrauchern | 1000 t": {
+      "2010": 5772.6,
+      "2011": 5913.0,
+      "2012": 6051.9,
+      "2013": 6382.2,
+      "2014": 6374.6,
+      "2015": 5598.5,
+      "2016": 5647.3,
+      "2017": 5694.5,
+      "2018": 5668.2,
+      "2019": 5949.8,
+      "2020": 6503.0
+    },
+    "Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg": {
+      "2010": 71.0,
+      "2011": 74.0,
+      "2012": 75.0,
+      "2013": 79.0,
+      "2014": 79.0,
+      "2015": 68.0,
+      "2016": 68.0,
+      "2017": 69.0,
+      "2018": 68.0,
+      "2019": 72.0,
+      "2020": 78.0
+    },
+    "Verkaufsverpackungen nach der Sortierung | 1000 t": {
+      "2010": 5693.9,
+      "2011": 5711.0,
+      "2012": 5856.8,
+      "2013": 6196.6,
+      "2014": 6063.7,
+      "2015": 5518.4,
+      "2016": 5450.9,
+      "2017": 5391.8,
+      "2018": 5403.9,
+      "2019": 5635.2,
+      "2020": 6436.0
+    },
+    "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t": {
+      "2010": 326.1,
+      "2011": 363.5,
+      "2012": 378.4,
+      "2013": 325.8,
+      "2014": 320.7,
+      "2015": 313.0,
+      "2016": 335.7,
+      "2017": 352.7,
+      "2018": 360.9,
+      "2019": 472.0,
+      "2020": 568.5
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2010": "<value>",
+      "2011": "<value>",
+      "2012": "<value>",
+      "2013": "<value>",
+      "2014": "<value>",
+      "2015": "<value>",
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anzahl",
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern | 1000 t",
+        "Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg",
+        "Verkaufsverpackungen nach der Sortierung | 1000 t",
+        "Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anzahl']['2010']",
+      "data['Erf. Verkaufsverpack. v. priv. Endverbr. je Einw. | kg']['2015']",
+      "data['Abgabe von Verkaufsverp. n.d. Sort. an das Ausland | 1000 t']['2020']"
+    ]
+  }
+}

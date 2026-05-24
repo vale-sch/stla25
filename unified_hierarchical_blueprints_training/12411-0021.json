@@ -1,0 +1,1773 @@
+{
+  "file_name": "12411-0021.xlsx",
+  "sheet_name": "12411-0021",
+  "title": [
+    "Bevölkerung: Bundesländer, Stichtag zum Quartalsende, Geschlecht",
+    "Fortschreibung des Bevölkerungsstandes",
+    "Bevölkerungsstand (Anzahl)",
+    "Baden-Württemberg Bayern Berlin Brandenburg Bremen Hamburg Hessen Mecklenburg-Vorpommern Niedersachsen Nordrhein-Westfalen Rheinland-Pfalz Saarland Sachsen Sachsen-Anhalt Schleswig-Holstein Stichtag zum Quartalsende Thüringen"
+  ],
+  "footnotes": [
+    "______________",
+    "Ab 30.06.2011: Ergebnisse auf Grundlage des Zensus 2011.",
+    "Ab 30.06.2022: Ergebnisse auf Grundlage des Zensus 2022.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:28:39"
+  ],
+  "data": {
+    "30.06.2020": {
+      "Baden-Württemberg": {
+        "männlich": 5517263.0,
+        "weiblich": 5584728.0,
+        "Insgesamt": 11101991.0
+      },
+      "Bayern": {
+        "männlich": 6506502.0,
+        "weiblich": 6617064.0,
+        "Insgesamt": 13123566.0
+      },
+      "Berlin": {
+        "männlich": 1800981.0,
+        "weiblich": 1861520.0,
+        "Insgesamt": 3662501.0
+      },
+      "Brandenburg": {
+        "männlich": 1245026.0,
+        "weiblich": 1279792.0,
+        "Insgesamt": 2524818.0
+      },
+      "Bremen": {
+        "männlich": 336126.0,
+        "weiblich": 343412.0,
+        "Insgesamt": 679538.0
+      },
+      "Hamburg": {
+        "männlich": 903283.0,
+        "weiblich": 941946.0,
+        "Insgesamt": 1845229.0
+      },
+      "Hessen": {
+        "männlich": 3106246.0,
+        "weiblich": 3182464.0,
+        "Insgesamt": 6288710.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 793332.0,
+        "weiblich": 816035.0,
+        "Insgesamt": 1609367.0
+      },
+      "Niedersachsen": {
+        "männlich": 3948617.0,
+        "weiblich": 4047429.0,
+        "Insgesamt": 7996046.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8799934.0,
+        "weiblich": 9131882.0,
+        "Insgesamt": 17931816.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2022976.0,
+        "weiblich": 2069674.0,
+        "Insgesamt": 4092650.0
+      },
+      "Saarland": {
+        "männlich": 483492.0,
+        "weiblich": 501359.0,
+        "Insgesamt": 984851.0
+      },
+      "Sachsen": {
+        "männlich": 2002467.0,
+        "weiblich": 2060933.0,
+        "Insgesamt": 4063400.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1075730.0,
+        "weiblich": 1110954.0,
+        "Insgesamt": 2186684.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1423711.0,
+        "weiblich": 1482605.0,
+        "Insgesamt": 2906316.0
+      },
+      "Thüringen": {
+        "männlich": 1051812.0,
+        "weiblich": 1073594.0,
+        "Insgesamt": 2125406.0
+      }
+    },
+    "30.09.2020": {
+      "Baden-Württemberg": {
+        "männlich": 5522383.0,
+        "weiblich": 5589113.0,
+        "Insgesamt": 11111496.0
+      },
+      "Bayern": {
+        "männlich": 6514554.0,
+        "weiblich": 6625808.0,
+        "Insgesamt": 13140362.0
+      },
+      "Berlin": {
+        "männlich": 1801583.0,
+        "weiblich": 1861702.0,
+        "Insgesamt": 3663285.0
+      },
+      "Brandenburg": {
+        "männlich": 1247307.0,
+        "weiblich": 1282284.0,
+        "Insgesamt": 2529591.0
+      },
+      "Bremen": {
+        "männlich": 335861.0,
+        "weiblich": 343222.0,
+        "Insgesamt": 679083.0
+      },
+      "Hamburg": {
+        "männlich": 905836.0,
+        "weiblich": 944430.0,
+        "Insgesamt": 1850266.0
+      },
+      "Hessen": {
+        "männlich": 3110745.0,
+        "weiblich": 3185204.0,
+        "Insgesamt": 6295949.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 793887.0,
+        "weiblich": 817004.0,
+        "Insgesamt": 1610891.0
+      },
+      "Niedersachsen": {
+        "männlich": 3953746.0,
+        "weiblich": 4052658.0,
+        "Insgesamt": 8006404.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8802666.0,
+        "weiblich": 9135143.0,
+        "Insgesamt": 17937809.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2025758.0,
+        "weiblich": 2072105.0,
+        "Insgesamt": 4097863.0
+      },
+      "Saarland": {
+        "männlich": 483519.0,
+        "weiblich": 501298.0,
+        "Insgesamt": 984817.0
+      },
+      "Sachsen": {
+        "männlich": 2002520.0,
+        "weiblich": 2061372.0,
+        "Insgesamt": 4063892.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1074680.0,
+        "weiblich": 1109584.0,
+        "Insgesamt": 2184264.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1426460.0,
+        "weiblich": 1484971.0,
+        "Insgesamt": 2911431.0
+      },
+      "Thüringen": {
+        "männlich": 1050786.0,
+        "weiblich": 1072367.0,
+        "Insgesamt": 2123153.0
+      }
+    },
+    "31.12.2020": {
+      "Baden-Württemberg": {
+        "männlich": 5516636.0,
+        "weiblich": 5586407.0,
+        "Insgesamt": 11103043.0
+      },
+      "Bayern": {
+        "männlich": 6512595.0,
+        "weiblich": 6627588.0,
+        "Insgesamt": 13140183.0
+      },
+      "Berlin": {
+        "männlich": 1802038.0,
+        "weiblich": 1862050.0,
+        "Insgesamt": 3664088.0
+      },
+      "Brandenburg": {
+        "männlich": 1248050.0,
+        "weiblich": 1283021.0,
+        "Insgesamt": 2531071.0
+      },
+      "Bremen": {
+        "männlich": 336390.0,
+        "weiblich": 343740.0,
+        "Insgesamt": 680130.0
+      },
+      "Hamburg": {
+        "männlich": 906933.0,
+        "weiblich": 945545.0,
+        "Insgesamt": 1852478.0
+      },
+      "Hessen": {
+        "männlich": 3108408.0,
+        "weiblich": 3184746.0,
+        "Insgesamt": 6293154.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 793537.0,
+        "weiblich": 817237.0,
+        "Insgesamt": 1610774.0
+      },
+      "Niedersachsen": {
+        "männlich": 3951456.0,
+        "weiblich": 4051965.0,
+        "Insgesamt": 8003421.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8794888.0,
+        "weiblich": 9130682.0,
+        "Insgesamt": 17925570.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2026105.0,
+        "weiblich": 2072286.0,
+        "Insgesamt": 4098391.0
+      },
+      "Saarland": {
+        "männlich": 483001.0,
+        "weiblich": 500990.0,
+        "Insgesamt": 983991.0
+      },
+      "Sachsen": {
+        "männlich": 1999026.0,
+        "weiblich": 2057915.0,
+        "Insgesamt": 4056941.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1072595.0,
+        "weiblich": 1108089.0,
+        "Insgesamt": 2180684.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1425649.0,
+        "weiblich": 1485226.0,
+        "Insgesamt": 2910875.0
+      },
+      "Thüringen": {
+        "männlich": 1049212.0,
+        "weiblich": 1071025.0,
+        "Insgesamt": 2120237.0
+      }
+    },
+    "31.03.2021": {
+      "Baden-Württemberg": {
+        "männlich": 5517102.0,
+        "weiblich": 5587058.0,
+        "Insgesamt": 11104160.0
+      },
+      "Bayern": {
+        "männlich": 6514676.0,
+        "weiblich": 6627291.0,
+        "Insgesamt": 13141967.0
+      },
+      "Berlin": {
+        "männlich": 1803622.0,
+        "weiblich": 1863274.0,
+        "Insgesamt": 3666896.0
+      },
+      "Brandenburg": {
+        "männlich": 1246888.0,
+        "weiblich": 1282226.0,
+        "Insgesamt": 2529114.0
+      },
+      "Bremen": {
+        "männlich": 335919.0,
+        "weiblich": 343334.0,
+        "Insgesamt": 679253.0
+      },
+      "Hamburg": {
+        "männlich": 906105.0,
+        "weiblich": 945325.0,
+        "Insgesamt": 1851430.0
+      },
+      "Hessen": {
+        "männlich": 3105810.0,
+        "weiblich": 3181827.0,
+        "Insgesamt": 6287637.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 792761.0,
+        "weiblich": 816479.0,
+        "Insgesamt": 1609240.0
+      },
+      "Niedersachsen": {
+        "männlich": 3954272.0,
+        "weiblich": 4053616.0,
+        "Insgesamt": 8007888.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8787285.0,
+        "weiblich": 9123771.0,
+        "Insgesamt": 17911056.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2027052.0,
+        "weiblich": 2072030.0,
+        "Insgesamt": 4099082.0
+      },
+      "Saarland": {
+        "männlich": 482726.0,
+        "weiblich": 500488.0,
+        "Insgesamt": 983214.0
+      },
+      "Sachsen": {
+        "männlich": 1994764.0,
+        "weiblich": 2053374.0,
+        "Insgesamt": 4048138.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1070205.0,
+        "weiblich": 1105548.0,
+        "Insgesamt": 2175753.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1426124.0,
+        "weiblich": 1485669.0,
+        "Insgesamt": 2911793.0
+      },
+      "Thüringen": {
+        "männlich": 1046517.0,
+        "weiblich": 1068225.0,
+        "Insgesamt": 2114742.0
+      }
+    },
+    "30.06.2021": {
+      "Baden-Württemberg": {
+        "männlich": 5519246.0,
+        "weiblich": 5591049.0,
+        "Insgesamt": 11110295.0
+      },
+      "Bayern": {
+        "männlich": 6521192.0,
+        "weiblich": 6633546.0,
+        "Insgesamt": 13154738.0
+      },
+      "Berlin": {
+        "männlich": 1801882.0,
+        "weiblich": 1862246.0,
+        "Insgesamt": 3664128.0
+      },
+      "Brandenburg": {
+        "männlich": 1248176.0,
+        "weiblich": 1284074.0,
+        "Insgesamt": 2532250.0
+      },
+      "Bremen": {
+        "männlich": 333538.0,
+        "weiblich": 341632.0,
+        "Insgesamt": 675170.0
+      },
+      "Hamburg": {
+        "männlich": 905430.0,
+        "weiblich": 944816.0,
+        "Insgesamt": 1850246.0
+      },
+      "Hessen": {
+        "männlich": 3101789.0,
+        "weiblich": 3179549.0,
+        "Insgesamt": 6281338.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 793513.0,
+        "weiblich": 817410.0,
+        "Insgesamt": 1610923.0
+      },
+      "Niedersachsen": {
+        "männlich": 3957948.0,
+        "weiblich": 4057309.0,
+        "Insgesamt": 8015257.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8784249.0,
+        "weiblich": 9121317.0,
+        "Insgesamt": 17905566.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2027577.0,
+        "weiblich": 2073550.0,
+        "Insgesamt": 4101127.0
+      },
+      "Saarland": {
+        "männlich": 482833.0,
+        "weiblich": 500501.0,
+        "Insgesamt": 983334.0
+      },
+      "Sachsen": {
+        "männlich": 1993117.0,
+        "weiblich": 2051880.0,
+        "Insgesamt": 4044997.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1068703.0,
+        "weiblich": 1103876.0,
+        "Insgesamt": 2172579.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1427556.0,
+        "weiblich": 1487190.0,
+        "Insgesamt": 2914746.0
+      },
+      "Thüringen": {
+        "männlich": 1045319.0,
+        "weiblich": 1067272.0,
+        "Insgesamt": 2112591.0
+      }
+    },
+    "30.09.2021": {
+      "Baden-Württemberg": {
+        "männlich": 5525810.0,
+        "weiblich": 5597583.0,
+        "Insgesamt": 11123393.0
+      },
+      "Bayern": {
+        "männlich": 6532463.0,
+        "weiblich": 6644181.0,
+        "Insgesamt": 13176644.0
+      },
+      "Berlin": {
+        "männlich": 1804432.0,
+        "weiblich": 1865379.0,
+        "Insgesamt": 3669811.0
+      },
+      "Brandenburg": {
+        "männlich": 1250284.0,
+        "weiblich": 1286918.0,
+        "Insgesamt": 2537202.0
+      },
+      "Bremen": {
+        "männlich": 333586.0,
+        "weiblich": 341585.0,
+        "Insgesamt": 675171.0
+      },
+      "Hamburg": {
+        "männlich": 907039.0,
+        "weiblich": 946010.0,
+        "Insgesamt": 1853049.0
+      },
+      "Hessen": {
+        "männlich": 3106553.0,
+        "weiblich": 3183477.0,
+        "Insgesamt": 6290030.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 794078.0,
+        "weiblich": 818388.0,
+        "Insgesamt": 1612466.0
+      },
+      "Niedersachsen": {
+        "männlich": 3963262.0,
+        "weiblich": 4062586.0,
+        "Insgesamt": 8025848.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8791045.0,
+        "weiblich": 9126992.0,
+        "Insgesamt": 17918037.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2030210.0,
+        "weiblich": 2075734.0,
+        "Insgesamt": 4105944.0
+      },
+      "Saarland": {
+        "männlich": 482797.0,
+        "weiblich": 500273.0,
+        "Insgesamt": 983070.0
+      },
+      "Sachsen": {
+        "männlich": 1994390.0,
+        "weiblich": 2052309.0,
+        "Insgesamt": 4046699.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1068651.0,
+        "weiblich": 1103570.0,
+        "Insgesamt": 2172221.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1430689.0,
+        "weiblich": 1490161.0,
+        "Insgesamt": 2920850.0
+      },
+      "Thüringen": {
+        "männlich": 1045265.0,
+        "weiblich": 1066742.0,
+        "Insgesamt": 2112007.0
+      }
+    },
+    "31.12.2021": {
+      "Baden-Württemberg": {
+        "männlich": 5526110.0,
+        "weiblich": 5598532.0,
+        "Insgesamt": 11124642.0
+      },
+      "Bayern": {
+        "männlich": 6532222.0,
+        "weiblich": 6644767.0,
+        "Insgesamt": 13176989.0
+      },
+      "Berlin": {
+        "männlich": 1807826.0,
+        "weiblich": 1869646.0,
+        "Insgesamt": 3677472.0
+      },
+      "Brandenburg": {
+        "männlich": 1250325.0,
+        "weiblich": 1287543.0,
+        "Insgesamt": 2537868.0
+      },
+      "Bremen": {
+        "männlich": 334319.0,
+        "weiblich": 342144.0,
+        "Insgesamt": 676463.0
+      },
+      "Hamburg": {
+        "männlich": 907682.0,
+        "weiblich": 946253.0,
+        "Insgesamt": 1853935.0
+      },
+      "Hessen": {
+        "männlich": 3108589.0,
+        "weiblich": 3186428.0,
+        "Insgesamt": 6295017.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 793443.0,
+        "weiblich": 817717.0,
+        "Insgesamt": 1611160.0
+      },
+      "Niedersachsen": {
+        "männlich": 3962947.0,
+        "weiblich": 4064084.0,
+        "Insgesamt": 8027031.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8795533.0,
+        "weiblich": 9129058.0,
+        "Insgesamt": 17924591.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2030323.0,
+        "weiblich": 2076162.0,
+        "Insgesamt": 4106485.0
+      },
+      "Saarland": {
+        "männlich": 482439.0,
+        "weiblich": 499909.0,
+        "Insgesamt": 982348.0
+      },
+      "Sachsen": {
+        "männlich": 1992884.0,
+        "weiblich": 2050118.0,
+        "Insgesamt": 4043002.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1067143.0,
+        "weiblich": 1102110.0,
+        "Insgesamt": 2169253.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1431064.0,
+        "weiblich": 1490941.0,
+        "Insgesamt": 2922005.0
+      },
+      "Thüringen": {
+        "männlich": 1043936.0,
+        "weiblich": 1064927.0,
+        "Insgesamt": 2108863.0
+      }
+    },
+    "31.03.2022": {
+      "Baden-Württemberg": {
+        "männlich": 5549919.0,
+        "weiblich": 5641794.0,
+        "Insgesamt": 11191713.0
+      },
+      "Bayern": {
+        "männlich": 6566298.0,
+        "weiblich": 6703429.0,
+        "Insgesamt": 13269727.0
+      },
+      "Berlin": {
+        "männlich": 1816063.0,
+        "weiblich": 1885298.0,
+        "Insgesamt": 3701361.0
+      },
+      "Brandenburg": {
+        "männlich": 1253747.0,
+        "weiblich": 1295297.0,
+        "Insgesamt": 2549044.0
+      },
+      "Bremen": {
+        "männlich": 335029.0,
+        "weiblich": 342707.0,
+        "Insgesamt": 677736.0
+      },
+      "Hamburg": {
+        "männlich": 909810.0,
+        "weiblich": 949509.0,
+        "Insgesamt": 1859319.0
+      },
+      "Hessen": {
+        "männlich": 3126229.0,
+        "weiblich": 3218149.0,
+        "Insgesamt": 6344378.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 794538.0,
+        "weiblich": 821010.0,
+        "Insgesamt": 1615548.0
+      },
+      "Niedersachsen": {
+        "männlich": 3979582.0,
+        "weiblich": 4094864.0,
+        "Insgesamt": 8074446.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8824139.0,
+        "weiblich": 9183461.0,
+        "Insgesamt": 18007600.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2039990.0,
+        "weiblich": 2093899.0,
+        "Insgesamt": 4133889.0
+      },
+      "Saarland": {
+        "männlich": 483522.0,
+        "weiblich": 502372.0,
+        "Insgesamt": 985894.0
+      },
+      "Sachsen": {
+        "männlich": 1998311.0,
+        "weiblich": 2062061.0,
+        "Insgesamt": 4060372.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1069112.0,
+        "weiblich": 1106773.0,
+        "Insgesamt": 2175885.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1435254.0,
+        "weiblich": 1499491.0,
+        "Insgesamt": 2934745.0
+      },
+      "Thüringen": {
+        "männlich": 1045123.0,
+        "weiblich": 1068650.0,
+        "Insgesamt": 2113773.0
+      }
+    },
+    "30.06.2022": {
+      "Baden-Württemberg": {
+        "männlich": 5499976.0,
+        "weiblich": 5616696.0,
+        "Insgesamt": 11116672.0
+      },
+      "Bayern": {
+        "männlich": 6448004.0,
+        "weiblich": 6605690.0,
+        "Insgesamt": 13053694.0
+      },
+      "Berlin": {
+        "männlich": 1759980.0,
+        "weiblich": 1841997.0,
+        "Insgesamt": 3601977.0
+      },
+      "Brandenburg": {
+        "männlich": 1244973.0,
+        "weiblich": 1292008.0,
+        "Insgesamt": 2536981.0
+      },
+      "Bremen": {
+        "männlich": 341723.0,
+        "weiblich": 351114.0,
+        "Insgesamt": 692837.0
+      },
+      "Hamburg": {
+        "männlich": 884636.0,
+        "weiblich": 930051.0,
+        "Insgesamt": 1814687.0
+      },
+      "Hessen": {
+        "männlich": 3055909.0,
+        "weiblich": 3157728.0,
+        "Insgesamt": 6213637.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 769268.0,
+        "weiblich": 805014.0,
+        "Insgesamt": 1574282.0
+      },
+      "Niedersachsen": {
+        "männlich": 3915128.0,
+        "weiblich": 4037723.0,
+        "Insgesamt": 7952851.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8777337.0,
+        "weiblich": 9123708.0,
+        "Insgesamt": 17901045.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2019562.0,
+        "weiblich": 2078273.0,
+        "Insgesamt": 4097835.0
+      },
+      "Saarland": {
+        "männlich": 494463.0,
+        "weiblich": 513476.0,
+        "Insgesamt": 1007939.0
+      },
+      "Sachsen": {
+        "männlich": 1983591.0,
+        "weiblich": 2058626.0,
+        "Insgesamt": 4042217.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1050817.0,
+        "weiblich": 1097871.0,
+        "Insgesamt": 2148688.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1429882.0,
+        "weiblich": 1500529.0,
+        "Insgesamt": 2930411.0
+      },
+      "Thüringen": {
+        "männlich": 1041019.0,
+        "weiblich": 1072022.0,
+        "Insgesamt": 2113041.0
+      }
+    },
+    "30.09.2022": {
+      "Baden-Württemberg": {
+        "männlich": 5519811.0,
+        "weiblich": 5630448.0,
+        "Insgesamt": 11150259.0
+      },
+      "Bayern": {
+        "männlich": 6467551.0,
+        "weiblich": 6614492.0,
+        "Insgesamt": 13082043.0
+      },
+      "Berlin": {
+        "männlich": 1765926.0,
+        "weiblich": 1845540.0,
+        "Insgesamt": 3611466.0
+      },
+      "Brandenburg": {
+        "männlich": 1249042.0,
+        "weiblich": 1294919.0,
+        "Insgesamt": 2543961.0
+      },
+      "Bremen": {
+        "männlich": 341680.0,
+        "weiblich": 351286.0,
+        "Insgesamt": 692966.0
+      },
+      "Hamburg": {
+        "männlich": 890026.0,
+        "weiblich": 934949.0,
+        "Insgesamt": 1824975.0
+      },
+      "Hessen": {
+        "männlich": 3064921.0,
+        "weiblich": 3163027.0,
+        "Insgesamt": 6227948.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 770963.0,
+        "weiblich": 806166.0,
+        "Insgesamt": 1577129.0
+      },
+      "Niedersachsen": {
+        "männlich": 3929042.0,
+        "weiblich": 4049124.0,
+        "Insgesamt": 7978166.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8801041.0,
+        "weiblich": 9142397.0,
+        "Insgesamt": 17943438.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2025449.0,
+        "weiblich": 2080835.0,
+        "Insgesamt": 4106284.0
+      },
+      "Saarland": {
+        "männlich": 496187.0,
+        "weiblich": 514802.0,
+        "Insgesamt": 1010989.0
+      },
+      "Sachsen": {
+        "männlich": 1987333.0,
+        "weiblich": 2060055.0,
+        "Insgesamt": 4047388.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1052638.0,
+        "weiblich": 1098935.0,
+        "Insgesamt": 2151573.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1433954.0,
+        "weiblich": 1504103.0,
+        "Insgesamt": 2938057.0
+      },
+      "Thüringen": {
+        "männlich": 1043404.0,
+        "weiblich": 1073865.0,
+        "Insgesamt": 2117269.0
+      }
+    },
+    "31.12.2022": {
+      "Baden-Württemberg": {
+        "männlich": 5531424.0,
+        "weiblich": 5636297.0,
+        "Insgesamt": 11167721.0
+      },
+      "Bayern": {
+        "männlich": 6483452.0,
+        "weiblich": 6621769.0,
+        "Insgesamt": 13105221.0
+      },
+      "Berlin": {
+        "männlich": 1777900.0,
+        "weiblich": 1854953.0,
+        "Insgesamt": 3632853.0
+      },
+      "Brandenburg": {
+        "männlich": 1250710.0,
+        "weiblich": 1294449.0,
+        "Insgesamt": 2545159.0
+      },
+      "Bremen": {
+        "männlich": 343260.0,
+        "weiblich": 352498.0,
+        "Insgesamt": 695758.0
+      },
+      "Hamburg": {
+        "männlich": 894537.0,
+        "weiblich": 938138.0,
+        "Insgesamt": 1832675.0
+      },
+      "Hessen": {
+        "männlich": 3070983.0,
+        "weiblich": 3165950.0,
+        "Insgesamt": 6236933.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 770722.0,
+        "weiblich": 805327.0,
+        "Insgesamt": 1576049.0
+      },
+      "Niedersachsen": {
+        "männlich": 3932399.0,
+        "weiblich": 4050548.0,
+        "Insgesamt": 7982947.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8817109.0,
+        "weiblich": 9147311.0,
+        "Insgesamt": 17964420.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2027947.0,
+        "weiblich": 2080608.0,
+        "Insgesamt": 4108555.0
+      },
+      "Saarland": {
+        "männlich": 496958.0,
+        "weiblich": 514933.0,
+        "Insgesamt": 1011891.0
+      },
+      "Sachsen": {
+        "männlich": 1989950.0,
+        "weiblich": 2060017.0,
+        "Insgesamt": 4049967.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1052706.0,
+        "weiblich": 1097533.0,
+        "Insgesamt": 2150239.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1434715.0,
+        "weiblich": 1504568.0,
+        "Insgesamt": 2939283.0
+      },
+      "Thüringen": {
+        "männlich": 1044933.0,
+        "weiblich": 1073897.0,
+        "Insgesamt": 2118830.0
+      }
+    },
+    "31.03.2023": {
+      "Baden-Württemberg": {
+        "männlich": 5544666.0,
+        "weiblich": 5642641.0,
+        "Insgesamt": 11187307.0
+      },
+      "Bayern": {
+        "männlich": 6497708.0,
+        "weiblich": 6627594.0,
+        "Insgesamt": 13125302.0
+      },
+      "Berlin": {
+        "männlich": 1783748.0,
+        "weiblich": 1858617.0,
+        "Insgesamt": 3642365.0
+      },
+      "Brandenburg": {
+        "männlich": 1251927.0,
+        "weiblich": 1294757.0,
+        "Insgesamt": 2546684.0
+      },
+      "Bremen": {
+        "männlich": 345283.0,
+        "weiblich": 354215.0,
+        "Insgesamt": 699498.0
+      },
+      "Hamburg": {
+        "männlich": 896728.0,
+        "weiblich": 939632.0,
+        "Insgesamt": 1836360.0
+      },
+      "Hessen": {
+        "männlich": 3075870.0,
+        "weiblich": 3167829.0,
+        "Insgesamt": 6243699.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 771068.0,
+        "weiblich": 805270.0,
+        "Insgesamt": 1576338.0
+      },
+      "Niedersachsen": {
+        "männlich": 3936090.0,
+        "weiblich": 4050858.0,
+        "Insgesamt": 7986948.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8824661.0,
+        "weiblich": 9146312.0,
+        "Insgesamt": 17970973.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2031262.0,
+        "weiblich": 2081067.0,
+        "Insgesamt": 4112329.0
+      },
+      "Saarland": {
+        "männlich": 497464.0,
+        "weiblich": 514997.0,
+        "Insgesamt": 1012461.0
+      },
+      "Sachsen": {
+        "männlich": 1991180.0,
+        "weiblich": 2059320.0,
+        "Insgesamt": 4050500.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1051882.0,
+        "weiblich": 1095722.0,
+        "Insgesamt": 2147604.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1437184.0,
+        "weiblich": 1505633.0,
+        "Insgesamt": 2942817.0
+      },
+      "Thüringen": {
+        "männlich": 1044629.0,
+        "weiblich": 1072814.0,
+        "Insgesamt": 2117443.0
+      }
+    },
+    "30.06.2023": {
+      "Baden-Württemberg": {
+        "männlich": 5553849.0,
+        "weiblich": 5647447.0,
+        "Insgesamt": 11201296.0
+      },
+      "Bayern": {
+        "männlich": 6502149.0,
+        "weiblich": 6628814.0,
+        "Insgesamt": 13130963.0
+      },
+      "Berlin": {
+        "männlich": 1788003.0,
+        "weiblich": 1861146.0,
+        "Insgesamt": 3649149.0
+      },
+      "Brandenburg": {
+        "männlich": 1253363.0,
+        "weiblich": 1295241.0,
+        "Insgesamt": 2548604.0
+      },
+      "Bremen": {
+        "männlich": 345267.0,
+        "weiblich": 354037.0,
+        "Insgesamt": 699304.0
+      },
+      "Hamburg": {
+        "männlich": 900198.0,
+        "weiblich": 941370.0,
+        "Insgesamt": 1841568.0
+      },
+      "Hessen": {
+        "männlich": 3079304.0,
+        "weiblich": 3169435.0,
+        "Insgesamt": 6248739.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 771471.0,
+        "weiblich": 805349.0,
+        "Insgesamt": 1576820.0
+      },
+      "Niedersachsen": {
+        "männlich": 3940525.0,
+        "weiblich": 4052952.0,
+        "Insgesamt": 7993477.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8830863.0,
+        "weiblich": 9146468.0,
+        "Insgesamt": 17977331.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2034161.0,
+        "weiblich": 2082207.0,
+        "Insgesamt": 4116368.0
+      },
+      "Saarland": {
+        "männlich": 497648.0,
+        "weiblich": 514681.0,
+        "Insgesamt": 1012329.0
+      },
+      "Sachsen": {
+        "männlich": 1992672.0,
+        "weiblich": 2058793.0,
+        "Insgesamt": 4051465.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1051169.0,
+        "weiblich": 1093875.0,
+        "Insgesamt": 2145044.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1438850.0,
+        "weiblich": 1506509.0,
+        "Insgesamt": 2945359.0
+      },
+      "Thüringen": {
+        "männlich": 1044473.0,
+        "weiblich": 1071940.0,
+        "Insgesamt": 2116413.0
+      }
+    },
+    "30.09.2023": {
+      "Baden-Württemberg": {
+        "männlich": 5565667.0,
+        "weiblich": 5653961.0,
+        "Insgesamt": 11219628.0
+      },
+      "Bayern": {
+        "männlich": 6520186.0,
+        "weiblich": 6639185.0,
+        "Insgesamt": 13159371.0
+      },
+      "Berlin": {
+        "männlich": 1791833.0,
+        "weiblich": 1862980.0,
+        "Insgesamt": 3654813.0
+      },
+      "Brandenburg": {
+        "männlich": 1256514.0,
+        "weiblich": 1296960.0,
+        "Insgesamt": 2553474.0
+      },
+      "Bremen": {
+        "männlich": 346240.0,
+        "weiblich": 354521.0,
+        "Insgesamt": 700761.0
+      },
+      "Hamburg": {
+        "männlich": 903385.0,
+        "weiblich": 943382.0,
+        "Insgesamt": 1846767.0
+      },
+      "Hessen": {
+        "männlich": 3086924.0,
+        "weiblich": 3172749.0,
+        "Insgesamt": 6259673.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 772771.0,
+        "weiblich": 806227.0,
+        "Insgesamt": 1578998.0
+      },
+      "Niedersachsen": {
+        "männlich": 3950066.0,
+        "weiblich": 4057285.0,
+        "Insgesamt": 8007351.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8848391.0,
+        "weiblich": 9154555.0,
+        "Insgesamt": 18002946.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2038908.0,
+        "weiblich": 2084047.0,
+        "Insgesamt": 4122955.0
+      },
+      "Saarland": {
+        "männlich": 498587.0,
+        "weiblich": 514757.0,
+        "Insgesamt": 1013344.0
+      },
+      "Sachsen": {
+        "männlich": 1995238.0,
+        "weiblich": 2058468.0,
+        "Insgesamt": 4053706.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1051991.0,
+        "weiblich": 1093046.0,
+        "Insgesamt": 2145037.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1442128.0,
+        "weiblich": 1508581.0,
+        "Insgesamt": 2950709.0
+      },
+      "Thüringen": {
+        "männlich": 1045021.0,
+        "weiblich": 1071185.0,
+        "Insgesamt": 2116206.0
+      }
+    },
+    "31.12.2023": {
+      "Baden-Württemberg": {
+        "männlich": 5572082.0,
+        "weiblich": 5658658.0,
+        "Insgesamt": 11230740.0
+      },
+      "Bayern": {
+        "männlich": 6531294.0,
+        "weiblich": 6645132.0,
+        "Insgesamt": 13176426.0
+      },
+      "Berlin": {
+        "männlich": 1796409.0,
+        "weiblich": 1865972.0,
+        "Insgesamt": 3662381.0
+      },
+      "Brandenburg": {
+        "männlich": 1257264.0,
+        "weiblich": 1297200.0,
+        "Insgesamt": 2554464.0
+      },
+      "Bremen": {
+        "männlich": 347144.0,
+        "weiblich": 355511.0,
+        "Insgesamt": 702655.0
+      },
+      "Hamburg": {
+        "männlich": 906254.0,
+        "weiblich": 945342.0,
+        "Insgesamt": 1851596.0
+      },
+      "Hessen": {
+        "männlich": 3091353.0,
+        "weiblich": 3176193.0,
+        "Insgesamt": 6267546.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 772662.0,
+        "weiblich": 805379.0,
+        "Insgesamt": 1578041.0
+      },
+      "Niedersachsen": {
+        "männlich": 3951143.0,
+        "weiblich": 4056992.0,
+        "Insgesamt": 8008135.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8859036.0,
+        "weiblich": 9158484.0,
+        "Insgesamt": 18017520.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2040846.0,
+        "weiblich": 2084317.0,
+        "Insgesamt": 4125163.0
+      },
+      "Saarland": {
+        "männlich": 499129.0,
+        "weiblich": 514918.0,
+        "Insgesamt": 1014047.0
+      },
+      "Sachsen": {
+        "männlich": 1996392.0,
+        "weiblich": 2058297.0,
+        "Insgesamt": 4054689.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1052254.0,
+        "weiblich": 1092316.0,
+        "Insgesamt": 2144570.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1443888.0,
+        "weiblich": 1509314.0,
+        "Insgesamt": 2953202.0
+      },
+      "Thüringen": {
+        "männlich": 1044781.0,
+        "weiblich": 1070089.0,
+        "Insgesamt": 2114870.0
+      }
+    },
+    "31.03.2024": {
+      "Baden-Württemberg": {
+        "männlich": 5575532.0,
+        "weiblich": 5659494.0,
+        "Insgesamt": 11235026.0
+      },
+      "Bayern": {
+        "männlich": 6537934.0,
+        "weiblich": 6647588.0,
+        "Insgesamt": 13185522.0
+      },
+      "Berlin": {
+        "männlich": 1799467.0,
+        "weiblich": 1866919.0,
+        "Insgesamt": 3666386.0
+      },
+      "Brandenburg": {
+        "männlich": 1256993.0,
+        "weiblich": 1296795.0,
+        "Insgesamt": 2553788.0
+      },
+      "Bremen": {
+        "männlich": 347423.0,
+        "weiblich": 355463.0,
+        "Insgesamt": 702886.0
+      },
+      "Hamburg": {
+        "männlich": 907990.0,
+        "weiblich": 946647.0,
+        "Insgesamt": 1854637.0
+      },
+      "Hessen": {
+        "männlich": 3094046.0,
+        "weiblich": 3177007.0,
+        "Insgesamt": 6271053.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 771564.0,
+        "weiblich": 804221.0,
+        "Insgesamt": 1575785.0
+      },
+      "Niedersachsen": {
+        "männlich": 3952478.0,
+        "weiblich": 4055811.0,
+        "Insgesamt": 8008289.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8863223.0,
+        "weiblich": 9157074.0,
+        "Insgesamt": 18020297.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2042559.0,
+        "weiblich": 2084381.0,
+        "Insgesamt": 4126940.0
+      },
+      "Saarland": {
+        "männlich": 498995.0,
+        "weiblich": 514422.0,
+        "Insgesamt": 1013417.0
+      },
+      "Sachsen": {
+        "männlich": 1994079.0,
+        "weiblich": 2055287.0,
+        "Insgesamt": 4049366.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1050668.0,
+        "weiblich": 1090553.0,
+        "Insgesamt": 2141221.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1444678.0,
+        "weiblich": 1509808.0,
+        "Insgesamt": 2954486.0
+      },
+      "Thüringen": {
+        "männlich": 1042894.0,
+        "weiblich": 1067931.0,
+        "Insgesamt": 2110825.0
+      }
+    },
+    "30.06.2024": {
+      "Baden-Württemberg": {
+        "männlich": 5578730.0,
+        "weiblich": 5662604.0,
+        "Insgesamt": 11241334.0
+      },
+      "Bayern": {
+        "männlich": 6547529.0,
+        "weiblich": 6654598.0,
+        "Insgesamt": 13202127.0
+      },
+      "Berlin": {
+        "männlich": 1803621.0,
+        "weiblich": 1869362.0,
+        "Insgesamt": 3672983.0
+      },
+      "Brandenburg": {
+        "männlich": 1257651.0,
+        "weiblich": 1297492.0,
+        "Insgesamt": 2555143.0
+      },
+      "Bremen": {
+        "männlich": 347554.0,
+        "weiblich": 355218.0,
+        "Insgesamt": 702772.0
+      },
+      "Hamburg": {
+        "männlich": 909527.0,
+        "weiblich": 947860.0,
+        "Insgesamt": 1857387.0
+      },
+      "Hessen": {
+        "männlich": 3096590.0,
+        "weiblich": 3179462.0,
+        "Insgesamt": 6276052.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 771430.0,
+        "weiblich": 804133.0,
+        "Insgesamt": 1575563.0
+      },
+      "Niedersachsen": {
+        "männlich": 3953937.0,
+        "weiblich": 4056008.0,
+        "Insgesamt": 8009945.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8865770.0,
+        "weiblich": 9157254.0,
+        "Insgesamt": 18023024.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2044032.0,
+        "weiblich": 2085476.0,
+        "Insgesamt": 4129508.0
+      },
+      "Saarland": {
+        "männlich": 498878.0,
+        "weiblich": 514116.0,
+        "Insgesamt": 1012994.0
+      },
+      "Sachsen": {
+        "männlich": 1993388.0,
+        "weiblich": 2053610.0,
+        "Insgesamt": 4046998.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1049865.0,
+        "weiblich": 1089206.0,
+        "Insgesamt": 2139071.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1446604.0,
+        "weiblich": 1511151.0,
+        "Insgesamt": 2957755.0
+      },
+      "Thüringen": {
+        "männlich": 1041509.0,
+        "weiblich": 1066785.0,
+        "Insgesamt": 2108294.0
+      }
+    },
+    "30.09.2024": {
+      "Baden-Württemberg": {
+        "männlich": 5581206.0,
+        "weiblich": 5665720.0,
+        "Insgesamt": 11246926.0
+      },
+      "Bayern": {
+        "männlich": 6555376.0,
+        "weiblich": 6662079.0,
+        "Insgesamt": 13217455.0
+      },
+      "Berlin": {
+        "männlich": 1805516.0,
+        "weiblich": 1870876.0,
+        "Insgesamt": 3676392.0
+      },
+      "Brandenburg": {
+        "männlich": 1258984.0,
+        "weiblich": 1298423.0,
+        "Insgesamt": 2557407.0
+      },
+      "Bremen": {
+        "männlich": 347998.0,
+        "weiblich": 355542.0,
+        "Insgesamt": 703540.0
+      },
+      "Hamburg": {
+        "männlich": 909995.0,
+        "weiblich": 948998.0,
+        "Insgesamt": 1858993.0
+      },
+      "Hessen": {
+        "männlich": 3098553.0,
+        "weiblich": 3180677.0,
+        "Insgesamt": 6279230.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 771418.0,
+        "weiblich": 804185.0,
+        "Insgesamt": 1575603.0
+      },
+      "Niedersachsen": {
+        "männlich": 3954965.0,
+        "weiblich": 4055721.0,
+        "Insgesamt": 8010686.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8872456.0,
+        "weiblich": 9162038.0,
+        "Insgesamt": 18034494.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2045891.0,
+        "weiblich": 2086398.0,
+        "Insgesamt": 4132289.0
+      },
+      "Saarland": {
+        "männlich": 498908.0,
+        "weiblich": 513811.0,
+        "Insgesamt": 1012719.0
+      },
+      "Sachsen": {
+        "männlich": 1993022.0,
+        "weiblich": 2052866.0,
+        "Insgesamt": 4045888.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1049757.0,
+        "weiblich": 1088099.0,
+        "Insgesamt": 2137856.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1449175.0,
+        "weiblich": 1513050.0,
+        "Insgesamt": 2962225.0
+      },
+      "Thüringen": {
+        "männlich": 1039424.0,
+        "weiblich": 1064351.0,
+        "Insgesamt": 2103775.0
+      }
+    },
+    "31.12.2024": {
+      "Baden-Württemberg": {
+        "männlich": 5579498.0,
+        "weiblich": 5666400.0,
+        "Insgesamt": 11245898.0
+      },
+      "Bayern": {
+        "männlich": 6570778.0,
+        "weiblich": 6678150.0,
+        "Insgesamt": 13248928.0
+      },
+      "Berlin": {
+        "männlich": 1810259.0,
+        "weiblich": 1875006.0,
+        "Insgesamt": 3685265.0
+      },
+      "Brandenburg": {
+        "männlich": 1258778.0,
+        "weiblich": 1297969.0,
+        "Insgesamt": 2556747.0
+      },
+      "Bremen": {
+        "männlich": 348661.0,
+        "weiblich": 356220.0,
+        "Insgesamt": 704881.0
+      },
+      "Hamburg": {
+        "männlich": 911888.0,
+        "weiblich": 950677.0,
+        "Insgesamt": 1862565.0
+      },
+      "Hessen": {
+        "männlich": 3098902.0,
+        "weiblich": 3181891.0,
+        "Insgesamt": 6280793.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 770320.0,
+        "weiblich": 803277.0,
+        "Insgesamt": 1573597.0
+      },
+      "Niedersachsen": {
+        "männlich": 3951701.0,
+        "weiblich": 4052788.0,
+        "Insgesamt": 8004489.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8872464.0,
+        "weiblich": 9161990.0,
+        "Insgesamt": 18034454.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2044395.0,
+        "weiblich": 2085174.0,
+        "Insgesamt": 4129569.0
+      },
+      "Saarland": {
+        "männlich": 498644.0,
+        "weiblich": 513497.0,
+        "Insgesamt": 1012141.0
+      },
+      "Sachsen": {
+        "männlich": 1991007.0,
+        "weiblich": 2051415.0,
+        "Insgesamt": 4042422.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1048654.0,
+        "weiblich": 1086943.0,
+        "Insgesamt": 2135597.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1447902.0,
+        "weiblich": 1511615.0,
+        "Insgesamt": 2959517.0
+      },
+      "Thüringen": {
+        "männlich": 1037850.0,
+        "weiblich": 1062427.0,
+        "Insgesamt": 2100277.0
+      }
+    },
+    "31.03.2025": {
+      "Baden-Württemberg": {
+        "männlich": 5577636.0,
+        "weiblich": 5663445.0,
+        "Insgesamt": 11241081.0
+      },
+      "Bayern": {
+        "männlich": 6569682.0,
+        "weiblich": 6675670.0,
+        "Insgesamt": 13245352.0
+      },
+      "Berlin": {
+        "männlich": 1812085.0,
+        "weiblich": 1876377.0,
+        "Insgesamt": 3688462.0
+      },
+      "Brandenburg": {
+        "männlich": 1257420.0,
+        "weiblich": 1296881.0,
+        "Insgesamt": 2554301.0
+      },
+      "Bremen": {
+        "männlich": 349002.0,
+        "weiblich": 356276.0,
+        "Insgesamt": 705278.0
+      },
+      "Hamburg": {
+        "männlich": 912744.0,
+        "weiblich": 951240.0,
+        "Insgesamt": 1863984.0
+      },
+      "Hessen": {
+        "männlich": 3098584.0,
+        "weiblich": 3180172.0,
+        "Insgesamt": 6278756.0
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": 768899.0,
+        "weiblich": 801918.0,
+        "Insgesamt": 1570817.0
+      },
+      "Niedersachsen": {
+        "männlich": 3950906.0,
+        "weiblich": 4049574.0,
+        "Insgesamt": 8000480.0
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": 8865863.0,
+        "weiblich": 9152947.0,
+        "Insgesamt": 18018810.0
+      },
+      "Rheinland-Pfalz": {
+        "männlich": 2041894.0,
+        "weiblich": 2082646.0,
+        "Insgesamt": 4124540.0
+      },
+      "Saarland": {
+        "männlich": 497884.0,
+        "weiblich": 512517.0,
+        "Insgesamt": 1010401.0
+      },
+      "Sachsen": {
+        "männlich": 1986242.0,
+        "weiblich": 2046693.0,
+        "Insgesamt": 4032935.0
+      },
+      "Sachsen-Anhalt": {
+        "männlich": 1045909.0,
+        "weiblich": 1084078.0,
+        "Insgesamt": 2129987.0
+      },
+      "Schleswig-Holstein": {
+        "männlich": 1447365.0,
+        "weiblich": 1510851.0,
+        "Insgesamt": 2958216.0
+      },
+      "Thüringen": {
+        "männlich": 1034588.0,
+        "weiblich": 1059042.0,
+        "Insgesamt": 2093630.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baden-Württemberg": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Bayern": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Berlin": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Brandenburg": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Bremen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Hamburg": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Hessen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Mecklenburg-Vorpommern": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Niedersachsen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Nordrhein-Westfalen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Rheinland-Pfalz": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Saarland": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Sachsen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Sachsen-Anhalt": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Schleswig-Holstein": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Thüringen": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 20,
+      "total_count": 20,
+      "sampled_headers": [
+        "30.06.2020",
+        "30.09.2020",
+        "31.12.2020",
+        "31.03.2021",
+        "30.06.2021",
+        "30.09.2021",
+        "31.12.2021",
+        "31.03.2022",
+        "30.06.2022",
+        "30.09.2022",
+        "31.12.2022",
+        "31.03.2023",
+        "30.06.2023",
+        "30.09.2023",
+        "31.12.2023",
+        "31.03.2024",
+        "30.06.2024",
+        "30.09.2024",
+        "31.12.2024",
+        "31.03.2025"
+      ]
+    },
+    "example_access_paths": [
+      "data['30.06.2020']['Baden-Württemberg']['männlich']",
+      "data['31.12.2022']['Niedersachsen']['männlich']",
+      "data['31.03.2025']['Thüringen']['Insgesamt']"
+    ]
+  }
+}

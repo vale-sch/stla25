@@ -1,0 +1,1943 @@
+{
+  "file_name": "12411-0012.xlsx",
+  "sheet_name": "12411-0012",
+  "title": [
+    "Bevölkerung: Bundesländer, Stichtag, Altersjahre",
+    "Fortschreibung des Bevölkerungsstandes",
+    "Bevölkerungsstand (Anzahl)",
+    "Altersjahre Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "Berlin: bis 1989 nur Berlin-West.",
+    "Neue Länder ab 1990.",
+    "Ab 2011: Ergebnisse auf Grundlage des Zensus 2011.",
+    "Ab 2022: Ergebnisse auf Grundlage des Zensus 2022.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:28:04"
+  ],
+  "data": {
+    "31.12.2024 | unter 1 Jahr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 96976.0,
+        "Bayern": 114224.0,
+        "Berlin": 32889.0,
+        "Brandenburg": 15288.0,
+        "Bremen": 6031.0,
+        "Hamburg": 16995.0,
+        "Hessen": 52868.0,
+        "Mecklenburg-Vorpommern": 9141.0,
+        "Niedersachsen": 65467.0,
+        "Nordrhein-Westfalen": 151633.0,
+        "Rheinland-Pfalz": 33674.0,
+        "Saarland": 7543.0,
+        "Sachsen": 24637.0,
+        "Sachsen-Anhalt": 12459.0,
+        "Schleswig-Holstein": 21788.0,
+        "Thüringen": 11767.0
+      }
+    },
+    "31.12.2024 | 1-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 99700.0,
+        "Bayern": 118111.0,
+        "Berlin": 33368.0,
+        "Brandenburg": 16679.0,
+        "Bremen": 6464.0,
+        "Hamburg": 17785.0,
+        "Hessen": 54325.0,
+        "Mecklenburg-Vorpommern": 9930.0,
+        "Niedersachsen": 68255.0,
+        "Nordrhein-Westfalen": 156772.0,
+        "Rheinland-Pfalz": 35274.0,
+        "Saarland": 7917.0,
+        "Sachsen": 26518.0,
+        "Sachsen-Anhalt": 13844.0,
+        "Schleswig-Holstein": 22945.0,
+        "Thüringen": 13053.0
+      }
+    },
+    "31.12.2024 | 2-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 106205.0,
+        "Bayern": 125296.0,
+        "Berlin": 33379.0,
+        "Brandenburg": 18709.0,
+        "Bremen": 6522.0,
+        "Hamburg": 17962.0,
+        "Hessen": 57262.0,
+        "Mecklenburg-Vorpommern": 11008.0,
+        "Niedersachsen": 72594.0,
+        "Nordrhein-Westfalen": 165651.0,
+        "Rheinland-Pfalz": 37582.0,
+        "Saarland": 8131.0,
+        "Sachsen": 29649.0,
+        "Sachsen-Anhalt": 14925.0,
+        "Schleswig-Holstein": 24898.0,
+        "Thüringen": 14389.0
+      }
+    },
+    "31.12.2024 | 3-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 116143.0,
+        "Bayern": 133553.0,
+        "Berlin": 35450.0,
+        "Brandenburg": 21093.0,
+        "Bremen": 7108.0,
+        "Hamburg": 18733.0,
+        "Hessen": 60379.0,
+        "Mecklenburg-Vorpommern": 12096.0,
+        "Niedersachsen": 77072.0,
+        "Nordrhein-Westfalen": 174812.0,
+        "Rheinland-Pfalz": 39842.0,
+        "Saarland": 8957.0,
+        "Sachsen": 33019.0,
+        "Sachsen-Anhalt": 16252.0,
+        "Schleswig-Holstein": 26602.0,
+        "Thüringen": 15919.0
+      }
+    },
+    "31.12.2024 | 4-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 111382.0,
+        "Bayern": 129367.0,
+        "Berlin": 34702.0,
+        "Brandenburg": 21660.0,
+        "Bremen": 7103.0,
+        "Hamburg": 17966.0,
+        "Hessen": 59245.0,
+        "Mecklenburg-Vorpommern": 12372.0,
+        "Niedersachsen": 75963.0,
+        "Nordrhein-Westfalen": 172021.0,
+        "Rheinland-Pfalz": 39275.0,
+        "Saarland": 8782.0,
+        "Sachsen": 34067.0,
+        "Sachsen-Anhalt": 16792.0,
+        "Schleswig-Holstein": 26312.0,
+        "Thüringen": 16607.0
+      }
+    },
+    "31.12.2024 | 5-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 111762.0,
+        "Bayern": 129084.0,
+        "Berlin": 34656.0,
+        "Brandenburg": 22800.0,
+        "Bremen": 7450.0,
+        "Hamburg": 18156.0,
+        "Hessen": 60006.0,
+        "Mecklenburg-Vorpommern": 13124.0,
+        "Niedersachsen": 77123.0,
+        "Nordrhein-Westfalen": 173344.0,
+        "Rheinland-Pfalz": 39301.0,
+        "Saarland": 8824.0,
+        "Sachsen": 35500.0,
+        "Sachsen-Anhalt": 17240.0,
+        "Schleswig-Holstein": 26794.0,
+        "Thüringen": 17378.0
+      }
+    },
+    "31.12.2024 | 6-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 112972.0,
+        "Bayern": 129134.0,
+        "Berlin": 34649.0,
+        "Brandenburg": 24079.0,
+        "Bremen": 7369.0,
+        "Hamburg": 18254.0,
+        "Hessen": 61391.0,
+        "Mecklenburg-Vorpommern": 13684.0,
+        "Niedersachsen": 77818.0,
+        "Nordrhein-Westfalen": 177023.0,
+        "Rheinland-Pfalz": 40086.0,
+        "Saarland": 8871.0,
+        "Sachsen": 37072.0,
+        "Sachsen-Anhalt": 18132.0,
+        "Schleswig-Holstein": 27661.0,
+        "Thüringen": 18228.0
+      }
+    },
+    "31.12.2024 | 7-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 113025.0,
+        "Bayern": 130153.0,
+        "Berlin": 34961.0,
+        "Brandenburg": 25019.0,
+        "Bremen": 7307.0,
+        "Hamburg": 18488.0,
+        "Hessen": 61677.0,
+        "Mecklenburg-Vorpommern": 13860.0,
+        "Niedersachsen": 78654.0,
+        "Nordrhein-Westfalen": 178113.0,
+        "Rheinland-Pfalz": 40825.0,
+        "Saarland": 9291.0,
+        "Sachsen": 38616.0,
+        "Sachsen-Anhalt": 18959.0,
+        "Schleswig-Holstein": 28053.0,
+        "Thüringen": 19017.0
+      }
+    },
+    "31.12.2024 | 8-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 113141.0,
+        "Bayern": 130118.0,
+        "Berlin": 35735.0,
+        "Brandenburg": 25720.0,
+        "Bremen": 7161.0,
+        "Hamburg": 18587.0,
+        "Hessen": 62703.0,
+        "Mecklenburg-Vorpommern": 14333.0,
+        "Niedersachsen": 79251.0,
+        "Nordrhein-Westfalen": 180095.0,
+        "Rheinland-Pfalz": 41222.0,
+        "Saarland": 9266.0,
+        "Sachsen": 39690.0,
+        "Sachsen-Anhalt": 19288.0,
+        "Schleswig-Holstein": 28494.0,
+        "Thüringen": 19606.0
+      }
+    },
+    "31.12.2024 | 9-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 110434.0,
+        "Bayern": 126604.0,
+        "Berlin": 34955.0,
+        "Brandenburg": 24559.0,
+        "Bremen": 6899.0,
+        "Hamburg": 17950.0,
+        "Hessen": 61157.0,
+        "Mecklenburg-Vorpommern": 14560.0,
+        "Niedersachsen": 76521.0,
+        "Nordrhein-Westfalen": 174757.0,
+        "Rheinland-Pfalz": 39583.0,
+        "Saarland": 8818.0,
+        "Sachsen": 39125.0,
+        "Sachsen-Anhalt": 18854.0,
+        "Schleswig-Holstein": 27685.0,
+        "Thüringen": 19712.0
+      }
+    },
+    "31.12.2024 | 10-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 108668.0,
+        "Bayern": 125029.0,
+        "Berlin": 34739.0,
+        "Brandenburg": 25261.0,
+        "Bremen": 6888.0,
+        "Hamburg": 17837.0,
+        "Hessen": 60163.0,
+        "Mecklenburg-Vorpommern": 14448.0,
+        "Niedersachsen": 76532.0,
+        "Nordrhein-Westfalen": 173127.0,
+        "Rheinland-Pfalz": 39289.0,
+        "Saarland": 8892.0,
+        "Sachsen": 39351.0,
+        "Sachsen-Anhalt": 19311.0,
+        "Schleswig-Holstein": 27887.0,
+        "Thüringen": 19942.0
+      }
+    },
+    "31.12.2024 | 11-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 106034.0,
+        "Bayern": 121826.0,
+        "Berlin": 33345.0,
+        "Brandenburg": 24095.0,
+        "Bremen": 6483.0,
+        "Hamburg": 16903.0,
+        "Hessen": 58390.0,
+        "Mecklenburg-Vorpommern": 14115.0,
+        "Niedersachsen": 73417.0,
+        "Nordrhein-Westfalen": 166591.0,
+        "Rheinland-Pfalz": 37978.0,
+        "Saarland": 8380.0,
+        "Sachsen": 38335.0,
+        "Sachsen-Anhalt": 18709.0,
+        "Schleswig-Holstein": 26732.0,
+        "Thüringen": 19673.0
+      }
+    },
+    "31.12.2024 | 12-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 105117.0,
+        "Bayern": 120850.0,
+        "Berlin": 33371.0,
+        "Brandenburg": 24574.0,
+        "Bremen": 6463.0,
+        "Hamburg": 16885.0,
+        "Hessen": 58578.0,
+        "Mecklenburg-Vorpommern": 14331.0,
+        "Niedersachsen": 73689.0,
+        "Nordrhein-Westfalen": 167863.0,
+        "Rheinland-Pfalz": 37317.0,
+        "Saarland": 8448.0,
+        "Sachsen": 38556.0,
+        "Sachsen-Anhalt": 18966.0,
+        "Schleswig-Holstein": 27202.0,
+        "Thüringen": 19530.0
+      }
+    },
+    "31.12.2024 | 13-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 103821.0,
+        "Bayern": 117842.0,
+        "Berlin": 32392.0,
+        "Brandenburg": 24030.0,
+        "Bremen": 6306.0,
+        "Hamburg": 16377.0,
+        "Hessen": 58690.0,
+        "Mecklenburg-Vorpommern": 14410.0,
+        "Niedersachsen": 72368.0,
+        "Nordrhein-Westfalen": 164815.0,
+        "Rheinland-Pfalz": 37377.0,
+        "Saarland": 8726.0,
+        "Sachsen": 38218.0,
+        "Sachsen-Anhalt": 18758.0,
+        "Schleswig-Holstein": 26610.0,
+        "Thüringen": 19321.0
+      }
+    },
+    "31.12.2024 | 14-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 106426.0,
+        "Bayern": 120040.0,
+        "Berlin": 32827.0,
+        "Brandenburg": 24780.0,
+        "Bremen": 6393.0,
+        "Hamburg": 16759.0,
+        "Hessen": 59774.0,
+        "Mecklenburg-Vorpommern": 14900.0,
+        "Niedersachsen": 75133.0,
+        "Nordrhein-Westfalen": 169657.0,
+        "Rheinland-Pfalz": 37981.0,
+        "Saarland": 8706.0,
+        "Sachsen": 38862.0,
+        "Sachsen-Anhalt": 19171.0,
+        "Schleswig-Holstein": 27934.0,
+        "Thüringen": 19687.0
+      }
+    },
+    "31.12.2024 | 15-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 105547.0,
+        "Bayern": 118818.0,
+        "Berlin": 32447.0,
+        "Brandenburg": 24039.0,
+        "Bremen": 6578.0,
+        "Hamburg": 16420.0,
+        "Hessen": 59305.0,
+        "Mecklenburg-Vorpommern": 14624.0,
+        "Niedersachsen": 74390.0,
+        "Nordrhein-Westfalen": 167698.0,
+        "Rheinland-Pfalz": 37310.0,
+        "Saarland": 8729.0,
+        "Sachsen": 37838.0,
+        "Sachsen-Anhalt": 19003.0,
+        "Schleswig-Holstein": 27678.0,
+        "Thüringen": 19033.0
+      }
+    },
+    "31.12.2024 | 16-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 108631.0,
+        "Bayern": 122284.0,
+        "Berlin": 32922.0,
+        "Brandenburg": 24703.0,
+        "Bremen": 6617.0,
+        "Hamburg": 17050.0,
+        "Hessen": 60544.0,
+        "Mecklenburg-Vorpommern": 14704.0,
+        "Niedersachsen": 76761.0,
+        "Nordrhein-Westfalen": 174358.0,
+        "Rheinland-Pfalz": 38875.0,
+        "Saarland": 8981.0,
+        "Sachsen": 38486.0,
+        "Sachsen-Anhalt": 19600.0,
+        "Schleswig-Holstein": 28373.0,
+        "Thüringen": 19452.0
+      }
+    },
+    "31.12.2024 | 17-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 109283.0,
+        "Bayern": 122960.0,
+        "Berlin": 32812.0,
+        "Brandenburg": 24009.0,
+        "Bremen": 6984.0,
+        "Hamburg": 17131.0,
+        "Hessen": 61108.0,
+        "Mecklenburg-Vorpommern": 14301.0,
+        "Niedersachsen": 77509.0,
+        "Nordrhein-Westfalen": 175176.0,
+        "Rheinland-Pfalz": 38885.0,
+        "Saarland": 8898.0,
+        "Sachsen": 37446.0,
+        "Sachsen-Anhalt": 19031.0,
+        "Schleswig-Holstein": 28787.0,
+        "Thüringen": 19029.0
+      }
+    },
+    "31.12.2024 | 18-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 110789.0,
+        "Bayern": 123115.0,
+        "Berlin": 33054.0,
+        "Brandenburg": 22688.0,
+        "Bremen": 7149.0,
+        "Hamburg": 17504.0,
+        "Hessen": 61529.0,
+        "Mecklenburg-Vorpommern": 14109.0,
+        "Niedersachsen": 78128.0,
+        "Nordrhein-Westfalen": 175094.0,
+        "Rheinland-Pfalz": 38560.0,
+        "Saarland": 8977.0,
+        "Sachsen": 36647.0,
+        "Sachsen-Anhalt": 18653.0,
+        "Schleswig-Holstein": 28792.0,
+        "Thüringen": 18113.0
+      }
+    },
+    "31.12.2024 | 19-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 116142.0,
+        "Bayern": 129307.0,
+        "Berlin": 34568.0,
+        "Brandenburg": 21875.0,
+        "Bremen": 7424.0,
+        "Hamburg": 18334.0,
+        "Hessen": 64436.0,
+        "Mecklenburg-Vorpommern": 13670.0,
+        "Niedersachsen": 79878.0,
+        "Nordrhein-Westfalen": 179006.0,
+        "Rheinland-Pfalz": 39307.0,
+        "Saarland": 9333.0,
+        "Sachsen": 38090.0,
+        "Sachsen-Anhalt": 19023.0,
+        "Schleswig-Holstein": 28815.0,
+        "Thüringen": 18791.0
+      }
+    },
+    "31.12.2024 | 20-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 120517.0,
+        "Bayern": 134351.0,
+        "Berlin": 36756.0,
+        "Brandenburg": 21561.0,
+        "Bremen": 7857.0,
+        "Hamburg": 19351.0,
+        "Hessen": 65826.0,
+        "Mecklenburg-Vorpommern": 14116.0,
+        "Niedersachsen": 80889.0,
+        "Nordrhein-Westfalen": 185305.0,
+        "Rheinland-Pfalz": 40357.0,
+        "Saarland": 9393.0,
+        "Sachsen": 39004.0,
+        "Sachsen-Anhalt": 19119.0,
+        "Schleswig-Holstein": 29390.0,
+        "Thüringen": 19524.0
+      }
+    },
+    "31.12.2024 | 21-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 121244.0,
+        "Bayern": 134375.0,
+        "Berlin": 37055.0,
+        "Brandenburg": 20629.0,
+        "Bremen": 8254.0,
+        "Hamburg": 19996.0,
+        "Hessen": 64400.0,
+        "Mecklenburg-Vorpommern": 13232.0,
+        "Niedersachsen": 78685.0,
+        "Nordrhein-Westfalen": 185366.0,
+        "Rheinland-Pfalz": 39810.0,
+        "Saarland": 9391.0,
+        "Sachsen": 37357.0,
+        "Sachsen-Anhalt": 17913.0,
+        "Schleswig-Holstein": 28520.0,
+        "Thüringen": 18680.0
+      }
+    },
+    "31.12.2024 | 22-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 123965.0,
+        "Bayern": 138099.0,
+        "Berlin": 39616.0,
+        "Brandenburg": 20260.0,
+        "Bremen": 8347.0,
+        "Hamburg": 21061.0,
+        "Hessen": 66006.0,
+        "Mecklenburg-Vorpommern": 13303.0,
+        "Niedersachsen": 81294.0,
+        "Nordrhein-Westfalen": 191311.0,
+        "Rheinland-Pfalz": 40645.0,
+        "Saarland": 9597.0,
+        "Sachsen": 37874.0,
+        "Sachsen-Anhalt": 18689.0,
+        "Schleswig-Holstein": 28928.0,
+        "Thüringen": 18847.0
+      }
+    },
+    "31.12.2024 | 23-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 127669.0,
+        "Bayern": 144063.0,
+        "Berlin": 42856.0,
+        "Brandenburg": 20312.0,
+        "Bremen": 9066.0,
+        "Hamburg": 22997.0,
+        "Hessen": 69029.0,
+        "Mecklenburg-Vorpommern": 13677.0,
+        "Niedersachsen": 85042.0,
+        "Nordrhein-Westfalen": 198660.0,
+        "Rheinland-Pfalz": 42176.0,
+        "Saarland": 10005.0,
+        "Sachsen": 39136.0,
+        "Sachsen-Anhalt": 19344.0,
+        "Schleswig-Holstein": 29886.0,
+        "Thüringen": 19605.0
+      }
+    },
+    "31.12.2024 | 24-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 135418.0,
+        "Bayern": 154756.0,
+        "Berlin": 47688.0,
+        "Brandenburg": 21086.0,
+        "Bremen": 9922.0,
+        "Hamburg": 25541.0,
+        "Hessen": 73507.0,
+        "Mecklenburg-Vorpommern": 14210.0,
+        "Niedersachsen": 90223.0,
+        "Nordrhein-Westfalen": 211072.0,
+        "Rheinland-Pfalz": 45242.0,
+        "Saarland": 10750.0,
+        "Sachsen": 41334.0,
+        "Sachsen-Anhalt": 20085.0,
+        "Schleswig-Holstein": 31759.0,
+        "Thüringen": 19967.0
+      }
+    },
+    "31.12.2024 | 25-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 137206.0,
+        "Bayern": 159128.0,
+        "Berlin": 50190.0,
+        "Brandenburg": 20499.0,
+        "Bremen": 10512.0,
+        "Hamburg": 27022.0,
+        "Hessen": 75367.0,
+        "Mecklenburg-Vorpommern": 13496.0,
+        "Niedersachsen": 91400.0,
+        "Nordrhein-Westfalen": 215058.0,
+        "Rheinland-Pfalz": 45896.0,
+        "Saarland": 10972.0,
+        "Sachsen": 40214.0,
+        "Sachsen-Anhalt": 19592.0,
+        "Schleswig-Holstein": 32463.0,
+        "Thüringen": 19448.0
+      }
+    },
+    "31.12.2024 | 26-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 140751.0,
+        "Bayern": 166216.0,
+        "Berlin": 53417.0,
+        "Brandenburg": 20318.0,
+        "Bremen": 10790.0,
+        "Hamburg": 29095.0,
+        "Hessen": 77558.0,
+        "Mecklenburg-Vorpommern": 13139.0,
+        "Niedersachsen": 93926.0,
+        "Nordrhein-Westfalen": 221279.0,
+        "Rheinland-Pfalz": 47419.0,
+        "Saarland": 11060.0,
+        "Sachsen": 39077.0,
+        "Sachsen-Anhalt": 18961.0,
+        "Schleswig-Holstein": 32464.0,
+        "Thüringen": 18875.0
+      }
+    },
+    "31.12.2024 | 27-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 145217.0,
+        "Bayern": 169826.0,
+        "Berlin": 56634.0,
+        "Brandenburg": 19598.0,
+        "Bremen": 10845.0,
+        "Hamburg": 30713.0,
+        "Hessen": 80472.0,
+        "Mecklenburg-Vorpommern": 13000.0,
+        "Niedersachsen": 96255.0,
+        "Nordrhein-Westfalen": 228428.0,
+        "Rheinland-Pfalz": 48498.0,
+        "Saarland": 11754.0,
+        "Sachsen": 38772.0,
+        "Sachsen-Anhalt": 18472.0,
+        "Schleswig-Holstein": 33100.0,
+        "Thüringen": 18710.0
+      }
+    },
+    "31.12.2024 | 28-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 142410.0,
+        "Bayern": 167139.0,
+        "Berlin": 57018.0,
+        "Brandenburg": 18967.0,
+        "Bremen": 10603.0,
+        "Hamburg": 30185.0,
+        "Hessen": 78433.0,
+        "Mecklenburg-Vorpommern": 12021.0,
+        "Niedersachsen": 93973.0,
+        "Nordrhein-Westfalen": 225731.0,
+        "Rheinland-Pfalz": 48072.0,
+        "Saarland": 11783.0,
+        "Sachsen": 37071.0,
+        "Sachsen-Anhalt": 17349.0,
+        "Schleswig-Holstein": 32906.0,
+        "Thüringen": 17340.0
+      }
+    },
+    "31.12.2024 | 29-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 141111.0,
+        "Bayern": 165332.0,
+        "Berlin": 57478.0,
+        "Brandenburg": 17958.0,
+        "Bremen": 10354.0,
+        "Hamburg": 29625.0,
+        "Hessen": 77272.0,
+        "Mecklenburg-Vorpommern": 11003.0,
+        "Niedersachsen": 91940.0,
+        "Nordrhein-Westfalen": 221490.0,
+        "Rheinland-Pfalz": 47258.0,
+        "Saarland": 11457.0,
+        "Sachsen": 34379.0,
+        "Sachsen-Anhalt": 16217.0,
+        "Schleswig-Holstein": 31866.0,
+        "Thüringen": 16150.0
+      }
+    },
+    "31.12.2024 | 30-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 142604.0,
+        "Bayern": 166411.0,
+        "Berlin": 57970.0,
+        "Brandenburg": 17454.0,
+        "Bremen": 10123.0,
+        "Hamburg": 30066.0,
+        "Hessen": 78253.0,
+        "Mecklenburg-Vorpommern": 10505.0,
+        "Niedersachsen": 93386.0,
+        "Nordrhein-Westfalen": 225107.0,
+        "Rheinland-Pfalz": 48202.0,
+        "Saarland": 11893.0,
+        "Sachsen": 33173.0,
+        "Sachsen-Anhalt": 15534.0,
+        "Schleswig-Holstein": 32462.0,
+        "Thüringen": 15145.0
+      }
+    },
+    "31.12.2024 | 31-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 145800.0,
+        "Bayern": 172148.0,
+        "Berlin": 58661.0,
+        "Brandenburg": 17717.0,
+        "Bremen": 10170.0,
+        "Hamburg": 30076.0,
+        "Hessen": 79807.0,
+        "Mecklenburg-Vorpommern": 10885.0,
+        "Niedersachsen": 96402.0,
+        "Nordrhein-Westfalen": 232181.0,
+        "Rheinland-Pfalz": 50609.0,
+        "Saarland": 12396.0,
+        "Sachsen": 33641.0,
+        "Sachsen-Anhalt": 15709.0,
+        "Schleswig-Holstein": 33556.0,
+        "Thüringen": 15431.0
+      }
+    },
+    "31.12.2024 | 32-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 147810.0,
+        "Bayern": 175378.0,
+        "Berlin": 58858.0,
+        "Brandenburg": 19030.0,
+        "Bremen": 10020.0,
+        "Hamburg": 29583.0,
+        "Hessen": 80884.0,
+        "Mecklenburg-Vorpommern": 11638.0,
+        "Niedersachsen": 97864.0,
+        "Nordrhein-Westfalen": 235771.0,
+        "Rheinland-Pfalz": 51681.0,
+        "Saarland": 12728.0,
+        "Sachsen": 34483.0,
+        "Sachsen-Anhalt": 16928.0,
+        "Schleswig-Holstein": 34236.0,
+        "Thüringen": 16498.0
+      }
+    },
+    "31.12.2024 | 33-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150187.0,
+        "Bayern": 178467.0,
+        "Berlin": 59516.0,
+        "Brandenburg": 21807.0,
+        "Bremen": 9980.0,
+        "Hamburg": 29998.0,
+        "Hessen": 82478.0,
+        "Mecklenburg-Vorpommern": 13108.0,
+        "Niedersachsen": 98879.0,
+        "Nordrhein-Westfalen": 238842.0,
+        "Rheinland-Pfalz": 52686.0,
+        "Saarland": 12962.0,
+        "Sachsen": 38748.0,
+        "Sachsen-Anhalt": 18873.0,
+        "Schleswig-Holstein": 35402.0,
+        "Thüringen": 18576.0
+      }
+    },
+    "31.12.2024 | 34-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 156964.0,
+        "Bayern": 186923.0,
+        "Berlin": 66216.0,
+        "Brandenburg": 31235.0,
+        "Bremen": 10281.0,
+        "Hamburg": 31376.0,
+        "Hessen": 86639.0,
+        "Mecklenburg-Vorpommern": 19348.0,
+        "Niedersachsen": 103624.0,
+        "Nordrhein-Westfalen": 247420.0,
+        "Rheinland-Pfalz": 55252.0,
+        "Saarland": 13368.0,
+        "Sachsen": 53261.0,
+        "Sachsen-Anhalt": 26609.0,
+        "Schleswig-Holstein": 37725.0,
+        "Thüringen": 25646.0
+      }
+    },
+    "31.12.2024 | 35-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 153927.0,
+        "Bayern": 182733.0,
+        "Berlin": 65151.0,
+        "Brandenburg": 33762.0,
+        "Bremen": 10172.0,
+        "Hamburg": 30381.0,
+        "Hessen": 85478.0,
+        "Mecklenburg-Vorpommern": 20431.0,
+        "Niedersachsen": 102400.0,
+        "Nordrhein-Westfalen": 241309.0,
+        "Rheinland-Pfalz": 54146.0,
+        "Saarland": 13081.0,
+        "Sachsen": 55429.0,
+        "Sachsen-Anhalt": 27680.0,
+        "Schleswig-Holstein": 36908.0,
+        "Thüringen": 26332.0
+      }
+    },
+    "31.12.2024 | 36-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 156887.0,
+        "Bayern": 186544.0,
+        "Berlin": 65175.0,
+        "Brandenburg": 35491.0,
+        "Bremen": 10062.0,
+        "Hamburg": 30346.0,
+        "Hessen": 86755.0,
+        "Mecklenburg-Vorpommern": 21584.0,
+        "Niedersachsen": 104776.0,
+        "Nordrhein-Westfalen": 246070.0,
+        "Rheinland-Pfalz": 55691.0,
+        "Saarland": 13414.0,
+        "Sachsen": 57236.0,
+        "Sachsen-Anhalt": 28798.0,
+        "Schleswig-Holstein": 38466.0,
+        "Thüringen": 28203.0
+      }
+    },
+    "31.12.2024 | 37-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 151122.0,
+        "Bayern": 181174.0,
+        "Berlin": 63575.0,
+        "Brandenburg": 36305.0,
+        "Bremen": 9674.0,
+        "Hamburg": 29324.0,
+        "Hessen": 84686.0,
+        "Mecklenburg-Vorpommern": 22181.0,
+        "Niedersachsen": 103014.0,
+        "Nordrhein-Westfalen": 240710.0,
+        "Rheinland-Pfalz": 54337.0,
+        "Saarland": 13157.0,
+        "Sachsen": 58344.0,
+        "Sachsen-Anhalt": 29208.0,
+        "Schleswig-Holstein": 37578.0,
+        "Thüringen": 28636.0
+      }
+    },
+    "31.12.2024 | 38-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150629.0,
+        "Bayern": 180700.0,
+        "Berlin": 61468.0,
+        "Brandenburg": 35775.0,
+        "Bremen": 9499.0,
+        "Hamburg": 28287.0,
+        "Hessen": 83461.0,
+        "Mecklenburg-Vorpommern": 21543.0,
+        "Niedersachsen": 101581.0,
+        "Nordrhein-Westfalen": 236016.0,
+        "Rheinland-Pfalz": 53638.0,
+        "Saarland": 13176.0,
+        "Sachsen": 55919.0,
+        "Sachsen-Anhalt": 28299.0,
+        "Schleswig-Holstein": 36915.0,
+        "Thüringen": 28016.0
+      }
+    },
+    "31.12.2024 | 39-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 145381.0,
+        "Bayern": 173876.0,
+        "Berlin": 59361.0,
+        "Brandenburg": 36308.0,
+        "Bremen": 9168.0,
+        "Hamburg": 27680.0,
+        "Hessen": 80789.0,
+        "Mecklenburg-Vorpommern": 21412.0,
+        "Niedersachsen": 98176.0,
+        "Nordrhein-Westfalen": 228475.0,
+        "Rheinland-Pfalz": 51564.0,
+        "Saarland": 12429.0,
+        "Sachsen": 56180.0,
+        "Sachsen-Anhalt": 27988.0,
+        "Schleswig-Holstein": 35669.0,
+        "Thüringen": 27610.0
+      }
+    },
+    "31.12.2024 | 40-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 145159.0,
+        "Bayern": 173355.0,
+        "Berlin": 57046.0,
+        "Brandenburg": 35454.0,
+        "Bremen": 8951.0,
+        "Hamburg": 27153.0,
+        "Hessen": 81339.0,
+        "Mecklenburg-Vorpommern": 20895.0,
+        "Niedersachsen": 97005.0,
+        "Nordrhein-Westfalen": 226313.0,
+        "Rheinland-Pfalz": 51609.0,
+        "Saarland": 12288.0,
+        "Sachsen": 55188.0,
+        "Sachsen-Anhalt": 28012.0,
+        "Schleswig-Holstein": 35932.0,
+        "Thüringen": 27826.0
+      }
+    },
+    "31.12.2024 | 41-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 143879.0,
+        "Bayern": 173676.0,
+        "Berlin": 55641.0,
+        "Brandenburg": 35770.0,
+        "Bremen": 9144.0,
+        "Hamburg": 26962.0,
+        "Hessen": 80949.0,
+        "Mecklenburg-Vorpommern": 21045.0,
+        "Niedersachsen": 97819.0,
+        "Nordrhein-Westfalen": 226776.0,
+        "Rheinland-Pfalz": 51701.0,
+        "Saarland": 12222.0,
+        "Sachsen": 55475.0,
+        "Sachsen-Anhalt": 28151.0,
+        "Schleswig-Holstein": 36111.0,
+        "Thüringen": 28137.0
+      }
+    },
+    "31.12.2024 | 42-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 146181.0,
+        "Bayern": 176902.0,
+        "Berlin": 55363.0,
+        "Brandenburg": 36183.0,
+        "Bremen": 9223.0,
+        "Hamburg": 26824.0,
+        "Hessen": 82990.0,
+        "Mecklenburg-Vorpommern": 21303.0,
+        "Niedersachsen": 99109.0,
+        "Nordrhein-Westfalen": 230949.0,
+        "Rheinland-Pfalz": 52502.0,
+        "Saarland": 12578.0,
+        "Sachsen": 55706.0,
+        "Sachsen-Anhalt": 27689.0,
+        "Schleswig-Holstein": 37195.0,
+        "Thüringen": 28597.0
+      }
+    },
+    "31.12.2024 | 43-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 144864.0,
+        "Bayern": 176292.0,
+        "Berlin": 53983.0,
+        "Brandenburg": 35423.0,
+        "Bremen": 8748.0,
+        "Hamburg": 27024.0,
+        "Hessen": 82336.0,
+        "Mecklenburg-Vorpommern": 20890.0,
+        "Niedersachsen": 98523.0,
+        "Nordrhein-Westfalen": 227590.0,
+        "Rheinland-Pfalz": 52603.0,
+        "Saarland": 12319.0,
+        "Sachsen": 54078.0,
+        "Sachsen-Anhalt": 27422.0,
+        "Schleswig-Holstein": 36946.0,
+        "Thüringen": 27701.0
+      }
+    },
+    "31.12.2024 | 44-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 145926.0,
+        "Bayern": 174747.0,
+        "Berlin": 53102.0,
+        "Brandenburg": 36156.0,
+        "Bremen": 8897.0,
+        "Hamburg": 26789.0,
+        "Hessen": 82504.0,
+        "Mecklenburg-Vorpommern": 21302.0,
+        "Niedersachsen": 98255.0,
+        "Nordrhein-Westfalen": 228211.0,
+        "Rheinland-Pfalz": 51480.0,
+        "Saarland": 12368.0,
+        "Sachsen": 55247.0,
+        "Sachsen-Anhalt": 27692.0,
+        "Schleswig-Holstein": 37090.0,
+        "Thüringen": 28235.0
+      }
+    },
+    "31.12.2024 | 45-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 136921.0,
+        "Bayern": 166884.0,
+        "Berlin": 49328.0,
+        "Brandenburg": 34562.0,
+        "Bremen": 8293.0,
+        "Hamburg": 25396.0,
+        "Hessen": 79338.0,
+        "Mecklenburg-Vorpommern": 20702.0,
+        "Niedersachsen": 93625.0,
+        "Nordrhein-Westfalen": 215298.0,
+        "Rheinland-Pfalz": 49231.0,
+        "Saarland": 11785.0,
+        "Sachsen": 52934.0,
+        "Sachsen-Anhalt": 26562.0,
+        "Schleswig-Holstein": 35015.0,
+        "Thüringen": 26971.0
+      }
+    },
+    "31.12.2024 | 46-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 133898.0,
+        "Bayern": 163706.0,
+        "Berlin": 47244.0,
+        "Brandenburg": 34221.0,
+        "Bremen": 8332.0,
+        "Hamburg": 24699.0,
+        "Hessen": 77997.0,
+        "Mecklenburg-Vorpommern": 20338.0,
+        "Niedersachsen": 92684.0,
+        "Nordrhein-Westfalen": 211740.0,
+        "Rheinland-Pfalz": 48223.0,
+        "Saarland": 11191.0,
+        "Sachsen": 52643.0,
+        "Sachsen-Anhalt": 26176.0,
+        "Schleswig-Holstein": 34890.0,
+        "Thüringen": 26063.0
+      }
+    },
+    "31.12.2024 | 47-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 132041.0,
+        "Bayern": 161812.0,
+        "Berlin": 45816.0,
+        "Brandenburg": 32747.0,
+        "Bremen": 8029.0,
+        "Hamburg": 24294.0,
+        "Hessen": 76419.0,
+        "Mecklenburg-Vorpommern": 19672.0,
+        "Niedersachsen": 91776.0,
+        "Nordrhein-Westfalen": 211215.0,
+        "Rheinland-Pfalz": 47810.0,
+        "Saarland": 11466.0,
+        "Sachsen": 51206.0,
+        "Sachsen-Anhalt": 25175.0,
+        "Schleswig-Holstein": 34393.0,
+        "Thüringen": 25616.0
+      }
+    },
+    "31.12.2024 | 48-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 132250.0,
+        "Bayern": 159473.0,
+        "Berlin": 43609.0,
+        "Brandenburg": 29888.0,
+        "Bremen": 8080.0,
+        "Hamburg": 24015.0,
+        "Hessen": 76297.0,
+        "Mecklenburg-Vorpommern": 17233.0,
+        "Niedersachsen": 91686.0,
+        "Nordrhein-Westfalen": 210935.0,
+        "Rheinland-Pfalz": 46749.0,
+        "Saarland": 10801.0,
+        "Sachsen": 45715.0,
+        "Sachsen-Anhalt": 22512.0,
+        "Schleswig-Holstein": 34416.0,
+        "Thüringen": 23046.0
+      }
+    },
+    "31.12.2024 | 49-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 129544.0,
+        "Bayern": 156207.0,
+        "Berlin": 41652.0,
+        "Brandenburg": 28092.0,
+        "Bremen": 7970.0,
+        "Hamburg": 22821.0,
+        "Hessen": 73981.0,
+        "Mecklenburg-Vorpommern": 16327.0,
+        "Niedersachsen": 89085.0,
+        "Nordrhein-Westfalen": 204677.0,
+        "Rheinland-Pfalz": 45958.0,
+        "Saarland": 10620.0,
+        "Sachsen": 43565.0,
+        "Sachsen-Anhalt": 21401.0,
+        "Schleswig-Holstein": 33610.0,
+        "Thüringen": 22005.0
+      }
+    },
+    "31.12.2024 | 50-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 131962.0,
+        "Bayern": 157978.0,
+        "Berlin": 40620.0,
+        "Brandenburg": 27508.0,
+        "Bremen": 7798.0,
+        "Hamburg": 22838.0,
+        "Hessen": 75331.0,
+        "Mecklenburg-Vorpommern": 16004.0,
+        "Niedersachsen": 91400.0,
+        "Nordrhein-Westfalen": 206947.0,
+        "Rheinland-Pfalz": 46206.0,
+        "Saarland": 10735.0,
+        "Sachsen": 42794.0,
+        "Sachsen-Anhalt": 21899.0,
+        "Schleswig-Holstein": 33686.0,
+        "Thüringen": 22641.0
+      }
+    },
+    "31.12.2024 | 51-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 130888.0,
+        "Bayern": 156643.0,
+        "Berlin": 39215.0,
+        "Brandenburg": 27724.0,
+        "Bremen": 7858.0,
+        "Hamburg": 22291.0,
+        "Hessen": 75185.0,
+        "Mecklenburg-Vorpommern": 16364.0,
+        "Niedersachsen": 92812.0,
+        "Nordrhein-Westfalen": 207792.0,
+        "Rheinland-Pfalz": 46755.0,
+        "Saarland": 10779.0,
+        "Sachsen": 42926.0,
+        "Sachsen-Anhalt": 22539.0,
+        "Schleswig-Holstein": 34224.0,
+        "Thüringen": 23405.0
+      }
+    },
+    "31.12.2024 | 52-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 140978.0,
+        "Bayern": 168453.0,
+        "Berlin": 40985.0,
+        "Brandenburg": 30674.0,
+        "Bremen": 8264.0,
+        "Hamburg": 23006.0,
+        "Hessen": 79929.0,
+        "Mecklenburg-Vorpommern": 17883.0,
+        "Niedersachsen": 101061.0,
+        "Nordrhein-Westfalen": 224557.0,
+        "Rheinland-Pfalz": 50863.0,
+        "Saarland": 11877.0,
+        "Sachsen": 47037.0,
+        "Sachsen-Anhalt": 25953.0,
+        "Schleswig-Holstein": 37440.0,
+        "Thüringen": 26360.0
+      }
+    },
+    "31.12.2024 | 53-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150980.0,
+        "Bayern": 182175.0,
+        "Berlin": 45187.0,
+        "Brandenburg": 35791.0,
+        "Bremen": 8811.0,
+        "Hamburg": 24242.0,
+        "Hessen": 86567.0,
+        "Mecklenburg-Vorpommern": 20847.0,
+        "Niedersachsen": 111512.0,
+        "Nordrhein-Westfalen": 246127.0,
+        "Rheinland-Pfalz": 55633.0,
+        "Saarland": 13107.0,
+        "Sachsen": 54744.0,
+        "Sachsen-Anhalt": 30597.0,
+        "Schleswig-Holstein": 42219.0,
+        "Thüringen": 29524.0
+      }
+    },
+    "31.12.2024 | 54-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 156229.0,
+        "Bayern": 188048.0,
+        "Berlin": 45664.0,
+        "Brandenburg": 36374.0,
+        "Bremen": 9180.0,
+        "Hamburg": 24653.0,
+        "Hessen": 89684.0,
+        "Mecklenburg-Vorpommern": 21259.0,
+        "Niedersachsen": 116432.0,
+        "Nordrhein-Westfalen": 255386.0,
+        "Rheinland-Pfalz": 58082.0,
+        "Saarland": 13426.0,
+        "Sachsen": 54324.0,
+        "Sachsen-Anhalt": 30880.0,
+        "Schleswig-Holstein": 44035.0,
+        "Thüringen": 30005.0
+      }
+    },
+    "31.12.2024 | 55-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 166571.0,
+        "Bayern": 201701.0,
+        "Berlin": 47162.0,
+        "Brandenburg": 37563.0,
+        "Bremen": 9648.0,
+        "Hamburg": 25376.0,
+        "Hessen": 95383.0,
+        "Mecklenburg-Vorpommern": 22050.0,
+        "Niedersachsen": 125536.0,
+        "Nordrhein-Westfalen": 278396.0,
+        "Rheinland-Pfalz": 62502.0,
+        "Saarland": 15144.0,
+        "Sachsen": 54471.0,
+        "Sachsen-Anhalt": 31822.0,
+        "Schleswig-Holstein": 48328.0,
+        "Thüringen": 30143.0
+      }
+    },
+    "31.12.2024 | 56-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 172759.0,
+        "Bayern": 208847.0,
+        "Berlin": 49299.0,
+        "Brandenburg": 39335.0,
+        "Bremen": 10151.0,
+        "Hamburg": 27131.0,
+        "Hessen": 99521.0,
+        "Mecklenburg-Vorpommern": 23333.0,
+        "Niedersachsen": 130944.0,
+        "Nordrhein-Westfalen": 289035.0,
+        "Rheinland-Pfalz": 65902.0,
+        "Saarland": 15951.0,
+        "Sachsen": 55125.0,
+        "Sachsen-Anhalt": 32440.0,
+        "Schleswig-Holstein": 50998.0,
+        "Thüringen": 30563.0
+      }
+    },
+    "31.12.2024 | 57-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 175338.0,
+        "Bayern": 212699.0,
+        "Berlin": 48840.0,
+        "Brandenburg": 41335.0,
+        "Bremen": 10119.0,
+        "Hamburg": 26776.0,
+        "Hessen": 100219.0,
+        "Mecklenburg-Vorpommern": 24204.0,
+        "Niedersachsen": 134069.0,
+        "Nordrhein-Westfalen": 294101.0,
+        "Rheinland-Pfalz": 66927.0,
+        "Saarland": 16400.0,
+        "Sachsen": 56501.0,
+        "Sachsen-Anhalt": 33485.0,
+        "Schleswig-Holstein": 52494.0,
+        "Thüringen": 31363.0
+      }
+    },
+    "31.12.2024 | 58-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 178399.0,
+        "Bayern": 212885.0,
+        "Berlin": 50909.0,
+        "Brandenburg": 43949.0,
+        "Bremen": 10323.0,
+        "Hamburg": 27011.0,
+        "Hessen": 101354.0,
+        "Mecklenburg-Vorpommern": 25949.0,
+        "Niedersachsen": 135853.0,
+        "Nordrhein-Westfalen": 298726.0,
+        "Rheinland-Pfalz": 69206.0,
+        "Saarland": 16965.0,
+        "Sachsen": 59578.0,
+        "Sachsen-Anhalt": 34748.0,
+        "Schleswig-Holstein": 52204.0,
+        "Thüringen": 33377.0
+      }
+    },
+    "31.12.2024 | 59-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 176112.0,
+        "Bayern": 209729.0,
+        "Berlin": 51718.0,
+        "Brandenburg": 45336.0,
+        "Bremen": 10408.0,
+        "Hamburg": 25861.0,
+        "Hessen": 100663.0,
+        "Mecklenburg-Vorpommern": 27082.0,
+        "Niedersachsen": 133317.0,
+        "Nordrhein-Westfalen": 295476.0,
+        "Rheinland-Pfalz": 68493.0,
+        "Saarland": 17216.0,
+        "Sachsen": 61438.0,
+        "Sachsen-Anhalt": 36193.0,
+        "Schleswig-Holstein": 50985.0,
+        "Thüringen": 34125.0
+      }
+    },
+    "31.12.2024 | 60-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 178089.0,
+        "Bayern": 211761.0,
+        "Berlin": 52256.0,
+        "Brandenburg": 46962.0,
+        "Bremen": 10115.0,
+        "Hamburg": 25872.0,
+        "Hessen": 100938.0,
+        "Mecklenburg-Vorpommern": 28455.0,
+        "Niedersachsen": 133767.0,
+        "Nordrhein-Westfalen": 297158.0,
+        "Rheinland-Pfalz": 69685.0,
+        "Saarland": 17526.0,
+        "Sachsen": 63695.0,
+        "Sachsen-Anhalt": 37446.0,
+        "Schleswig-Holstein": 51262.0,
+        "Thüringen": 35751.0
+      }
+    },
+    "31.12.2024 | 61-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 174814.0,
+        "Bayern": 207233.0,
+        "Berlin": 51632.0,
+        "Brandenburg": 48101.0,
+        "Bremen": 9787.0,
+        "Hamburg": 24578.0,
+        "Hessen": 98351.0,
+        "Mecklenburg-Vorpommern": 29462.0,
+        "Niedersachsen": 130938.0,
+        "Nordrhein-Westfalen": 289579.0,
+        "Rheinland-Pfalz": 69208.0,
+        "Saarland": 17514.0,
+        "Sachsen": 64131.0,
+        "Sachsen-Anhalt": 38487.0,
+        "Schleswig-Holstein": 49487.0,
+        "Thüringen": 36440.0
+      }
+    },
+    "31.12.2024 | 62-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 168636.0,
+        "Bayern": 200472.0,
+        "Berlin": 49068.0,
+        "Brandenburg": 47502.0,
+        "Bremen": 9668.0,
+        "Hamburg": 22894.0,
+        "Hessen": 93969.0,
+        "Mecklenburg-Vorpommern": 29345.0,
+        "Niedersachsen": 126780.0,
+        "Nordrhein-Westfalen": 276826.0,
+        "Rheinland-Pfalz": 67287.0,
+        "Saarland": 17388.0,
+        "Sachsen": 63072.0,
+        "Sachsen-Anhalt": 38082.0,
+        "Schleswig-Holstein": 47274.0,
+        "Thüringen": 36081.0
+      }
+    },
+    "31.12.2024 | 63-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 164540.0,
+        "Bayern": 196554.0,
+        "Berlin": 46664.0,
+        "Brandenburg": 46679.0,
+        "Bremen": 9174.0,
+        "Hamburg": 22028.0,
+        "Hessen": 91279.0,
+        "Mecklenburg-Vorpommern": 29810.0,
+        "Niedersachsen": 124934.0,
+        "Nordrhein-Westfalen": 269938.0,
+        "Rheinland-Pfalz": 66949.0,
+        "Saarland": 17477.0,
+        "Sachsen": 62744.0,
+        "Sachsen-Anhalt": 37838.0,
+        "Schleswig-Holstein": 46218.0,
+        "Thüringen": 36964.0
+      }
+    },
+    "31.12.2024 | 64-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 158681.0,
+        "Bayern": 186522.0,
+        "Berlin": 43964.0,
+        "Brandenburg": 44283.0,
+        "Bremen": 8821.0,
+        "Hamburg": 21160.0,
+        "Hessen": 87418.0,
+        "Mecklenburg-Vorpommern": 28964.0,
+        "Niedersachsen": 118081.0,
+        "Nordrhein-Westfalen": 261236.0,
+        "Rheinland-Pfalz": 64054.0,
+        "Saarland": 16574.0,
+        "Sachsen": 59964.0,
+        "Sachsen-Anhalt": 36388.0,
+        "Schleswig-Holstein": 43321.0,
+        "Thüringen": 34848.0
+      }
+    },
+    "31.12.2024 | 65-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 150781.0,
+        "Bayern": 178807.0,
+        "Berlin": 41571.0,
+        "Brandenburg": 42865.0,
+        "Bremen": 8584.0,
+        "Hamburg": 19913.0,
+        "Hessen": 83767.0,
+        "Mecklenburg-Vorpommern": 28210.0,
+        "Niedersachsen": 113981.0,
+        "Nordrhein-Westfalen": 251556.0,
+        "Rheinland-Pfalz": 61519.0,
+        "Saarland": 16795.0,
+        "Sachsen": 59208.0,
+        "Sachsen-Anhalt": 35246.0,
+        "Schleswig-Holstein": 41893.0,
+        "Thüringen": 34546.0
+      }
+    },
+    "31.12.2024 | 66-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 141510.0,
+        "Bayern": 168171.0,
+        "Berlin": 37447.0,
+        "Brandenburg": 39146.0,
+        "Bremen": 8174.0,
+        "Hamburg": 18723.0,
+        "Hessen": 78629.0,
+        "Mecklenburg-Vorpommern": 26407.0,
+        "Niedersachsen": 106429.0,
+        "Nordrhein-Westfalen": 235604.0,
+        "Rheinland-Pfalz": 57511.0,
+        "Saarland": 15814.0,
+        "Sachsen": 54333.0,
+        "Sachsen-Anhalt": 32934.0,
+        "Schleswig-Holstein": 38963.0,
+        "Thüringen": 32039.0
+      }
+    },
+    "31.12.2024 | 67-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 136597.0,
+        "Bayern": 161826.0,
+        "Berlin": 35602.0,
+        "Brandenburg": 38114.0,
+        "Bremen": 8012.0,
+        "Hamburg": 17701.0,
+        "Hessen": 76118.0,
+        "Mecklenburg-Vorpommern": 25663.0,
+        "Niedersachsen": 103820.0,
+        "Nordrhein-Westfalen": 228377.0,
+        "Rheinland-Pfalz": 56632.0,
+        "Saarland": 15303.0,
+        "Sachsen": 53783.0,
+        "Sachsen-Anhalt": 32156.0,
+        "Schleswig-Holstein": 38036.0,
+        "Thüringen": 31689.0
+      }
+    },
+    "31.12.2024 | 68-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 132455.0,
+        "Bayern": 154953.0,
+        "Berlin": 34769.0,
+        "Brandenburg": 37561.0,
+        "Bremen": 7582.0,
+        "Hamburg": 16719.0,
+        "Hessen": 72920.0,
+        "Mecklenburg-Vorpommern": 25510.0,
+        "Niedersachsen": 99631.0,
+        "Nordrhein-Westfalen": 218528.0,
+        "Rheinland-Pfalz": 54181.0,
+        "Saarland": 14501.0,
+        "Sachsen": 54352.0,
+        "Sachsen-Anhalt": 32513.0,
+        "Schleswig-Holstein": 36110.0,
+        "Thüringen": 32309.0
+      }
+    },
+    "31.12.2024 | 69-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 124259.0,
+        "Bayern": 145384.0,
+        "Berlin": 34023.0,
+        "Brandenburg": 37118.0,
+        "Bremen": 7316.0,
+        "Hamburg": 15556.0,
+        "Hessen": 68954.0,
+        "Mecklenburg-Vorpommern": 25434.0,
+        "Niedersachsen": 94700.0,
+        "Nordrhein-Westfalen": 207209.0,
+        "Rheinland-Pfalz": 51534.0,
+        "Saarland": 13660.0,
+        "Sachsen": 55380.0,
+        "Sachsen-Anhalt": 32877.0,
+        "Schleswig-Holstein": 34497.0,
+        "Thüringen": 31953.0
+      }
+    },
+    "31.12.2024 | 70-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 118807.0,
+        "Bayern": 140118.0,
+        "Berlin": 33177.0,
+        "Brandenburg": 35928.0,
+        "Bremen": 7023.0,
+        "Hamburg": 15204.0,
+        "Hessen": 67218.0,
+        "Mecklenburg-Vorpommern": 24927.0,
+        "Niedersachsen": 91727.0,
+        "Nordrhein-Westfalen": 200164.0,
+        "Rheinland-Pfalz": 50126.0,
+        "Saarland": 13670.0,
+        "Sachsen": 54394.0,
+        "Sachsen-Anhalt": 31687.0,
+        "Schleswig-Holstein": 33982.0,
+        "Thüringen": 31084.0
+      }
+    },
+    "31.12.2024 | 71-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 112864.0,
+        "Bayern": 132800.0,
+        "Berlin": 32086.0,
+        "Brandenburg": 35027.0,
+        "Bremen": 6661.0,
+        "Hamburg": 14414.0,
+        "Hessen": 63051.0,
+        "Mecklenburg-Vorpommern": 24112.0,
+        "Niedersachsen": 87159.0,
+        "Nordrhein-Westfalen": 187750.0,
+        "Rheinland-Pfalz": 47829.0,
+        "Saarland": 13156.0,
+        "Sachsen": 54000.0,
+        "Sachsen-Anhalt": 31340.0,
+        "Schleswig-Holstein": 31822.0,
+        "Thüringen": 30488.0
+      }
+    },
+    "31.12.2024 | 72-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 111267.0,
+        "Bayern": 131745.0,
+        "Berlin": 31228.0,
+        "Brandenburg": 33696.0,
+        "Bremen": 6541.0,
+        "Hamburg": 14357.0,
+        "Hessen": 62823.0,
+        "Mecklenburg-Vorpommern": 23004.0,
+        "Niedersachsen": 86604.0,
+        "Nordrhein-Westfalen": 183170.0,
+        "Rheinland-Pfalz": 46991.0,
+        "Saarland": 12557.0,
+        "Sachsen": 54099.0,
+        "Sachsen-Anhalt": 30703.0,
+        "Schleswig-Holstein": 31284.0,
+        "Thüringen": 29971.0
+      }
+    },
+    "31.12.2024 | 73-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 106383.0,
+        "Bayern": 125923.0,
+        "Berlin": 31489.0,
+        "Brandenburg": 32410.0,
+        "Bremen": 6483.0,
+        "Hamburg": 13795.0,
+        "Hessen": 60850.0,
+        "Mecklenburg-Vorpommern": 21790.0,
+        "Niedersachsen": 84193.0,
+        "Nordrhein-Westfalen": 174476.0,
+        "Rheinland-Pfalz": 45326.0,
+        "Saarland": 11936.0,
+        "Sachsen": 54707.0,
+        "Sachsen-Anhalt": 29127.0,
+        "Schleswig-Holstein": 30870.0,
+        "Thüringen": 29407.0
+      }
+    },
+    "31.12.2024 | 74-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 105457.0,
+        "Bayern": 124953.0,
+        "Berlin": 32164.0,
+        "Brandenburg": 29760.0,
+        "Bremen": 6384.0,
+        "Hamburg": 14077.0,
+        "Hessen": 61379.0,
+        "Mecklenburg-Vorpommern": 19864.0,
+        "Niedersachsen": 82511.0,
+        "Nordrhein-Westfalen": 171580.0,
+        "Rheinland-Pfalz": 44937.0,
+        "Saarland": 11877.0,
+        "Sachsen": 51676.0,
+        "Sachsen-Anhalt": 28067.0,
+        "Schleswig-Holstein": 30538.0,
+        "Thüringen": 27470.0
+      }
+    },
+    "31.12.2024 | 75-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 101787.0,
+        "Bayern": 119756.0,
+        "Berlin": 29536.0,
+        "Brandenburg": 25002.0,
+        "Bremen": 6274.0,
+        "Hamburg": 13833.0,
+        "Hessen": 59719.0,
+        "Mecklenburg-Vorpommern": 16751.0,
+        "Niedersachsen": 79873.0,
+        "Nordrhein-Westfalen": 167856.0,
+        "Rheinland-Pfalz": 42613.0,
+        "Saarland": 11895.0,
+        "Sachsen": 44367.0,
+        "Sachsen-Anhalt": 24443.0,
+        "Schleswig-Holstein": 29837.0,
+        "Thüringen": 23890.0
+      }
+    },
+    "31.12.2024 | 76-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 91756.0,
+        "Bayern": 111501.0,
+        "Berlin": 26588.0,
+        "Brandenburg": 21161.0,
+        "Bremen": 5737.0,
+        "Hamburg": 13294.0,
+        "Hessen": 54901.0,
+        "Mecklenburg-Vorpommern": 14265.0,
+        "Niedersachsen": 72182.0,
+        "Nordrhein-Westfalen": 149954.0,
+        "Rheinland-Pfalz": 35795.0,
+        "Saarland": 9999.0,
+        "Sachsen": 35124.0,
+        "Sachsen-Anhalt": 20117.0,
+        "Schleswig-Holstein": 28429.0,
+        "Thüringen": 20226.0
+      }
+    },
+    "31.12.2024 | 77-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 83468.0,
+        "Bayern": 106771.0,
+        "Berlin": 24428.0,
+        "Brandenburg": 19654.0,
+        "Bremen": 5411.0,
+        "Hamburg": 12382.0,
+        "Hessen": 50320.0,
+        "Mecklenburg-Vorpommern": 12928.0,
+        "Niedersachsen": 64260.0,
+        "Nordrhein-Westfalen": 134712.0,
+        "Rheinland-Pfalz": 31033.0,
+        "Saarland": 7936.0,
+        "Sachsen": 34472.0,
+        "Sachsen-Anhalt": 19322.0,
+        "Schleswig-Holstein": 25857.0,
+        "Thüringen": 18996.0
+      }
+    },
+    "31.12.2024 | 78-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 71180.0,
+        "Bayern": 91212.0,
+        "Berlin": 18580.0,
+        "Brandenburg": 12978.0,
+        "Bremen": 5137.0,
+        "Hamburg": 11100.0,
+        "Hessen": 41893.0,
+        "Mecklenburg-Vorpommern": 8304.0,
+        "Niedersachsen": 58102.0,
+        "Nordrhein-Westfalen": 119864.0,
+        "Rheinland-Pfalz": 26806.0,
+        "Saarland": 6290.0,
+        "Sachsen": 25215.0,
+        "Sachsen-Anhalt": 15084.0,
+        "Schleswig-Holstein": 23557.0,
+        "Thüringen": 15069.0
+      }
+    },
+    "31.12.2024 | 79-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 59129.0,
+        "Bayern": 71777.0,
+        "Berlin": 20411.0,
+        "Brandenburg": 14929.0,
+        "Bremen": 3985.0,
+        "Hamburg": 9750.0,
+        "Hessen": 33721.0,
+        "Mecklenburg-Vorpommern": 8718.0,
+        "Niedersachsen": 44549.0,
+        "Nordrhein-Westfalen": 97893.0,
+        "Rheinland-Pfalz": 21873.0,
+        "Saarland": 5558.0,
+        "Sachsen": 28918.0,
+        "Sachsen-Anhalt": 14938.0,
+        "Schleswig-Holstein": 18797.0,
+        "Thüringen": 13860.0
+      }
+    },
+    "31.12.2024 | 80-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 75259.0,
+        "Bayern": 90373.0,
+        "Berlin": 26183.0,
+        "Brandenburg": 21744.0,
+        "Bremen": 4688.0,
+        "Hamburg": 11797.0,
+        "Hessen": 43767.0,
+        "Mecklenburg-Vorpommern": 12625.0,
+        "Niedersachsen": 57889.0,
+        "Nordrhein-Westfalen": 123115.0,
+        "Rheinland-Pfalz": 27748.0,
+        "Saarland": 7312.0,
+        "Sachsen": 40806.0,
+        "Sachsen-Anhalt": 20212.0,
+        "Schleswig-Holstein": 24131.0,
+        "Thüringen": 19492.0
+      }
+    },
+    "31.12.2024 | 81-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 73552.0,
+        "Bayern": 87436.0,
+        "Berlin": 26854.0,
+        "Brandenburg": 22368.0,
+        "Bremen": 4790.0,
+        "Hamburg": 11678.0,
+        "Hessen": 41897.0,
+        "Mecklenburg-Vorpommern": 13338.0,
+        "Niedersachsen": 57522.0,
+        "Nordrhein-Westfalen": 118873.0,
+        "Rheinland-Pfalz": 26566.0,
+        "Saarland": 6806.0,
+        "Sachsen": 39015.0,
+        "Sachsen-Anhalt": 20078.0,
+        "Schleswig-Holstein": 24001.0,
+        "Thüringen": 19001.0
+      }
+    },
+    "31.12.2024 | 82-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 70316.0,
+        "Bayern": 81919.0,
+        "Berlin": 24605.0,
+        "Brandenburg": 21150.0,
+        "Bremen": 4619.0,
+        "Hamburg": 10963.0,
+        "Hessen": 38366.0,
+        "Mecklenburg-Vorpommern": 12357.0,
+        "Niedersachsen": 53681.0,
+        "Nordrhein-Westfalen": 110603.0,
+        "Rheinland-Pfalz": 24869.0,
+        "Saarland": 6439.0,
+        "Sachsen": 34950.0,
+        "Sachsen-Anhalt": 19101.0,
+        "Schleswig-Holstein": 22167.0,
+        "Thüringen": 16896.0
+      }
+    },
+    "31.12.2024 | 83-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 81101.0,
+        "Bayern": 95715.0,
+        "Berlin": 27036.0,
+        "Brandenburg": 24862.0,
+        "Bremen": 4950.0,
+        "Hamburg": 11917.0,
+        "Hessen": 44332.0,
+        "Mecklenburg-Vorpommern": 14888.0,
+        "Niedersachsen": 62365.0,
+        "Nordrhein-Westfalen": 126975.0,
+        "Rheinland-Pfalz": 29783.0,
+        "Saarland": 7966.0,
+        "Sachsen": 41273.0,
+        "Sachsen-Anhalt": 22127.0,
+        "Schleswig-Holstein": 25807.0,
+        "Thüringen": 20493.0
+      }
+    },
+    "31.12.2024 | 84-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 80472.0,
+        "Bayern": 95668.0,
+        "Berlin": 24586.0,
+        "Brandenburg": 23420.0,
+        "Bremen": 4796.0,
+        "Hamburg": 11676.0,
+        "Hessen": 44624.0,
+        "Mecklenburg-Vorpommern": 14069.0,
+        "Niedersachsen": 61311.0,
+        "Nordrhein-Westfalen": 128561.0,
+        "Rheinland-Pfalz": 30307.0,
+        "Saarland": 7704.0,
+        "Sachsen": 39909.0,
+        "Sachsen-Anhalt": 21124.0,
+        "Schleswig-Holstein": 24511.0,
+        "Thüringen": 20791.0
+      }
+    },
+    "31.12.2024 | 85-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 74425.0,
+        "Bayern": 88713.0,
+        "Berlin": 21595.0,
+        "Brandenburg": 21324.0,
+        "Bremen": 4416.0,
+        "Hamburg": 10655.0,
+        "Hessen": 40857.0,
+        "Mecklenburg-Vorpommern": 13374.0,
+        "Niedersachsen": 56299.0,
+        "Nordrhein-Westfalen": 119012.0,
+        "Rheinland-Pfalz": 27756.0,
+        "Saarland": 7451.0,
+        "Sachsen": 36613.0,
+        "Sachsen-Anhalt": 19028.0,
+        "Schleswig-Holstein": 22551.0,
+        "Thüringen": 18850.0
+      }
+    },
+    "31.12.2024 | 86-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 64392.0,
+        "Bayern": 73794.0,
+        "Berlin": 18926.0,
+        "Brandenburg": 17934.0,
+        "Bremen": 3998.0,
+        "Hamburg": 9102.0,
+        "Hessen": 34498.0,
+        "Mecklenburg-Vorpommern": 11363.0,
+        "Niedersachsen": 49372.0,
+        "Nordrhein-Westfalen": 103351.0,
+        "Rheinland-Pfalz": 23849.0,
+        "Saarland": 6372.0,
+        "Sachsen": 30391.0,
+        "Sachsen-Anhalt": 15474.0,
+        "Schleswig-Holstein": 19441.0,
+        "Thüringen": 15018.0
+      }
+    },
+    "31.12.2024 | 87-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 54397.0,
+        "Bayern": 61063.0,
+        "Berlin": 16201.0,
+        "Brandenburg": 15171.0,
+        "Bremen": 3317.0,
+        "Hamburg": 7822.0,
+        "Hessen": 29063.0,
+        "Mecklenburg-Vorpommern": 9326.0,
+        "Niedersachsen": 41330.0,
+        "Nordrhein-Westfalen": 88724.0,
+        "Rheinland-Pfalz": 20359.0,
+        "Saarland": 5736.0,
+        "Sachsen": 25428.0,
+        "Sachsen-Anhalt": 13148.0,
+        "Schleswig-Holstein": 16298.0,
+        "Thüringen": 12190.0
+      }
+    },
+    "31.12.2024 | 88-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 46440.0,
+        "Bayern": 51026.0,
+        "Berlin": 13717.0,
+        "Brandenburg": 13008.0,
+        "Bremen": 2836.0,
+        "Hamburg": 6902.0,
+        "Hessen": 25094.0,
+        "Mecklenburg-Vorpommern": 8074.0,
+        "Niedersachsen": 34834.0,
+        "Nordrhein-Westfalen": 75114.0,
+        "Rheinland-Pfalz": 17438.0,
+        "Saarland": 4989.0,
+        "Sachsen": 21848.0,
+        "Sachsen-Anhalt": 11097.0,
+        "Schleswig-Holstein": 13676.0,
+        "Thüringen": 10524.0
+      }
+    },
+    "31.12.2024 | 89-Jährige": {
+      "Bundesländer": {
+        "Baden-Württemberg": 38673.0,
+        "Bayern": 42026.0,
+        "Berlin": 11673.0,
+        "Brandenburg": 10899.0,
+        "Bremen": 2326.0,
+        "Hamburg": 5778.0,
+        "Hessen": 20476.0,
+        "Mecklenburg-Vorpommern": 6682.0,
+        "Niedersachsen": 28897.0,
+        "Nordrhein-Westfalen": 62782.0,
+        "Rheinland-Pfalz": 14371.0,
+        "Saarland": 3848.0,
+        "Sachsen": 18814.0,
+        "Sachsen-Anhalt": 9381.0,
+        "Schleswig-Holstein": 11232.0,
+        "Thüringen": 8622.0
+      }
+    },
+    "31.12.2024 | 90 Jahre und mehr": {
+      "Bundesländer": {
+        "Baden-Württemberg": 114515.0,
+        "Bayern": 125390.0,
+        "Berlin": 32943.0,
+        "Brandenburg": 30174.0,
+        "Bremen": 6651.0,
+        "Hamburg": 16984.0,
+        "Hessen": 60985.0,
+        "Mecklenburg-Vorpommern": 19344.0,
+        "Niedersachsen": 84013.0,
+        "Nordrhein-Westfalen": 190460.0,
+        "Rheinland-Pfalz": 43477.0,
+        "Saarland": 11618.0,
+        "Sachsen": 54692.0,
+        "Sachsen-Anhalt": 26347.0,
+        "Schleswig-Holstein": 31216.0,
+        "Thüringen": 24130.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 11245898.0,
+        "Bayern": 13248928.0,
+        "Berlin": 3685265.0,
+        "Brandenburg": 2556747.0,
+        "Bremen": 704881.0,
+        "Hamburg": 1862565.0,
+        "Hessen": 6280793.0,
+        "Mecklenburg-Vorpommern": 1573597.0,
+        "Niedersachsen": 8004489.0,
+        "Nordrhein-Westfalen": 18034454.0,
+        "Rheinland-Pfalz": 4129569.0,
+        "Saarland": 1012141.0,
+        "Sachsen": 4042422.0,
+        "Sachsen-Anhalt": 2135597.0,
+        "Schleswig-Holstein": 2959517.0,
+        "Thüringen": 2100277.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 92,
+      "sampled_headers": [
+        "31.12.2024 | unter 1 Jahr",
+        "31.12.2024 | 1-Jährige",
+        "31.12.2024 | 2-Jährige",
+        "31.12.2024 | 3-Jährige",
+        "31.12.2024 | 4-Jährige",
+        "31.12.2024 | 5-Jährige",
+        "31.12.2024 | 6-Jährige",
+        "31.12.2024 | 7-Jährige",
+        "31.12.2024 | 8-Jährige",
+        "31.12.2024 | 9-Jährige",
+        "31.12.2024 | 10-Jährige",
+        "31.12.2024 | 11-Jährige",
+        "31.12.2024 | 12-Jährige",
+        "31.12.2024 | 13-Jährige",
+        "31.12.2024 | 14-Jährige",
+        "31.12.2024 | 15-Jährige",
+        "31.12.2024 | 16-Jährige",
+        "31.12.2024 | 17-Jährige",
+        "31.12.2024 | 18-Jährige",
+        "31.12.2024 | 19-Jährige",
+        "31.12.2024 | 20-Jährige",
+        "31.12.2024 | 21-Jährige",
+        "31.12.2024 | 22-Jährige",
+        "31.12.2024 | 23-Jährige",
+        "31.12.2024 | 24-Jährige",
+        "31.12.2024 | 25-Jährige",
+        "31.12.2024 | 26-Jährige",
+        "31.12.2024 | 27-Jährige",
+        "31.12.2024 | 28-Jährige",
+        "31.12.2024 | 29-Jährige",
+        "31.12.2024 | 30-Jährige",
+        "31.12.2024 | 31-Jährige",
+        "31.12.2024 | 32-Jährige",
+        "31.12.2024 | 33-Jährige",
+        "31.12.2024 | 34-Jährige",
+        "31.12.2024 | 35-Jährige",
+        "31.12.2024 | 36-Jährige",
+        "31.12.2024 | 37-Jährige",
+        "31.12.2024 | 38-Jährige",
+        "31.12.2024 | 39-Jährige",
+        "31.12.2024 | 40-Jährige",
+        "31.12.2024 | 41-Jährige",
+        "31.12.2024 | 42-Jährige",
+        "31.12.2024 | 43-Jährige",
+        "31.12.2024 | 44-Jährige",
+        "31.12.2024 | 45-Jährige",
+        "31.12.2024 | 46-Jährige",
+        "31.12.2024 | 47-Jährige",
+        "31.12.2024 | 48-Jährige",
+        "31.12.2024 | 49-Jährige"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | unter 1 Jahr']['Bundesländer']['Baden-Württemberg']",
+      "data['31.12.2024 | 46-Jährige']['Bundesländer']['Niedersachsen']",
+      "data['31.12.2024 | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

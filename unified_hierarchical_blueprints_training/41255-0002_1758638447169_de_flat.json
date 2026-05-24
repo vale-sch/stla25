@@ -1,0 +1,240 @@
+{
+  "file_name": "41255-0002_1758638447169_de_flat.csv",
+  "sheet_name": "41255-0002_1758638447169_de_flat",
+  "title": [
+    "Erhebung der Weinbestände",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Bestand beim Erzeuger": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 2178
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 6513319
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 6515498
+          }
+        }
+      },
+      "Bestand beim Handel": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 332956
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 5548511
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 5881467
+          }
+        }
+      },
+      "Insgesamt": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 335134
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 12061830
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 12396965
+          }
+        }
+      }
+    },
+    "Rotwein": {
+      "Bestand beim Erzeuger": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 1564
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 2809377
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 2810941
+          }
+        }
+      },
+      "Bestand beim Handel": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 190157
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 1545431
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 1735589
+          }
+        }
+      },
+      "Insgesamt": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 191722
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 4354809
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 4546531
+          }
+        }
+      }
+    },
+    "Weißwein": {
+      "Bestand beim Erzeuger": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 614
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 3703942
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 3704556
+          }
+        }
+      },
+      "Bestand beim Handel": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 142798
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 4003079
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 4145877
+          }
+        }
+      },
+      "Insgesamt": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": 143412
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": 7707021
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": 7850434
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bestand beim Erzeuger": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        }
+      },
+      "Bestand beim Handel": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        }
+      },
+      "Insgesamt": {
+        "Drittländer": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Europäische Union": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Weinbestand": {
+            "hl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "Rotwein",
+        "Weißwein"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Bestand beim Erzeuger']['Drittländer']['Weinbestand']['hl']",
+      "data['Rotwein']['Bestand beim Handel']['Europäische Union']['Weinbestand']['hl']",
+      "data['Weißwein']['Insgesamt']['Insgesamt']['Weinbestand']['hl']"
+    ]
+  }
+}

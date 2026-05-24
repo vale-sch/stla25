@@ -1,0 +1,86 @@
+{
+  "file_name": "41312-0005_1758638580120_de_flat.csv",
+  "sheet_name": "41312-0005_1758638580120_de_flat",
+  "title": [
+    "Viehbestandserhebung Rinder",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "1 bis 9 Tiere": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 34958
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 130517
+      }
+    },
+    "10 bis 19 Tiere": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 8230
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 111230
+      }
+    },
+    "100 und mehr Tiere": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 658
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 123897
+      }
+    },
+    "20 bis 49 Tiere": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 5499
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 163487
+      }
+    },
+    "50 bis 99 Tiere": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 1344
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 91985
+      }
+    },
+    "Insgesamt": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": 50689
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": 621116
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haltungen mit Mutter-, Ammen- und Mastkühen": {
+        "Anzahl": "<value>"
+      },
+      "Mutter-, Ammen- und Mastkühe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "1 bis 9 Tiere",
+        "10 bis 19 Tiere",
+        "100 und mehr Tiere",
+        "20 bis 49 Tiere",
+        "50 bis 99 Tiere",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['1 bis 9 Tiere']['Haltungen mit Mutter-, Ammen- und Mastkühen']['Anzahl']",
+      "data['20 bis 49 Tiere']['Mutter-, Ammen- und Mastkühe']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "file_name": "41313-0004_1758638623121_de_flat.csv",
+  "sheet_name": "41313-0004_1758638623121_de_flat",
+  "title": [
+    "Viehbestandserhebung Schweine",
+    "Deutschland insgesamt: Deutschland",
+    "Stichmonat: 2025-05P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "1 bis 99 Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 1990
+      },
+      "Mastschweine": {
+        "Anzahl": 95900
+      }
+    },
+    "100 bis 399 Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 3290
+      },
+      "Mastschweine": {
+        "Anzahl": 787500
+      }
+    },
+    "1000 bis 1999 Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 2120
+      },
+      "Mastschweine": {
+        "Anzahl": 2859100
+      }
+    },
+    "2000 bis 4999 Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 610
+      },
+      "Mastschweine": {
+        "Anzahl": 1722900
+      }
+    },
+    "400 bis 999 Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 4660
+      },
+      "Mastschweine": {
+        "Anzahl": 3096200
+      }
+    },
+    "5000 und mehr Tiere": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 100
+      },
+      "Mastschweine": {
+        "Anzahl": 841500
+      }
+    },
+    "Insgesamt": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": 12770
+      },
+      "Mastschweine": {
+        "Anzahl": 9403200
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Mastschweinen": {
+        "Anzahl": "<value>"
+      },
+      "Mastschweine": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "1 bis 99 Tiere",
+        "100 bis 399 Tiere",
+        "1000 bis 1999 Tiere",
+        "2000 bis 4999 Tiere",
+        "400 bis 999 Tiere",
+        "5000 und mehr Tiere",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['1 bis 99 Tiere']['Betriebe mit Mastschweinen']['Anzahl']",
+      "data['2000 bis 4999 Tiere']['Mastschweine']['Anzahl']"
+    ]
+  }
+}

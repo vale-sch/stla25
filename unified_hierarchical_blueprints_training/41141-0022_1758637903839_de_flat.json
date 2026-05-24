@@ -1,0 +1,113 @@
+{
+  "file_name": "41141-0022_1758637903839_de_flat.csv",
+  "sheet_name": "41141-0022_1758637903839_de_flat",
+  "title": [
+    "Landwirtschaftszählung: Haupterhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 01.03.2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "Ackerbaubetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 1330
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 1320
+      }
+    },
+    "Dauerkulturbetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 180
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 170
+      }
+    },
+    "Futterbaubetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 13520
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 13290
+      }
+    },
+    "Gartenbaubetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": "/"
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": "/"
+      }
+    },
+    "Insgesamt": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 19190
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 18740
+      }
+    },
+    "Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 2470
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 2390
+      }
+    },
+    "Pflanzenbauverbundbetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 290
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 290
+      }
+    },
+    "Veredlungsbetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 760
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 690
+      }
+    },
+    "Viehhaltungsverbundbetriebe": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": 540
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": 490
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Landwirtschaftl. Betriebe mit ökolog. Viehhaltung": {
+        "Anzahl": "<value>"
+      },
+      "Lw. Betriebe mit vollständig ökolog. Viehhaltung": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "Ackerbaubetriebe",
+        "Dauerkulturbetriebe",
+        "Futterbaubetriebe",
+        "Gartenbaubetriebe",
+        "Insgesamt",
+        "Pflanzenbau- und Viehhaltungsbetriebe",
+        "Pflanzenbauverbundbetriebe",
+        "Veredlungsbetriebe",
+        "Viehhaltungsverbundbetriebe"
+      ]
+    },
+    "example_access_paths": [
+      "data['Ackerbaubetriebe']['Landwirtschaftl. Betriebe mit ökolog. Viehhaltung']['Anzahl']",
+      "data['Insgesamt']['Lw. Betriebe mit vollständig ökolog. Viehhaltung']['Anzahl']"
+    ]
+  }
+}

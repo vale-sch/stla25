@@ -1,0 +1,108 @@
+{
+  "file_name": "32141-0001_1758637432589_de_flat.csv",
+  "sheet_name": "32141-0001_1758637432589_de_flat",
+  "title": [
+    "Aufbereitung,Verwertung v. Bau- u. Abbruchabfällen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 453.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 2680.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 14513.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 72898.7
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 105340.9
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 71628.4
+      }
+    },
+    "Mobile Anlagen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 12.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 2029.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 365.4
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 44082.9
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 44082.7
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 43501.9
+      }
+    },
+    "Stationäre und semimobile Anlagen": {
+      "Asphaltmischanlagen": {
+        "Anzahl": 441.0
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": 651.0
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": 14148.0
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 28815.8
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 61258.2
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": 28126.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Asphaltmischanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Bauschuttaufbereitungsanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Input von Asphaltmischanlagen": {
+        "1000 t": "<value>"
+      },
+      "Input von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      },
+      "Kapazität von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      },
+      "Output von Bauschuttaufbereitungsanlagen": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "Mobile Anlagen",
+        "Stationäre und semimobile Anlagen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Asphaltmischanlagen']['Anzahl']",
+      "data['Mobile Anlagen']['Input von Bauschuttaufbereitungsanlagen']['1000 t']",
+      "data['Stationäre und semimobile Anlagen']['Output von Bauschuttaufbereitungsanlagen']['1000 t']"
+    ]
+  }
+}

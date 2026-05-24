@@ -1,0 +1,216 @@
+{
+  "file_name": "12241-0008_1758631082749_de_flat.csv",
+  "sheet_name": "12241-0008_1758631082749_de_flat",
+  "title": [
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Eigentümerhaushalt": {
+      "Alleinerziehende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 980
+        }
+      },
+      "Alleinlebende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 4365
+        }
+      },
+      "Drei oder mehr Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 2662
+        }
+      },
+      "Drei oder mehr Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 4013
+        }
+      },
+      "Haushalte mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 17598
+        }
+      },
+      "Haushalte ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 21887
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 39485
+        }
+      },
+      "Zwei Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 13955
+        }
+      },
+      "Zwei Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 13509
+        }
+      }
+    },
+    "Insgesamt": {
+      "Alleinerziehende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 4356
+        }
+      },
+      "Alleinlebende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 17190
+        }
+      },
+      "Drei oder mehr Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 4144
+        }
+      },
+      "Drei oder mehr Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 5693
+        }
+      },
+      "Haushalte mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 35641
+        }
+      },
+      "Haushalte ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 48312
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 83953
+        }
+      },
+      "Zwei Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 27140
+        }
+      },
+      "Zwei Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 25429
+        }
+      }
+    },
+    "Mieterhaushalt": {
+      "Alleinerziehende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 3365
+        }
+      },
+      "Alleinlebende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 12656
+        }
+      },
+      "Drei oder mehr Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 1472
+        }
+      },
+      "Drei oder mehr Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 1671
+        }
+      },
+      "Haushalte mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 17983
+        }
+      },
+      "Haushalte ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 26214
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 44198
+        }
+      },
+      "Zwei Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 13146
+        }
+      },
+      "Zwei Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": 11887
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Alleinerziehende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Alleinlebende": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Drei oder mehr Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Drei oder mehr Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Haushalte mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Haushalte ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Zwei Erwachsene mit Kind(ern)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      },
+      "Zwei Erwachsene ohne Kind(er)": {
+        "Personen in Hauptwohnsitzhaushalten": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Eigentümerhaushalt",
+        "Insgesamt",
+        "Mieterhaushalt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Eigentümerhaushalt']['Alleinerziehende']['Personen in Hauptwohnsitzhaushalten']['1000']",
+      "data['Insgesamt']['Haushalte mit Kind(ern)']['Personen in Hauptwohnsitzhaushalten']['1000']",
+      "data['Mieterhaushalt']['Zwei Erwachsene ohne Kind(er)']['Personen in Hauptwohnsitzhaushalten']['1000']"
+    ]
+  }
+}

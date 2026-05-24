@@ -1,0 +1,173 @@
+{
+  "file_name": "31121-0011.xlsx",
+  "sheet_name": "31121-0011",
+  "title": [
+    "Baufertigstellungen von Wohnungen in neuen Gebäuden: Deutschland, Jahre, Bauherr, Anzahl der Räume",
+    "Statistik der Baufertigstellungen",
+    "Deutschland",
+    "Wohnungen (Anzahl)",
+    "Anzahl der Räume Jahr Bauherr"
+  ],
+  "footnotes": [
+    "______________",
+    "Baufertigstellungen: Einschließlich Fertigteilbau.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:33:32"
+  ],
+  "data": {
+    "2024": {
+      "Anzahl der Räume": {
+        "1 Raum": 2024,
+        "2 Räume": 2024,
+        "3 Räume": 2024,
+        "4 Räume": 2024,
+        "5 Räume": 2024,
+        "6 Räume": 2024,
+        "7 und mehr Räume": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Öffentliche Bauherren von Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 2804.0,
+        "2 Räume": 2443.0,
+        "3 Räume": 2223.0,
+        "4 Räume": 1404.0,
+        "5 Räume": 396.0,
+        "6 Räume": 56.0,
+        "7 und mehr Räume": 47.0,
+        "Insgesamt": 9373.0
+      }
+    },
+    "2024 | Unternehmen als Bauherren von Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 15007.0,
+        "2 Räume": 29733.0,
+        "3 Räume": 32669.0,
+        "4 Räume": 18802.0,
+        "5 Räume": 7733.0,
+        "6 Räume": 3550.0,
+        "7 und mehr Räume": 1469.0,
+        "Insgesamt": 108963.0
+      }
+    },
+    "2024 | Wohnungsunternehmen als Bauherren von Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 9382.0,
+        "2 Räume": 24196.0,
+        "3 Räume": 28011.0,
+        "4 Räume": 16254.0,
+        "5 Räume": 6546.0,
+        "6 Räume": 2973.0,
+        "7 und mehr Räume": 1091.0,
+        "Insgesamt": 88453.0
+      }
+    },
+    "2024 | Immobilienfonds als Bauherren von Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 1559.0,
+        "2 Räume": 821.0,
+        "3 Räume": 649.0,
+        "4 Räume": 322.0,
+        "5 Räume": 84.0,
+        "6 Räume": 40.0,
+        "7 und mehr Räume": 9.0,
+        "Insgesamt": 3484.0
+      }
+    },
+    "2024 | Untern.d.Land-,Forstw.,Fischerei a.Bauh.v.Wohngeb.": {
+      "Anzahl der Räume": {
+        "1 Raum": 56.0,
+        "2 Räume": 149.0,
+        "3 Räume": 133.0,
+        "4 Räume": 105.0,
+        "5 Räume": 87.0,
+        "6 Räume": 89.0,
+        "7 und mehr Räume": 161.0,
+        "Insgesamt": 780.0
+      }
+    },
+    "2024 | Untern. d. Prod. Gew. als Bauherren v.Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 918.0,
+        "2 Räume": 743.0,
+        "3 Räume": 581.0,
+        "4 Räume": 483.0,
+        "5 Räume": 274.0,
+        "6 Räume": 98.0,
+        "7 und mehr Räume": 52.0,
+        "Insgesamt": 3149.0
+      }
+    },
+    "2024 | Untern. d. Handels u.Ä. a.Bauherren v.Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 3092.0,
+        "2 Räume": 3824.0,
+        "3 Räume": 3295.0,
+        "4 Räume": 1638.0,
+        "5 Räume": 742.0,
+        "6 Räume": 350.0,
+        "7 und mehr Räume": 156.0,
+        "Insgesamt": 13097.0
+      }
+    },
+    "2024 | Private Haushalte als Bauherren von Wohngebäuden": {
+      "Anzahl der Räume": {
+        "1 Raum": 2711.0,
+        "2 Räume": 11384.0,
+        "3 Räume": 16504.0,
+        "4 Räume": 15559.0,
+        "5 Räume": 17230.0,
+        "6 Räume": 15931.0,
+        "7 und mehr Räume": 15371.0,
+        "Insgesamt": 94690.0
+      }
+    },
+    "2024 | Organis.ohne Erwerbszweck als Bauherren v.Wohngeb.": {
+      "Anzahl der Räume": {
+        "1 Raum": 860.0,
+        "2 Räume": 1031.0,
+        "3 Räume": 569.0,
+        "4 Räume": 231.0,
+        "5 Räume": 93.0,
+        "6 Räume": 43.0,
+        "7 und mehr Räume": 38.0,
+        "Insgesamt": 2865.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anzahl der Räume": {
+        "1 Raum": "<value>",
+        "2 Räume": "<value>",
+        "3 Räume": "<value>",
+        "4 Räume": "<value>",
+        "5 Räume": "<value>",
+        "6 Räume": "<value>",
+        "7 und mehr Räume": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2024",
+        "2024 | Öffentliche Bauherren von Wohngebäuden",
+        "2024 | Unternehmen als Bauherren von Wohngebäuden",
+        "2024 | Wohnungsunternehmen als Bauherren von Wohngebäuden",
+        "2024 | Immobilienfonds als Bauherren von Wohngebäuden",
+        "2024 | Untern.d.Land-,Forstw.,Fischerei a.Bauh.v.Wohngeb.",
+        "2024 | Untern. d. Prod. Gew. als Bauherren v.Wohngebäuden",
+        "2024 | Untern. d. Handels u.Ä. a.Bauherren v.Wohngebäuden",
+        "2024 | Private Haushalte als Bauherren von Wohngebäuden",
+        "2024 | Organis.ohne Erwerbszweck als Bauherren v.Wohngeb."
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Anzahl der Räume']['1 Raum']",
+      "data['2024 | Untern.d.Land-,Forstw.,Fischerei a.Bauh.v.Wohngeb.']['Anzahl der Räume']['5 Räume']",
+      "data['2024 | Organis.ohne Erwerbszweck als Bauherren v.Wohngeb.']['Anzahl der Räume']['Insgesamt']"
+    ]
+  }
+}

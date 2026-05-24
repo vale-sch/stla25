@@ -1,0 +1,83 @@
+{
+  "file_name": "21241-0007.xlsx",
+  "sheet_name": "21241-0007",
+  "title": [
+    "Beendete Ausbildungen in Pflegeberufen: Deutschland, Stichtag, Prüfungsergebnis",
+    "Pflegeausbildungsstatistik",
+    "Deutschland",
+    "Beendete Ausbildungen (Anzahl)",
+    "Prüfungsergebnis Stichtag"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:39:07"
+  ],
+  "data": {
+    "31.12.2020": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": "-",
+        "Prüfung endgültig nicht bestanden": "-",
+        "Beendigung der Ausbildung ohne Prüfung": 3681.0,
+        "Insgesamt": "x"
+      }
+    },
+    "31.12.2021": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": "-",
+        "Prüfung endgültig nicht bestanden": "-",
+        "Beendigung der Ausbildung ohne Prüfung": 5070.0,
+        "Insgesamt": "x"
+      }
+    },
+    "31.12.2022": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": 129.0,
+        "Prüfung endgültig nicht bestanden": "-",
+        "Beendigung der Ausbildung ohne Prüfung": 17982.0,
+        "Insgesamt": "x"
+      }
+    },
+    "31.12.2023": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": 33570.0,
+        "Prüfung endgültig nicht bestanden": 702.0,
+        "Beendigung der Ausbildung ohne Prüfung": 21141.0,
+        "Insgesamt": "x"
+      }
+    },
+    "31.12.2024": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": 37419.0,
+        "Prüfung endgültig nicht bestanden": 1683.0,
+        "Beendigung der Ausbildung ohne Prüfung": 24081.0,
+        "Insgesamt": "x"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Prüfungsergebnis": {
+        "Prüfung bestanden": "<value>",
+        "Prüfung endgültig nicht bestanden": "<value>",
+        "Beendigung der Ausbildung ohne Prüfung": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2020']['Prüfungsergebnis']['Prüfung bestanden']",
+      "data['31.12.2022']['Prüfungsergebnis']['Beendigung der Ausbildung ohne Prüfung']",
+      "data['31.12.2024']['Prüfungsergebnis']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "file_name": "21431-0002.xlsx",
+  "sheet_name": "21431-0002",
+  "title": [
+    "Stipendiaten: Deutschland, Jahre, Geschlecht, Hochschulart",
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Deutschland",
+    "Stipendiaten (Anzahl)",
+    "Geschlecht Jahr Hochschulart"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:32:25"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": 2024,
+        "weiblich": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Universitäten": {
+      "Geschlecht": {
+        "männlich": 9713.0,
+        "weiblich": 10756.0,
+        "Insgesamt": 20469.0
+      }
+    },
+    "2024 | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 19.0,
+        "weiblich": 57.0,
+        "Insgesamt": 76.0
+      }
+    },
+    "2024 | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 54.0,
+        "weiblich": 57.0,
+        "Insgesamt": 111.0
+      }
+    },
+    "2024 | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 694.0,
+        "weiblich": 1070.0,
+        "Insgesamt": 1764.0
+      }
+    },
+    "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 5160.0,
+        "weiblich": 5453.0,
+        "Insgesamt": 10613.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 15640.0,
+        "weiblich": 17393.0,
+        "Insgesamt": 33033.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2024",
+        "2024 | Universitäten",
+        "2024 | Pädagogische Hochschulen",
+        "2024 | Theologische Hochschulen",
+        "2024 | Kunsthochschulen",
+        "2024 | Fachhochschulen (ohne Verwaltungsfachhochschulen)",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']",
+      "data['2024 | Theologische Hochschulen']['Geschlecht']['weiblich']",
+      "data['2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

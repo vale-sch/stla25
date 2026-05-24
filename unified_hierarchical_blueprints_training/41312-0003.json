@@ -1,0 +1,108 @@
+{
+  "file_name": "41312-0003.xlsx",
+  "sheet_name": "41312-0003",
+  "title": [
+    "Haltungen mit Rindern: Deutschland, Stichmonat, Bestandsgrößenklassen",
+    "Viehbestandserhebung Rinder",
+    "Deutschland",
+    "Haltungen mit Rindern Rinder Stichmonat Bestandsgrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:06:56"
+  ],
+  "data": {
+    "05/2025 | 1 bis 9 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 33283.0
+      },
+      "Rinder": {
+        "Anzahl": 148478.0
+      }
+    },
+    "05/2025 | 10 bis 19 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 16502.0
+      },
+      "Rinder": {
+        "Anzahl": 230324.0
+      }
+    },
+    "05/2025 | 20 bis 49 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 23088.0
+      },
+      "Rinder": {
+        "Anzahl": 750778.0
+      }
+    },
+    "05/2025 | 50 bis 99 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 18211.0
+      },
+      "Rinder": {
+        "Anzahl": 1304833.0
+      }
+    },
+    "05/2025 | 100 bis 199 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 17645.0
+      },
+      "Rinder": {
+        "Anzahl": 2502133.0
+      }
+    },
+    "05/2025 | 200 bis 499 Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 11444.0
+      },
+      "Rinder": {
+        "Anzahl": 3368399.0
+      }
+    },
+    "05/2025 | 500 und mehr Tiere": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 2394.0
+      },
+      "Rinder": {
+        "Anzahl": 2030382.0
+      }
+    },
+    "05/2025 | Insgesamt": {
+      "Haltungen mit Rindern": {
+        "Anzahl": 122567.0
+      },
+      "Rinder": {
+        "Anzahl": 10335327.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haltungen mit Rindern": {
+        "Anzahl": "<value>"
+      },
+      "Rinder": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "05/2025 | 1 bis 9 Tiere",
+        "05/2025 | 10 bis 19 Tiere",
+        "05/2025 | 20 bis 49 Tiere",
+        "05/2025 | 50 bis 99 Tiere",
+        "05/2025 | 100 bis 199 Tiere",
+        "05/2025 | 200 bis 499 Tiere",
+        "05/2025 | 500 und mehr Tiere",
+        "05/2025 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['05/2025 | 1 bis 9 Tiere']['Haltungen mit Rindern']['Anzahl']",
+      "data['05/2025 | 100 bis 199 Tiere']['Rinder']['Anzahl']"
+    ]
+  }
+}

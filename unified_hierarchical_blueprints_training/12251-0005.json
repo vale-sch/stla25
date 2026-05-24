@@ -1,0 +1,397 @@
+{
+  "file_name": "12251-0005.xlsx",
+  "sheet_name": "12251-0005",
+  "title": [
+    "Erwerbstätige aus Hauptwohnsitzhaushalten: Deutschland, Jahre, Geschlecht, Stellung im Beruf, Benutztes Verkehrsmittel für den Hinweg zur Arbeitsstätte",
+    "Arbeitsmarktstatistik des Mikrozensus",
+    "Deutschland",
+    "Erwerbstätige aus Hauptwohnsitzhaushalten (1000)",
+    "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst. Jahr Geschlecht Stellung im Beruf"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:27:04"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 2024,
+        "U-Bahn, Straßenbahn": 2024,
+        "Eisenbahn, S-Bahn": 2024,
+        "Pkw (Selbstfahrer)": 2024,
+        "Pkw (Mitfahrer)": 2024,
+        "Motorrad, Motorroller, Moped, Mofa": 2024,
+        "Fahrrad": 2024,
+        "Elektrofahrrad / Pedelec": 2024,
+        "Sonstige Verkehrsmittel": 2024,
+        "Kein Verkehrsmittel (zu Fuß)": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | männlich | Selbstständige ohne Beschäftigte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": 345.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 45.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 103.0,
+        "Insgesamt": 1044.0
+      }
+    },
+    "2024 | männlich | Selbstständige mit Beschäftigten": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": 680.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 67.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 157.0,
+        "Insgesamt": 1304.0
+      }
+    },
+    "2024 | männlich | Mithelfende Familienangehörige": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": "/",
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": "/",
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": "/",
+        "Insgesamt": 47.0
+      }
+    },
+    "2024 | männlich | Beamte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": 33.0,
+        "Eisenbahn, S-Bahn": 80.0,
+        "Pkw (Selbstfahrer)": 663.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 112.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 32.0,
+        "Insgesamt": 1038.0
+      }
+    },
+    "2024 | männlich | Arbeiter und Angestellte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 722.0,
+        "U-Bahn, Straßenbahn": 793.0,
+        "Eisenbahn, S-Bahn": 787.0,
+        "Pkw (Selbstfahrer)": 10951.0,
+        "Pkw (Mitfahrer)": 485.0,
+        "Motorrad, Motorroller, Moped, Mofa": 138.0,
+        "Fahrrad": 1510.0,
+        "Elektrofahrrad / Pedelec": 180.0,
+        "Sonstige Verkehrsmittel": 168.0,
+        "Kein Verkehrsmittel (zu Fuß)": 931.0,
+        "Insgesamt": 18381.0
+      }
+    },
+    "2024 | männlich | Auszubildende": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 113.0,
+        "U-Bahn, Straßenbahn": 62.0,
+        "Eisenbahn, S-Bahn": 69.0,
+        "Pkw (Selbstfahrer)": 329.0,
+        "Pkw (Mitfahrer)": 58.0,
+        "Motorrad, Motorroller, Moped, Mofa": 25.0,
+        "Fahrrad": 68.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 58.0,
+        "Insgesamt": 860.0
+      }
+    },
+    "2024 | männlich | Insgesamt": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 873.0,
+        "U-Bahn, Straßenbahn": 925.0,
+        "Eisenbahn, S-Bahn": 962.0,
+        "Pkw (Selbstfahrer)": 12975.0,
+        "Pkw (Mitfahrer)": 586.0,
+        "Motorrad, Motorroller, Moped, Mofa": 175.0,
+        "Fahrrad": 1804.0,
+        "Elektrofahrrad / Pedelec": 216.0,
+        "Sonstige Verkehrsmittel": 209.0,
+        "Kein Verkehrsmittel (zu Fuß)": 1287.0,
+        "Insgesamt": 22674.0
+      }
+    },
+    "2024 | weiblich | Selbstständige ohne Beschäftigte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": 23.0,
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": 194.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 44.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 89.0,
+        "Insgesamt": 741.0
+      }
+    },
+    "2024 | weiblich | Selbstständige mit Beschäftigten": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": 222.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 24.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 55.0,
+        "Insgesamt": 422.0
+      }
+    },
+    "2024 | weiblich | Mithelfende Familienangehörige": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": "/",
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": "/",
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": "/",
+        "Insgesamt": 72.0
+      }
+    },
+    "2024 | weiblich | Beamte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 21.0,
+        "U-Bahn, Straßenbahn": 43.0,
+        "Eisenbahn, S-Bahn": 54.0,
+        "Pkw (Selbstfahrer)": 741.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 109.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 33.0,
+        "Insgesamt": 1085.0
+      }
+    },
+    "2024 | weiblich | Arbeiter und Angestellte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 986.0,
+        "U-Bahn, Straßenbahn": 973.0,
+        "Eisenbahn, S-Bahn": 682.0,
+        "Pkw (Selbstfahrer)": 9365.0,
+        "Pkw (Mitfahrer)": 396.0,
+        "Motorrad, Motorroller, Moped, Mofa": 31.0,
+        "Fahrrad": 1452.0,
+        "Elektrofahrrad / Pedelec": 166.0,
+        "Sonstige Verkehrsmittel": 82.0,
+        "Kein Verkehrsmittel (zu Fuß)": 1432.0,
+        "Insgesamt": 17000.0
+      }
+    },
+    "2024 | weiblich | Auszubildende": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 130.0,
+        "U-Bahn, Straßenbahn": 66.0,
+        "Eisenbahn, S-Bahn": 58.0,
+        "Pkw (Selbstfahrer)": 258.0,
+        "Pkw (Mitfahrer)": 26.0,
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 39.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 61.0,
+        "Insgesamt": 710.0
+      }
+    },
+    "2024 | weiblich | Insgesamt": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 1157.0,
+        "U-Bahn, Straßenbahn": 1111.0,
+        "Eisenbahn, S-Bahn": 812.0,
+        "Pkw (Selbstfahrer)": 10790.0,
+        "Pkw (Mitfahrer)": 453.0,
+        "Motorrad, Motorroller, Moped, Mofa": 38.0,
+        "Fahrrad": 1671.0,
+        "Elektrofahrrad / Pedelec": 189.0,
+        "Sonstige Verkehrsmittel": 99.0,
+        "Kein Verkehrsmittel (zu Fuß)": 1683.0,
+        "Insgesamt": 20031.0
+      }
+    },
+    "2024 | Insgesamt | Selbstständige ohne Beschäftigte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 26.0,
+        "U-Bahn, Straßenbahn": 43.0,
+        "Eisenbahn, S-Bahn": 29.0,
+        "Pkw (Selbstfahrer)": 538.0,
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 89.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": 21.0,
+        "Kein Verkehrsmittel (zu Fuß)": 192.0,
+        "Insgesamt": 1785.0
+      }
+    },
+    "2024 | Insgesamt | Selbstständige mit Beschäftigten": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": 902.0,
+        "Pkw (Mitfahrer)": 25.0,
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 91.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 212.0,
+        "Insgesamt": 1726.0
+      }
+    },
+    "2024 | Insgesamt | Mithelfende Familienangehörige": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "/",
+        "U-Bahn, Straßenbahn": "/",
+        "Eisenbahn, S-Bahn": "/",
+        "Pkw (Selbstfahrer)": "/",
+        "Pkw (Mitfahrer)": "/",
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": "/",
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 20.0,
+        "Insgesamt": 119.0
+      }
+    },
+    "2024 | Insgesamt | Beamte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 40.0,
+        "U-Bahn, Straßenbahn": 77.0,
+        "Eisenbahn, S-Bahn": 134.0,
+        "Pkw (Selbstfahrer)": 1404.0,
+        "Pkw (Mitfahrer)": 24.0,
+        "Motorrad, Motorroller, Moped, Mofa": "/",
+        "Fahrrad": 221.0,
+        "Elektrofahrrad / Pedelec": 27.0,
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 65.0,
+        "Insgesamt": 2123.0
+      }
+    },
+    "2024 | Insgesamt | Arbeiter und Angestellte": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 1708.0,
+        "U-Bahn, Straßenbahn": 1766.0,
+        "Eisenbahn, S-Bahn": 1468.0,
+        "Pkw (Selbstfahrer)": 20316.0,
+        "Pkw (Mitfahrer)": 882.0,
+        "Motorrad, Motorroller, Moped, Mofa": 169.0,
+        "Fahrrad": 2962.0,
+        "Elektrofahrrad / Pedelec": 346.0,
+        "Sonstige Verkehrsmittel": 250.0,
+        "Kein Verkehrsmittel (zu Fuß)": 2363.0,
+        "Insgesamt": 35382.0
+      }
+    },
+    "2024 | Insgesamt | Auszubildende": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 243.0,
+        "U-Bahn, Straßenbahn": 128.0,
+        "Eisenbahn, S-Bahn": 127.0,
+        "Pkw (Selbstfahrer)": 586.0,
+        "Pkw (Mitfahrer)": 85.0,
+        "Motorrad, Motorroller, Moped, Mofa": 29.0,
+        "Fahrrad": 107.0,
+        "Elektrofahrrad / Pedelec": "/",
+        "Sonstige Verkehrsmittel": "/",
+        "Kein Verkehrsmittel (zu Fuß)": 119.0,
+        "Insgesamt": 1570.0
+      }
+    },
+    "2024 | Insgesamt | Insgesamt": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": 2031.0,
+        "U-Bahn, Straßenbahn": 2037.0,
+        "Eisenbahn, S-Bahn": 1775.0,
+        "Pkw (Selbstfahrer)": 23766.0,
+        "Pkw (Mitfahrer)": 1039.0,
+        "Motorrad, Motorroller, Moped, Mofa": 213.0,
+        "Fahrrad": 3475.0,
+        "Elektrofahrrad / Pedelec": 405.0,
+        "Sonstige Verkehrsmittel": 308.0,
+        "Kein Verkehrsmittel (zu Fuß)": 2970.0,
+        "Insgesamt": 42705.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.": {
+        "Bus": "<value>",
+        "U-Bahn, Straßenbahn": "<value>",
+        "Eisenbahn, S-Bahn": "<value>",
+        "Pkw (Selbstfahrer)": "<value>",
+        "Pkw (Mitfahrer)": "<value>",
+        "Motorrad, Motorroller, Moped, Mofa": "<value>",
+        "Fahrrad": "<value>",
+        "Elektrofahrrad / Pedelec": "<value>",
+        "Sonstige Verkehrsmittel": "<value>",
+        "Kein Verkehrsmittel (zu Fuß)": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 22,
+      "total_count": 22,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | männlich | Selbstständige ohne Beschäftigte",
+        "2024 | männlich | Selbstständige mit Beschäftigten",
+        "2024 | männlich | Mithelfende Familienangehörige",
+        "2024 | männlich | Beamte",
+        "2024 | männlich | Arbeiter und Angestellte",
+        "2024 | männlich | Auszubildende",
+        "2024 | männlich | Insgesamt",
+        "2024 | weiblich | Selbstständige ohne Beschäftigte",
+        "2024 | weiblich | Selbstständige mit Beschäftigten",
+        "2024 | weiblich | Mithelfende Familienangehörige",
+        "2024 | weiblich | Beamte",
+        "2024 | weiblich | Arbeiter und Angestellte",
+        "2024 | weiblich | Auszubildende",
+        "2024 | weiblich | Insgesamt",
+        "2024 | Insgesamt | Selbstständige ohne Beschäftigte",
+        "2024 | Insgesamt | Selbstständige mit Beschäftigten",
+        "2024 | Insgesamt | Mithelfende Familienangehörige",
+        "2024 | Insgesamt | Beamte",
+        "2024 | Insgesamt | Arbeiter und Angestellte",
+        "2024 | Insgesamt | Auszubildende",
+        "2024 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.']['Bus']",
+      "data['2024 | weiblich | Beamte']['Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.']['Motorrad, Motorroller, Moped, Mofa']",
+      "data['2024 | Insgesamt | Insgesamt']['Benutztes Verkehrsmittel f.d. Hinweg z. Arbeitsst.']['Insgesamt']"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "file_name": "46181-0002.xlsx",
+  "sheet_name": "46181-0002",
+  "title": [
+    "Fahrleistung, Beförderungsangebot (Personenfernverkehr mit Bussen): Deutschland, Jahre, Verkehrsart, Einsatzgebiet",
+    "Personenverkehr mit Bussen und Bahnen",
+    "Deutschland",
+    "Beförderungsangebot Fahrleistung Jahr Verkehrsart Einsatzgebiet"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:46:22"
+  ],
+  "data": {
+    "2022 | 2022": {
+      "Fahrleistung": {
+        "Fahrzg-km": 2022
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2022
+      }
+    },
+    "2022 | Linienfernverkehr mit Omnibussen | Inländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 48284000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2974944000.0
+      }
+    },
+    "2022 | Linienfernverkehr mit Omnibussen | Ausländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 28033000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 1800188000.0
+      }
+    },
+    "2022 | Gelegenheitsverkehr mit Omnibussen | Inländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 229825000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 10647050000.0
+      }
+    },
+    "2022 | Gelegenheitsverkehr mit Omnibussen | Ausländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 64725000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 3273545000.0
+      }
+    },
+    "2023 | 2023": {
+      "Fahrleistung": {
+        "Fahrzg-km": 2023
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2023
+      }
+    },
+    "2023 | Linienfernverkehr mit Omnibussen | Inländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 63452000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 3934927000.0
+      }
+    },
+    "2023 | Linienfernverkehr mit Omnibussen | Ausländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 41356000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 2629346000.0
+      }
+    },
+    "2023 | Gelegenheitsverkehr mit Omnibussen | Inländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 266776000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 11763275000.0
+      }
+    },
+    "2023 | Gelegenheitsverkehr mit Omnibussen | Ausländisches Gebiet": {
+      "Fahrleistung": {
+        "Fahrzg-km": 85639000.0
+      },
+      "Beförderungsangebot": {
+        "Platz-km": 4072067000.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Fahrleistung": {
+        "Fahrzg-km": "<value>"
+      },
+      "Beförderungsangebot": {
+        "Platz-km": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2022 | 2022",
+        "2022 | Linienfernverkehr mit Omnibussen | Inländisches Gebiet",
+        "2022 | Linienfernverkehr mit Omnibussen | Ausländisches Gebiet",
+        "2022 | Gelegenheitsverkehr mit Omnibussen | Inländisches Gebiet",
+        "2022 | Gelegenheitsverkehr mit Omnibussen | Ausländisches Gebiet",
+        "2023 | 2023",
+        "2023 | Linienfernverkehr mit Omnibussen | Inländisches Gebiet",
+        "2023 | Linienfernverkehr mit Omnibussen | Ausländisches Gebiet",
+        "2023 | Gelegenheitsverkehr mit Omnibussen | Inländisches Gebiet",
+        "2023 | Gelegenheitsverkehr mit Omnibussen | Ausländisches Gebiet"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022 | 2022']['Fahrleistung']['Fahrzg-km']",
+      "data['2023 | 2023']['Beförderungsangebot']['Platz-km']"
+    ]
+  }
+}

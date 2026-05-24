@@ -1,0 +1,230 @@
+{
+  "file_name": "61243-0010_1758649322117_de_flat.csv",
+  "sheet_name": "61243-0010_1758649322117_de_flat",
+  "title": [
+    "Durchschnittspreise für Strom und Gas",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "1. Halbjahr": {
+      "Durchschnittspreise inkl.Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1198
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1075
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1187
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1538
+          }
+        }
+      },
+      "Durchschnittspreise ohne Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0925
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0812
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0914
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1224
+          }
+        }
+      },
+      "Durchschnittspreise ohne Umsatzsteuer u.a. abz.St.": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1087
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0974
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1077
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1395
+          }
+        }
+      }
+    },
+    "2. Halbjahr": {
+      "Durchschnittspreise inkl.Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1238
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1088
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1228
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1595
+          }
+        }
+      },
+      "Durchschnittspreise ohne Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0872
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0745
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0863
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1164
+          }
+        }
+      },
+      "Durchschnittspreise ohne Umsatzsteuer u.a. abz.St.": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.104
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.0914
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.1032
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": 0.134
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Durchschnittspreise inkl.Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        }
+      },
+      "Durchschnittspreise ohne Steuern, Abgaben, Umlagen": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        }
+      },
+      "Durchschnittspreise ohne Umsatzsteuer u.a. abz.St.": {
+        "5 600 bis unter 55 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "55 600 KWh und mehr": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        },
+        "unter 5 600 KWh": {
+          "Erdgaspreise für Haushalte": {
+            "EUR/kWh": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "1. Halbjahr",
+        "2. Halbjahr"
+      ]
+    },
+    "example_access_paths": [
+      "data['1. Halbjahr']['Durchschnittspreise inkl.Steuern, Abgaben, Umlagen']['5 600 bis unter 55 600 KWh']['Erdgaspreise für Haushalte']['EUR/kWh']",
+      "data['2. Halbjahr']['Durchschnittspreise ohne Steuern, Abgaben, Umlagen']['Insgesamt']['Erdgaspreise für Haushalte']['EUR/kWh']"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "file_name": "44231-0004.xlsx",
+  "sheet_name": "44231-0004",
+  "title": [
+    "Tätige Personen (Bauhauptgewerbe): Deutschland, Stichmonat, Stellung im Betrieb, Beschäftigtengrößenklassen",
+    "Ergänzungserhebung im Bauhauptgewerbe",
+    "Deutschland",
+    "Tätige Personen (Anzahl)",
+    "Beschäftigtengrößenklassen Stichmonat Stellung im Betrieb"
+  ],
+  "footnotes": [
+    "______________",
+    "Tätige Personen:",
+    "Stand am 30.06. des Berichtsjahres.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:46:18"
+  ],
+  "data": {
+    "06/2024 | Tätige Inhaber, mithelfende Familienangehörige": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 36798.0,
+        "5 - 9 tätige Personen": 11841.0,
+        "10 - 19 tätige Personen": 5368.0,
+        "20 - 49 tätige Personen": 1846.0,
+        "50 - 99 tätige Personen": 461.0,
+        "100 - 199 tätige Personen": 197.0,
+        "200 und mehr tätige Personen": 61.0,
+        "Insgesamt": 56572.0
+      }
+    },
+    "06/2024 | Kaufm. u. technische Arbeitnehmer, Auszubildende": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 16384.0,
+        "5 - 9 tätige Personen": 26271.0,
+        "10 - 19 tätige Personen": 33845.0,
+        "20 - 49 tätige Personen": 40287.0,
+        "50 - 99 tätige Personen": 26910.0,
+        "100 - 199 tätige Personen": 24388.0,
+        "200 und mehr tätige Personen": 43652.0,
+        "Insgesamt": 211737.0
+      }
+    },
+    "06/2024 | Poliere, Schachtmeister, Werkpoliere": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 2962.0,
+        "5 - 9 tätige Personen": 9196.0,
+        "10 - 19 tätige Personen": 15998.0,
+        "20 - 49 tätige Personen": 22851.0,
+        "50 - 99 tätige Personen": 13971.0,
+        "100 - 199 tätige Personen": 11965.0,
+        "200 und mehr tätige Personen": 15961.0,
+        "Insgesamt": 92904.0
+      }
+    },
+    "06/2024 | Maurer, Betonbauer, Zimmerer u. übr. Facharbeiter": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 17446.0,
+        "5 - 9 tätige Personen": 48300.0,
+        "10 - 19 tätige Personen": 67705.0,
+        "20 - 49 tätige Personen": 75826.0,
+        "50 - 99 tätige Personen": 35441.0,
+        "100 - 199 tätige Personen": 22436.0,
+        "200 und mehr tätige Personen": 31418.0,
+        "Insgesamt": 298572.0
+      }
+    },
+    "06/2024 | Baumaschinenführer, Berufskraftfahrer": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 1297.0,
+        "5 - 9 tätige Personen": 3880.0,
+        "10 - 19 tätige Personen": 8073.0,
+        "20 - 49 tätige Personen": 15568.0,
+        "50 - 99 tätige Personen": 11654.0,
+        "100 - 199 tätige Personen": 9869.0,
+        "200 und mehr tätige Personen": 12651.0,
+        "Insgesamt": 62992.0
+      }
+    },
+    "06/2024 | Fachwerker,Maschin.,Kraftf.,Werker,Maschinenwerker": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 6293.0,
+        "5 - 9 tätige Personen": 17069.0,
+        "10 - 19 tätige Personen": 28310.0,
+        "20 - 49 tätige Personen": 39492.0,
+        "50 - 99 tätige Personen": 26117.0,
+        "100 - 199 tätige Personen": 18844.0,
+        "200 und mehr tätige Personen": 22687.0,
+        "Insgesamt": 158812.0
+      }
+    },
+    "06/2024 | Gew.Auszubild.,Umschüler,Anlernlinge, Praktikanten": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": 1336.0,
+        "5 - 9 tätige Personen": 5246.0,
+        "10 - 19 tätige Personen": 8245.0,
+        "20 - 49 tätige Personen": 8038.0,
+        "50 - 99 tätige Personen": 4427.0,
+        "100 - 199 tätige Personen": 3904.0,
+        "200 und mehr tätige Personen": 5446.0,
+        "Insgesamt": 36642.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beschäftigtengrößenklassen": {
+        "unter 5 tätige Personen": "<value>",
+        "5 - 9 tätige Personen": "<value>",
+        "10 - 19 tätige Personen": "<value>",
+        "20 - 49 tätige Personen": "<value>",
+        "50 - 99 tätige Personen": "<value>",
+        "100 - 199 tätige Personen": "<value>",
+        "200 und mehr tätige Personen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "06/2024 | Tätige Inhaber, mithelfende Familienangehörige",
+        "06/2024 | Kaufm. u. technische Arbeitnehmer, Auszubildende",
+        "06/2024 | Poliere, Schachtmeister, Werkpoliere",
+        "06/2024 | Maurer, Betonbauer, Zimmerer u. übr. Facharbeiter",
+        "06/2024 | Baumaschinenführer, Berufskraftfahrer",
+        "06/2024 | Fachwerker,Maschin.,Kraftf.,Werker,Maschinenwerker",
+        "06/2024 | Gew.Auszubild.,Umschüler,Anlernlinge, Praktikanten"
+      ]
+    },
+    "example_access_paths": [
+      "data['06/2024 | Tätige Inhaber, mithelfende Familienangehörige']['Beschäftigtengrößenklassen']['unter 5 tätige Personen']",
+      "data['06/2024 | Maurer, Betonbauer, Zimmerer u. übr. Facharbeiter']['Beschäftigtengrößenklassen']['50 - 99 tätige Personen']",
+      "data['06/2024 | Gew.Auszubild.,Umschüler,Anlernlinge, Praktikanten']['Beschäftigtengrößenklassen']['Insgesamt']"
+    ]
+  }
+}

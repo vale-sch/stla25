@@ -1,0 +1,190 @@
+{
+  "file_name": "32137-0011_1758637429003_de_flat.csv",
+  "sheet_name": "32137-0011_1758637429003_de_flat",
+  "title": [
+    "Erhebung gewerblich eingesammelter Verpackungen"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Baden-Württemberg": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 1722.11
+        }
+      },
+      "Bayern": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 6779.662
+        }
+      },
+      "Bremen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Hessen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 7750.642
+        }
+      },
+      "Niedersachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 1229.61
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 68871.762
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Saarland": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Sachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 4979.34
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      }
+    },
+    "2023": {
+      "Baden-Württemberg": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Bayern": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 9427.593
+        }
+      },
+      "Berlin": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Brandenburg": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Hessen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Niedersachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": 1299.169
+        }
+      },
+      "Saarland": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Sachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "."
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Baden-Württemberg": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Bayern": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Berlin": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Brandenburg": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Bremen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Hessen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Niedersachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Nordrhein-Westfalen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Rheinland-Pfalz": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Saarland": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Sachsen": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      },
+      "Sachsen-Anhalt": {
+        "Ausgesonderte Mehrwegverpackungen": {
+          "t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Baden-Württemberg']['Ausgesonderte Mehrwegverpackungen']['t']",
+      "data['2023']['Niedersachsen']['Ausgesonderte Mehrwegverpackungen']['t']"
+    ]
+  }
+}

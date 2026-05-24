@@ -1,0 +1,224 @@
+{
+  "file_name": "41145-0006_1758638073319_de_flat.csv",
+  "sheet_name": "41145-0006_1758638073319_de_flat",
+  "title": [
+    "Landwirtschaftszählung: Gartenbau",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2005"
+  ],
+  "footnotes": [],
+  "data": {
+    "Erzeugung": {
+      "0,5 bis unter 1 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 7248
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 8134
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 8207
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 7394
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 10833
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 4207
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 5029
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 3750
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 33682
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 3284
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 6122
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 4064
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 9545
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 4886
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 8737
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": 8782
+        }
+      }
+    },
+    "Handel und Dienstleistungen": {
+      "0,5 bis unter 1 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 1415
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 979
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 201
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 485
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 277
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 475
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 301
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": 4102
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "."
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "0,5 bis unter 1 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebliche Arbeitsleistung": {
+          "AKE": "<value>"
+        },
+        "Familienarbeitskräfte": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Erzeugung",
+        "Handel und Dienstleistungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Erzeugung']['0,5 bis unter 1 ha']['Betriebliche Arbeitsleistung']['AKE']",
+      "data['Handel und Dienstleistungen']['20 und mehr ha']['Betriebliche Arbeitsleistung']['AKE']"
+    ]
+  }
+}

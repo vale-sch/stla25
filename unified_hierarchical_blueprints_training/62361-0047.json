@@ -1,0 +1,257 @@
+{
+  "file_name": "62361-0047.xlsx",
+  "sheet_name": "62361-0047",
+  "title": [
+    "Bruttostundenverdienste, Verdienstunterschied: Deutschland, Stichmonat, Geschlecht, persönliche und berufsbezogene Merkmale",
+    "Verdiensterhebung",
+    "Deutschland",
+    "Bruttostundenverdienste Stichmonat Altersgruppen (u25-65m) Verdienstunterschied",
+    "Insgesamt Stichmonat Altersgruppen (u25-65m) Verdienstunterschied männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:59:16"
+  ],
+  "data": {
+    "04/2024 | unter 25 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 13.78
+        },
+        "männlich": {
+          "EUR": 13.76
+        },
+        "weiblich": {
+          "EUR": 13.81
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 0.0
+        }
+      }
+    },
+    "04/2024 | 25 bis unter 30 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 20.83
+        },
+        "männlich": {
+          "EUR": 21.16
+        },
+        "weiblich": {
+          "EUR": 20.42
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 3.0
+        }
+      }
+    },
+    "04/2024 | 30 bis unter 35 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 24.16
+        },
+        "männlich": {
+          "EUR": 25.07
+        },
+        "weiblich": {
+          "EUR": 22.99
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 8.0
+        }
+      }
+    },
+    "04/2024 | 35 bis unter 40 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 25.9
+        },
+        "männlich": {
+          "EUR": 27.48
+        },
+        "weiblich": {
+          "EUR": 23.95
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 13.0
+        }
+      }
+    },
+    "04/2024 | 40 bis unter 45 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 26.65
+        },
+        "männlich": {
+          "EUR": 28.86
+        },
+        "weiblich": {
+          "EUR": 24.17
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 16.0
+        }
+      }
+    },
+    "04/2024 | 45 bis unter 50 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 26.96
+        },
+        "männlich": {
+          "EUR": 29.81
+        },
+        "weiblich": {
+          "EUR": 24.01
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 19.0
+        }
+      }
+    },
+    "04/2024 | 50 bis unter 55 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 27.07
+        },
+        "männlich": {
+          "EUR": 30.26
+        },
+        "weiblich": {
+          "EUR": 23.74
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 22.0
+        }
+      }
+    },
+    "04/2024 | 55 bis unter 60 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 27.35
+        },
+        "männlich": {
+          "EUR": 31.13
+        },
+        "weiblich": {
+          "EUR": 23.43
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 25.0
+        }
+      }
+    },
+    "04/2024 | 60 bis unter 65 Jahre": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 26.83
+        },
+        "männlich": {
+          "EUR": 30.52
+        },
+        "weiblich": {
+          "EUR": 23.04
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 25.0
+        }
+      }
+    },
+    "04/2024 | 65 Jahre und mehr": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 22.03
+        },
+        "männlich": {
+          "EUR": 22.79
+        },
+        "weiblich": {
+          "EUR": 21.16
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 7.0
+        }
+      }
+    },
+    "04/2024 | Insgesamt": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": 24.41
+        },
+        "männlich": {
+          "EUR": 26.34
+        },
+        "weiblich": {
+          "EUR": 22.24
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": 16.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bruttostundenverdienste": {
+        "Insgesamt": {
+          "EUR": "<value>"
+        },
+        "männlich": {
+          "EUR": "<value>"
+        },
+        "weiblich": {
+          "EUR": "<value>"
+        }
+      },
+      "Verdienstunterschied": {
+        "Verdienstunterschied": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "04/2024 | unter 25 Jahre",
+        "04/2024 | 25 bis unter 30 Jahre",
+        "04/2024 | 30 bis unter 35 Jahre",
+        "04/2024 | 35 bis unter 40 Jahre",
+        "04/2024 | 40 bis unter 45 Jahre",
+        "04/2024 | 45 bis unter 50 Jahre",
+        "04/2024 | 50 bis unter 55 Jahre",
+        "04/2024 | 55 bis unter 60 Jahre",
+        "04/2024 | 60 bis unter 65 Jahre",
+        "04/2024 | 65 Jahre und mehr",
+        "04/2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['04/2024 | unter 25 Jahre']['Bruttostundenverdienste']['Insgesamt']['EUR']",
+      "data['04/2024 | 45 bis unter 50 Jahre']['Bruttostundenverdienste']['weiblich']['EUR']",
+      "data['04/2024 | Insgesamt']['Verdienstunterschied']['Verdienstunterschied']['Prozent']"
+    ]
+  }
+}

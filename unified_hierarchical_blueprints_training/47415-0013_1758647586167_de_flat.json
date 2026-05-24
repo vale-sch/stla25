@@ -1,0 +1,287 @@
+{
+  "file_name": "47415-0013_1758647586167_de_flat.csv",
+  "sheet_name": "47415-0013_1758647586167_de_flat",
+  "title": [
+    "Strukturerhebung im Dienstleistungsbereich",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 30.09.2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Arbeitnehmer": {
+      "Freiberufliche, wiss. u. techn. Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 1686346
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 339643
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 217163
+          }
+        }
+      },
+      "Grundstücks- und Wohnungswesen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 177759
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 67128
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 59803
+          }
+        }
+      },
+      "Information und Kommunikation": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 1101977
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 104371
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 56236
+          }
+        }
+      },
+      "Sonstige wirtschaftliche Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 2445433
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 314830
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 223139
+          }
+        }
+      },
+      "Verkehr und Lagerei": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 1980806
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 210226
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 97841
+          }
+        }
+      }
+    },
+    "Tätige Inhaber / unbezahlt mithelf. Familienangeh.": {
+      "Freiberufliche, wiss. u. techn. Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 51368
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 84409
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 374692
+          }
+        }
+      },
+      "Grundstücks- und Wohnungswesen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 14723
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 45641
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 133453
+          }
+        }
+      },
+      "Information und Kommunikation": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 13850
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 21767
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 92679
+          }
+        }
+      },
+      "Sonstige wirtschaftliche Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 17387
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 34483
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 158497
+          }
+        }
+      },
+      "Verkehr und Lagerei": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": 17615
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": 22642
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": 58976
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Freiberufliche, wiss. u. techn. Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Grundstücks- und Wohnungswesen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Information und Kommunikation": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Sonstige wirtschaftliche Dienstleistungen": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        }
+      },
+      "Verkehr und Lagerei": {
+        "1 Mill. EUR und mehr": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "250 000 bis unter 1 Mill. EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "unter 250 000 EUR": {
+          "Tätige Personen": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Arbeitnehmer",
+        "Tätige Inhaber / unbezahlt mithelf. Familienangeh."
+      ]
+    },
+    "example_access_paths": [
+      "data['Arbeitnehmer']['Freiberufliche, wiss. u. techn. Dienstleistungen']['1 Mill. EUR und mehr']['Tätige Personen']['Anzahl']",
+      "data['Tätige Inhaber / unbezahlt mithelf. Familienangeh.']['Information und Kommunikation']['250 000 bis unter 1 Mill. EUR']['Tätige Personen']['Anzahl']"
+    ]
+  }
+}

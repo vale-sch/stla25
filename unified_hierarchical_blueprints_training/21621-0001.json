@@ -1,0 +1,118 @@
+{
+  "file_name": "21621-0001.xlsx",
+  "sheet_name": "21621-0001",
+  "title": [
+    "Öffentliche Ausgaben für Kultur: Deutschland, Jahre, Körperschaftsgruppen",
+    "Berichterstattung über öffentliche Kulturausgaben",
+    "Deutschland",
+    "Anteil der öff. Ausg. für Kultur am Gesamthaushalt Anteil der öff. Ausgaben für Kultur am BIP Körperschaftsgruppen Öffentliche Ausgaben für Kultur Öffentliche Ausgaben für Kultur je Einwohner"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:27:16"
+  ],
+  "data": {
+    "2021": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": 2021
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": 2021
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": 2021
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": 2021
+      }
+    },
+    "2021 | Bund": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": 3498.8
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": 42.03
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": 0.1
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": 1.34
+      }
+    },
+    "2021 | Länder": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": 5612.8
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": 67.47
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": 0.16
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": 1.68
+      }
+    },
+    "2021 | Gemeinden": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": 5828.5
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": 70.06
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": 0.16
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": 2.24
+      }
+    },
+    "2021 | Insgesamt": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": 14940.1
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": 179.59
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": 0.41
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": 1.74
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Öffentliche Ausgaben für Kultur": {
+        "Mill. EUR": "<value>"
+      },
+      "Öffentliche Ausgaben für Kultur je Einwohner": {
+        "EUR": "<value>"
+      },
+      "Anteil der öff. Ausgaben für Kultur am BIP": {
+        "Prozent": "<value>"
+      },
+      "Anteil der öff. Ausg. für Kultur am Gesamthaushalt": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2021",
+        "2021 | Bund",
+        "2021 | Länder",
+        "2021 | Gemeinden",
+        "2021 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2021']['Öffentliche Ausgaben für Kultur']['Mill. EUR']",
+      "data['2021 | Länder']['Anteil der öff. Ausgaben für Kultur am BIP']['Prozent']",
+      "data['2021 | Insgesamt']['Anteil der öff. Ausg. für Kultur am Gesamthaushalt']['Prozent']"
+    ]
+  }
+}

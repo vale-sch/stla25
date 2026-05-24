@@ -1,0 +1,271 @@
+{
+  "file_name": "41161-0100_1758638135936_de_flat.csv",
+  "sheet_name": "41161-0100_1758638135936_de_flat",
+  "title": [
+    "Strukturerhebung der Forstbetriebe",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "1965": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1966": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1967": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1968": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1969": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1970": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1971": {
+      "Forstbetriebe": {
+        "Anzahl": 78842
+      }
+    },
+    "1972": {
+      "Forstbetriebe": {
+        "Anzahl": 81680
+      }
+    },
+    "1973": {
+      "Forstbetriebe": {
+        "Anzahl": 83882
+      }
+    },
+    "1974": {
+      "Forstbetriebe": {
+        "Anzahl": 82500
+      }
+    },
+    "1975": {
+      "Forstbetriebe": {
+        "Anzahl": 83780
+      }
+    },
+    "1976": {
+      "Forstbetriebe": {
+        "Anzahl": 84163
+      }
+    },
+    "1977": {
+      "Forstbetriebe": {
+        "Anzahl": 88605
+      }
+    },
+    "1978": {
+      "Forstbetriebe": {
+        "Anzahl": 87348
+      }
+    },
+    "1979": {
+      "Forstbetriebe": {
+        "Anzahl": 97650
+      }
+    },
+    "1980": {
+      "Forstbetriebe": {
+        "Anzahl": 97243
+      }
+    },
+    "1981": {
+      "Forstbetriebe": {
+        "Anzahl": 98676
+      }
+    },
+    "1982": {
+      "Forstbetriebe": {
+        "Anzahl": 100324
+      }
+    },
+    "1983": {
+      "Forstbetriebe": {
+        "Anzahl": 101648
+      }
+    },
+    "1984": {
+      "Forstbetriebe": {
+        "Anzahl": 103131
+      }
+    },
+    "1985": {
+      "Forstbetriebe": {
+        "Anzahl": 103687
+      }
+    },
+    "1986": {
+      "Forstbetriebe": {
+        "Anzahl": 104745
+      }
+    },
+    "1987": {
+      "Forstbetriebe": {
+        "Anzahl": 105223
+      }
+    },
+    "1988": {
+      "Forstbetriebe": {
+        "Anzahl": 107232
+      }
+    },
+    "1989": {
+      "Forstbetriebe": {
+        "Anzahl": 109592
+      }
+    },
+    "1990": {
+      "Forstbetriebe": {
+        "Anzahl": 113065
+      }
+    },
+    "1991": {
+      "Forstbetriebe": {
+        "Anzahl": 117277
+      }
+    },
+    "1992": {
+      "Forstbetriebe": {
+        "Anzahl": 125859
+      }
+    },
+    "1993": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1994": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1995": {
+      "Forstbetriebe": {
+        "Anzahl": "."
+      }
+    },
+    "1996": {
+      "Forstbetriebe": {
+        "Anzahl": 156725
+      }
+    },
+    "1997": {
+      "Forstbetriebe": {
+        "Anzahl": 156501
+      }
+    },
+    "1998": {
+      "Forstbetriebe": {
+        "Anzahl": 156404
+      }
+    },
+    "1999": {
+      "Forstbetriebe": {
+        "Anzahl": 26409
+      }
+    },
+    "2001": {
+      "Forstbetriebe": {
+        "Anzahl": 27873
+      }
+    },
+    "2003": {
+      "Forstbetriebe": {
+        "Anzahl": 28822
+      }
+    },
+    "2005": {
+      "Forstbetriebe": {
+        "Anzahl": 27731
+      }
+    },
+    "2007": {
+      "Forstbetriebe": {
+        "Anzahl": 28466
+      }
+    },
+    "2022": {
+      "Waldfläche": {
+        "ha": 10181972.15
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Forstbetriebe": {
+        "Anzahl": "<value>"
+      },
+      "Waldfläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 40,
+      "total_count": 40,
+      "sampled_headers": [
+        "1965",
+        "1966",
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1971",
+        "1972",
+        "1973",
+        "1974",
+        "1975",
+        "1976",
+        "1977",
+        "1978",
+        "1979",
+        "1980",
+        "1981",
+        "1982",
+        "1983",
+        "1984",
+        "1985",
+        "1986",
+        "1987",
+        "1988",
+        "1989",
+        "1990",
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2001",
+        "2003",
+        "2005",
+        "2007",
+        "2022"
+      ]
+    },
+    "example_access_paths": [
+      "data['1965']['Forstbetriebe']['Anzahl']",
+      "data['1985']['Waldfläche']['ha']"
+    ]
+  }
+}

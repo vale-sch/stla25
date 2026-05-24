@@ -1,0 +1,93 @@
+{
+  "file_name": "32136-0006.xlsx",
+  "sheet_name": "32136-0006",
+  "title": [
+    "Verkaufsverpackungen nach der Sortierung: Deutschland, Jahre, Rücknahmearten, Verwertungsarten",
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland",
+    "Verkaufsverpackungen nach der Sortierung (1000 t)",
+    "Jahr Verwertungsarten Rücknahmearten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:35:36"
+  ],
+  "data": {
+    "2020": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 2020,
+        "Systembetreiber": 2020,
+        "Insgesamt": 2020
+      }
+    },
+    "2020 | Werkstoffliche Verwertung": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 18.2,
+        "Systembetreiber": 5079.9,
+        "Insgesamt": 5098.1
+      }
+    },
+    "2020 | Andere Formen der stofflichen Verwertung": {
+      "Rücknahmearten": {
+        "Branchenlösungen": ".",
+        "Systembetreiber": ".",
+        "Insgesamt": 95.2
+      }
+    },
+    "2020 | Energetische Verwertung": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 1.2,
+        "Systembetreiber": 779.5,
+        "Insgesamt": 780.7
+      }
+    },
+    "2020 | Andere Formen der Verwertung": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "-",
+        "Systembetreiber": ".",
+        "Insgesamt": "."
+      }
+    },
+    "2020 | Sonstiger Verbleib": {
+      "Rücknahmearten": {
+        "Branchenlösungen": ".",
+        "Systembetreiber": 452.1,
+        "Insgesamt": "."
+      }
+    },
+    "2020 | Insgesamt": {
+      "Rücknahmearten": {
+        "Branchenlösungen": 25.0,
+        "Systembetreiber": 6410.9,
+        "Insgesamt": 6436.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Rücknahmearten": {
+        "Branchenlösungen": "<value>",
+        "Systembetreiber": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2020",
+        "2020 | Werkstoffliche Verwertung",
+        "2020 | Andere Formen der stofflichen Verwertung",
+        "2020 | Energetische Verwertung",
+        "2020 | Andere Formen der Verwertung",
+        "2020 | Sonstiger Verbleib",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Rücknahmearten']['Branchenlösungen']",
+      "data['2020 | Energetische Verwertung']['Rücknahmearten']['Systembetreiber']",
+      "data['2020 | Insgesamt']['Rücknahmearten']['Insgesamt']"
+    ]
+  }
+}

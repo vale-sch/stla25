@@ -1,0 +1,131 @@
+{
+  "file_name": "41232-0003_1758638275157_de_flat.csv",
+  "sheet_name": "41232-0003_1758638275157_de_flat",
+  "title": [
+    "Erhebung über Strauchbeeren",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2012": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": 468.6
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": 18161.9
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": 9327.7
+        }
+      }
+    },
+    "2015": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": 992.6
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": 22804.1
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": 13657.4
+        }
+      }
+    },
+    "2018": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": 1431.4
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": 25852.1
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": 15736.4
+        }
+      }
+    },
+    "2021": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": 1003.1
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": 28372.4
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": 16185.8
+        }
+      }
+    },
+    "2024": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": 717.0
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": 26489.2
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": 9833.5
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Nicht vermarktet": {
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Tafelobst": {
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      },
+      "Verwertungs-/Industrieobst": {
+        "Erntemenge": {
+          "t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "2012",
+        "2015",
+        "2018",
+        "2021",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Nicht vermarktet']['Erntemenge']['t']",
+      "data['2018']['Tafelobst']['Erntemenge']['t']",
+      "data['2024']['Verwertungs-/Industrieobst']['Erntemenge']['t']"
+    ]
+  }
+}

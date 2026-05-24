@@ -1,0 +1,678 @@
+{
+  "file_name": "81511-0010.xlsx",
+  "sheet_name": "81511-0010",
+  "title": [
+    "Erwerbstätige, Arbeitnehmer (im Inland) (Revision 2019): Deutschland, Jahre (bis 2021), Produktionsbereiche",
+    "Input-Output-Rechnung",
+    "Deutschland",
+    "Arbeitnehmer (im Inland) Erwerbstätige (im Inland) Jahr CPA 2008: Produktionsbereiche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:12"
+  ],
+  "data": {
+    "2021 | 2021": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2021
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2021
+      }
+    },
+    "2021 | 2021 | Erz.d. Landwirtschaft u. Jagd sowie damit verb. DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 498.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 303.0
+      }
+    },
+    "2021 | 2021 | Forstwirtschaftl. Erzeugnisse und Dienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 39.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 32.0
+      }
+    },
+    "2021 | 2021 | Fische und Fischereierz., Aquakulturerz., DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 4.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 3.0
+      }
+    },
+    "2021 | 2021 | Kohle": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 12.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 12.0
+      }
+    },
+    "2021 | 2021 | Erdöl und Erdgas": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 8.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 8.0
+      }
+    },
+    "2021 | 2021 | Erze, Steine und Erden, sonstige Bergbauerz., DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 46.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 45.0
+      }
+    },
+    "2021 | 2021 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 887.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 860.0
+      }
+    },
+    "2021 | 2021 | Textilien, Bekleidung, Leder und Lederwaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 110.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 103.0
+      }
+    },
+    "2021 | 2021 | Holz,Holz- u.Korkwaren (oh.Möbel),Flecht- u.Korbw.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 136.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 121.0
+      }
+    },
+    "2021 | 2021 | Papier, Pappe und Waren daraus": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 121.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 119.0
+      }
+    },
+    "2021 | 2021 | DL d.Vervielf. v. besp.Ton-, Bild- u. Datenträgern": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 137.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 121.0
+      }
+    },
+    "2021 | 2021 | Kokerei- und Mineralölerzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 16.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 16.0
+      }
+    },
+    "2021 | 2021 | Chemische Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 231.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 226.0
+      }
+    },
+    "2021 | 2021 | Pharmazeutische Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 45.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 44.0
+      }
+    },
+    "2021 | 2021 | Gummi- und Kunststoffwaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 382.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 375.0
+      }
+    },
+    "2021 | 2021 | Glas und Glaswaren": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 54.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 52.0
+      }
+    },
+    "2021 | 2021 | Keramik, bearbeitete Steine und Erden": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 164.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 154.0
+      }
+    },
+    "2021 | 2021 | Roheisen, Stahl, Erz.d.erst. Bearb.v.Eisen u.Stahl": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 102.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 101.0
+      }
+    },
+    "2021 | 2021 | NE-Metalle und Halbzeug daraus": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 49.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 48.0
+      }
+    },
+    "2021 | 2021 | Gießereierzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 80.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 79.0
+      }
+    },
+    "2021 | 2021 | Metallerzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 859.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 812.0
+      }
+    },
+    "2021 | 2021 | Datenverarbeitungsgeräte, elektr.u.opt.Erzeugnisse": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 266.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 259.0
+      }
+    },
+    "2021 | 2021 | Elektrische Ausrüstungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 389.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 382.0
+      }
+    },
+    "2021 | 2021 | Maschinen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 913.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 894.0
+      }
+    },
+    "2021 | 2021 | Kraftwagen und Kraftwagenteile": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 564.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 561.0
+      }
+    },
+    "2021 | 2021 | Sonstige Fahrzeuge": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 111.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 110.0
+      }
+    },
+    "2021 | 2021 | Möbel und Waren, a.n.g.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 381.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 351.0
+      }
+    },
+    "2021 | 2021 | Rep.- u.Installationsarb. an Maschinen u. Ausrüst.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 307.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 292.0
+      }
+    },
+    "2021 | 2021 | Elektr.Strom,DL d.Elektriz.-,Wärme-u.Kälteversorg.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 161.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 161.0
+      }
+    },
+    "2021 | 2021 | Indust.erz.Gase, Dienstleistungen d.Gasversorgung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 44.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 44.0
+      }
+    },
+    "2021 | 2021 | Wasser, DL d. Wasserversorgung u.d. Wasserhandels": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 40.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 40.0
+      }
+    },
+    "2021 | 2021 | DL d. Abwasser-, Abfallentsorgung u. Rückgewinnung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 251.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 242.0
+      }
+    },
+    "2021 | 2021 | Hochbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 377.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 311.0
+      }
+    },
+    "2021 | 2021 | Tiefbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 291.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 282.0
+      }
+    },
+    "2021 | 2021 | Vorb.Baustellen-,Bauinstallations-,Ausbauarbeiten": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2002.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1618.0
+      }
+    },
+    "2021 | 2021 | Handelsleist.m. Kfz,Instandh.- u. Rep.-Arb. an Kfz": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 894.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 791.0
+      }
+    },
+    "2021 | 2021 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1973.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1865.0
+      }
+    },
+    "2021 | 2021 | Einzelhandelsleistungen (ohne Handelsleist.m.Kfz)": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 3396.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 3111.0
+      }
+    },
+    "2021 | 2021 | Landverkehrs- u. Transportleist. in Rohrfernleit.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 982.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 908.0
+      }
+    },
+    "2021 | 2021 | Schifffahrtsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 12.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 9.0
+      }
+    },
+    "2021 | 2021 | Luftfahrtleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 61.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 61.0
+      }
+    },
+    "2021 | 2021 | Lagereileist., sonst.Unterstützungs-DL f.d.Verkehr": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 724.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 702.0
+      }
+    },
+    "2021 | 2021 | Post-DL und private Kurier- und Express-DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 692.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 682.0
+      }
+    },
+    "2021 | 2021 | Beherbergungs- und Gastronomiedienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1748.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1540.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen des Verlagswesen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 236.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 227.0
+      }
+    },
+    "2021 | 2021 | DL v. audiovis.Med., Musikverlag. u.RF-veranstalt.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 129.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 115.0
+      }
+    },
+    "2021 | 2021 | Telekommunikationsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 107.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 102.0
+      }
+    },
+    "2021 | 2021 | IT- und Informationsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 977.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 876.0
+      }
+    },
+    "2021 | 2021 | Finanzdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 568.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 568.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen v.Versicherungen u.Pensionskassen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 150.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 150.0
+      }
+    },
+    "2021 | 2021 | Mit Finanz- u.Versicherungs-DL verbundene Dienstl.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 344.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 219.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen d. Grundstücks- u.Wohnungswesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 519.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 474.0
+      }
+    },
+    "2021 | 2021 | DL der Rechts-, Steuer- und Unternehmensberatung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 1459.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1166.0
+      }
+    },
+    "2021 | 2021 | DL v.Arch.-/Ing.-büros,techn.,phys.,chem.Unters.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 846.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 688.0
+      }
+    },
+    "2021 | 2021 | Forschungs- und Entwicklungsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 803.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 796.0
+      }
+    },
+    "2021 | 2021 | Werbe- und Marktforschungsleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 222.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 184.0
+      }
+    },
+    "2021 | 2021 | Sonst. freiberufl.,wiss.,techn. u.veterinärmed. DL": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 257.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 150.0
+      }
+    },
+    "2021 | 2021 | Dienstleist. der Vermietung v. beweglichen Sachen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 176.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 148.0
+      }
+    },
+    "2021 | 2021 | DL d. Vermittlung u. Überlassung v.Arbeitskräften": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 830.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 822.0
+      }
+    },
+    "2021 | 2021 | DL v. Reisebüros, -veranstaltern u. sonst. Reserv.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 85.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 70.0
+      }
+    },
+    "2021 | 2021 | Wach-, Sicherheits-DL, wirtschaftliche DL a.n.g": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2146.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 1959.0
+      }
+    },
+    "2021 | 2021 | DL d. öffentlichen Verwaltung und der Verteidigung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2391.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2391.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen der Sozialversicherung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 400.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 400.0
+      }
+    },
+    "2021 | 2021 | Erziehungs- und Unterrichtsdienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2553.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2348.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen des Gesundheitswesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 3343.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2975.0
+      }
+    },
+    "2021 | 2021 | Dienstleistungen von Heimen und des Sozialwesens": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 2898.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 2819.0
+      }
+    },
+    "2021 | 2021 | Dienstleist. der Kunst, Kultur u. des Glücksspiels": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 388.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 248.0
+      }
+    },
+    "2021 | 2021 | DL des Sports, der Unterhaltung und der Erholung": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 247.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 220.0
+      }
+    },
+    "2021 | 2021 | DL d. Interessenvertr., kirchl. u.sonst. Vereinig.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 704.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 704.0
+      }
+    },
+    "2021 | 2021 | Reparaturarbeiten an DV-Geräten u. Gebrauchsgütern": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 76.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 56.0
+      }
+    },
+    "2021 | 2021 | Sonstige überwiegend persönliche Dienstleistungen": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 709.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 440.0
+      }
+    },
+    "2021 | CPA08-97-01 | Waren u.Dienstleistungen privater Haushalte o.a.S.": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 862.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 862.0
+      }
+    },
+    "2021 | CPA08-97-01 | Insgesamt": {
+      "Erwerbstätige (im Inland)": {
+        "1000": 44984.0
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": 41027.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erwerbstätige (im Inland)": {
+        "1000": "<value>"
+      },
+      "Arbeitnehmer (im Inland)": {
+        "1000": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 74,
+      "sampled_headers": [
+        "2021 | 2021",
+        "2021 | 2021 | Erz.d. Landwirtschaft u. Jagd sowie damit verb. DL",
+        "2021 | 2021 | Fische und Fischereierz., Aquakulturerz., DL",
+        "2021 | 2021 | Kohle",
+        "2021 | 2021 | Erze, Steine und Erden, sonstige Bergbauerz., DL",
+        "2021 | 2021 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.",
+        "2021 | 2021 | Textilien, Bekleidung, Leder und Lederwaren",
+        "2021 | 2021 | Holz,Holz- u.Korkwaren (oh.Möbel),Flecht- u.Korbw.",
+        "2021 | 2021 | Papier, Pappe und Waren daraus",
+        "2021 | 2021 | DL d.Vervielf. v. besp.Ton-, Bild- u. Datenträgern",
+        "2021 | 2021 | Kokerei- und Mineralölerzeugnisse",
+        "2021 | 2021 | Pharmazeutische Erzeugnisse",
+        "2021 | 2021 | Glas und Glaswaren",
+        "2021 | 2021 | Keramik, bearbeitete Steine und Erden",
+        "2021 | 2021 | Roheisen, Stahl, Erz.d.erst. Bearb.v.Eisen u.Stahl",
+        "2021 | 2021 | Gießereierzeugnisse",
+        "2021 | 2021 | Datenverarbeitungsgeräte, elektr.u.opt.Erzeugnisse",
+        "2021 | 2021 | Elektrische Ausrüstungen",
+        "2021 | 2021 | Kraftwagen und Kraftwagenteile",
+        "2021 | 2021 | Möbel und Waren, a.n.g.",
+        "2021 | 2021 | Rep.- u.Installationsarb. an Maschinen u. Ausrüst.",
+        "2021 | 2021 | Elektr.Strom,DL d.Elektriz.-,Wärme-u.Kälteversorg.",
+        "2021 | 2021 | Indust.erz.Gase, Dienstleistungen d.Gasversorgung",
+        "2021 | 2021 | Wasser, DL d. Wasserversorgung u.d. Wasserhandels",
+        "2021 | 2021 | DL d. Abwasser-, Abfallentsorgung u. Rückgewinnung",
+        "2021 | 2021 | Tiefbauarbeiten",
+        "2021 | 2021 | Vorb.Baustellen-,Bauinstallations-,Ausbauarbeiten",
+        "2021 | 2021 | Handelsleist.m. Kfz,Instandh.- u. Rep.-Arb. an Kfz",
+        "2021 | 2021 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)",
+        "2021 | 2021 | Einzelhandelsleistungen (ohne Handelsleist.m.Kfz)",
+        "2021 | 2021 | Schifffahrtsleistungen",
+        "2021 | 2021 | Lagereileist., sonst.Unterstützungs-DL f.d.Verkehr",
+        "2021 | 2021 | Post-DL und private Kurier- und Express-DL",
+        "2021 | 2021 | Dienstleistungen des Verlagswesen",
+        "2021 | 2021 | DL v. audiovis.Med., Musikverlag. u.RF-veranstalt.",
+        "2021 | 2021 | IT- und Informationsdienstleistungen",
+        "2021 | 2021 | Dienstleistungen v.Versicherungen u.Pensionskassen",
+        "2021 | 2021 | Dienstleistungen d. Grundstücks- u.Wohnungswesens",
+        "2021 | 2021 | DL der Rechts-, Steuer- und Unternehmensberatung",
+        "2021 | 2021 | DL v.Arch.-/Ing.-büros,techn.,phys.,chem.Unters.",
+        "2021 | 2021 | Werbe- und Marktforschungsleistungen",
+        "2021 | 2021 | Sonst. freiberufl.,wiss.,techn. u.veterinärmed. DL",
+        "2021 | 2021 | DL d. Vermittlung u. Überlassung v.Arbeitskräften",
+        "2021 | 2021 | DL v. Reisebüros, -veranstaltern u. sonst. Reserv.",
+        "2021 | 2021 | Wach-, Sicherheits-DL, wirtschaftliche DL a.n.g",
+        "2021 | 2021 | Dienstleistungen der Sozialversicherung",
+        "2021 | 2021 | Dienstleistungen des Gesundheitswesens",
+        "2021 | 2021 | Dienstleist. der Kunst, Kultur u. des Glücksspiels",
+        "2021 | 2021 | DL des Sports, der Unterhaltung und der Erholung",
+        "2021 | 2021 | DL d. Interessenvertr., kirchl. u.sonst. Vereinig."
+      ]
+    },
+    "example_access_paths": [
+      "data['2021 | 2021']['Erwerbstätige (im Inland)']['1000']",
+      "data['2021 | 2021 | Großhandelsleistungen (oh.Handelsleistungen m.Kfz)']['Arbeitnehmer (im Inland)']['1000']"
+    ]
+  }
+}

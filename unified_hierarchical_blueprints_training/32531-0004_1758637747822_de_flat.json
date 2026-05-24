@@ -1,0 +1,166 @@
+{
+  "file_name": "32531-0004_1758637747822_de_flat.csv",
+  "sheet_name": "32531-0004_1758637747822_de_flat",
+  "title": [
+    "Erh. der Güter und Leistungen für den Umweltschutz",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Abfallwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 4675
+        }
+      },
+      "Abwasserwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 10734
+        }
+      },
+      "Arten- und Landschaftsschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 437
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 107485
+        }
+      },
+      "Klimaschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 61668
+        }
+      },
+      "Luftreinhaltung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 21117
+        }
+      },
+      "Lärmbekämpfung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 5329
+        }
+      },
+      "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1763
+        }
+      },
+      "Umweltbereichsübergreifend": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1761
+        }
+      }
+    },
+    "2023": {
+      "Abfallwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 4848
+        }
+      },
+      "Abwasserwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 11207
+        }
+      },
+      "Arten- und Landschaftsschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 556
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 119710
+        }
+      },
+      "Klimaschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 71010
+        }
+      },
+      "Luftreinhaltung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 23206
+        }
+      },
+      "Lärmbekämpfung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 5646
+        }
+      },
+      "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1861
+        }
+      },
+      "Umweltbereichsübergreifend": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": 1377
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Abfallwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Abwasserwirtschaft": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Arten- und Landschaftsschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Klimaschutz": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Luftreinhaltung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Lärmbekämpfung": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Schutz u.San. v.Boden, Grund- u.Oberflächenwasser": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      },
+      "Umweltbereichsübergreifend": {
+        "Umweltschutzbezogener Umsatz": {
+          "Mill. EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Abfallwirtschaft']['Umweltschutzbezogener Umsatz']['Mill. EUR']",
+      "data['2023']['Klimaschutz']['Umweltschutzbezogener Umsatz']['Mill. EUR']"
+    ]
+  }
+}

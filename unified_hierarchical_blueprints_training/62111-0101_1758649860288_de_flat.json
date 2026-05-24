@@ -1,0 +1,607 @@
+{
+  "file_name": "62111-0101_1758649860288_de_flat.csv",
+  "sheet_name": "62111-0101_1758649860288_de_flat",
+  "title": [
+    "Verdienststrukturerhebung",
+    "Stichmonat: 2005-10P1M"
+  ],
+  "footnotes": [],
+  "data": {
+    "Früheres Bundesgebiet": {
+      "männlich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 274087
+          },
+          "Arbeiter": {
+            "Anzahl": 25755
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 4349
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2674
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 42725
+          },
+          "Arbeiter": {
+            "Anzahl": 12352
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 4172
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2465
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": 8106
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2684
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": 426846
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 5080
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": 437970
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 5625
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": 161393
+          },
+          "Arbeiter": {
+            "Anzahl": 396927
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 4305
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2355
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 2107539
+          },
+          "Arbeiter": {
+            "Anzahl": 3206093
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3904
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2719
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 62186
+          },
+          "Arbeiter": {
+            "Anzahl": 1052177
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3367
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2446
+          }
+        }
+      },
+      "weiblich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 185727
+          },
+          "Arbeiter": {
+            "Anzahl": 4609
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3165
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2153
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 24060
+          },
+          "Arbeiter": {
+            "Anzahl": 3260
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3203
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2166
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": 1384
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1962
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": 60673
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3831
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": 100147
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 4353
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": 109574
+          },
+          "Arbeiter": {
+            "Anzahl": 92297
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2797
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1767
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 1304793
+          },
+          "Arbeiter": {
+            "Anzahl": 263439
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2762
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2071
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 90935
+          },
+          "Arbeiter": {
+            "Anzahl": 350148
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2652
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1955
+          }
+        }
+      }
+    },
+    "Neue Länder": {
+      "männlich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 20329
+          },
+          "Arbeiter": {
+            "Anzahl": 5215
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3138
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2171
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 1617
+          },
+          "Arbeiter": {
+            "Anzahl": 677
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2966
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2087
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": 2670
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 2110
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": 50826
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3495
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": 61456
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3877
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": 22053
+          },
+          "Arbeiter": {
+            "Anzahl": 75926
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3044
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1850
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 144618
+          },
+          "Arbeiter": {
+            "Anzahl": 627890
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2734
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1962
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 2805
+          },
+          "Arbeiter": {
+            "Anzahl": 37574
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2643
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1847
+          }
+        }
+      },
+      "weiblich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 18501
+          },
+          "Arbeiter": {
+            "Anzahl": 832
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2481
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1681
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 1192
+          },
+          "Arbeiter": {
+            "Anzahl": 182
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2428
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1625
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": 511
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1936
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": 23619
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2922
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": 21247
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 3237
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": 21442
+          },
+          "Arbeiter": {
+            "Anzahl": 19420
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2254
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1375
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 196409
+          },
+          "Arbeiter": {
+            "Anzahl": 109174
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2106
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1588
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": 3319
+          },
+          "Arbeiter": {
+            "Anzahl": 15972
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": 2101
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": 1465
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        }
+      },
+      "weiblich": {
+        "Abitur, mit abgeschlossener Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Abitur, ohne abgeschlossene Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Fachhochschul- oder Universitätsabschluss": {
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Fachhochschulabschluss": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          }
+        },
+        "Hochschul- oder Universitätsabschluss": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          }
+        },
+        "Ohne Angabe des Abschlusses": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,m.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        },
+        "Volks.-,Hpt.-,Real.abschl.,oh.abg.Berufsausbildung": {
+          "Angestellte": {
+            "Anzahl": "<value>"
+          },
+          "Arbeiter": {
+            "Anzahl": "<value>"
+          },
+          "Bruttomonatsverdienste der Angestellten": {
+            "EUR": "<value>"
+          },
+          "Bruttomonatsverdienste der Arbeiter": {
+            "EUR": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Früheres Bundesgebiet",
+        "Neue Länder"
+      ]
+    },
+    "example_access_paths": [
+      "data['Früheres Bundesgebiet']['männlich']['Abitur, mit abgeschlossener Berufsausbildung']['Angestellte']['Anzahl']",
+      "data['Neue Länder']['weiblich']['Abitur, mit abgeschlossener Berufsausbildung']['Angestellte']['Anzahl']"
+    ]
+  }
+}

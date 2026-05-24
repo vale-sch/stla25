@@ -1,0 +1,111 @@
+{
+  "file_name": "42321-0002_1758646284578_de_flat.csv",
+  "sheet_name": "42321-0002_1758646284578_de_flat",
+  "title": [
+    "Düngemittelstatistik",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2010/11": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 93492
+      }
+    },
+    "2011/12": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 88642
+      }
+    },
+    "2012/13": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 100333
+      }
+    },
+    "2013/14": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 94405
+      }
+    },
+    "2014/15": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 83498
+      }
+    },
+    "2015/16": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 67803
+      }
+    },
+    "2016/17": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 60201
+      }
+    },
+    "2017/18": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 61068
+      }
+    },
+    "2018/19": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 54245
+      }
+    },
+    "2019/20": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 37351
+      }
+    },
+    "2020/21": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 60878
+      }
+    },
+    "2021/22": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 39350
+      }
+    },
+    "2022/23": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 50733
+      }
+    },
+    "2023/24": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": 36510
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft": {
+        "t-CaO": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "2010/11",
+        "2011/12",
+        "2012/13",
+        "2013/14",
+        "2014/15",
+        "2015/16",
+        "2016/17",
+        "2017/18",
+        "2018/19",
+        "2019/20",
+        "2020/21",
+        "2021/22",
+        "2022/23",
+        "2023/24"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010/11']['Inlandsabsatz von Kalk-Dünger f.d. Forstwirtschaft']['t-CaO']"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "file_name": "22518-0006.xlsx",
+  "sheet_name": "22518-0006",
+  "title": [
+    "Verfahren zur Einschätzung der Kindeswohlgefährdung: Deutschland, Jahre, Gefährdungseinschätzung, Leistungen zum Zeitpunkt des Verfahrens",
+    "Stat. ü. d. Schutzauftrag bei Kindeswohlgefährdung",
+    "Deutschland",
+    "Verfahren z. Einschätzung der Kindeswohlgefährdung (Anzahl)",
+    "Gefährdungseinschätzung Jahr Leistungen zum Zeitpunkt des Verfahrens"
+  ],
+  "footnotes": [
+    "______________",
+    "2012: ohne Hamburg.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:51:29"
+  ],
+  "data": {
+    "2023": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 2023,
+        "Latente Kindeswohlgefährdung": 2023,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 2023,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "2023 | Unterstützung nach §§ 16-18 SGB VIII": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 2780.0,
+        "Latente Kindeswohlgefährdung": 3208.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 7072.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 2954.0,
+        "Insgesamt": 16014.0
+      }
+    },
+    "2023 | Gemeinsame Wohnform nach § 19 SGB VIII": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 585.0,
+        "Latente Kindeswohlgefährdung": 153.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 229.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 52.0,
+        "Insgesamt": 1019.0
+      }
+    },
+    "2023 | Ambul./teilstationäre Hilfe(§§ 27-32, 35 SGB VIII)": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 9926.0,
+        "Latente Kindeswohlgefährdung": 8376.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 16226.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 3127.0,
+        "Insgesamt": 37655.0
+      }
+    },
+    "2023 | Familienersetzende Hilfe (§§ 27, 33-35 SGB VIII)": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 1286.0,
+        "Latente Kindeswohlgefährdung": 673.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 1480.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 898.0,
+        "Insgesamt": 4337.0
+      }
+    },
+    "2023 | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 468.0,
+        "Latente Kindeswohlgefährdung": 479.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 1025.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 445.0,
+        "Insgesamt": 2417.0
+      }
+    },
+    "2023 | Vorläufige Schutzmaßnahme nach § 42 SGB VIII": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 1745.0,
+        "Latente Kindeswohlgefährdung": 450.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 696.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 225.0,
+        "Insgesamt": 3116.0
+      }
+    },
+    "2023 | Keine der Leistungen in Anspruch genommen": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": 18533.0,
+        "Latente Kindeswohlgefährdung": 16756.0,
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": 43322.0,
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": 71516.0,
+        "Insgesamt": 150127.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gefährdungseinschätzung": {
+        "Akute Kindeswohlgefährdung": "<value>",
+        "Latente Kindeswohlgefährdung": "<value>",
+        "Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf": "<value>",
+        "Keine Kindeswohlgefährdung und kein Hilfebedarf": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2023",
+        "2023 | Unterstützung nach §§ 16-18 SGB VIII",
+        "2023 | Gemeinsame Wohnform nach § 19 SGB VIII",
+        "2023 | Ambul./teilstationäre Hilfe(§§ 27-32, 35 SGB VIII)",
+        "2023 | Familienersetzende Hilfe (§§ 27, 33-35 SGB VIII)",
+        "2023 | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII",
+        "2023 | Vorläufige Schutzmaßnahme nach § 42 SGB VIII",
+        "2023 | Keine der Leistungen in Anspruch genommen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Gefährdungseinschätzung']['Akute Kindeswohlgefährdung']",
+      "data['2023 | Familienersetzende Hilfe (§§ 27, 33-35 SGB VIII)']['Gefährdungseinschätzung']['Keine Kindeswohlgefährd. aber (weit.) Hilfebedarf']",
+      "data['2023 | Keine der Leistungen in Anspruch genommen']['Gefährdungseinschätzung']['Insgesamt']"
+    ]
+  }
+}

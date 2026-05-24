@@ -1,0 +1,199 @@
+{
+  "file_name": "41231-0004_1758638251716_de_flat.csv",
+  "sheet_name": "41231-0004_1758638251716_de_flat",
+  "title": [
+    "Baumobstanbauerhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Tafelbirnen": {
+      "15 bis unter 25 Jahre": {
+        "Anbaufläche": {
+          "ha": 328
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 694
+        }
+      },
+      "25 Jahre und mehr": {
+        "Anbaufläche": {
+          "ha": 368
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 712
+        }
+      },
+      "5 bis unter 15 Jahre": {
+        "Anbaufläche": {
+          "ha": 458
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 734
+        }
+      },
+      "unter 5 Jahre": {
+        "Anbaufläche": {
+          "ha": 275
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 378
+        }
+      }
+    },
+    "Tafeläpfel": {
+      "15 bis unter 25 Jahre": {
+        "Anbaufläche": {
+          "ha": 7314
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 2204
+        }
+      },
+      "25 Jahre und mehr": {
+        "Anbaufläche": {
+          "ha": 1899
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1126
+        }
+      },
+      "5 bis unter 15 Jahre": {
+        "Anbaufläche": {
+          "ha": 13742
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 2392
+        }
+      },
+      "unter 5 Jahre": {
+        "Anbaufläche": {
+          "ha": 4467
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1538
+        }
+      }
+    },
+    "Verwertungsbirnen": {
+      "15 bis unter 25 Jahre": {
+        "Anbaufläche": {
+          "ha": 191
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 567
+        }
+      },
+      "25 Jahre und mehr": {
+        "Anbaufläche": {
+          "ha": 227
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 694
+        }
+      },
+      "5 bis unter 15 Jahre": {
+        "Anbaufläche": {
+          "ha": 150
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 480
+        }
+      },
+      "unter 5 Jahre": {
+        "Anbaufläche": {
+          "ha": 74
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 269
+        }
+      }
+    },
+    "Verwertungsäpfel": {
+      "15 bis unter 25 Jahre": {
+        "Anbaufläche": {
+          "ha": 1095
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1065
+        }
+      },
+      "25 Jahre und mehr": {
+        "Anbaufläche": {
+          "ha": 2209
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1293
+        }
+      },
+      "5 bis unter 15 Jahre": {
+        "Anbaufläche": {
+          "ha": 1593
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 1054
+        }
+      },
+      "unter 5 Jahre": {
+        "Anbaufläche": {
+          "ha": 787
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": 624
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "15 bis unter 25 Jahre": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "25 Jahre und mehr": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "5 bis unter 15 Jahre": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "unter 5 Jahre": {
+        "Anbaufläche": {
+          "ha": "<value>"
+        },
+        "Betriebe mit Baumobstflächen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Tafelbirnen",
+        "Tafeläpfel",
+        "Verwertungsbirnen",
+        "Verwertungsäpfel"
+      ]
+    },
+    "example_access_paths": [
+      "data['Tafelbirnen']['15 bis unter 25 Jahre']['Anbaufläche']['ha']",
+      "data['Verwertungsbirnen']['5 bis unter 15 Jahre']['Anbaufläche']['ha']",
+      "data['Verwertungsäpfel']['unter 5 Jahre']['Betriebe mit Baumobstflächen']['Anzahl']"
+    ]
+  }
+}

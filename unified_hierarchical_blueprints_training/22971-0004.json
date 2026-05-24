@@ -1,0 +1,930 @@
+{
+  "file_name": "22971-0004.xlsx",
+  "sheet_name": "22971-0004",
+  "title": [
+    "Untergebrachte wohnungslose Personen: Deutschland, Stichtag, Nationalität, Geschlecht, Altersgruppen, Anbieter",
+    "Statistik untergebrachter wohnungsloser Personen",
+    "Deutschland",
+    "Untergebrachte wohnungslose Personen (Anzahl)",
+    "Anbieter Stichtag Nationalität Geschlecht Altersgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:25:09"
+  ],
+  "data": {
+    "31.01.2025 | Deutsche | männlich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 570.0,
+        "Gemeinden / Gemeindeverbände": 2505.0,
+        "Freie Träger": 450.0,
+        "Gewerbliche Anbieter": 630.0,
+        "Sonstige Stellen": 115.0,
+        "Insgesamt": 4270.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 115.0,
+        "Gemeinden / Gemeindeverbände": 1750.0,
+        "Freie Träger": 1000.0,
+        "Gewerbliche Anbieter": 480.0,
+        "Sonstige Stellen": 90.0,
+        "Insgesamt": 3440.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 260.0,
+        "Gemeinden / Gemeindeverbände": 4345.0,
+        "Freie Träger": 3190.0,
+        "Gewerbliche Anbieter": 1680.0,
+        "Sonstige Stellen": 265.0,
+        "Insgesamt": 9740.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 635.0,
+        "Gemeinden / Gemeindeverbände": 7990.0,
+        "Freie Träger": 5550.0,
+        "Gewerbliche Anbieter": 2625.0,
+        "Sonstige Stellen": 545.0,
+        "Insgesamt": 17350.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 345.0,
+        "Gemeinden / Gemeindeverbände": 4835.0,
+        "Freie Träger": 3385.0,
+        "Gewerbliche Anbieter": 1105.0,
+        "Sonstige Stellen": 285.0,
+        "Insgesamt": 9955.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5.0,
+        "Gemeinden / Gemeindeverbände": 145.0,
+        "Freie Träger": 90.0,
+        "Gewerbliche Anbieter": 5.0,
+        "Sonstige Stellen": 10.0,
+        "Insgesamt": 255.0
+      }
+    },
+    "31.01.2025 | Deutsche | männlich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1930.0,
+        "Gemeinden / Gemeindeverbände": 21570.0,
+        "Freie Träger": 13665.0,
+        "Gewerbliche Anbieter": 6530.0,
+        "Sonstige Stellen": 1315.0,
+        "Insgesamt": 45015.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 580.0,
+        "Gemeinden / Gemeindeverbände": 2385.0,
+        "Freie Träger": 465.0,
+        "Gewerbliche Anbieter": 575.0,
+        "Sonstige Stellen": 110.0,
+        "Insgesamt": 4120.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 100.0,
+        "Gemeinden / Gemeindeverbände": 1070.0,
+        "Freie Träger": 610.0,
+        "Gewerbliche Anbieter": 285.0,
+        "Sonstige Stellen": 65.0,
+        "Insgesamt": 2125.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 125.0,
+        "Gemeinden / Gemeindeverbände": 1940.0,
+        "Freie Träger": 985.0,
+        "Gewerbliche Anbieter": 555.0,
+        "Sonstige Stellen": 85.0,
+        "Insgesamt": 3690.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 215.0,
+        "Gemeinden / Gemeindeverbände": 3715.0,
+        "Freie Träger": 1385.0,
+        "Gewerbliche Anbieter": 790.0,
+        "Sonstige Stellen": 185.0,
+        "Insgesamt": 6290.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 115.0,
+        "Gemeinden / Gemeindeverbände": 2345.0,
+        "Freie Träger": 630.0,
+        "Gewerbliche Anbieter": 330.0,
+        "Sonstige Stellen": 90.0,
+        "Insgesamt": 3505.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5.0,
+        "Gemeinden / Gemeindeverbände": 80.0,
+        "Freie Träger": 35.0,
+        "Gewerbliche Anbieter": 5.0,
+        "Sonstige Stellen": 5.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "31.01.2025 | Deutsche | weiblich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1145.0,
+        "Gemeinden / Gemeindeverbände": 11530.0,
+        "Freie Träger": 4110.0,
+        "Gewerbliche Anbieter": 2540.0,
+        "Sonstige Stellen": 535.0,
+        "Insgesamt": 19860.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 10.0,
+        "Freie Träger": "-",
+        "Gewerbliche Anbieter": 5.0,
+        "Sonstige Stellen": "-",
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": "-",
+        "Freie Träger": 5.0,
+        "Gewerbliche Anbieter": "-",
+        "Sonstige Stellen": "-",
+        "Insgesamt": 5.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": "-",
+        "Freie Träger": 10.0,
+        "Gewerbliche Anbieter": "-",
+        "Sonstige Stellen": "-",
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": "-",
+        "Freie Träger": 10.0,
+        "Gewerbliche Anbieter": "-",
+        "Sonstige Stellen": "-",
+        "Insgesamt": 15.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": "-",
+        "Freie Träger": 10.0,
+        "Gewerbliche Anbieter": "-",
+        "Sonstige Stellen": "-",
+        "Insgesamt": 10.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 430.0,
+        "Freie Träger": 110.0,
+        "Gewerbliche Anbieter": 175.0,
+        "Sonstige Stellen": 15.0,
+        "Insgesamt": 735.0
+      }
+    },
+    "31.01.2025 | Deutsche | unbekannt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 445.0,
+        "Freie Träger": 145.0,
+        "Gewerbliche Anbieter": 180.0,
+        "Sonstige Stellen": 15.0,
+        "Insgesamt": 790.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1155.0,
+        "Gemeinden / Gemeindeverbände": 4905.0,
+        "Freie Träger": 915.0,
+        "Gewerbliche Anbieter": 1210.0,
+        "Sonstige Stellen": 225.0,
+        "Insgesamt": 8410.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 210.0,
+        "Gemeinden / Gemeindeverbände": 2820.0,
+        "Freie Träger": 1615.0,
+        "Gewerbliche Anbieter": 770.0,
+        "Sonstige Stellen": 155.0,
+        "Insgesamt": 5570.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 385.0,
+        "Gemeinden / Gemeindeverbände": 6285.0,
+        "Freie Träger": 4185.0,
+        "Gewerbliche Anbieter": 2240.0,
+        "Sonstige Stellen": 350.0,
+        "Insgesamt": 13445.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 855.0,
+        "Gemeinden / Gemeindeverbände": 11705.0,
+        "Freie Träger": 6945.0,
+        "Gewerbliche Anbieter": 3415.0,
+        "Sonstige Stellen": 730.0,
+        "Insgesamt": 23650.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 460.0,
+        "Gemeinden / Gemeindeverbände": 7180.0,
+        "Freie Träger": 4025.0,
+        "Gewerbliche Anbieter": 1435.0,
+        "Sonstige Stellen": 375.0,
+        "Insgesamt": 13470.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 10.0,
+        "Gemeinden / Gemeindeverbände": 655.0,
+        "Freie Träger": 235.0,
+        "Gewerbliche Anbieter": 185.0,
+        "Sonstige Stellen": 30.0,
+        "Insgesamt": 1115.0
+      }
+    },
+    "31.01.2025 | Deutsche | Insgesamt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3075.0,
+        "Gemeinden / Gemeindeverbände": 33545.0,
+        "Freie Träger": 17920.0,
+        "Gewerbliche Anbieter": 9255.0,
+        "Sonstige Stellen": 1870.0,
+        "Insgesamt": 65665.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5395.0,
+        "Gemeinden / Gemeindeverbände": 48435.0,
+        "Freie Träger": 4080.0,
+        "Gewerbliche Anbieter": 7775.0,
+        "Sonstige Stellen": 1520.0,
+        "Insgesamt": 67205.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 2210.0,
+        "Gemeinden / Gemeindeverbände": 24195.0,
+        "Freie Träger": 2075.0,
+        "Gewerbliche Anbieter": 3410.0,
+        "Sonstige Stellen": 690.0,
+        "Insgesamt": 32580.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 4420.0,
+        "Gemeinden / Gemeindeverbände": 47705.0,
+        "Freie Träger": 5065.0,
+        "Gewerbliche Anbieter": 6290.0,
+        "Sonstige Stellen": 1455.0,
+        "Insgesamt": 64930.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3235.0,
+        "Gemeinden / Gemeindeverbände": 30955.0,
+        "Freie Träger": 4130.0,
+        "Gewerbliche Anbieter": 4765.0,
+        "Sonstige Stellen": 1075.0,
+        "Insgesamt": 44165.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 745.0,
+        "Gemeinden / Gemeindeverbände": 8695.0,
+        "Freie Träger": 1000.0,
+        "Gewerbliche Anbieter": 1405.0,
+        "Sonstige Stellen": 275.0,
+        "Insgesamt": 12125.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 10.0,
+        "Gemeinden / Gemeindeverbände": 1050.0,
+        "Freie Träger": 145.0,
+        "Gewerbliche Anbieter": 70.0,
+        "Sonstige Stellen": 95.0,
+        "Insgesamt": 1370.0
+      }
+    },
+    "31.01.2025 | Ausländer | männlich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 16020.0,
+        "Gemeinden / Gemeindeverbände": 161030.0,
+        "Freie Träger": 16495.0,
+        "Gewerbliche Anbieter": 23715.0,
+        "Sonstige Stellen": 5110.0,
+        "Insgesamt": 222370.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5050.0,
+        "Gemeinden / Gemeindeverbände": 43565.0,
+        "Freie Träger": 3725.0,
+        "Gewerbliche Anbieter": 6715.0,
+        "Sonstige Stellen": 1370.0,
+        "Insgesamt": 60430.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1255.0,
+        "Gemeinden / Gemeindeverbände": 12290.0,
+        "Freie Träger": 1170.0,
+        "Gewerbliche Anbieter": 2190.0,
+        "Sonstige Stellen": 475.0,
+        "Insgesamt": 17380.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3480.0,
+        "Gemeinden / Gemeindeverbände": 30000.0,
+        "Freie Träger": 3310.0,
+        "Gewerbliche Anbieter": 4780.0,
+        "Sonstige Stellen": 1030.0,
+        "Insgesamt": 42605.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 2660.0,
+        "Gemeinden / Gemeindeverbände": 31000.0,
+        "Freie Träger": 2475.0,
+        "Gewerbliche Anbieter": 4320.0,
+        "Sonstige Stellen": 960.0,
+        "Insgesamt": 41415.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 735.0,
+        "Gemeinden / Gemeindeverbände": 13065.0,
+        "Freie Träger": 740.0,
+        "Gewerbliche Anbieter": 1590.0,
+        "Sonstige Stellen": 340.0,
+        "Insgesamt": 16465.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 615.0,
+        "Freie Träger": 55.0,
+        "Gewerbliche Anbieter": 25.0,
+        "Sonstige Stellen": 100.0,
+        "Insgesamt": 800.0
+      }
+    },
+    "31.01.2025 | Ausländer | weiblich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 13180.0,
+        "Gemeinden / Gemeindeverbände": 130540.0,
+        "Freie Träger": 11475.0,
+        "Gewerbliche Anbieter": 19620.0,
+        "Sonstige Stellen": 4275.0,
+        "Insgesamt": 179090.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 985.0,
+        "Freie Träger": 50.0,
+        "Gewerbliche Anbieter": 35.0,
+        "Sonstige Stellen": 10.0,
+        "Insgesamt": 1080.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 55.0,
+        "Freie Träger": 60.0,
+        "Gewerbliche Anbieter": 25.0,
+        "Sonstige Stellen": "-",
+        "Insgesamt": 145.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 130.0,
+        "Freie Träger": 170.0,
+        "Gewerbliche Anbieter": 25.0,
+        "Sonstige Stellen": 5.0,
+        "Insgesamt": 330.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 80.0,
+        "Freie Träger": 260.0,
+        "Gewerbliche Anbieter": 30.0,
+        "Sonstige Stellen": 5.0,
+        "Insgesamt": 370.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 30.0,
+        "Freie Träger": 55.0,
+        "Gewerbliche Anbieter": 5.0,
+        "Sonstige Stellen": "-",
+        "Insgesamt": 95.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 3190.0,
+        "Freie Träger": 750.0,
+        "Gewerbliche Anbieter": 1560.0,
+        "Sonstige Stellen": 25.0,
+        "Insgesamt": 5525.0
+      }
+    },
+    "31.01.2025 | Ausländer | unbekannt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5.0,
+        "Gemeinden / Gemeindeverbände": 4470.0,
+        "Freie Träger": 1345.0,
+        "Gewerbliche Anbieter": 1680.0,
+        "Sonstige Stellen": 45.0,
+        "Insgesamt": 7550.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 10450.0,
+        "Gemeinden / Gemeindeverbände": 92985.0,
+        "Freie Träger": 7860.0,
+        "Gewerbliche Anbieter": 14525.0,
+        "Sonstige Stellen": 2900.0,
+        "Insgesamt": 128715.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3465.0,
+        "Gemeinden / Gemeindeverbände": 36540.0,
+        "Freie Träger": 3305.0,
+        "Gewerbliche Anbieter": 5630.0,
+        "Sonstige Stellen": 1165.0,
+        "Insgesamt": 50105.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 7905.0,
+        "Gemeinden / Gemeindeverbände": 77835.0,
+        "Freie Träger": 8540.0,
+        "Gewerbliche Anbieter": 11090.0,
+        "Sonstige Stellen": 2490.0,
+        "Insgesamt": 107860.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5900.0,
+        "Gemeinden / Gemeindeverbände": 62035.0,
+        "Freie Träger": 6865.0,
+        "Gewerbliche Anbieter": 9115.0,
+        "Sonstige Stellen": 2040.0,
+        "Insgesamt": 85955.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1480.0,
+        "Gemeinden / Gemeindeverbände": 21790.0,
+        "Freie Träger": 1795.0,
+        "Gewerbliche Anbieter": 3000.0,
+        "Sonstige Stellen": 615.0,
+        "Insgesamt": 28685.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 10.0,
+        "Gemeinden / Gemeindeverbände": 4855.0,
+        "Freie Träger": 950.0,
+        "Gewerbliche Anbieter": 1655.0,
+        "Sonstige Stellen": 220.0,
+        "Insgesamt": 7695.0
+      }
+    },
+    "31.01.2025 | Ausländer | Insgesamt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 29205.0,
+        "Gemeinden / Gemeindeverbände": 296040.0,
+        "Freie Träger": 29315.0,
+        "Gewerbliche Anbieter": 45015.0,
+        "Sonstige Stellen": 9430.0,
+        "Insgesamt": 409010.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5970.0,
+        "Gemeinden / Gemeindeverbände": 50940.0,
+        "Freie Träger": 4530.0,
+        "Gewerbliche Anbieter": 8405.0,
+        "Sonstige Stellen": 1635.0,
+        "Insgesamt": 71475.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 2320.0,
+        "Gemeinden / Gemeindeverbände": 25945.0,
+        "Freie Träger": 3075.0,
+        "Gewerbliche Anbieter": 3890.0,
+        "Sonstige Stellen": 785.0,
+        "Insgesamt": 36020.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 4680.0,
+        "Gemeinden / Gemeindeverbände": 52050.0,
+        "Freie Träger": 8255.0,
+        "Gewerbliche Anbieter": 7970.0,
+        "Sonstige Stellen": 1720.0,
+        "Insgesamt": 74670.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3875.0,
+        "Gemeinden / Gemeindeverbände": 38945.0,
+        "Freie Träger": 9685.0,
+        "Gewerbliche Anbieter": 7395.0,
+        "Sonstige Stellen": 1620.0,
+        "Insgesamt": 61515.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1090.0,
+        "Gemeinden / Gemeindeverbände": 13530.0,
+        "Freie Träger": 4385.0,
+        "Gewerbliche Anbieter": 2510.0,
+        "Sonstige Stellen": 560.0,
+        "Insgesamt": 22080.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 15.0,
+        "Gemeinden / Gemeindeverbände": 1195.0,
+        "Freie Träger": 235.0,
+        "Gewerbliche Anbieter": 75.0,
+        "Sonstige Stellen": 105.0,
+        "Insgesamt": 1625.0
+      }
+    },
+    "31.01.2025 | Insgesamt | männlich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 17950.0,
+        "Gemeinden / Gemeindeverbände": 182600.0,
+        "Freie Träger": 30165.0,
+        "Gewerbliche Anbieter": 30245.0,
+        "Sonstige Stellen": 6425.0,
+        "Insgesamt": 267385.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5630.0,
+        "Gemeinden / Gemeindeverbände": 45955.0,
+        "Freie Träger": 4190.0,
+        "Gewerbliche Anbieter": 7290.0,
+        "Sonstige Stellen": 1480.0,
+        "Insgesamt": 64550.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1355.0,
+        "Gemeinden / Gemeindeverbände": 13360.0,
+        "Freie Träger": 1780.0,
+        "Gewerbliche Anbieter": 2480.0,
+        "Sonstige Stellen": 535.0,
+        "Insgesamt": 19505.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3610.0,
+        "Gemeinden / Gemeindeverbände": 31940.0,
+        "Freie Träger": 4295.0,
+        "Gewerbliche Anbieter": 5335.0,
+        "Sonstige Stellen": 1115.0,
+        "Insgesamt": 46295.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 2880.0,
+        "Gemeinden / Gemeindeverbände": 34710.0,
+        "Freie Träger": 3860.0,
+        "Gewerbliche Anbieter": 5110.0,
+        "Sonstige Stellen": 1145.0,
+        "Insgesamt": 47705.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 850.0,
+        "Gemeinden / Gemeindeverbände": 15410.0,
+        "Freie Träger": 1365.0,
+        "Gewerbliche Anbieter": 1920.0,
+        "Sonstige Stellen": 430.0,
+        "Insgesamt": 19970.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5.0,
+        "Gemeinden / Gemeindeverbände": 695.0,
+        "Freie Träger": 90.0,
+        "Gewerbliche Anbieter": 30.0,
+        "Sonstige Stellen": 105.0,
+        "Insgesamt": 925.0
+      }
+    },
+    "31.01.2025 | Insgesamt | weiblich | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 14325.0,
+        "Gemeinden / Gemeindeverbände": 142070.0,
+        "Freie Träger": 15580.0,
+        "Gewerbliche Anbieter": 22165.0,
+        "Sonstige Stellen": 4815.0,
+        "Insgesamt": 198955.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 995.0,
+        "Freie Träger": 50.0,
+        "Gewerbliche Anbieter": 40.0,
+        "Sonstige Stellen": 10.0,
+        "Insgesamt": 1100.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 55.0,
+        "Freie Träger": 65.0,
+        "Gewerbliche Anbieter": 30.0,
+        "Sonstige Stellen": "-",
+        "Insgesamt": 150.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 130.0,
+        "Freie Träger": 180.0,
+        "Gewerbliche Anbieter": 25.0,
+        "Sonstige Stellen": 5.0,
+        "Insgesamt": 340.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 80.0,
+        "Freie Träger": 270.0,
+        "Gewerbliche Anbieter": 30.0,
+        "Sonstige Stellen": 5.0,
+        "Insgesamt": 385.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 30.0,
+        "Freie Träger": 65.0,
+        "Gewerbliche Anbieter": 5.0,
+        "Sonstige Stellen": "-",
+        "Insgesamt": 105.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "-",
+        "Gemeinden / Gemeindeverbände": 3620.0,
+        "Freie Träger": 860.0,
+        "Gewerbliche Anbieter": 1735.0,
+        "Sonstige Stellen": 40.0,
+        "Insgesamt": 6260.0
+      }
+    },
+    "31.01.2025 | Insgesamt | unbekannt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 5.0,
+        "Gemeinden / Gemeindeverbände": 4915.0,
+        "Freie Träger": 1490.0,
+        "Gewerbliche Anbieter": 1865.0,
+        "Sonstige Stellen": 65.0,
+        "Insgesamt": 8340.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | unter 18 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 11600.0,
+        "Gemeinden / Gemeindeverbände": 97890.0,
+        "Freie Träger": 8770.0,
+        "Gewerbliche Anbieter": 15735.0,
+        "Sonstige Stellen": 3130.0,
+        "Insgesamt": 137125.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 18 bis unter 25 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 3675.0,
+        "Gemeinden / Gemeindeverbände": 39360.0,
+        "Freie Träger": 4920.0,
+        "Gewerbliche Anbieter": 6395.0,
+        "Sonstige Stellen": 1320.0,
+        "Insgesamt": 55675.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 25 bis unter 40 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 8290.0,
+        "Gemeinden / Gemeindeverbände": 84120.0,
+        "Freie Träger": 12725.0,
+        "Gewerbliche Anbieter": 13330.0,
+        "Sonstige Stellen": 2840.0,
+        "Insgesamt": 121310.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 40 bis unter 60 Jahre": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 6750.0,
+        "Gemeinden / Gemeindeverbände": 73740.0,
+        "Freie Träger": 13810.0,
+        "Gewerbliche Anbieter": 12535.0,
+        "Sonstige Stellen": 2770.0,
+        "Insgesamt": 109605.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | 60 Jahre und mehr": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 1940.0,
+        "Gemeinden / Gemeindeverbände": 28970.0,
+        "Freie Träger": 5820.0,
+        "Gewerbliche Anbieter": 4435.0,
+        "Sonstige Stellen": 990.0,
+        "Insgesamt": 42155.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | unbekannt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 20.0,
+        "Gemeinden / Gemeindeverbände": 5510.0,
+        "Freie Träger": 1185.0,
+        "Gewerbliche Anbieter": 1840.0,
+        "Sonstige Stellen": 250.0,
+        "Insgesamt": 8810.0
+      }
+    },
+    "31.01.2025 | Insgesamt | Insgesamt | Insgesamt": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": 32280.0,
+        "Gemeinden / Gemeindeverbände": 329585.0,
+        "Freie Träger": 47235.0,
+        "Gewerbliche Anbieter": 54270.0,
+        "Sonstige Stellen": 11300.0,
+        "Insgesamt": 474675.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Anbieter": {
+        "Überörtliche Träger der Sozialhilfe": "<value>",
+        "Gemeinden / Gemeindeverbände": "<value>",
+        "Freie Träger": "<value>",
+        "Gewerbliche Anbieter": "<value>",
+        "Sonstige Stellen": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 84,
+      "sampled_headers": [
+        "31.01.2025 | Deutsche | männlich | unter 18 Jahre",
+        "31.01.2025 | Deutsche | männlich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | männlich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | männlich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | männlich | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | männlich | unbekannt",
+        "31.01.2025 | Deutsche | männlich | Insgesamt",
+        "31.01.2025 | Deutsche | weiblich | unter 18 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | weiblich | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | weiblich | unbekannt",
+        "31.01.2025 | Deutsche | weiblich | Insgesamt",
+        "31.01.2025 | Deutsche | unbekannt | unter 18 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | unbekannt | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | unbekannt | unbekannt",
+        "31.01.2025 | Deutsche | unbekannt | Insgesamt",
+        "31.01.2025 | Deutsche | Insgesamt | unter 18 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Deutsche | Insgesamt | 60 Jahre und mehr",
+        "31.01.2025 | Deutsche | Insgesamt | unbekannt",
+        "31.01.2025 | Deutsche | Insgesamt | Insgesamt",
+        "31.01.2025 | Ausländer | männlich | unter 18 Jahre",
+        "31.01.2025 | Ausländer | männlich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | männlich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | männlich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | männlich | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | männlich | unbekannt",
+        "31.01.2025 | Ausländer | männlich | Insgesamt",
+        "31.01.2025 | Ausländer | weiblich | unter 18 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | weiblich | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | weiblich | unbekannt",
+        "31.01.2025 | Ausländer | weiblich | Insgesamt",
+        "31.01.2025 | Ausländer | unbekannt | unter 18 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 18 bis unter 25 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 25 bis unter 40 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 40 bis unter 60 Jahre",
+        "31.01.2025 | Ausländer | unbekannt | 60 Jahre und mehr",
+        "31.01.2025 | Ausländer | unbekannt | unbekannt",
+        "31.01.2025 | Ausländer | unbekannt | Insgesamt",
+        "31.01.2025 | Ausländer | Insgesamt | unter 18 Jahre"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.01.2025 | Deutsche | männlich | unter 18 Jahre']['Anbieter']['Überörtliche Träger der Sozialhilfe']",
+      "data['31.01.2025 | Ausländer | unbekannt | unter 18 Jahre']['Anbieter']['Gewerbliche Anbieter']",
+      "data['31.01.2025 | Insgesamt | Insgesamt | Insgesamt']['Anbieter']['Insgesamt']"
+    ]
+  }
+}

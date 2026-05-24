@@ -1,0 +1,183 @@
+{
+  "file_name": "21352-0004.xlsx",
+  "sheet_name": "21352-0004",
+  "title": [
+    "Durchschnittsalter der Promovierenden: Deutschland, Stichtag, Geschlecht, Fächergruppen",
+    "Statistik der Promovierenden",
+    "Deutschland",
+    "Durchschnittsalter der Promovierenden Stichtag Fächergruppen",
+    "Insgesamt Stichtag Fächergruppen männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:22:03"
+  ],
+  "data": {
+    "01.12.2023 | Geisteswissenschaften": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 35.1
+        },
+        "weiblich": {
+          "Jahre": 34.2
+        },
+        "Insgesamt": {
+          "Jahre": 34.6
+        }
+      }
+    },
+    "01.12.2023 | Sport": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 34.0
+        },
+        "weiblich": {
+          "Jahre": 32.1
+        },
+        "Insgesamt": {
+          "Jahre": 33.2
+        }
+      }
+    },
+    "01.12.2023 | Rechts-, Wirtschafts- und Sozialwissenschaften": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 32.0
+        },
+        "weiblich": {
+          "Jahre": 31.5
+        },
+        "Insgesamt": {
+          "Jahre": 31.8
+        }
+      }
+    },
+    "01.12.2023 | Mathematik, Naturwissenschaften": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 28.9
+        },
+        "weiblich": {
+          "Jahre": 28.7
+        },
+        "Insgesamt": {
+          "Jahre": 28.8
+        }
+      }
+    },
+    "01.12.2023 | Humanmedizin/Gesundheitswissenschaften": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 29.7
+        },
+        "weiblich": {
+          "Jahre": 28.2
+        },
+        "Insgesamt": {
+          "Jahre": 28.7
+        }
+      }
+    },
+    "01.12.2023 | Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 32.1
+        },
+        "weiblich": {
+          "Jahre": 30.9
+        },
+        "Insgesamt": {
+          "Jahre": 31.3
+        }
+      }
+    },
+    "01.12.2023 | Ingenieurwissenschaften": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 31.1
+        },
+        "weiblich": {
+          "Jahre": 30.5
+        },
+        "Insgesamt": {
+          "Jahre": 31.0
+        }
+      }
+    },
+    "01.12.2023 | Kunst, Kunstwissenschaft": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 37.4
+        },
+        "weiblich": {
+          "Jahre": 36.1
+        },
+        "Insgesamt": {
+          "Jahre": 36.5
+        }
+      }
+    },
+    "01.12.2023 | Außerhalb der Studienbereichsgliederung": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 33.8
+        },
+        "weiblich": {
+          "Jahre": 32.8
+        },
+        "Insgesamt": {
+          "Jahre": 33.1
+        }
+      }
+    },
+    "01.12.2023 | Insgesamt": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": 30.8
+        },
+        "weiblich": {
+          "Jahre": 29.9
+        },
+        "Insgesamt": {
+          "Jahre": 30.4
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Durchschnittsalter der Promovierenden": {
+        "männlich": {
+          "Jahre": "<value>"
+        },
+        "weiblich": {
+          "Jahre": "<value>"
+        },
+        "Insgesamt": {
+          "Jahre": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "01.12.2023 | Geisteswissenschaften",
+        "01.12.2023 | Sport",
+        "01.12.2023 | Rechts-, Wirtschafts- und Sozialwissenschaften",
+        "01.12.2023 | Mathematik, Naturwissenschaften",
+        "01.12.2023 | Humanmedizin/Gesundheitswissenschaften",
+        "01.12.2023 | Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin",
+        "01.12.2023 | Ingenieurwissenschaften",
+        "01.12.2023 | Kunst, Kunstwissenschaft",
+        "01.12.2023 | Außerhalb der Studienbereichsgliederung",
+        "01.12.2023 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['01.12.2023 | Geisteswissenschaften']['Durchschnittsalter der Promovierenden']['männlich']['Jahre']",
+      "data['01.12.2023 | Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin']['Durchschnittsalter der Promovierenden']['weiblich']['Jahre']",
+      "data['01.12.2023 | Insgesamt']['Durchschnittsalter der Promovierenden']['Insgesamt']['Jahre']"
+    ]
+  }
+}

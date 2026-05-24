@@ -1,0 +1,181 @@
+{
+  "file_name": "32136-0003_1758637404659_de_flat.csv",
+  "sheet_name": "32136-0003_1758637404659_de_flat",
+  "title": [
+    "Erhebung über zurückgenommene Verkaufsverpackungen",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2020"
+  ],
+  "footnotes": [],
+  "data": {
+    "Branchenlösungen": {
+      "Gemischte Verpackungen": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "."
+        }
+      },
+      "Getrennt gesammelte Kunststoffe": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 0.9
+        }
+      },
+      "Getrennt gesammelte Metalle": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "."
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 25.3
+        }
+      },
+      "Verpackungen aus Papier, Pappe, Karton": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 19.6
+        }
+      }
+    },
+    "Insgesamt": {
+      "Farblich getrennt gesammeltes Glas": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1943.4
+        }
+      },
+      "Gemischte Verpackungen": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 2686.3
+        }
+      },
+      "Gemischtes Glas (Bunt-, Mischglas)": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 162.8
+        }
+      },
+      "Getrennt gesammelte Kunststoffe": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 13.7
+        }
+      },
+      "Getrennt gesammelte Metalle": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 15.5
+        }
+      },
+      "Getrennt gesammelte Verbunde": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1.5
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 6503.0
+        }
+      },
+      "Verpackungen aus Papier, Pappe, Karton": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1679.7
+        }
+      }
+    },
+    "Systembetreiber": {
+      "Farblich getrennt gesammeltes Glas": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1943.4
+        }
+      },
+      "Gemischte Verpackungen": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "."
+        }
+      },
+      "Gemischtes Glas (Bunt-, Mischglas)": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 162.8
+        }
+      },
+      "Getrennt gesammelte Kunststoffe": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 12.8
+        }
+      },
+      "Getrennt gesammelte Metalle": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "."
+        }
+      },
+      "Getrennt gesammelte Verbunde": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1.5
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 6477.7
+        }
+      },
+      "Verpackungen aus Papier, Pappe, Karton": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": 1660.1
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Farblich getrennt gesammeltes Glas": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Gemischte Verpackungen": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Gemischtes Glas (Bunt-, Mischglas)": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Getrennt gesammelte Kunststoffe": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Getrennt gesammelte Metalle": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Getrennt gesammelte Verbunde": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      },
+      "Verpackungen aus Papier, Pappe, Karton": {
+        "Erfasste Verkaufsverpack. v. priv. Endverbrauchern": {
+          "1000 t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Branchenlösungen",
+        "Insgesamt",
+        "Systembetreiber"
+      ]
+    },
+    "example_access_paths": [
+      "data['Branchenlösungen']['Farblich getrennt gesammeltes Glas']['Erfasste Verkaufsverpack. v. priv. Endverbrauchern']['1000 t']",
+      "data['Insgesamt']['Getrennt gesammelte Metalle']['Erfasste Verkaufsverpack. v. priv. Endverbrauchern']['1000 t']",
+      "data['Systembetreiber']['Verpackungen aus Papier, Pappe, Karton']['Erfasste Verkaufsverpack. v. priv. Endverbrauchern']['1000 t']"
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "file_name": "41161-0002.xlsx",
+  "sheet_name": "41161-0002",
+  "title": [
+    "Forsteinheiten, Waldfläche: Deutschland, Jahre, Waldeigentumsarten, Größenklassen der Waldfläche",
+    "Strukturerhebung der Forstbetriebe",
+    "Deutschland",
+    "Jahr Größenklassen der Waldfläche Waldeigentumsarten",
+    "Insgesamt Jahr Größenklassen der Waldfläche Körperschaftswald Privatwald",
+    "Forsteinheiten Jahr Größenklassen der Waldfläche Waldfläche"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:39:38"
+  ],
+  "data": {
+    "2022": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 2022
+          },
+          "Waldfläche": {
+            "ha": 2022
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 2022
+          },
+          "Waldfläche": {
+            "ha": 2022
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 2022
+          },
+          "Waldfläche": {
+            "ha": 2022
+          }
+        }
+      }
+    },
+    "2022 | unter 1 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1499.0
+          },
+          "Waldfläche": {
+            "ha": 738.55
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 316099.0
+          },
+          "Waldfläche": {
+            "ha": 144060.09
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 317598.0
+          },
+          "Waldfläche": {
+            "ha": 144798.64
+          }
+        }
+      }
+    },
+    "2022 | 1 bis unter 2 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 943.0
+          },
+          "Waldfläche": {
+            "ha": 1363.52
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 145879.0
+          },
+          "Waldfläche": {
+            "ha": 207827.43
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 146822.0
+          },
+          "Waldfläche": {
+            "ha": 209190.95
+          }
+        }
+      }
+    },
+    "2022 | 2 bis unter 5 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1560.0
+          },
+          "Waldfläche": {
+            "ha": 5078.49
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 160934.0
+          },
+          "Waldfläche": {
+            "ha": 509494.84
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 162494.0
+          },
+          "Waldfläche": {
+            "ha": 514573.33
+          }
+        }
+      }
+    },
+    "2022 | 5 bis unter 10 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1325.0
+          },
+          "Waldfläche": {
+            "ha": 9477.86
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 73553.0
+          },
+          "Waldfläche": {
+            "ha": 512503.1
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 74878.0
+          },
+          "Waldfläche": {
+            "ha": 521980.96
+          }
+        }
+      }
+    },
+    "2022 | 10 bis unter 20 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1401.0
+          },
+          "Waldfläche": {
+            "ha": 19973.06
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 36343.0
+          },
+          "Waldfläche": {
+            "ha": 497686.64
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 37744.0
+          },
+          "Waldfläche": {
+            "ha": 517659.7
+          }
+        }
+      }
+    },
+    "2022 | 20 bis unter 30 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 830.0
+          },
+          "Waldfläche": {
+            "ha": 20516.16
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 9456.0
+          },
+          "Waldfläche": {
+            "ha": 228286.2
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 10286.0
+          },
+          "Waldfläche": {
+            "ha": 248802.36
+          }
+        }
+      }
+    },
+    "2022 | 30 bis unter 50 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 953.0
+          },
+          "Waldfläche": {
+            "ha": 37055.91
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 6413.0
+          },
+          "Waldfläche": {
+            "ha": 243285.48
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 7366.0
+          },
+          "Waldfläche": {
+            "ha": 280341.39
+          }
+        }
+      }
+    },
+    "2022 | 50 bis unter 100 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1345.0
+          },
+          "Waldfläche": {
+            "ha": 97853.16
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 4089.0
+          },
+          "Waldfläche": {
+            "ha": 285209.86
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 5434.0
+          },
+          "Waldfläche": {
+            "ha": 383063.02
+          }
+        }
+      }
+    },
+    "2022 | 100 bis unter 200 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1283.0
+          },
+          "Waldfläche": {
+            "ha": 184221.7
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 2036.0
+          },
+          "Waldfläche": {
+            "ha": 284154.96
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 3319.0
+          },
+          "Waldfläche": {
+            "ha": 468376.66
+          }
+        }
+      }
+    },
+    "2022 | 200 bis unter 500 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 1283.0
+          },
+          "Waldfläche": {
+            "ha": 409187.73
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 1365.0
+          },
+          "Waldfläche": {
+            "ha": 420395.93
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 2648.0
+          },
+          "Waldfläche": {
+            "ha": 829583.66
+          }
+        }
+      }
+    },
+    "2022 | 500 bis unter 1000 ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 614.0
+          },
+          "Waldfläche": {
+            "ha": 435175.24
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 528.0
+          },
+          "Waldfläche": {
+            "ha": 369755.27
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 1142.0
+          },
+          "Waldfläche": {
+            "ha": 804930.51
+          }
+        }
+      }
+    },
+    "2022 | 1000 und mehr ha": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": 478.0
+          },
+          "Waldfläche": {
+            "ha": 978618.63
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": 293.0
+          },
+          "Waldfläche": {
+            "ha": 672524.47
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": 771.0
+          },
+          "Waldfläche": {
+            "ha": 1651143.1
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Waldeigentumsarten": {
+        "Körperschaftswald": {
+          "Forsteinheiten": {
+            "Anzahl": "<value>"
+          },
+          "Waldfläche": {
+            "ha": "<value>"
+          }
+        },
+        "Privatwald": {
+          "Forsteinheiten": {
+            "Anzahl": "<value>"
+          },
+          "Waldfläche": {
+            "ha": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Forsteinheiten": {
+            "Anzahl": "<value>"
+          },
+          "Waldfläche": {
+            "ha": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2022",
+        "2022 | unter 1 ha",
+        "2022 | 1 bis unter 2 ha",
+        "2022 | 2 bis unter 5 ha",
+        "2022 | 5 bis unter 10 ha",
+        "2022 | 10 bis unter 20 ha",
+        "2022 | 20 bis unter 30 ha",
+        "2022 | 30 bis unter 50 ha",
+        "2022 | 50 bis unter 100 ha",
+        "2022 | 100 bis unter 200 ha",
+        "2022 | 200 bis unter 500 ha",
+        "2022 | 500 bis unter 1000 ha",
+        "2022 | 1000 und mehr ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Waldeigentumsarten']['Körperschaftswald']['Forsteinheiten']['Anzahl']",
+      "data['2022 | 20 bis unter 30 ha']['Waldeigentumsarten']['Privatwald']['Waldfläche']['ha']",
+      "data['2022 | 1000 und mehr ha']['Waldeigentumsarten']['Insgesamt']['Waldfläche']['ha']"
+    ]
+  }
+}

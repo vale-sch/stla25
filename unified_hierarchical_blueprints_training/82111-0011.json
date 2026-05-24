@@ -1,0 +1,725 @@
+{
+  "file_name": "82111-0011.xlsx",
+  "sheet_name": "82111-0011",
+  "title": [
+    "VGR der Länder (Entstehungsrechnung) - Bruttowertschöpfung zu Herstellungspreisen (nominal): Bundesländer, Jahre, Wirtschaftszweige",
+    "VGR der Länder: Entstehungsrechnung",
+    "Bruttowertschöpfung z.Herstellungspr.i.jew.Preisen (Mill. EUR)",
+    "Bundesländer Jahr WZ2008 (Abschnitte, Zusammenfassungen)"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle:",
+    "Arbeitskreis \"Volkswirtschaftliche Gesamtrechnungen der",
+    "Länder\".",
+    "Berechnungsstand: Februar 2025",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:35"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2024,
+        "Bayern": 2024,
+        "Berlin": 2024,
+        "Brandenburg": 2024,
+        "Bremen": 2024,
+        "Hamburg": 2024,
+        "Hessen": 2024,
+        "Mecklenburg-Vorpommern": 2024,
+        "Niedersachsen": 2024,
+        "Nordrhein-Westfalen": 2024,
+        "Rheinland-Pfalz": 2024,
+        "Saarland": 2024,
+        "Sachsen": 2024,
+        "Sachsen-Anhalt": 2024,
+        "Schleswig-Holstein": 2024,
+        "Thüringen": 2024
+      }
+    },
+    "2024 | 2024 | Land- und Forstwirtschaft, Fischerei": {
+      "Bundesländer": {
+        "Baden-Württemberg": 2902.0,
+        "Bayern": 6252.0,
+        "Berlin": 5.0,
+        "Brandenburg": 1385.0,
+        "Bremen": 21.0,
+        "Hamburg": 80.0,
+        "Hessen": 967.0,
+        "Mecklenburg-Vorpommern": 1833.0,
+        "Niedersachsen": 8190.0,
+        "Nordrhein-Westfalen": 4998.0,
+        "Rheinland-Pfalz": 2221.0,
+        "Saarland": 71.0,
+        "Sachsen": 1649.0,
+        "Sachsen-Anhalt": 1781.0,
+        "Schleswig-Holstein": 1814.0,
+        "Thüringen": 1406.0
+      }
+    },
+    "2024 | 2024 | Produzierendes Gewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 224163.0,
+        "Bayern": 224994.0,
+        "Berlin": 24977.0,
+        "Brandenburg": 24544.0,
+        "Bremen": 9791.0,
+        "Hamburg": 25059.0,
+        "Hessen": 72851.0,
+        "Mecklenburg-Vorpommern": 13616.0,
+        "Niedersachsen": 108879.0,
+        "Nordrhein-Westfalen": 201486.0,
+        "Rheinland-Pfalz": 50730.0,
+        "Saarland": 11858.0,
+        "Sachsen": 43452.0,
+        "Sachsen-Anhalt": 23208.0,
+        "Schleswig-Holstein": 29448.0,
+        "Thüringen": 23357.0
+      }
+    },
+    "2024 | 2024 | Produzierendes Gewerbe ohne Baugewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 193766.0,
+        "Bayern": 184384.0,
+        "Berlin": 16895.0,
+        "Brandenburg": 18082.0,
+        "Bremen": 8523.0,
+        "Hamburg": 20380.0,
+        "Hessen": 57406.0,
+        "Mecklenburg-Vorpommern": 9821.0,
+        "Niedersachsen": 87282.0,
+        "Nordrhein-Westfalen": 163130.0,
+        "Rheinland-Pfalz": 40778.0,
+        "Saarland": 10073.0,
+        "Sachsen": 32760.0,
+        "Sachsen-Anhalt": 17858.0,
+        "Schleswig-Holstein": 22403.0,
+        "Thüringen": 18616.0
+      }
+    },
+    "2024 | 2024 | Bergbau und Gewinnung von Steinen und Erden": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Verarbeitendes Gewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 180346.0,
+        "Bayern": 165905.0,
+        "Berlin": 11964.0,
+        "Brandenburg": 11077.0,
+        "Bremen": 7530.0,
+        "Hamburg": 16822.0,
+        "Hessen": 49236.0,
+        "Mecklenburg-Vorpommern": 6280.0,
+        "Niedersachsen": 72446.0,
+        "Nordrhein-Westfalen": 131720.0,
+        "Rheinland-Pfalz": 34595.0,
+        "Saarland": 8600.0,
+        "Sachsen": 25966.0,
+        "Sachsen-Anhalt": 12521.0,
+        "Schleswig-Holstein": 16320.0,
+        "Thüringen": 15461.0
+      }
+    },
+    "2024 | 2024 | Energieversorgung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Baugewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": 30397.0,
+        "Bayern": 40610.0,
+        "Berlin": 8082.0,
+        "Brandenburg": 6463.0,
+        "Bremen": 1268.0,
+        "Hamburg": 4678.0,
+        "Hessen": 15446.0,
+        "Mecklenburg-Vorpommern": 3795.0,
+        "Niedersachsen": 21597.0,
+        "Nordrhein-Westfalen": 38356.0,
+        "Rheinland-Pfalz": 9952.0,
+        "Saarland": 1785.0,
+        "Sachsen": 10691.0,
+        "Sachsen-Anhalt": 5350.0,
+        "Schleswig-Holstein": 7045.0,
+        "Thüringen": 4741.0
+      }
+    },
+    "2024 | 2024 | Dienstleistungsbereiche": {
+      "Bundesländer": {
+        "Baden-Württemberg": 361869.0,
+        "Bayern": 485740.0,
+        "Berlin": 162559.0,
+        "Brandenburg": 62417.0,
+        "Bremen": 27647.0,
+        "Hamburg": 121461.0,
+        "Hessen": 259764.0,
+        "Mecklenburg-Vorpommern": 40024.0,
+        "Niedersachsen": 228259.0,
+        "Nordrhein-Westfalen": 583200.0,
+        "Rheinland-Pfalz": 113744.0,
+        "Saarland": 26645.0,
+        "Sachsen": 101548.0,
+        "Sachsen-Anhalt": 46946.0,
+        "Schleswig-Holstein": 83612.0,
+        "Thüringen": 46020.0
+      }
+    },
+    "2024 | 2024 | Handel, Verkehr, Lagerei, Gastgewerbe, Inf. u.Kom.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 115513.0,
+        "Bayern": 149417.0,
+        "Berlin": 45883.0,
+        "Brandenburg": 16954.0,
+        "Bremen": 9471.0,
+        "Hamburg": 45785.0,
+        "Hessen": 81770.0,
+        "Mecklenburg-Vorpommern": 10843.0,
+        "Niedersachsen": 63848.0,
+        "Nordrhein-Westfalen": 173258.0,
+        "Rheinland-Pfalz": 32072.0,
+        "Saarland": 7465.0,
+        "Sachsen": 28004.0,
+        "Sachsen-Anhalt": 12504.0,
+        "Schleswig-Holstein": 25204.0,
+        "Thüringen": 11103.0
+      }
+    },
+    "2024 | 2024 | Handel, Verkehr und Lagerei, Gastgewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Handel, Instandhaltung und Reparatur von Kfz": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Verkehr und Lagerei": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Gastgewerbe": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Information und Kommunikation": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Finanz-,Vers.-,UnternehmensDL,Grundst.-,Wohnungsw.": {
+      "Bundesländer": {
+        "Baden-Württemberg": 137005.0,
+        "Bayern": 192908.0,
+        "Berlin": 58721.0,
+        "Brandenburg": 19179.0,
+        "Bremen": 8966.0,
+        "Hamburg": 47607.0,
+        "Hessen": 109390.0,
+        "Mecklenburg-Vorpommern": 11180.0,
+        "Niedersachsen": 79943.0,
+        "Nordrhein-Westfalen": 206718.0,
+        "Rheinland-Pfalz": 39858.0,
+        "Saarland": 8739.0,
+        "Sachsen": 30889.0,
+        "Sachsen-Anhalt": 12869.0,
+        "Schleswig-Holstein": 26705.0,
+        "Thüringen": 12931.0
+      }
+    },
+    "2024 | 2024 | Erbringung v. Finanz- u. Versicherungsdienstleist.": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Grundstücks- und Wohnungswesen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Unternehmensdienstleistungen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Freiberufliche, wiss. u. techn. Dienstleistungen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Sonstige wirtschaftliche Dienstleistungen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Öff.u.s.Dienstleist.,Erziehung,Gesundheit,priv.HH": {
+      "Bundesländer": {
+        "Baden-Württemberg": 109352.0,
+        "Bayern": 143414.0,
+        "Berlin": 57956.0,
+        "Brandenburg": 26283.0,
+        "Bremen": 9210.0,
+        "Hamburg": 28069.0,
+        "Hessen": 68604.0,
+        "Mecklenburg-Vorpommern": 18000.0,
+        "Niedersachsen": 84468.0,
+        "Nordrhein-Westfalen": 203225.0,
+        "Rheinland-Pfalz": 41815.0,
+        "Saarland": 10441.0,
+        "Sachsen": 42655.0,
+        "Sachsen-Anhalt": 21573.0,
+        "Schleswig-Holstein": 31703.0,
+        "Thüringen": 21986.0
+      }
+    },
+    "2024 | 2024 | Öffentliche Dienstleistungen, Erziehung,Gesundheit": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Öff. Verwaltung, Verteidigung, Sozialversicherung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Erziehung und Unterricht": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Gesundheits- und Sozialwesen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Kunst,Unterhaltung,Erholung, sonstige DL, priv.HH": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Kunst, Unterhaltung und Erholung": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | 2024 | Erbringung von sonstigen Dienstleistungen": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | WZ08-T | Private Haushalte": {
+      "Bundesländer": {
+        "Baden-Württemberg": "...",
+        "Bayern": "...",
+        "Berlin": "...",
+        "Brandenburg": "...",
+        "Bremen": "...",
+        "Hamburg": "...",
+        "Hessen": "...",
+        "Mecklenburg-Vorpommern": "...",
+        "Niedersachsen": "...",
+        "Nordrhein-Westfalen": "...",
+        "Rheinland-Pfalz": "...",
+        "Saarland": "...",
+        "Sachsen": "...",
+        "Sachsen-Anhalt": "...",
+        "Schleswig-Holstein": "...",
+        "Thüringen": "..."
+      }
+    },
+    "2024 | WZ08-T | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 588934.0,
+        "Bayern": 716986.0,
+        "Berlin": 187541.0,
+        "Brandenburg": 88346.0,
+        "Bremen": 37459.0,
+        "Hamburg": 146600.0,
+        "Hessen": 333582.0,
+        "Mecklenburg-Vorpommern": 55472.0,
+        "Niedersachsen": 345329.0,
+        "Nordrhein-Westfalen": 789684.0,
+        "Rheinland-Pfalz": 166695.0,
+        "Saarland": 38574.0,
+        "Sachsen": 146649.0,
+        "Sachsen-Anhalt": 71935.0,
+        "Schleswig-Holstein": 114874.0,
+        "Thüringen": 70784.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 32,
+      "total_count": 32,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | 2024 | Land- und Forstwirtschaft, Fischerei",
+        "2024 | 2024 | Produzierendes Gewerbe",
+        "2024 | 2024 | Produzierendes Gewerbe ohne Baugewerbe",
+        "2024 | 2024 | Bergbau und Gewinnung von Steinen und Erden",
+        "2024 | 2024 | Verarbeitendes Gewerbe",
+        "2024 | 2024 | Energieversorgung",
+        "2024 | 2024 | Wasserversorg.,Entsorg.,Beseitig.v.Umweltverschm.",
+        "2024 | 2024 | Baugewerbe",
+        "2024 | 2024 | Dienstleistungsbereiche",
+        "2024 | 2024 | Handel, Verkehr, Lagerei, Gastgewerbe, Inf. u.Kom.",
+        "2024 | 2024 | Handel, Verkehr und Lagerei, Gastgewerbe",
+        "2024 | 2024 | Handel, Instandhaltung und Reparatur von Kfz",
+        "2024 | 2024 | Verkehr und Lagerei",
+        "2024 | 2024 | Gastgewerbe",
+        "2024 | 2024 | Information und Kommunikation",
+        "2024 | 2024 | Finanz-,Vers.-,UnternehmensDL,Grundst.-,Wohnungsw.",
+        "2024 | 2024 | Erbringung v. Finanz- u. Versicherungsdienstleist.",
+        "2024 | 2024 | Grundstücks- und Wohnungswesen",
+        "2024 | 2024 | Unternehmensdienstleistungen",
+        "2024 | 2024 | Freiberufliche, wiss. u. techn. Dienstleistungen",
+        "2024 | 2024 | Sonstige wirtschaftliche Dienstleistungen",
+        "2024 | 2024 | Öff.u.s.Dienstleist.,Erziehung,Gesundheit,priv.HH",
+        "2024 | 2024 | Öffentliche Dienstleistungen, Erziehung,Gesundheit",
+        "2024 | 2024 | Öff. Verwaltung, Verteidigung, Sozialversicherung",
+        "2024 | 2024 | Erziehung und Unterricht",
+        "2024 | 2024 | Gesundheits- und Sozialwesen",
+        "2024 | 2024 | Kunst,Unterhaltung,Erholung, sonstige DL, priv.HH",
+        "2024 | 2024 | Kunst, Unterhaltung und Erholung",
+        "2024 | 2024 | Erbringung von sonstigen Dienstleistungen",
+        "2024 | WZ08-T | Private Haushalte",
+        "2024 | WZ08-T | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Bundesländer']['Baden-Württemberg']",
+      "data['2024 | 2024 | Finanz-,Vers.-,UnternehmensDL,Grundst.-,Wohnungsw.']['Bundesländer']['Niedersachsen']",
+      "data['2024 | WZ08-T | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

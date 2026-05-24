@@ -1,0 +1,186 @@
+{
+  "file_name": "63911-0003_1758650326903_de_flat.csv",
+  "sheet_name": "63911-0003_1758650326903_de_flat",
+  "title": [
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Arbeitslose und sonstige Nichterwerbstätige": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1578
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 6881
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 444
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 2504
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1134
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 4377
+        }
+      }
+    },
+    "Erwerbstätige": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 10980
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 39914
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 5357
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 21251
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 5623
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 18663
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 19526
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 74106
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 9270
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 36427
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 10256
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 37680
+        }
+      }
+    },
+    "Personen im Ruhestand": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 3210
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 18481
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1586
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 8257
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1624
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 10225
+        }
+      }
+    },
+    "Schüler, Studierende": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 3758
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 8829
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1883
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 4415
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1875
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 4415
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "männlich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "weiblich": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Arbeitslose und sonstige Nichterwerbstätige",
+        "Erwerbstätige",
+        "Insgesamt",
+        "Personen im Ruhestand",
+        "Schüler, Studierende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Arbeitslose und sonstige Nichterwerbstätige']['Insgesamt']['Erfasste Personen ab 10 Jahren']['Anzahl']",
+      "data['Insgesamt']['männlich']['Hochgerechnete Personen ab 10 Jahren']['1000']",
+      "data['Schüler, Studierende']['weiblich']['Hochgerechnete Personen ab 10 Jahren']['1000']"
+    ]
+  }
+}

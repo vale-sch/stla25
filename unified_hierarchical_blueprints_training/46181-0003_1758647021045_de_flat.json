@@ -1,0 +1,235 @@
+{
+  "file_name": "46181-0003_1758647021045_de_flat.csv",
+  "sheet_name": "46181-0003_1758647021045_de_flat",
+  "title": [
+    "Personenverkehr mit Bussen und Bahnen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Mit mehreren Verkehrsmitteln": {
+        "Beförderte Personen": {
+          "Anzahl": 4722486028
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 151929333333
+        },
+        "Beförderungsleistung": {
+          "Person-km": 22599216934
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 917848818
+        },
+        "Unternehmen": {
+          "Anzahl": 55
+        }
+      },
+      "Nur mit Eisenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 2267134504
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 203884901751
+        },
+        "Beförderungsleistung": {
+          "Person-km": 50174660607
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 657617263
+        },
+        "Unternehmen": {
+          "Anzahl": 55
+        }
+      },
+      "Nur mit Omnibusverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 3030833028
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 154794859260
+        },
+        "Beförderungsleistung": {
+          "Person-km": 28332721334
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 2106492912
+        },
+        "Unternehmen": {
+          "Anzahl": 1740
+        }
+      },
+      "Nur mit Straßenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 41698940
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 843465049
+        },
+        "Beförderungsleistung": {
+          "Person-km": 166414803
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 5669418
+        },
+        "Unternehmen": {
+          "Anzahl": 7
+        }
+      }
+    },
+    "2023": {
+      "Mit mehreren Verkehrsmitteln": {
+        "Beförderte Personen": {
+          "Anzahl": 5126055437
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 147195515076
+        },
+        "Beförderungsleistung": {
+          "Person-km": 23912110798
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 897364603
+        },
+        "Unternehmen": {
+          "Anzahl": 55
+        }
+      },
+      "Nur mit Eisenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 2534568685
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 206900070818
+        },
+        "Beförderungsleistung": {
+          "Person-km": 56097085507
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 694745456
+        },
+        "Unternehmen": {
+          "Anzahl": 58
+        }
+      },
+      "Nur mit Omnibusverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 3094641433
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 157598030594
+        },
+        "Beförderungsleistung": {
+          "Person-km": 29210459387
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 2099375177
+        },
+        "Unternehmen": {
+          "Anzahl": 1646
+        }
+      },
+      "Nur mit Straßenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": 46388546
+        },
+        "Beförderungsangebot": {
+          "Platz-km": 889724386
+        },
+        "Beförderungsleistung": {
+          "Person-km": 184325742
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": 5348573
+        },
+        "Unternehmen": {
+          "Anzahl": 7
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Mit mehreren Verkehrsmitteln": {
+        "Beförderte Personen": {
+          "Anzahl": "<value>"
+        },
+        "Beförderungsangebot": {
+          "Platz-km": "<value>"
+        },
+        "Beförderungsleistung": {
+          "Person-km": "<value>"
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": "<value>"
+        },
+        "Unternehmen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Nur mit Eisenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": "<value>"
+        },
+        "Beförderungsangebot": {
+          "Platz-km": "<value>"
+        },
+        "Beförderungsleistung": {
+          "Person-km": "<value>"
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": "<value>"
+        },
+        "Unternehmen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Nur mit Omnibusverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": "<value>"
+        },
+        "Beförderungsangebot": {
+          "Platz-km": "<value>"
+        },
+        "Beförderungsleistung": {
+          "Person-km": "<value>"
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": "<value>"
+        },
+        "Unternehmen": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Nur mit Straßenbahnverkehr": {
+        "Beförderte Personen": {
+          "Anzahl": "<value>"
+        },
+        "Beförderungsangebot": {
+          "Platz-km": "<value>"
+        },
+        "Beförderungsleistung": {
+          "Person-km": "<value>"
+        },
+        "Fahrleistung": {
+          "Fahrzg-km": "<value>"
+        },
+        "Unternehmen": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Mit mehreren Verkehrsmitteln']['Beförderte Personen']['Anzahl']",
+      "data['2023']['Nur mit Omnibusverkehr']['Beförderte Personen']['Anzahl']"
+    ]
+  }
+}

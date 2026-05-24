@@ -1,0 +1,58 @@
+{
+  "file_name": "41261-0004_1758638489996_de_flat.csv",
+  "sheet_name": "41261-0004_1758638489996_de_flat",
+  "title": [
+    "Holzeinschlagsstatistik (forstl. Erzeugerbetriebe)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Buche und sonstiges Laubholz": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 27.2
+      }
+    },
+    "Eiche und Roteiche": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 84.2
+      }
+    },
+    "Fichte, Tanne, Douglasie und sonstiges Nadelholz": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 40.3
+      }
+    },
+    "Insgesamt": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 174.5
+      }
+    },
+    "Kiefer und Lärche": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": 22.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aufarbeitungsrückstände": {
+        "1000 cbm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Buche und sonstiges Laubholz",
+        "Eiche und Roteiche",
+        "Fichte, Tanne, Douglasie und sonstiges Nadelholz",
+        "Insgesamt",
+        "Kiefer und Lärche"
+      ]
+    },
+    "example_access_paths": [
+      "data['Buche und sonstiges Laubholz']['Aufarbeitungsrückstände']['1000 cbm']"
+    ]
+  }
+}

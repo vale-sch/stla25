@@ -1,0 +1,139 @@
+{
+  "file_name": "23611-0005.xlsx",
+  "sheet_name": "23611-0005",
+  "title": [
+    "Gesundheitsausgaben: Deutschland, Jahre, Ausgabenträger, Erweiterter Leistungsbereich des Gesundheitswesens",
+    "Gesundheitsausgabenrechnung",
+    "Deutschland",
+    "Gesundheitsausgaben (Mill. EUR)",
+    "Erweiterter Leistungsbereich des Gesundheitswesens Jahr Ausgabenträger"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:29:22"
+  ],
+  "data": {
+    "2023": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 2023,
+        "Ausbildung": 2023,
+        "Forschung": 2023,
+        "Ausgleich krankheitsbedingter Folgen": 2023,
+        "Einkommensleistungen": 2023
+      }
+    },
+    "2023 | Öffentliche Haushalte": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 8438.0,
+        "Ausbildung": 3082.0,
+        "Forschung": 6654.0,
+        "Ausgleich krankheitsbedingter Folgen": 26019.0,
+        "Einkommensleistungen": 2661.0
+      }
+    },
+    "2023 | Gesetzliche Krankenversicherung": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 3.0,
+        "Ausbildung": 243.0,
+        "Forschung": 4.0,
+        "Ausgleich krankheitsbedingter Folgen": 337.0,
+        "Einkommensleistungen": 20161.0
+      }
+    },
+    "2023 | Soziale Pflegeversicherung": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 631.0,
+        "Ausbildung": 209.0,
+        "Forschung": 49.0,
+        "Ausgleich krankheitsbedingter Folgen": 15.0,
+        "Einkommensleistungen": 12.0
+      }
+    },
+    "2023 | Gesetzliche Rentenversicherung": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 91.0,
+        "Ausbildung": "-",
+        "Forschung": 19.0,
+        "Ausgleich krankheitsbedingter Folgen": 781.0,
+        "Einkommensleistungen": 23883.0
+      }
+    },
+    "2023 | Gesetzliche Unfallversicherung": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": "-",
+        "Ausbildung": "-",
+        "Forschung": "-",
+        "Ausgleich krankheitsbedingter Folgen": 208.0,
+        "Einkommensleistungen": 3439.0
+      }
+    },
+    "2023 | Private Krankenversicherung": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 39.0,
+        "Ausbildung": "-",
+        "Forschung": "-",
+        "Ausgleich krankheitsbedingter Folgen": 0.0,
+        "Einkommensleistungen": 1934.0
+      }
+    },
+    "2023 | Arbeitgeber": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 16.0,
+        "Ausbildung": "-",
+        "Forschung": "-",
+        "Ausgleich krankheitsbedingter Folgen": 4.0,
+        "Einkommensleistungen": 78747.0
+      }
+    },
+    "2023 | Private Haushalte/Priv.Organisat.oh.Erwerbszweck": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": "-",
+        "Ausbildung": "-",
+        "Forschung": "-",
+        "Ausgleich krankheitsbedingter Folgen": 6252.0,
+        "Einkommensleistungen": "-"
+      }
+    },
+    "2023 | Insgesamt": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": 9217.0,
+        "Ausbildung": 3534.0,
+        "Forschung": 6726.0,
+        "Ausgleich krankheitsbedingter Folgen": 33617.0,
+        "Einkommensleistungen": 130837.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Erweiterter Leistungsbereich des Gesundheitswesens": {
+        "Investitionen": "<value>",
+        "Ausbildung": "<value>",
+        "Forschung": "<value>",
+        "Ausgleich krankheitsbedingter Folgen": "<value>",
+        "Einkommensleistungen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2023",
+        "2023 | Öffentliche Haushalte",
+        "2023 | Gesetzliche Krankenversicherung",
+        "2023 | Soziale Pflegeversicherung",
+        "2023 | Gesetzliche Rentenversicherung",
+        "2023 | Gesetzliche Unfallversicherung",
+        "2023 | Private Krankenversicherung",
+        "2023 | Arbeitgeber",
+        "2023 | Private Haushalte/Priv.Organisat.oh.Erwerbszweck",
+        "2023 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Erweiterter Leistungsbereich des Gesundheitswesens']['Investitionen']",
+      "data['2023 | Gesetzliche Unfallversicherung']['Erweiterter Leistungsbereich des Gesundheitswesens']['Forschung']",
+      "data['2023 | Insgesamt']['Erweiterter Leistungsbereich des Gesundheitswesens']['Einkommensleistungen']"
+    ]
+  }
+}

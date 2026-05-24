@@ -1,0 +1,224 @@
+{
+  "file_name": "41145-0010_1758638087055_de_flat.csv",
+  "sheet_name": "41145-0010_1758638087055_de_flat",
+  "title": [
+    "Landwirtschaftszählung: Gartenbau",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2005"
+  ],
+  "footnotes": [],
+  "data": {
+    "Haupterwerbsbetriebe": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 3028
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 2117
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 3018
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 4189
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": 2145
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 30209
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 1732
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 4173
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": 1626
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 71901
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 2121
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 8175
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": 2643
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 18747
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 4382
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 1109
+        }
+      }
+    },
+    "Nebenerwerbsbetriebe": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": 3280
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 2265
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": 2410
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 3273
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": 80
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 1106
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": 868
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 2084
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": 15
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 422
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": 614
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 2285
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": 325
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 2138
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": 2547
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": 872
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "0,5 bis unter 1 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "1 bis unter 2 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "10 bis unter 20 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "2 bis unter 3 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "20 und mehr ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "3 bis unter 5 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "5 bis unter 10 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      },
+      "unter 0,5 ha": {
+        "Betriebe": {
+          "Anzahl": "<value>"
+        },
+        "Gärtnerische Nutzfläche": {
+          "ha": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "Haupterwerbsbetriebe",
+        "Nebenerwerbsbetriebe"
+      ]
+    },
+    "example_access_paths": [
+      "data['Haupterwerbsbetriebe']['0,5 bis unter 1 ha']['Betriebe']['Anzahl']",
+      "data['Nebenerwerbsbetriebe']['20 und mehr ha']['Betriebe']['Anzahl']"
+    ]
+  }
+}

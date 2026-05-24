@@ -1,0 +1,138 @@
+{
+  "file_name": "24261-0001.xlsx",
+  "sheet_name": "24261-0001",
+  "title": [
+    "Vor dem Finanzgericht erledigte Klagen: Deutschland, Jahre, Art der Erledigung",
+    "Statistik in der Finanzgerichtsbarkeit",
+    "Deutschland",
+    "Vor dem Finanzgericht erledigte Klagen (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:31:45"
+  ],
+  "data": {
+    "Urteil aufgrund mündlicher Verhandlung": {
+      "2018": 4877.0,
+      "2019": 4605.0,
+      "2020": 3722.0,
+      "2021": 4074.0,
+      "2022": 3908.0,
+      "2023": 3685.0,
+      "2024": 3500.0
+    },
+    "Urteil ohne mündliche Verhandlung": {
+      "2018": 1288.0,
+      "2019": 1275.0,
+      "2020": 1629.0,
+      "2021": 1547.0,
+      "2022": 1369.0,
+      "2023": 895.0,
+      "2024": 856.0
+    },
+    "Gerichtsbescheid": {
+      "2018": 1447.0,
+      "2019": 1693.0,
+      "2020": 2003.0,
+      "2021": 1911.0,
+      "2022": 1838.0,
+      "2023": 1946.0,
+      "2024": 1841.0
+    },
+    "Beschluss nach § 138 FGO": {
+      "2018": 11229.0,
+      "2019": 11097.0,
+      "2020": 10444.0,
+      "2021": 10283.0,
+      "2022": 9641.0,
+      "2023": 9391.0,
+      "2024": 8820.0
+    },
+    "Einstellung wegen Rücknahme der Klage (§ 72 FGO)": {
+      "2018": 10896.0,
+      "2019": 10765.0,
+      "2020": 9726.0,
+      "2021": 9049.0,
+      "2022": 8347.0,
+      "2023": 7905.0,
+      "2024": 7132.0
+    },
+    "Aussetzung oder Ruhen": {
+      "2018": 1446.0,
+      "2019": 1321.0,
+      "2020": 1515.0,
+      "2021": 1373.0,
+      "2022": 1035.0,
+      "2023": 968.0,
+      "2024": 935.0
+    },
+    "Verweisung oder Abgabe an ein anderes Gericht": {
+      "2018": 283.0,
+      "2019": 247.0,
+      "2020": 246.0,
+      "2021": 214.0,
+      "2022": 186.0,
+      "2023": 180.0,
+      "2024": 220.0
+    },
+    "Verbindung mit einem anderen Verfahren": {
+      "2018": 547.0,
+      "2019": 546.0,
+      "2020": 634.0,
+      "2021": 516.0,
+      "2022": 573.0,
+      "2023": 451.0,
+      "2024": 482.0
+    },
+    "Auf andere Weise erledigt": {
+      "2018": 915.0,
+      "2019": 1025.0,
+      "2020": 848.0,
+      "2021": 777.0,
+      "2022": 772.0,
+      "2023": 692.0,
+      "2024": 760.0
+    },
+    "Insgesamt": {
+      "2018": 32928.0,
+      "2019": 32574.0,
+      "2020": 30767.0,
+      "2021": 29744.0,
+      "2022": 27669.0,
+      "2023": 26113.0,
+      "2024": 24546.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "Urteil aufgrund mündlicher Verhandlung",
+        "Urteil ohne mündliche Verhandlung",
+        "Gerichtsbescheid",
+        "Beschluss nach § 138 FGO",
+        "Einstellung wegen Rücknahme der Klage (§ 72 FGO)",
+        "Aussetzung oder Ruhen",
+        "Verweisung oder Abgabe an ein anderes Gericht",
+        "Verbindung mit einem anderen Verfahren",
+        "Auf andere Weise erledigt",
+        "Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Urteil aufgrund mündlicher Verhandlung']['2018']",
+      "data['Aussetzung oder Ruhen']['2021']",
+      "data['Insgesamt']['2024']"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "file_name": "63511-0013.xlsx",
+  "sheet_name": "63511-0013",
+  "title": [
+    "Nicht abgeschlossene Fälle: Deutschland, Jahre, Sozioökonomische Merkmale",
+    "Überschuldungsstatistik",
+    "Deutschland",
+    "Jahr Haushaltstyp Nicht abgeschlossene Fälle"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 16:16:50"
+  ],
+  "data": {
+    "2024": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Alleinlebende Frau": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 68238.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit einem Kind": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 24935.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit zwei Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 13215.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit drei und mehr Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 7576.0
+      }
+    },
+    "2024 | Alleinlebender Mann": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 103496.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit einem Kind": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 5390.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit zwei Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 1656.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit drei und mehr Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 723.0
+      }
+    },
+    "2024 | Paar ohne Kind": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 39912.0
+      }
+    },
+    "2024 | Paar mit einem Kind": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 22922.0
+      }
+    },
+    "2024 | Paar mit zwei Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 19753.0
+      }
+    },
+    "2024 | Paar mit drei und mehr Kindern": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 16469.0
+      }
+    },
+    "2024 | Sonstige Lebensform": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 16880.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": 341165.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Nicht abgeschlossene Fälle": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "2024",
+        "2024 | Alleinlebende Frau",
+        "2024 | Alleinerziehende Frau mit einem Kind",
+        "2024 | Alleinerziehende Frau mit zwei Kindern",
+        "2024 | Alleinerziehende Frau mit drei und mehr Kindern",
+        "2024 | Alleinlebender Mann",
+        "2024 | Alleinerziehender Mann mit einem Kind",
+        "2024 | Alleinerziehender Mann mit zwei Kindern",
+        "2024 | Alleinerziehender Mann mit drei und mehr Kindern",
+        "2024 | Paar ohne Kind",
+        "2024 | Paar mit einem Kind",
+        "2024 | Paar mit zwei Kindern",
+        "2024 | Paar mit drei und mehr Kindern",
+        "2024 | Sonstige Lebensform",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Nicht abgeschlossene Fälle']['Anzahl']"
+    ]
+  }
+}

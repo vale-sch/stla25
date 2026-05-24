@@ -1,0 +1,920 @@
+{
+  "file_name": "41141-0014.xlsx",
+  "sheet_name": "41141-0014",
+  "title": [
+    "Landwirtschaftliche Betriebe: Deutschland, Jahre, Größenklassen des Standardoutputs, Rechtsformen, Betriebswirtschaftliche Ausrichtung",
+    "Landwirtschaftszählung: Haupterhebung",
+    "Deutschland",
+    "Landwirtschaftliche Betriebe (Anzahl)",
+    "Größenklassen des Standardoutputs Jahr Rechtsformen Betriebswirtschaftliche Ausrichtung"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:38:56"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": 2023,
+        "4000 bis unter 8000 EUR": 2023,
+        "8000 bis unter 15 000 EUR": 2023,
+        "15 000 bis unter 25 000 EUR": 2023,
+        "25 000 bis unter 50 000 EUR": 2023,
+        "50 000 bis unter 100 000 EUR": 2023,
+        "100 000 bis unter 250 000 EUR": 2023,
+        "250 000 bis unter 500 000 EUR": 2023,
+        "500 000 bis unter 750 000 EUR": 2023,
+        "750 000 EUR und mehr": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "2023 | Einzelunternehmen | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 79420.0
+      }
+    },
+    "2023 | Einzelunternehmen | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 4040.0
+      }
+    },
+    "2023 | Einzelunternehmen | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 14280.0
+      }
+    },
+    "2023 | Einzelunternehmen | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 88410.0
+      }
+    },
+    "2023 | Einzelunternehmen | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 7610.0
+      }
+    },
+    "2023 | Einzelunternehmen | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2310.0
+      }
+    },
+    "2023 | Einzelunternehmen | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 3660.0
+      }
+    },
+    "2023 | Einzelunternehmen | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 18080.0
+      }
+    },
+    "2023 | Einzelunternehmen | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 217800.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 26540.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 3150.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 5860.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 44400.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 5530.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 1370.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 1880.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 8660.0
+      }
+    },
+    "2023 | Einzelunternehmen, Haupterwerb | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 97400.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 52880.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 880.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 8420.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 44010.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2080.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 930.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 1790.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 9410.0
+      }
+    },
+    "2023 | Einzelunternehmen, Nebenerwerb | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 120400.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 8340.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 980.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2360.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 11230.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 4320.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 530.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 580.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2630.0
+      }
+    },
+    "2023 | Personengemeinschaften, -gesellschaften | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 30970.0
+      }
+    },
+    "2023 | Juristische Personen | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2460.0
+      }
+    },
+    "2023 | Juristische Personen | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 270.0
+      }
+    },
+    "2023 | Juristische Personen | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 270.0
+      }
+    },
+    "2023 | Juristische Personen | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 1610.0
+      }
+    },
+    "2023 | Juristische Personen | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 750.0
+      }
+    },
+    "2023 | Juristische Personen | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 100.0
+      }
+    },
+    "2023 | Juristische Personen | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 90.0
+      }
+    },
+    "2023 | Juristische Personen | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 680.0
+      }
+    },
+    "2023 | Juristische Personen | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": ".",
+        "4000 bis unter 8000 EUR": ".",
+        "8000 bis unter 15 000 EUR": ".",
+        "15 000 bis unter 25 000 EUR": ".",
+        "25 000 bis unter 50 000 EUR": ".",
+        "50 000 bis unter 100 000 EUR": ".",
+        "100 000 bis unter 250 000 EUR": ".",
+        "250 000 bis unter 500 000 EUR": ".",
+        "500 000 bis unter 750 000 EUR": ".",
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 6240.0
+      }
+    },
+    "2023 | Insgesamt | Ackerbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": 5710.0,
+        "4000 bis unter 8000 EUR": 10420.0,
+        "8000 bis unter 15 000 EUR": 14430.0,
+        "15 000 bis unter 25 000 EUR": 11100.0,
+        "25 000 bis unter 50 000 EUR": 13830.0,
+        "50 000 bis unter 100 000 EUR": 12410.0,
+        "100 000 bis unter 250 000 EUR": 11620.0,
+        "250 000 bis unter 500 000 EUR": 5630.0,
+        "500 000 bis unter 750 000 EUR": 2010.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 90210.0
+      }
+    },
+    "2023 | Insgesamt | Gartenbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": 0.0,
+        "4000 bis unter 8000 EUR": "-",
+        "8000 bis unter 15 000 EUR": "/",
+        "15 000 bis unter 25 000 EUR": 140.0,
+        "25 000 bis unter 50 000 EUR": 460.0,
+        "50 000 bis unter 100 000 EUR": 660.0,
+        "100 000 bis unter 250 000 EUR": 1460.0,
+        "250 000 bis unter 500 000 EUR": 1080.0,
+        "500 000 bis unter 750 000 EUR": 480.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 5290.0
+      }
+    },
+    "2023 | Insgesamt | Dauerkulturbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "/",
+        "4000 bis unter 8000 EUR": 2280.0,
+        "8000 bis unter 15 000 EUR": 2640.0,
+        "15 000 bis unter 25 000 EUR": 2120.0,
+        "25 000 bis unter 50 000 EUR": 2660.0,
+        "50 000 bis unter 100 000 EUR": 2580.0,
+        "100 000 bis unter 250 000 EUR": 2860.0,
+        "250 000 bis unter 500 000 EUR": 1170.0,
+        "500 000 bis unter 750 000 EUR": 280.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 16910.0
+      }
+    },
+    "2023 | Insgesamt | Futterbaubetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": 1520.0,
+        "4000 bis unter 8000 EUR": 9760.0,
+        "8000 bis unter 15 000 EUR": 14780.0,
+        "15 000 bis unter 25 000 EUR": 10920.0,
+        "25 000 bis unter 50 000 EUR": 12470.0,
+        "50 000 bis unter 100 000 EUR": 11690.0,
+        "100 000 bis unter 250 000 EUR": 18360.0,
+        "250 000 bis unter 500 000 EUR": 13700.0,
+        "500 000 bis unter 750 000 EUR": 4650.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 101250.0
+      }
+    },
+    "2023 | Insgesamt | Veredlungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "/",
+        "4000 bis unter 8000 EUR": "/",
+        "8000 bis unter 15 000 EUR": "/",
+        "15 000 bis unter 25 000 EUR": "/",
+        "25 000 bis unter 50 000 EUR": "/",
+        "50 000 bis unter 100 000 EUR": 710.0,
+        "100 000 bis unter 250 000 EUR": 2520.0,
+        "250 000 bis unter 500 000 EUR": 4510.0,
+        "500 000 bis unter 750 000 EUR": 1860.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 12680.0
+      }
+    },
+    "2023 | Insgesamt | Pflanzenbauverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "/",
+        "4000 bis unter 8000 EUR": "/",
+        "8000 bis unter 15 000 EUR": "/",
+        "15 000 bis unter 25 000 EUR": "/",
+        "25 000 bis unter 50 000 EUR": 440.0,
+        "50 000 bis unter 100 000 EUR": 490.0,
+        "100 000 bis unter 250 000 EUR": 690.0,
+        "250 000 bis unter 500 000 EUR": 410.0,
+        "500 000 bis unter 750 000 EUR": 180.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 2940.0
+      }
+    },
+    "2023 | Insgesamt | Viehhaltungsverbundbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "/",
+        "4000 bis unter 8000 EUR": "/",
+        "8000 bis unter 15 000 EUR": "/",
+        "15 000 bis unter 25 000 EUR": "/",
+        "25 000 bis unter 50 000 EUR": 620.0,
+        "50 000 bis unter 100 000 EUR": 540.0,
+        "100 000 bis unter 250 000 EUR": 710.0,
+        "250 000 bis unter 500 000 EUR": 780.0,
+        "500 000 bis unter 750 000 EUR": 450.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 4330.0
+      }
+    },
+    "2023 | Insgesamt | Pflanzenbau- und Viehhaltungsbetriebe": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "/",
+        "4000 bis unter 8000 EUR": "/",
+        "8000 bis unter 15 000 EUR": 2230.0,
+        "15 000 bis unter 25 000 EUR": 2390.0,
+        "25 000 bis unter 50 000 EUR": 3470.0,
+        "50 000 bis unter 100 000 EUR": 3530.0,
+        "100 000 bis unter 250 000 EUR": 4210.0,
+        "250 000 bis unter 500 000 EUR": 2530.0,
+        "500 000 bis unter 750 000 EUR": 1130.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 21390.0
+      }
+    },
+    "2023 | Insgesamt | Insgesamt": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": 7330.0,
+        "4000 bis unter 8000 EUR": 23320.0,
+        "8000 bis unter 15 000 EUR": 34550.0,
+        "15 000 bis unter 25 000 EUR": 27410.0,
+        "25 000 bis unter 50 000 EUR": 34320.0,
+        "50 000 bis unter 100 000 EUR": 32590.0,
+        "100 000 bis unter 250 000 EUR": 42430.0,
+        "250 000 bis unter 500 000 EUR": 29790.0,
+        "500 000 bis unter 750 000 EUR": 11030.0,
+        "750 000 EUR und mehr": ".",
+        "Insgesamt": 255010.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Größenklassen des Standardoutputs": {
+        "unter 4000 EUR": "<value>",
+        "4000 bis unter 8000 EUR": "<value>",
+        "8000 bis unter 15 000 EUR": "<value>",
+        "15 000 bis unter 25 000 EUR": "<value>",
+        "25 000 bis unter 50 000 EUR": "<value>",
+        "50 000 bis unter 100 000 EUR": "<value>",
+        "100 000 bis unter 250 000 EUR": "<value>",
+        "250 000 bis unter 500 000 EUR": "<value>",
+        "500 000 bis unter 750 000 EUR": "<value>",
+        "750 000 EUR und mehr": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 55,
+      "sampled_headers": [
+        "2023 | 2023",
+        "2023 | Einzelunternehmen | Ackerbaubetriebe",
+        "2023 | Einzelunternehmen | Gartenbaubetriebe",
+        "2023 | Einzelunternehmen | Dauerkulturbetriebe",
+        "2023 | Einzelunternehmen | Futterbaubetriebe",
+        "2023 | Einzelunternehmen | Veredlungsbetriebe",
+        "2023 | Einzelunternehmen | Pflanzenbauverbundbetriebe",
+        "2023 | Einzelunternehmen | Viehhaltungsverbundbetriebe",
+        "2023 | Einzelunternehmen | Pflanzenbau- und Viehhaltungsbetriebe",
+        "2023 | Einzelunternehmen | Insgesamt",
+        "2023 | Einzelunternehmen, Haupterwerb | Ackerbaubetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Gartenbaubetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Dauerkulturbetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Futterbaubetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Veredlungsbetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Pflanzenbauverbundbetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Viehhaltungsverbundbetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Pflanzenbau- und Viehhaltungsbetriebe",
+        "2023 | Einzelunternehmen, Haupterwerb | Insgesamt",
+        "2023 | Einzelunternehmen, Nebenerwerb | Ackerbaubetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Gartenbaubetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Dauerkulturbetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Futterbaubetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Veredlungsbetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Pflanzenbauverbundbetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Viehhaltungsverbundbetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Pflanzenbau- und Viehhaltungsbetriebe",
+        "2023 | Einzelunternehmen, Nebenerwerb | Insgesamt",
+        "2023 | Personengemeinschaften, -gesellschaften | Ackerbaubetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Gartenbaubetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Dauerkulturbetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Futterbaubetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Veredlungsbetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Pflanzenbauverbundbetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Viehhaltungsverbundbetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Pflanzenbau- und Viehhaltungsbetriebe",
+        "2023 | Personengemeinschaften, -gesellschaften | Insgesamt",
+        "2023 | Juristische Personen | Ackerbaubetriebe",
+        "2023 | Juristische Personen | Gartenbaubetriebe",
+        "2023 | Juristische Personen | Dauerkulturbetriebe",
+        "2023 | Juristische Personen | Futterbaubetriebe",
+        "2023 | Juristische Personen | Veredlungsbetriebe",
+        "2023 | Juristische Personen | Pflanzenbauverbundbetriebe",
+        "2023 | Juristische Personen | Viehhaltungsverbundbetriebe",
+        "2023 | Juristische Personen | Pflanzenbau- und Viehhaltungsbetriebe",
+        "2023 | Juristische Personen | Insgesamt",
+        "2023 | Insgesamt | Ackerbaubetriebe",
+        "2023 | Insgesamt | Gartenbaubetriebe",
+        "2023 | Insgesamt | Dauerkulturbetriebe",
+        "2023 | Insgesamt | Futterbaubetriebe"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['Größenklassen des Standardoutputs']['unter 4000 EUR']",
+      "data['2023 | Einzelunternehmen, Nebenerwerb | Insgesamt']['Größenklassen des Standardoutputs']['50 000 bis unter 100 000 EUR']",
+      "data['2023 | Insgesamt | Insgesamt']['Größenklassen des Standardoutputs']['Insgesamt']"
+    ]
+  }
+}

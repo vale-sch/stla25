@@ -1,0 +1,90 @@
+{
+  "file_name": "41312-0006.xlsx",
+  "sheet_name": "41312-0006",
+  "title": [
+    "Haltungen mit Kälbern und Jungrindern: Deutschland, Stichmonat, Bestandsgrößenklassen",
+    "Viehbestandserhebung Rinder",
+    "Deutschland",
+    "Haltungen mit Kälbern und Jungrindern Kälber und Jungrinder Stichmonat Bestandsgrößenklassen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:46:33"
+  ],
+  "data": {
+    "05/2025 | 1 bis 9 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 44304.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 174443.0
+      }
+    },
+    "05/2025 | 10 bis 19 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 17332.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 241639.0
+      }
+    },
+    "05/2025 | 20 bis 49 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 22492.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 715151.0
+      }
+    },
+    "05/2025 | 50 bis 99 Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 10179.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 696596.0
+      }
+    },
+    "05/2025 | 100 und mehr Tiere": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 5673.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 1187504.0
+      }
+    },
+    "05/2025 | Insgesamt": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": 99980.0
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": 3015333.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Haltungen mit Kälbern und Jungrindern": {
+        "Anzahl": "<value>"
+      },
+      "Kälber und Jungrinder": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "05/2025 | 1 bis 9 Tiere",
+        "05/2025 | 10 bis 19 Tiere",
+        "05/2025 | 20 bis 49 Tiere",
+        "05/2025 | 50 bis 99 Tiere",
+        "05/2025 | 100 und mehr Tiere",
+        "05/2025 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['05/2025 | 1 bis 9 Tiere']['Haltungen mit Kälbern und Jungrindern']['Anzahl']",
+      "data['05/2025 | 50 bis 99 Tiere']['Kälber und Jungrinder']['Anzahl']"
+    ]
+  }
+}

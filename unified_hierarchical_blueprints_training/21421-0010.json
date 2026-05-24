@@ -1,0 +1,1138 @@
+{
+  "file_name": "21421-0010.xlsx",
+  "sheet_name": "21421-0010",
+  "title": [
+    "Aufstiegs-BAföG - Geförderte Personen (Bewilligung) (Vollzeit): Deutschland, Jahre, Geschlecht, Familienstand, Fortbildungsstätten",
+    "Statistik der Aufstiegsfortbildungsförderung",
+    "Deutschland",
+    "Bewilligte Förderung",
+    "Form der Fortbildungsmaßnahme: Vollzeit",
+    "Geförderte Personen (Anzahl)",
+    "Fortbildungsstätten Jahr Insgesamt männlich weiblich"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:41:53"
+  ],
+  "data": {
+    "Öffentliche Schulen | 2020": {
+      "männlich": {
+        "ledig": 25125.0,
+        "verheiratet zusammen lebend": 1590.0,
+        "verheiratet getrennt lebend": 41.0,
+        "verwitwet": 1.0,
+        "geschieden": 110.0,
+        "Insgesamt": 26867.0
+      },
+      "weiblich": {
+        "ledig": 23745.0,
+        "verheiratet zusammen lebend": 1469.0,
+        "verheiratet getrennt lebend": 152.0,
+        "verwitwet": 10.0,
+        "geschieden": 229.0,
+        "Insgesamt": 25605.0
+      },
+      "Insgesamt": {
+        "ledig": 48870.0,
+        "verheiratet zusammen lebend": 3059.0,
+        "verheiratet getrennt lebend": 193.0,
+        "verwitwet": 11.0,
+        "geschieden": 339.0,
+        "Insgesamt": 52472.0
+      }
+    },
+    "Öffentliche Schulen | 2021": {
+      "männlich": {
+        "ledig": 26767.0,
+        "verheiratet zusammen lebend": 1698.0,
+        "verheiratet getrennt lebend": 44.0,
+        "verwitwet": 1.0,
+        "geschieden": 104.0,
+        "Insgesamt": 28614.0
+      },
+      "weiblich": {
+        "ledig": 28899.0,
+        "verheiratet zusammen lebend": 2004.0,
+        "verheiratet getrennt lebend": 210.0,
+        "verwitwet": 16.0,
+        "geschieden": 302.0,
+        "Insgesamt": 31431.0
+      },
+      "Insgesamt": {
+        "ledig": 55666.0,
+        "verheiratet zusammen lebend": 3702.0,
+        "verheiratet getrennt lebend": 254.0,
+        "verwitwet": 17.0,
+        "geschieden": 406.0,
+        "Insgesamt": 60045.0
+      }
+    },
+    "Öffentliche Schulen | 2022": {
+      "männlich": {
+        "ledig": 26647.0,
+        "verheiratet zusammen lebend": 1583.0,
+        "verheiratet getrennt lebend": 43.0,
+        "verwitwet": 2.0,
+        "geschieden": 95.0,
+        "Insgesamt": 28370.0
+      },
+      "weiblich": {
+        "ledig": 30519.0,
+        "verheiratet zusammen lebend": 2356.0,
+        "verheiratet getrennt lebend": 240.0,
+        "verwitwet": 20.0,
+        "geschieden": 379.0,
+        "Insgesamt": 33514.0
+      },
+      "Insgesamt": {
+        "ledig": 57166.0,
+        "verheiratet zusammen lebend": 3939.0,
+        "verheiratet getrennt lebend": 283.0,
+        "verwitwet": 22.0,
+        "geschieden": 474.0,
+        "Insgesamt": 61884.0
+      }
+    },
+    "Öffentliche Schulen | 2023": {
+      "männlich": {
+        "ledig": 26004.0,
+        "verheiratet zusammen lebend": 1447.0,
+        "verheiratet getrennt lebend": 52.0,
+        "verwitwet": 2.0,
+        "geschieden": 83.0,
+        "Insgesamt": 27588.0
+      },
+      "weiblich": {
+        "ledig": 30686.0,
+        "verheiratet zusammen lebend": 2648.0,
+        "verheiratet getrennt lebend": 226.0,
+        "verwitwet": 20.0,
+        "geschieden": 373.0,
+        "Insgesamt": 33953.0
+      },
+      "Insgesamt": {
+        "ledig": 56690.0,
+        "verheiratet zusammen lebend": 4095.0,
+        "verheiratet getrennt lebend": 278.0,
+        "verwitwet": 22.0,
+        "geschieden": 456.0,
+        "Insgesamt": 61541.0
+      }
+    },
+    "Öffentliche Schulen | 2024": {
+      "männlich": {
+        "ledig": 25269.0,
+        "verheiratet zusammen lebend": 1427.0,
+        "verheiratet getrennt lebend": 50.0,
+        "verwitwet": 2.0,
+        "geschieden": 75.0,
+        "Insgesamt": 26823.0
+      },
+      "weiblich": {
+        "ledig": 29233.0,
+        "verheiratet zusammen lebend": 2563.0,
+        "verheiratet getrennt lebend": 241.0,
+        "verwitwet": 18.0,
+        "geschieden": 352.0,
+        "Insgesamt": 32407.0
+      },
+      "Insgesamt": {
+        "ledig": 54502.0,
+        "verheiratet zusammen lebend": 3990.0,
+        "verheiratet getrennt lebend": 291.0,
+        "verwitwet": 20.0,
+        "geschieden": 427.0,
+        "Insgesamt": 59230.0
+      }
+    },
+    "Private Schulen | 2020": {
+      "männlich": {
+        "ledig": 5404.0,
+        "verheiratet zusammen lebend": 321.0,
+        "verheiratet getrennt lebend": 20.0,
+        "verwitwet": "-",
+        "geschieden": 45.0,
+        "Insgesamt": 5790.0
+      },
+      "weiblich": {
+        "ledig": 10854.0,
+        "verheiratet zusammen lebend": 869.0,
+        "verheiratet getrennt lebend": 78.0,
+        "verwitwet": 7.0,
+        "geschieden": 122.0,
+        "Insgesamt": 11930.0
+      },
+      "Insgesamt": {
+        "ledig": 16258.0,
+        "verheiratet zusammen lebend": 1190.0,
+        "verheiratet getrennt lebend": 98.0,
+        "verwitwet": 7.0,
+        "geschieden": 167.0,
+        "Insgesamt": 17720.0
+      }
+    },
+    "Private Schulen | 2021": {
+      "männlich": {
+        "ledig": 6459.0,
+        "verheiratet zusammen lebend": 372.0,
+        "verheiratet getrennt lebend": 22.0,
+        "verwitwet": 2.0,
+        "geschieden": 44.0,
+        "Insgesamt": 6899.0
+      },
+      "weiblich": {
+        "ledig": 13924.0,
+        "verheiratet zusammen lebend": 1189.0,
+        "verheiratet getrennt lebend": 104.0,
+        "verwitwet": 6.0,
+        "geschieden": 170.0,
+        "Insgesamt": 15393.0
+      },
+      "Insgesamt": {
+        "ledig": 20383.0,
+        "verheiratet zusammen lebend": 1561.0,
+        "verheiratet getrennt lebend": 126.0,
+        "verwitwet": 8.0,
+        "geschieden": 214.0,
+        "Insgesamt": 22292.0
+      }
+    },
+    "Private Schulen | 2022": {
+      "männlich": {
+        "ledig": 7086.0,
+        "verheiratet zusammen lebend": 406.0,
+        "verheiratet getrennt lebend": 20.0,
+        "verwitwet": 2.0,
+        "geschieden": 37.0,
+        "Insgesamt": 7551.0
+      },
+      "weiblich": {
+        "ledig": 16125.0,
+        "verheiratet zusammen lebend": 1432.0,
+        "verheiratet getrennt lebend": 108.0,
+        "verwitwet": 4.0,
+        "geschieden": 202.0,
+        "Insgesamt": 17871.0
+      },
+      "Insgesamt": {
+        "ledig": 23211.0,
+        "verheiratet zusammen lebend": 1838.0,
+        "verheiratet getrennt lebend": 128.0,
+        "verwitwet": 6.0,
+        "geschieden": 239.0,
+        "Insgesamt": 25422.0
+      }
+    },
+    "Private Schulen | 2023": {
+      "männlich": {
+        "ledig": 7167.0,
+        "verheiratet zusammen lebend": 400.0,
+        "verheiratet getrennt lebend": 11.0,
+        "verwitwet": 1.0,
+        "geschieden": 33.0,
+        "Insgesamt": 7612.0
+      },
+      "weiblich": {
+        "ledig": 16745.0,
+        "verheiratet zusammen lebend": 1561.0,
+        "verheiratet getrennt lebend": 126.0,
+        "verwitwet": 6.0,
+        "geschieden": 205.0,
+        "Insgesamt": 18643.0
+      },
+      "Insgesamt": {
+        "ledig": 23912.0,
+        "verheiratet zusammen lebend": 1961.0,
+        "verheiratet getrennt lebend": 137.0,
+        "verwitwet": 7.0,
+        "geschieden": 238.0,
+        "Insgesamt": 26255.0
+      }
+    },
+    "Private Schulen | 2024": {
+      "männlich": {
+        "ledig": 7126.0,
+        "verheiratet zusammen lebend": 416.0,
+        "verheiratet getrennt lebend": 10.0,
+        "verwitwet": "-",
+        "geschieden": 29.0,
+        "Insgesamt": 7581.0
+      },
+      "weiblich": {
+        "ledig": 16825.0,
+        "verheiratet zusammen lebend": 1492.0,
+        "verheiratet getrennt lebend": 117.0,
+        "verwitwet": 9.0,
+        "geschieden": 196.0,
+        "Insgesamt": 18639.0
+      },
+      "Insgesamt": {
+        "ledig": 23951.0,
+        "verheiratet zusammen lebend": 1908.0,
+        "verheiratet getrennt lebend": 127.0,
+        "verwitwet": 9.0,
+        "geschieden": 225.0,
+        "Insgesamt": 26220.0
+      }
+    },
+    "Lehrgang an öffentlichen Instituten | 2020": {
+      "männlich": {
+        "ledig": 11144.0,
+        "verheiratet zusammen lebend": 1574.0,
+        "verheiratet getrennt lebend": 45.0,
+        "verwitwet": 3.0,
+        "geschieden": 104.0,
+        "Insgesamt": 12870.0
+      },
+      "weiblich": {
+        "ledig": 3275.0,
+        "verheiratet zusammen lebend": 322.0,
+        "verheiratet getrennt lebend": 38.0,
+        "verwitwet": 4.0,
+        "geschieden": 67.0,
+        "Insgesamt": 3706.0
+      },
+      "Insgesamt": {
+        "ledig": 14419.0,
+        "verheiratet zusammen lebend": 1896.0,
+        "verheiratet getrennt lebend": 83.0,
+        "verwitwet": 7.0,
+        "geschieden": 171.0,
+        "Insgesamt": 16576.0
+      }
+    },
+    "Lehrgang an öffentlichen Instituten | 2021": {
+      "männlich": {
+        "ledig": 11851.0,
+        "verheiratet zusammen lebend": 1652.0,
+        "verheiratet getrennt lebend": 48.0,
+        "verwitwet": 1.0,
+        "geschieden": 104.0,
+        "Insgesamt": 13656.0
+      },
+      "weiblich": {
+        "ledig": 3462.0,
+        "verheiratet zusammen lebend": 380.0,
+        "verheiratet getrennt lebend": 36.0,
+        "verwitwet": 2.0,
+        "geschieden": 83.0,
+        "Insgesamt": 3963.0
+      },
+      "Insgesamt": {
+        "ledig": 15313.0,
+        "verheiratet zusammen lebend": 2032.0,
+        "verheiratet getrennt lebend": 84.0,
+        "verwitwet": 3.0,
+        "geschieden": 187.0,
+        "Insgesamt": 17619.0
+      }
+    },
+    "Lehrgang an öffentlichen Instituten | 2022": {
+      "männlich": {
+        "ledig": 12033.0,
+        "verheiratet zusammen lebend": 1658.0,
+        "verheiratet getrennt lebend": 57.0,
+        "verwitwet": 1.0,
+        "geschieden": 111.0,
+        "Insgesamt": 13860.0
+      },
+      "weiblich": {
+        "ledig": 3399.0,
+        "verheiratet zusammen lebend": 352.0,
+        "verheiratet getrennt lebend": 23.0,
+        "verwitwet": 4.0,
+        "geschieden": 66.0,
+        "Insgesamt": 3844.0
+      },
+      "Insgesamt": {
+        "ledig": 15432.0,
+        "verheiratet zusammen lebend": 2010.0,
+        "verheiratet getrennt lebend": 80.0,
+        "verwitwet": 5.0,
+        "geschieden": 177.0,
+        "Insgesamt": 17704.0
+      }
+    },
+    "Lehrgang an öffentlichen Instituten | 2023": {
+      "männlich": {
+        "ledig": 12135.0,
+        "verheiratet zusammen lebend": 1706.0,
+        "verheiratet getrennt lebend": 56.0,
+        "verwitwet": 3.0,
+        "geschieden": 106.0,
+        "Insgesamt": 14006.0
+      },
+      "weiblich": {
+        "ledig": 3139.0,
+        "verheiratet zusammen lebend": 301.0,
+        "verheiratet getrennt lebend": 18.0,
+        "verwitwet": 4.0,
+        "geschieden": 73.0,
+        "Insgesamt": 3535.0
+      },
+      "Insgesamt": {
+        "ledig": 15274.0,
+        "verheiratet zusammen lebend": 2007.0,
+        "verheiratet getrennt lebend": 74.0,
+        "verwitwet": 7.0,
+        "geschieden": 179.0,
+        "Insgesamt": 17541.0
+      }
+    },
+    "Lehrgang an öffentlichen Instituten | 2024": {
+      "männlich": {
+        "ledig": 13205.0,
+        "verheiratet zusammen lebend": 1761.0,
+        "verheiratet getrennt lebend": 45.0,
+        "verwitwet": 1.0,
+        "geschieden": 115.0,
+        "Insgesamt": 15127.0
+      },
+      "weiblich": {
+        "ledig": 3200.0,
+        "verheiratet zusammen lebend": 327.0,
+        "verheiratet getrennt lebend": 20.0,
+        "verwitwet": "-",
+        "geschieden": 69.0,
+        "Insgesamt": 3616.0
+      },
+      "Insgesamt": {
+        "ledig": 16405.0,
+        "verheiratet zusammen lebend": 2088.0,
+        "verheiratet getrennt lebend": 65.0,
+        "verwitwet": 1.0,
+        "geschieden": 184.0,
+        "Insgesamt": 18743.0
+      }
+    },
+    "Lehrgang an privaten Instituten | 2020": {
+      "männlich": {
+        "ledig": 7057.0,
+        "verheiratet zusammen lebend": 1270.0,
+        "verheiratet getrennt lebend": 42.0,
+        "verwitwet": 3.0,
+        "geschieden": 98.0,
+        "Insgesamt": 8470.0
+      },
+      "weiblich": {
+        "ledig": 2953.0,
+        "verheiratet zusammen lebend": 395.0,
+        "verheiratet getrennt lebend": 41.0,
+        "verwitwet": 3.0,
+        "geschieden": 85.0,
+        "Insgesamt": 3477.0
+      },
+      "Insgesamt": {
+        "ledig": 10010.0,
+        "verheiratet zusammen lebend": 1665.0,
+        "verheiratet getrennt lebend": 83.0,
+        "verwitwet": 6.0,
+        "geschieden": 183.0,
+        "Insgesamt": 11947.0
+      }
+    },
+    "Lehrgang an privaten Instituten | 2021": {
+      "männlich": {
+        "ledig": 7770.0,
+        "verheiratet zusammen lebend": 1429.0,
+        "verheiratet getrennt lebend": 44.0,
+        "verwitwet": 2.0,
+        "geschieden": 109.0,
+        "Insgesamt": 9354.0
+      },
+      "weiblich": {
+        "ledig": 3477.0,
+        "verheiratet zusammen lebend": 494.0,
+        "verheiratet getrennt lebend": 47.0,
+        "verwitwet": 4.0,
+        "geschieden": 112.0,
+        "Insgesamt": 4134.0
+      },
+      "Insgesamt": {
+        "ledig": 11247.0,
+        "verheiratet zusammen lebend": 1923.0,
+        "verheiratet getrennt lebend": 91.0,
+        "verwitwet": 6.0,
+        "geschieden": 221.0,
+        "Insgesamt": 13488.0
+      }
+    },
+    "Lehrgang an privaten Instituten | 2022": {
+      "männlich": {
+        "ledig": 7551.0,
+        "verheiratet zusammen lebend": 1331.0,
+        "verheiratet getrennt lebend": 43.0,
+        "verwitwet": 3.0,
+        "geschieden": 110.0,
+        "Insgesamt": 9038.0
+      },
+      "weiblich": {
+        "ledig": 3619.0,
+        "verheiratet zusammen lebend": 503.0,
+        "verheiratet getrennt lebend": 41.0,
+        "verwitwet": 3.0,
+        "geschieden": 104.0,
+        "Insgesamt": 4270.0
+      },
+      "Insgesamt": {
+        "ledig": 11170.0,
+        "verheiratet zusammen lebend": 1834.0,
+        "verheiratet getrennt lebend": 84.0,
+        "verwitwet": 6.0,
+        "geschieden": 214.0,
+        "Insgesamt": 13308.0
+      }
+    },
+    "Lehrgang an privaten Instituten | 2023": {
+      "männlich": {
+        "ledig": 7749.0,
+        "verheiratet zusammen lebend": 1279.0,
+        "verheiratet getrennt lebend": 40.0,
+        "verwitwet": 2.0,
+        "geschieden": 92.0,
+        "Insgesamt": 9162.0
+      },
+      "weiblich": {
+        "ledig": 3722.0,
+        "verheiratet zusammen lebend": 532.0,
+        "verheiratet getrennt lebend": 39.0,
+        "verwitwet": 2.0,
+        "geschieden": 107.0,
+        "Insgesamt": 4402.0
+      },
+      "Insgesamt": {
+        "ledig": 11471.0,
+        "verheiratet zusammen lebend": 1811.0,
+        "verheiratet getrennt lebend": 79.0,
+        "verwitwet": 4.0,
+        "geschieden": 199.0,
+        "Insgesamt": 13564.0
+      }
+    },
+    "Lehrgang an privaten Instituten | 2024": {
+      "männlich": {
+        "ledig": 8483.0,
+        "verheiratet zusammen lebend": 1335.0,
+        "verheiratet getrennt lebend": 45.0,
+        "verwitwet": 3.0,
+        "geschieden": 103.0,
+        "Insgesamt": 9969.0
+      },
+      "weiblich": {
+        "ledig": 3712.0,
+        "verheiratet zusammen lebend": 553.0,
+        "verheiratet getrennt lebend": 43.0,
+        "verwitwet": "-",
+        "geschieden": 102.0,
+        "Insgesamt": 4410.0
+      },
+      "Insgesamt": {
+        "ledig": 12195.0,
+        "verheiratet zusammen lebend": 1888.0,
+        "verheiratet getrennt lebend": 88.0,
+        "verwitwet": 3.0,
+        "geschieden": 205.0,
+        "Insgesamt": 14379.0
+      }
+    },
+    "Fernlehrgang an öffentlichen Instituten | 2020": {
+      "männlich": {
+        "ledig": 17.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 18.0
+      },
+      "weiblich": {
+        "ledig": 6.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 6.0
+      },
+      "Insgesamt": {
+        "ledig": 23.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 24.0
+      }
+    },
+    "Fernlehrgang an öffentlichen Instituten | 2021": {
+      "männlich": {
+        "ledig": 21.0,
+        "verheiratet zusammen lebend": 2.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 24.0
+      },
+      "weiblich": {
+        "ledig": 4.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 5.0
+      },
+      "Insgesamt": {
+        "ledig": 25.0,
+        "verheiratet zusammen lebend": 2.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 2.0,
+        "Insgesamt": 29.0
+      }
+    },
+    "Fernlehrgang an öffentlichen Instituten | 2022": {
+      "männlich": {
+        "ledig": 20.0,
+        "verheiratet zusammen lebend": 4.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 24.0
+      },
+      "weiblich": {
+        "ledig": 9.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 10.0
+      },
+      "Insgesamt": {
+        "ledig": 29.0,
+        "verheiratet zusammen lebend": 5.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 34.0
+      }
+    },
+    "Fernlehrgang an öffentlichen Instituten | 2023": {
+      "männlich": {
+        "ledig": 20.0,
+        "verheiratet zusammen lebend": 3.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 23.0
+      },
+      "weiblich": {
+        "ledig": 12.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 13.0
+      },
+      "Insgesamt": {
+        "ledig": 32.0,
+        "verheiratet zusammen lebend": 3.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 36.0
+      }
+    },
+    "Fernlehrgang an öffentlichen Instituten | 2024": {
+      "männlich": {
+        "ledig": 23.0,
+        "verheiratet zusammen lebend": 7.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 30.0
+      },
+      "weiblich": {
+        "ledig": 10.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 11.0
+      },
+      "Insgesamt": {
+        "ledig": 33.0,
+        "verheiratet zusammen lebend": 8.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 41.0
+      }
+    },
+    "Fernlehrgang an privaten Instituten | 2020": {
+      "männlich": {
+        "ledig": 25.0,
+        "verheiratet zusammen lebend": 5.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 30.0
+      },
+      "weiblich": {
+        "ledig": 9.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 11.0
+      },
+      "Insgesamt": {
+        "ledig": 34.0,
+        "verheiratet zusammen lebend": 6.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 1.0,
+        "Insgesamt": 41.0
+      }
+    },
+    "Fernlehrgang an privaten Instituten | 2021": {
+      "männlich": {
+        "ledig": 29.0,
+        "verheiratet zusammen lebend": 5.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 2.0,
+        "Insgesamt": 36.0
+      },
+      "weiblich": {
+        "ledig": 17.0,
+        "verheiratet zusammen lebend": 8.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 25.0
+      },
+      "Insgesamt": {
+        "ledig": 46.0,
+        "verheiratet zusammen lebend": 13.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 2.0,
+        "Insgesamt": 61.0
+      }
+    },
+    "Fernlehrgang an privaten Instituten | 2022": {
+      "männlich": {
+        "ledig": 28.0,
+        "verheiratet zusammen lebend": 8.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 2.0,
+        "Insgesamt": 38.0
+      },
+      "weiblich": {
+        "ledig": 14.0,
+        "verheiratet zusammen lebend": 8.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 22.0
+      },
+      "Insgesamt": {
+        "ledig": 42.0,
+        "verheiratet zusammen lebend": 16.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 2.0,
+        "Insgesamt": 60.0
+      }
+    },
+    "Fernlehrgang an privaten Instituten | 2023": {
+      "männlich": {
+        "ledig": 37.0,
+        "verheiratet zusammen lebend": 11.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 48.0
+      },
+      "weiblich": {
+        "ledig": 19.0,
+        "verheiratet zusammen lebend": 7.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 3.0,
+        "Insgesamt": 29.0
+      },
+      "Insgesamt": {
+        "ledig": 56.0,
+        "verheiratet zusammen lebend": 18.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": 3.0,
+        "Insgesamt": 77.0
+      }
+    },
+    "Fernlehrgang an privaten Instituten | 2024": {
+      "männlich": {
+        "ledig": 54.0,
+        "verheiratet zusammen lebend": 13.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 67.0
+      },
+      "weiblich": {
+        "ledig": 27.0,
+        "verheiratet zusammen lebend": 8.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 35.0
+      },
+      "Insgesamt": {
+        "ledig": 81.0,
+        "verheiratet zusammen lebend": 21.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 102.0
+      }
+    },
+    "Auslandsfall (§ 5 Abs. 2) | 2020": {
+      "männlich": {
+        "ledig": 3.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 3.0
+      },
+      "weiblich": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 1.0
+      },
+      "Insgesamt": {
+        "ledig": 4.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 4.0
+      }
+    },
+    "Auslandsfall (§ 5 Abs. 2) | 2021": {
+      "männlich": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 1.0
+      },
+      "weiblich": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 1.0
+      },
+      "Insgesamt": {
+        "ledig": 2.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 2.0
+      }
+    },
+    "Auslandsfall (§ 5 Abs. 2) | 2022": {
+      "männlich": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 2.0
+      },
+      "weiblich": {
+        "ledig": 2.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 2.0
+      },
+      "Insgesamt": {
+        "ledig": 3.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 4.0
+      }
+    },
+    "Auslandsfall (§ 5 Abs. 2) | 2023": {
+      "männlich": {
+        "ledig": "-",
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 1.0
+      },
+      "weiblich": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 1.0
+      },
+      "Insgesamt": {
+        "ledig": 1.0,
+        "verheiratet zusammen lebend": 1.0,
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": 2.0
+      }
+    },
+    "Auslandsfall (§ 5 Abs. 2) | 2024": {
+      "männlich": {
+        "ledig": "-",
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": "-"
+      },
+      "weiblich": {
+        "ledig": "-",
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": "-"
+      },
+      "Insgesamt": {
+        "ledig": "-",
+        "verheiratet zusammen lebend": "-",
+        "verheiratet getrennt lebend": "-",
+        "verwitwet": "-",
+        "geschieden": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Insgesamt | 2020": {
+      "männlich": {
+        "ledig": 48775.0,
+        "verheiratet zusammen lebend": 4761.0,
+        "verheiratet getrennt lebend": 148.0,
+        "verwitwet": 7.0,
+        "geschieden": 357.0,
+        "Insgesamt": 54048.0
+      },
+      "weiblich": {
+        "ledig": 40843.0,
+        "verheiratet zusammen lebend": 3056.0,
+        "verheiratet getrennt lebend": 309.0,
+        "verwitwet": 24.0,
+        "geschieden": 504.0,
+        "Insgesamt": 44736.0
+      },
+      "Insgesamt": {
+        "ledig": 89618.0,
+        "verheiratet zusammen lebend": 7817.0,
+        "verheiratet getrennt lebend": 457.0,
+        "verwitwet": 31.0,
+        "geschieden": 861.0,
+        "Insgesamt": 98784.0
+      }
+    },
+    "Insgesamt | 2021": {
+      "männlich": {
+        "ledig": 52898.0,
+        "verheiratet zusammen lebend": 5158.0,
+        "verheiratet getrennt lebend": 158.0,
+        "verwitwet": 6.0,
+        "geschieden": 364.0,
+        "Insgesamt": 58584.0
+      },
+      "weiblich": {
+        "ledig": 49784.0,
+        "verheiratet zusammen lebend": 4075.0,
+        "verheiratet getrennt lebend": 397.0,
+        "verwitwet": 28.0,
+        "geschieden": 668.0,
+        "Insgesamt": 54952.0
+      },
+      "Insgesamt": {
+        "ledig": 102682.0,
+        "verheiratet zusammen lebend": 9233.0,
+        "verheiratet getrennt lebend": 555.0,
+        "verwitwet": 34.0,
+        "geschieden": 1032.0,
+        "Insgesamt": 113536.0
+      }
+    },
+    "Insgesamt | 2022": {
+      "männlich": {
+        "ledig": 53366.0,
+        "verheiratet zusammen lebend": 4991.0,
+        "verheiratet getrennt lebend": 163.0,
+        "verwitwet": 8.0,
+        "geschieden": 355.0,
+        "Insgesamt": 58883.0
+      },
+      "weiblich": {
+        "ledig": 53687.0,
+        "verheiratet zusammen lebend": 4652.0,
+        "verheiratet getrennt lebend": 412.0,
+        "verwitwet": 31.0,
+        "geschieden": 751.0,
+        "Insgesamt": 59533.0
+      },
+      "Insgesamt": {
+        "ledig": 107053.0,
+        "verheiratet zusammen lebend": 9643.0,
+        "verheiratet getrennt lebend": 575.0,
+        "verwitwet": 39.0,
+        "geschieden": 1106.0,
+        "Insgesamt": 118416.0
+      }
+    },
+    "Insgesamt | 2023": {
+      "männlich": {
+        "ledig": 53112.0,
+        "verheiratet zusammen lebend": 4847.0,
+        "verheiratet getrennt lebend": 159.0,
+        "verwitwet": 8.0,
+        "geschieden": 314.0,
+        "Insgesamt": 58440.0
+      },
+      "weiblich": {
+        "ledig": 54324.0,
+        "verheiratet zusammen lebend": 5049.0,
+        "verheiratet getrennt lebend": 409.0,
+        "verwitwet": 32.0,
+        "geschieden": 762.0,
+        "Insgesamt": 60576.0
+      },
+      "Insgesamt": {
+        "ledig": 107436.0,
+        "verheiratet zusammen lebend": 9896.0,
+        "verheiratet getrennt lebend": 568.0,
+        "verwitwet": 40.0,
+        "geschieden": 1076.0,
+        "Insgesamt": 119016.0
+      }
+    },
+    "Insgesamt | 2024": {
+      "männlich": {
+        "ledig": 54160.0,
+        "verheiratet zusammen lebend": 4959.0,
+        "verheiratet getrennt lebend": 150.0,
+        "verwitwet": 6.0,
+        "geschieden": 322.0,
+        "Insgesamt": 59597.0
+      },
+      "weiblich": {
+        "ledig": 53007.0,
+        "verheiratet zusammen lebend": 4944.0,
+        "verheiratet getrennt lebend": 421.0,
+        "verwitwet": 27.0,
+        "geschieden": 719.0,
+        "Insgesamt": 59118.0
+      },
+      "Insgesamt": {
+        "ledig": 107167.0,
+        "verheiratet zusammen lebend": 9903.0,
+        "verheiratet getrennt lebend": 571.0,
+        "verwitwet": 33.0,
+        "geschieden": 1041.0,
+        "Insgesamt": 118715.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": {
+        "ledig": "<value>",
+        "verheiratet zusammen lebend": "<value>",
+        "verheiratet getrennt lebend": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "weiblich": {
+        "ledig": "<value>",
+        "verheiratet zusammen lebend": "<value>",
+        "verheiratet getrennt lebend": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>",
+        "Insgesamt": "<value>"
+      },
+      "Insgesamt": {
+        "ledig": "<value>",
+        "verheiratet zusammen lebend": "<value>",
+        "verheiratet getrennt lebend": "<value>",
+        "verwitwet": "<value>",
+        "geschieden": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 40,
+      "total_count": 40,
+      "sampled_headers": [
+        "Öffentliche Schulen | 2020",
+        "Öffentliche Schulen | 2021",
+        "Öffentliche Schulen | 2022",
+        "Öffentliche Schulen | 2023",
+        "Öffentliche Schulen | 2024",
+        "Private Schulen | 2020",
+        "Private Schulen | 2021",
+        "Private Schulen | 2022",
+        "Private Schulen | 2023",
+        "Private Schulen | 2024",
+        "Lehrgang an öffentlichen Instituten | 2020",
+        "Lehrgang an öffentlichen Instituten | 2021",
+        "Lehrgang an öffentlichen Instituten | 2022",
+        "Lehrgang an öffentlichen Instituten | 2023",
+        "Lehrgang an öffentlichen Instituten | 2024",
+        "Lehrgang an privaten Instituten | 2020",
+        "Lehrgang an privaten Instituten | 2021",
+        "Lehrgang an privaten Instituten | 2022",
+        "Lehrgang an privaten Instituten | 2023",
+        "Lehrgang an privaten Instituten | 2024",
+        "Fernlehrgang an öffentlichen Instituten | 2020",
+        "Fernlehrgang an öffentlichen Instituten | 2021",
+        "Fernlehrgang an öffentlichen Instituten | 2022",
+        "Fernlehrgang an öffentlichen Instituten | 2023",
+        "Fernlehrgang an öffentlichen Instituten | 2024",
+        "Fernlehrgang an privaten Instituten | 2020",
+        "Fernlehrgang an privaten Instituten | 2021",
+        "Fernlehrgang an privaten Instituten | 2022",
+        "Fernlehrgang an privaten Instituten | 2023",
+        "Fernlehrgang an privaten Instituten | 2024",
+        "Auslandsfall (§ 5 Abs. 2) | 2020",
+        "Auslandsfall (§ 5 Abs. 2) | 2021",
+        "Auslandsfall (§ 5 Abs. 2) | 2022",
+        "Auslandsfall (§ 5 Abs. 2) | 2023",
+        "Auslandsfall (§ 5 Abs. 2) | 2024",
+        "Insgesamt | 2020",
+        "Insgesamt | 2021",
+        "Insgesamt | 2022",
+        "Insgesamt | 2023",
+        "Insgesamt | 2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['Öffentliche Schulen | 2020']['männlich']['ledig']",
+      "data['Fernlehrgang an öffentlichen Instituten | 2020']['weiblich']['verwitwet']",
+      "data['Insgesamt | 2024']['Insgesamt']['Insgesamt']"
+    ]
+  }
+}

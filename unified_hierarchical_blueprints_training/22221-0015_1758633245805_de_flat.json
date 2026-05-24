@@ -1,0 +1,176 @@
+{
+  "file_name": "22221-0015_1758633245805_de_flat.csv",
+  "sheet_name": "22221-0015_1758633245805_de_flat",
+  "title": [
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 31.12.2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Insgesamt": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 460970
+        }
+      },
+      "Regelbedarfsstufe 1: Erwachsene ohne Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 168020
+        }
+      },
+      "Regelbedarfsstufe 2: Erwachsene mit Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 131035
+        }
+      },
+      "Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 8475
+        }
+      },
+      "Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 22895
+        }
+      },
+      "Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 59035
+        }
+      },
+      "Regelbedarfsstufe 6: Kinder, unter 6 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 49400
+        }
+      }
+    },
+    "männlich": {
+      "Insgesamt": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 293045
+        }
+      },
+      "Regelbedarfsstufe 1: Erwachsene ohne Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 126065
+        }
+      },
+      "Regelbedarfsstufe 2: Erwachsene mit Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 77260
+        }
+      },
+      "Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 4895
+        }
+      },
+      "Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 13205
+        }
+      },
+      "Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 30960
+        }
+      },
+      "Regelbedarfsstufe 6: Kinder, unter 6 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 25200
+        }
+      }
+    },
+    "weiblich": {
+      "Insgesamt": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 167920
+        }
+      },
+      "Regelbedarfsstufe 1: Erwachsene ohne Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 41955
+        }
+      },
+      "Regelbedarfsstufe 2: Erwachsene mit Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 53775
+        }
+      },
+      "Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 3575
+        }
+      },
+      "Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 9695
+        }
+      },
+      "Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 28075
+        }
+      },
+      "Regelbedarfsstufe 6: Kinder, unter 6 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": 24200
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 1: Erwachsene ohne Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 2: Erwachsene mit Partner": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 4: Jugendliche, 14 - u. 18 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 5: Kinder, 6 - unter 14 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Regelbedarfsstufe 6: Kinder, unter 6 Jahre": {
+        "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Insgesamt']['Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.']['Anzahl']",
+      "data['männlich']['Regelbedarfsstufe 3: Unv. Erwachsene, bis 25 Jahre']['Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.']['Anzahl']",
+      "data['weiblich']['Regelbedarfsstufe 6: Kinder, unter 6 Jahre']['Empfänger v.Grundleistungen,Hilfe z.Lebensunterh.']['Anzahl']"
+    ]
+  }
+}

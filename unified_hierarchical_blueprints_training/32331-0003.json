@@ -1,0 +1,469 @@
+{
+  "file_name": "32331-0003.xlsx",
+  "sheet_name": "32331-0003",
+  "title": [
+    "Geprüfte Anlagen zum Umgang mit wassergefährdenden Stoffen: Deutschland, Jahre, Standort, Gefährdungsstufe",
+    "Erh. der Anlagen zum Umgang mit wassergef. Stoffen",
+    "Deutschland",
+    "Geprüfte Anlagen z. Umgang mit wassergef. Stoffen (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:05:12"
+  ],
+  "data": {
+    "Wasserschutzgebiet Zone I | Keine Gefährdungsstufe": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": "-",
+      "2022": "-",
+      "2023": 3.0
+    },
+    "Wasserschutzgebiet Zone I | Stufe A": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": "-",
+      "2022": 6.0,
+      "2023": "-"
+    },
+    "Wasserschutzgebiet Zone I | Stufe B": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 11.0,
+      "2022": 17.0,
+      "2023": 28.0
+    },
+    "Wasserschutzgebiet Zone I | Stufe C": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 3.0,
+      "2022": "-",
+      "2023": 3.0
+    },
+    "Wasserschutzgebiet Zone I | Stufe D": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": "-",
+      "2022": "-",
+      "2023": "-"
+    },
+    "Wasserschutzgebiet Zone I | Insgesamt": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 14.0,
+      "2022": 23.0,
+      "2023": 34.0
+    },
+    "Wasserschutzgebiet Zone II | Keine Gefährdungsstufe": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 1.0,
+      "2022": 1.0,
+      "2023": 1.0
+    },
+    "Wasserschutzgebiet Zone II | Stufe A": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 15.0,
+      "2022": 11.0,
+      "2023": 13.0
+    },
+    "Wasserschutzgebiet Zone II | Stufe B": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 489.0,
+      "2022": 525.0,
+      "2023": 567.0
+    },
+    "Wasserschutzgebiet Zone II | Stufe C": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 85.0,
+      "2022": 127.0,
+      "2023": 84.0
+    },
+    "Wasserschutzgebiet Zone II | Stufe D": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 38.0,
+      "2022": 42.0,
+      "2023": 29.0
+    },
+    "Wasserschutzgebiet Zone II | Insgesamt": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 628.0,
+      "2022": 706.0,
+      "2023": 694.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Keine Gefährdungsstufe": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 92.0,
+      "2022": 88.0,
+      "2023": 98.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Stufe A": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 279.0,
+      "2022": 371.0,
+      "2023": 341.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Stufe B": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 39902.0,
+      "2022": 38361.0,
+      "2023": 37497.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Stufe C": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 5832.0,
+      "2022": 5826.0,
+      "2023": 5801.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Stufe D": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 1187.0,
+      "2022": 1101.0,
+      "2023": 951.0
+    },
+    "Wasserschutzgebiet Zone III/III A | Insgesamt": {
+      "2018": "/",
+      "2019": "/",
+      "2020": "/",
+      "2021": 47292.0,
+      "2022": 45747.0,
+      "2023": 44688.0
+    },
+    "Heilquellenschutzgebiet | Keine Gefährdungsstufe": {
+      "2018": 3.0,
+      "2019": 3.0,
+      "2020": 2.0,
+      "2021": 6.0,
+      "2022": 18.0,
+      "2023": 1.0
+    },
+    "Heilquellenschutzgebiet | Stufe A": {
+      "2018": 21.0,
+      "2019": 8.0,
+      "2020": 16.0,
+      "2021": 82.0,
+      "2022": 65.0,
+      "2023": 70.0
+    },
+    "Heilquellenschutzgebiet | Stufe B": {
+      "2018": 1149.0,
+      "2019": 1395.0,
+      "2020": 1007.0,
+      "2021": 1178.0,
+      "2022": 1093.0,
+      "2023": 1145.0
+    },
+    "Heilquellenschutzgebiet | Stufe C": {
+      "2018": 555.0,
+      "2019": 680.0,
+      "2020": 541.0,
+      "2021": 766.0,
+      "2022": 664.0,
+      "2023": 696.0
+    },
+    "Heilquellenschutzgebiet | Stufe D": {
+      "2018": 78.0,
+      "2019": 99.0,
+      "2020": 100.0,
+      "2021": 121.0,
+      "2022": 118.0,
+      "2023": 75.0
+    },
+    "Heilquellenschutzgebiet | Insgesamt": {
+      "2018": 1806.0,
+      "2019": 2185.0,
+      "2020": 1666.0,
+      "2021": 2153.0,
+      "2022": 1958.0,
+      "2023": 1987.0
+    },
+    "Überschwemmungsgebiet | Keine Gefährdungsstufe": {
+      "2018": 5.0,
+      "2019": 7.0,
+      "2020": 14.0,
+      "2021": 12.0,
+      "2022": 9.0,
+      "2023": 16.0
+    },
+    "Überschwemmungsgebiet | Stufe A": {
+      "2018": 36.0,
+      "2019": 40.0,
+      "2020": 41.0,
+      "2021": 39.0,
+      "2022": 43.0,
+      "2023": 51.0
+    },
+    "Überschwemmungsgebiet | Stufe B": {
+      "2018": 1164.0,
+      "2019": 1556.0,
+      "2020": 1417.0,
+      "2021": 1921.0,
+      "2022": 2357.0,
+      "2023": 2715.0
+    },
+    "Überschwemmungsgebiet | Stufe C": {
+      "2018": 191.0,
+      "2019": 278.0,
+      "2020": 360.0,
+      "2021": 326.0,
+      "2022": 390.0,
+      "2023": 435.0
+    },
+    "Überschwemmungsgebiet | Stufe D": {
+      "2018": 57.0,
+      "2019": 55.0,
+      "2020": 128.0,
+      "2021": 178.0,
+      "2022": 136.0,
+      "2023": 106.0
+    },
+    "Überschwemmungsgebiet | Insgesamt": {
+      "2018": 1453.0,
+      "2019": 1936.0,
+      "2020": 1960.0,
+      "2021": 2476.0,
+      "2022": 2935.0,
+      "2023": 3323.0
+    },
+    "Risikogebiet | Keine Gefährdungsstufe": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 4.0,
+      "2021": 3.0,
+      "2022": 6.0,
+      "2023": 10.0
+    },
+    "Risikogebiet | Stufe A": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 8.0,
+      "2021": 11.0,
+      "2022": 21.0,
+      "2023": 22.0
+    },
+    "Risikogebiet | Stufe B": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 685.0,
+      "2021": 899.0,
+      "2022": 414.0,
+      "2023": 809.0
+    },
+    "Risikogebiet | Stufe C": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 225.0,
+      "2021": 329.0,
+      "2022": 398.0,
+      "2023": 575.0
+    },
+    "Risikogebiet | Stufe D": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 29.0,
+      "2021": 126.0,
+      "2022": 409.0,
+      "2023": 394.0
+    },
+    "Risikogebiet | Insgesamt": {
+      "2018": "-",
+      "2019": "-",
+      "2020": 951.0,
+      "2021": 1368.0,
+      "2022": 1248.0,
+      "2023": 1810.0
+    },
+    "Kein Schutzgebiet | Keine Gefährdungsstufe": {
+      "2018": 1158.0,
+      "2019": 1701.0,
+      "2020": 2228.0,
+      "2021": 2410.0,
+      "2022": 2401.0,
+      "2023": 2087.0
+    },
+    "Kein Schutzgebiet | Stufe A": {
+      "2018": 4913.0,
+      "2019": 3843.0,
+      "2020": 4219.0,
+      "2021": 3808.0,
+      "2022": 3570.0,
+      "2023": 3008.0
+    },
+    "Kein Schutzgebiet | Stufe B": {
+      "2018": 95040.0,
+      "2019": 102169.0,
+      "2020": 95706.0,
+      "2021": 93808.0,
+      "2022": 88479.0,
+      "2023": 90994.0
+    },
+    "Kein Schutzgebiet | Stufe C": {
+      "2018": 63720.0,
+      "2019": 69634.0,
+      "2020": 71265.0,
+      "2021": 62511.0,
+      "2022": 61478.0,
+      "2023": 61872.0
+    },
+    "Kein Schutzgebiet | Stufe D": {
+      "2018": 16181.0,
+      "2019": 17415.0,
+      "2020": 18697.0,
+      "2021": 16999.0,
+      "2022": 16098.0,
+      "2023": 16948.0
+    },
+    "Kein Schutzgebiet | Insgesamt": {
+      "2018": 181012.0,
+      "2019": 194762.0,
+      "2020": 192115.0,
+      "2021": 179536.0,
+      "2022": 172026.0,
+      "2023": 174909.0
+    },
+    "Insgesamt | Keine Gefährdungsstufe": {
+      "2018": 1232.0,
+      "2019": 1771.0,
+      "2020": 2346.0,
+      "2021": 2522.0,
+      "2022": 2522.0,
+      "2023": 2214.0
+    },
+    "Insgesamt | Stufe A": {
+      "2018": 5430.0,
+      "2019": 4201.0,
+      "2020": 4523.0,
+      "2021": 4227.0,
+      "2022": 4072.0,
+      "2023": 3491.0
+    },
+    "Insgesamt | Stufe B": {
+      "2018": 133529.0,
+      "2019": 152049.0,
+      "2020": 142500.0,
+      "2021": 137327.0,
+      "2022": 130726.0,
+      "2023": 133102.0
+    },
+    "Insgesamt | Stufe C": {
+      "2018": 70351.0,
+      "2019": 77503.0,
+      "2020": 78630.0,
+      "2021": 69742.0,
+      "2022": 68781.0,
+      "2023": 69337.0
+    },
+    "Insgesamt | Stufe D": {
+      "2018": 17207.0,
+      "2019": 18628.0,
+      "2020": 20071.0,
+      "2021": 18619.0,
+      "2022": 17878.0,
+      "2023": 18473.0
+    },
+    "Insgesamt | Insgesamt": {
+      "2018": 227749.0,
+      "2019": 254152.0,
+      "2020": 248070.0,
+      "2021": 232437.0,
+      "2022": 223979.0,
+      "2023": 226617.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 48,
+      "total_count": 48,
+      "sampled_headers": [
+        "Wasserschutzgebiet Zone I | Keine Gefährdungsstufe",
+        "Wasserschutzgebiet Zone I | Stufe A",
+        "Wasserschutzgebiet Zone I | Stufe B",
+        "Wasserschutzgebiet Zone I | Stufe C",
+        "Wasserschutzgebiet Zone I | Stufe D",
+        "Wasserschutzgebiet Zone I | Insgesamt",
+        "Wasserschutzgebiet Zone II | Keine Gefährdungsstufe",
+        "Wasserschutzgebiet Zone II | Stufe A",
+        "Wasserschutzgebiet Zone II | Stufe B",
+        "Wasserschutzgebiet Zone II | Stufe C",
+        "Wasserschutzgebiet Zone II | Stufe D",
+        "Wasserschutzgebiet Zone II | Insgesamt",
+        "Wasserschutzgebiet Zone III/III A | Keine Gefährdungsstufe",
+        "Wasserschutzgebiet Zone III/III A | Stufe A",
+        "Wasserschutzgebiet Zone III/III A | Stufe B",
+        "Wasserschutzgebiet Zone III/III A | Stufe C",
+        "Wasserschutzgebiet Zone III/III A | Stufe D",
+        "Wasserschutzgebiet Zone III/III A | Insgesamt",
+        "Heilquellenschutzgebiet | Keine Gefährdungsstufe",
+        "Heilquellenschutzgebiet | Stufe A",
+        "Heilquellenschutzgebiet | Stufe B",
+        "Heilquellenschutzgebiet | Stufe C",
+        "Heilquellenschutzgebiet | Stufe D",
+        "Heilquellenschutzgebiet | Insgesamt",
+        "Überschwemmungsgebiet | Keine Gefährdungsstufe",
+        "Überschwemmungsgebiet | Stufe A",
+        "Überschwemmungsgebiet | Stufe B",
+        "Überschwemmungsgebiet | Stufe C",
+        "Überschwemmungsgebiet | Stufe D",
+        "Überschwemmungsgebiet | Insgesamt",
+        "Risikogebiet | Keine Gefährdungsstufe",
+        "Risikogebiet | Stufe A",
+        "Risikogebiet | Stufe B",
+        "Risikogebiet | Stufe C",
+        "Risikogebiet | Stufe D",
+        "Risikogebiet | Insgesamt",
+        "Kein Schutzgebiet | Keine Gefährdungsstufe",
+        "Kein Schutzgebiet | Stufe A",
+        "Kein Schutzgebiet | Stufe B",
+        "Kein Schutzgebiet | Stufe C",
+        "Kein Schutzgebiet | Stufe D",
+        "Kein Schutzgebiet | Insgesamt",
+        "Insgesamt | Keine Gefährdungsstufe",
+        "Insgesamt | Stufe A",
+        "Insgesamt | Stufe B",
+        "Insgesamt | Stufe C",
+        "Insgesamt | Stufe D",
+        "Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['Wasserschutzgebiet Zone I | Keine Gefährdungsstufe']['2018']",
+      "data['Überschwemmungsgebiet | Keine Gefährdungsstufe']['2021']",
+      "data['Insgesamt | Insgesamt']['2023']"
+    ]
+  }
+}

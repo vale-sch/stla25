@@ -1,0 +1,122 @@
+{
+  "file_name": "63511-0015.xlsx",
+  "sheet_name": "63511-0015",
+  "title": [
+    "Beendete Verfahren: Deutschland, Jahre, Sozioökonomische Merkmale",
+    "Überschuldungsstatistik",
+    "Deutschland",
+    "Beendete Verfahren Jahr Haushaltstyp"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 16:16:55"
+  ],
+  "data": {
+    "2024": {
+      "Beendete Verfahren": {
+        "Anzahl": 2024
+      }
+    },
+    "2024 | Alleinlebende Frau": {
+      "Beendete Verfahren": {
+        "Anzahl": 47031.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 16321.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 9671.0
+      }
+    },
+    "2024 | Alleinerziehende Frau mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 5202.0
+      }
+    },
+    "2024 | Alleinlebender Mann": {
+      "Beendete Verfahren": {
+        "Anzahl": 69292.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 4021.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 1340.0
+      }
+    },
+    "2024 | Alleinerziehender Mann mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 546.0
+      }
+    },
+    "2024 | Paar ohne Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 28321.0
+      }
+    },
+    "2024 | Paar mit einem Kind": {
+      "Beendete Verfahren": {
+        "Anzahl": 16138.0
+      }
+    },
+    "2024 | Paar mit zwei Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 13785.0
+      }
+    },
+    "2024 | Paar mit drei und mehr Kindern": {
+      "Beendete Verfahren": {
+        "Anzahl": 12151.0
+      }
+    },
+    "2024 | Sonstige Lebensform": {
+      "Beendete Verfahren": {
+        "Anzahl": 12198.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Beendete Verfahren": {
+        "Anzahl": 236017.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beendete Verfahren": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "2024",
+        "2024 | Alleinlebende Frau",
+        "2024 | Alleinerziehende Frau mit einem Kind",
+        "2024 | Alleinerziehende Frau mit zwei Kindern",
+        "2024 | Alleinerziehende Frau mit drei und mehr Kindern",
+        "2024 | Alleinlebender Mann",
+        "2024 | Alleinerziehender Mann mit einem Kind",
+        "2024 | Alleinerziehender Mann mit zwei Kindern",
+        "2024 | Alleinerziehender Mann mit drei und mehr Kindern",
+        "2024 | Paar ohne Kind",
+        "2024 | Paar mit einem Kind",
+        "2024 | Paar mit zwei Kindern",
+        "2024 | Paar mit drei und mehr Kindern",
+        "2024 | Sonstige Lebensform",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Beendete Verfahren']['Anzahl']"
+    ]
+  }
+}

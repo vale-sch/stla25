@@ -1,0 +1,213 @@
+{
+  "file_name": "22412-0003_1758633464864_de_flat.csv",
+  "sheet_name": "22412-0003_1758633464864_de_flat",
+  "title": [
+    "Statistik über stationäre Pflegeeinrichtungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "15.12.2017": {
+      "Bisher ohne Zuordnung": {
+        "Pflegebedürftige": {
+          "Anzahl": 6142
+        }
+      },
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 921878
+        }
+      },
+      "Pflegegrad 1": {
+        "Pflegebedürftige": {
+          "Anzahl": 8712
+        }
+      },
+      "Pflegegrad 2": {
+        "Pflegebedürftige": {
+          "Anzahl": 202427
+        }
+      },
+      "Pflegegrad 3": {
+        "Pflegebedürftige": {
+          "Anzahl": 298062
+        }
+      },
+      "Pflegegrad 4": {
+        "Pflegebedürftige": {
+          "Anzahl": 266942
+        }
+      },
+      "Pflegegrad 5": {
+        "Pflegebedürftige": {
+          "Anzahl": 139593
+        }
+      }
+    },
+    "15.12.2019": {
+      "Bisher ohne Zuordnung": {
+        "Pflegebedürftige": {
+          "Anzahl": 3335
+        }
+      },
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 957536
+        }
+      },
+      "Pflegegrad 1": {
+        "Pflegebedürftige": {
+          "Anzahl": 8424
+        }
+      },
+      "Pflegegrad 2": {
+        "Pflegebedürftige": {
+          "Anzahl": 203384
+        }
+      },
+      "Pflegegrad 3": {
+        "Pflegebedürftige": {
+          "Anzahl": 339430
+        }
+      },
+      "Pflegegrad 4": {
+        "Pflegebedürftige": {
+          "Anzahl": 271637
+        }
+      },
+      "Pflegegrad 5": {
+        "Pflegebedürftige": {
+          "Anzahl": 131326
+        }
+      }
+    },
+    "15.12.2021": {
+      "Bisher ohne Zuordnung": {
+        "Pflegebedürftige": {
+          "Anzahl": 3152
+        }
+      },
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 930970
+        }
+      },
+      "Pflegegrad 1": {
+        "Pflegebedürftige": {
+          "Anzahl": 6996
+        }
+      },
+      "Pflegegrad 2": {
+        "Pflegebedürftige": {
+          "Anzahl": 185403
+        }
+      },
+      "Pflegegrad 3": {
+        "Pflegebedürftige": {
+          "Anzahl": 343296
+        }
+      },
+      "Pflegegrad 4": {
+        "Pflegebedürftige": {
+          "Anzahl": 268382
+        }
+      },
+      "Pflegegrad 5": {
+        "Pflegebedürftige": {
+          "Anzahl": 123741
+        }
+      }
+    },
+    "15.12.2023": {
+      "Bisher ohne Zuordnung": {
+        "Pflegebedürftige": {
+          "Anzahl": 2381
+        }
+      },
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": 976634
+        }
+      },
+      "Pflegegrad 1": {
+        "Pflegebedürftige": {
+          "Anzahl": 6047
+        }
+      },
+      "Pflegegrad 2": {
+        "Pflegebedürftige": {
+          "Anzahl": 181119
+        }
+      },
+      "Pflegegrad 3": {
+        "Pflegebedürftige": {
+          "Anzahl": 377191
+        }
+      },
+      "Pflegegrad 4": {
+        "Pflegebedürftige": {
+          "Anzahl": 288135
+        }
+      },
+      "Pflegegrad 5": {
+        "Pflegebedürftige": {
+          "Anzahl": 121761
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bisher ohne Zuordnung": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pflegegrad 1": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pflegegrad 2": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pflegegrad 3": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pflegegrad 4": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Pflegegrad 5": {
+        "Pflegebedürftige": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "15.12.2017",
+        "15.12.2019",
+        "15.12.2021",
+        "15.12.2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2017']['Bisher ohne Zuordnung']['Pflegebedürftige']['Anzahl']",
+      "data['15.12.2021']['Pflegegrad 2']['Pflegebedürftige']['Anzahl']",
+      "data['15.12.2023']['Pflegegrad 5']['Pflegebedürftige']['Anzahl']"
+    ]
+  }
+}

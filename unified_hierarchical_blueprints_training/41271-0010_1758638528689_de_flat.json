@@ -1,0 +1,123 @@
+{
+  "file_name": "41271-0010_1758638528689_de_flat.csv",
+  "sheet_name": "41271-0010_1758638528689_de_flat",
+  "title": [
+    "Bodennutzungshaupterhebung",
+    "Jahr: 2025"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1399200
+      }
+    },
+    "Bayern": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 3073500
+      }
+    },
+    "Berlin": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1900
+      }
+    },
+    "Brandenburg": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1287800
+      }
+    },
+    "Bremen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 7800
+      }
+    },
+    "Hamburg": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 14000
+      }
+    },
+    "Hessen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 779700
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1347000
+      }
+    },
+    "Niedersachsen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 2609400
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1501300
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 719400
+      }
+    },
+    "Saarland": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 71600
+      }
+    },
+    "Sachsen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 897700
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1144000
+      }
+    },
+    "Schleswig-Holstein": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 970800
+      }
+    },
+    "Thüringen": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 772100
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Berlin",
+        "Brandenburg",
+        "Bremen",
+        "Hamburg",
+        "Hessen",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Landwirtschaftlich genutzte Fläche']['ha']"
+    ]
+  }
+}

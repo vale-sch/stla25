@@ -1,0 +1,82 @@
+{
+  "file_name": "12241-0002_1758631063272_de_flat.csv",
+  "sheet_name": "12241-0002_1758631063272_de_flat",
+  "title": [
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Alleinerziehende mit einem Kind unter 14 Jahren": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 1795
+      }
+    },
+    "Alleinerziehende mit zwei Kindern unter 14 Jahren": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 2210
+      }
+    },
+    "Alleinlebende": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 1381
+      }
+    },
+    "Drei Erwachsene": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 2762
+      }
+    },
+    "Vier Erwachsene": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 3452
+      }
+    },
+    "Zwei Erwachsene": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 2071
+      }
+    },
+    "Zwei Erwachsene mit drei Kindern unter 14 Jahren": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 3314
+      }
+    },
+    "Zwei Erwachsene mit einem Kind unter 14 Jahren": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 2486
+      }
+    },
+    "Zwei Erwachsene mit zwei Kindern unter 14 Jahren": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": 2900
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Armutsgefährdungsschwelle (60%-Median)": {
+        "EUR/Monat": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "Alleinerziehende mit einem Kind unter 14 Jahren",
+        "Alleinerziehende mit zwei Kindern unter 14 Jahren",
+        "Alleinlebende",
+        "Drei Erwachsene",
+        "Vier Erwachsene",
+        "Zwei Erwachsene",
+        "Zwei Erwachsene mit drei Kindern unter 14 Jahren",
+        "Zwei Erwachsene mit einem Kind unter 14 Jahren",
+        "Zwei Erwachsene mit zwei Kindern unter 14 Jahren"
+      ]
+    },
+    "example_access_paths": [
+      "data['Alleinerziehende mit einem Kind unter 14 Jahren']['Armutsgefährdungsschwelle (60%-Median)']['EUR/Monat']"
+    ]
+  }
+}

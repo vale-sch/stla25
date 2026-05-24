@@ -1,0 +1,955 @@
+{
+  "file_name": "41253-0004.xlsx",
+  "sheet_name": "41253-0004",
+  "title": [
+    "Erntemenge an Weinmost: Deutschland, Jahre, Mostqualität, Art des Weinmosts, Weinanbaugebiete",
+    "Erhebung der Weinernte",
+    "Deutschland",
+    "Erntemenge an Weinmost (hl)",
+    "Jahr Weinanbaugebiete Mostqualität",
+    "Jahr Weinanbaugebiete Prädikatswein Qualitätswein Wein/Landwein"
+  ],
+  "footnotes": [
+    "______________",
+    "Mosel: Bis 2007 Anbaugebiet \"Mosel-Saar-Ruwer\".",
+    "Saale-Unstrut: Einschließlich Brandenburg.",
+    "Sachsen: Einschließlich Brandenburg und Sachsen-Anhalt.",
+    "Rotmost:",
+    "Einschließlich Most aus gemischten Beständen.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 15:37:09"
+  ],
+  "data": {
+    "2022": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2022,
+          "Rotmost": 2022,
+          "Insgesamt": 2022
+        },
+        "Qualitätswein": {
+          "Weißmost": 2022,
+          "Rotmost": 2022,
+          "Insgesamt": 2022
+        },
+        "Prädikatswein": {
+          "Weißmost": 2022,
+          "Rotmost": 2022,
+          "Insgesamt": 2022
+        }
+      }
+    },
+    "2022 | Württemberg": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1357.0,
+          "Rotmost": 5790.0,
+          "Insgesamt": 7147.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 222894.0,
+          "Rotmost": 606434.0,
+          "Insgesamt": 829328.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 40649.0,
+          "Rotmost": 109381.0,
+          "Insgesamt": 150030.0
+        }
+      }
+    },
+    "2022 | Baden": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 10944.0,
+          "Rotmost": 6193.0,
+          "Insgesamt": 17138.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 505427.0,
+          "Rotmost": 279343.0,
+          "Insgesamt": 784770.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 328906.0,
+          "Rotmost": 238569.0,
+          "Insgesamt": 567475.0
+        }
+      }
+    },
+    "2022 | Franken": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1702.0,
+          "Rotmost": 334.0,
+          "Insgesamt": 2036.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 149754.0,
+          "Rotmost": 45013.0,
+          "Insgesamt": 194766.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 211554.0,
+          "Rotmost": 27755.0,
+          "Insgesamt": 239309.0
+        }
+      }
+    },
+    "2022 | Hessische Bergstraße": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 433.0,
+          "Rotmost": 140.0,
+          "Insgesamt": 573.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 15594.0,
+          "Rotmost": 4170.0,
+          "Insgesamt": 19764.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 9192.0,
+          "Rotmost": 2369.0,
+          "Insgesamt": 11561.0
+        }
+      }
+    },
+    "2022 | Rheingau": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1929.0,
+          "Rotmost": 413.0,
+          "Insgesamt": 2342.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 135210.0,
+          "Rotmost": 21184.0,
+          "Insgesamt": 156394.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 61657.0,
+          "Rotmost": 10664.0,
+          "Insgesamt": 72321.0
+        }
+      }
+    },
+    "2022 | Ahr": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 86.0,
+          "Rotmost": 59.0,
+          "Insgesamt": 145.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 7864.0,
+          "Rotmost": 36478.0,
+          "Insgesamt": 44342.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 187.0,
+          "Rotmost": 62.0,
+          "Insgesamt": 249.0
+        }
+      }
+    },
+    "2022 | Mittelrhein": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 30.0,
+          "Rotmost": 30.0,
+          "Insgesamt": 60.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 17642.0,
+          "Rotmost": 3808.0,
+          "Insgesamt": 21449.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 3316.0,
+          "Rotmost": 387.0,
+          "Insgesamt": 3703.0
+        }
+      }
+    },
+    "2022 | Mosel": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2535.0,
+          "Rotmost": 378.0,
+          "Insgesamt": 2913.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 448010.0,
+          "Rotmost": 64847.0,
+          "Insgesamt": 512857.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 168948.0,
+          "Rotmost": 3501.0,
+          "Insgesamt": 172449.0
+        }
+      }
+    },
+    "2022 | Nahe": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2248.0,
+          "Rotmost": 960.0,
+          "Insgesamt": 3208.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 173595.0,
+          "Rotmost": 72344.0,
+          "Insgesamt": 245938.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 67023.0,
+          "Rotmost": 8464.0,
+          "Insgesamt": 75487.0
+        }
+      }
+    },
+    "2022 | Rheinhessen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 81581.0,
+          "Rotmost": 25668.0,
+          "Insgesamt": 107249.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1293066.0,
+          "Rotmost": 604016.0,
+          "Insgesamt": 1897082.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 447492.0,
+          "Rotmost": 59560.0,
+          "Insgesamt": 507051.0
+        }
+      }
+    },
+    "2022 | Pfalz": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 140741.0,
+          "Rotmost": 51647.0,
+          "Insgesamt": 192389.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1183449.0,
+          "Rotmost": 656740.0,
+          "Insgesamt": 1840189.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 212142.0,
+          "Rotmost": 55025.0,
+          "Insgesamt": 267167.0
+        }
+      }
+    },
+    "2022 | Saale-Unstrut": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 20.0,
+          "Rotmost": 28.0,
+          "Insgesamt": 47.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 30508.0,
+          "Rotmost": 12887.0,
+          "Insgesamt": 43395.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 8614.0,
+          "Rotmost": 786.0,
+          "Insgesamt": 9400.0
+        }
+      }
+    },
+    "2022 | Sachsen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 497.0,
+          "Rotmost": 133.0,
+          "Insgesamt": 630.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 17556.0,
+          "Rotmost": 3216.0,
+          "Insgesamt": 20772.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 3785.0,
+          "Rotmost": 767.0,
+          "Insgesamt": 4552.0
+        }
+      }
+    },
+    "2022 | Insgesamt": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 251717.0,
+          "Rotmost": 93309.0,
+          "Insgesamt": 345026.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 4210850.0,
+          "Rotmost": 2412566.0,
+          "Insgesamt": 6623417.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 1566505.0,
+          "Rotmost": 517644.0,
+          "Insgesamt": 2084150.0
+        }
+      }
+    },
+    "2023": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2023,
+          "Rotmost": 2023,
+          "Insgesamt": 2023
+        },
+        "Qualitätswein": {
+          "Weißmost": 2023,
+          "Rotmost": 2023,
+          "Insgesamt": 2023
+        },
+        "Prädikatswein": {
+          "Weißmost": 2023,
+          "Rotmost": 2023,
+          "Insgesamt": 2023
+        }
+      }
+    },
+    "2023 | Württemberg": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1097.0,
+          "Rotmost": 4194.0,
+          "Insgesamt": 5292.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 206603.0,
+          "Rotmost": 471810.0,
+          "Insgesamt": 678413.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 57854.0,
+          "Rotmost": 80678.0,
+          "Insgesamt": 138532.0
+        }
+      }
+    },
+    "2023 | Baden": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 10488.0,
+          "Rotmost": 9923.0,
+          "Insgesamt": 20411.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 548806.0,
+          "Rotmost": 320569.0,
+          "Insgesamt": 869375.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 234994.0,
+          "Rotmost": 151512.0,
+          "Insgesamt": 386506.0
+        }
+      }
+    },
+    "2023 | Franken": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 3546.0,
+          "Rotmost": 761.0,
+          "Insgesamt": 4307.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 106234.0,
+          "Rotmost": 37104.0,
+          "Insgesamt": 143338.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 243141.0,
+          "Rotmost": 28412.0,
+          "Insgesamt": 271553.0
+        }
+      }
+    },
+    "2023 | Hessische Bergstraße": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 655.0,
+          "Rotmost": 85.0,
+          "Insgesamt": 740.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 13127.0,
+          "Rotmost": 4720.0,
+          "Insgesamt": 17847.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 11956.0,
+          "Rotmost": 2431.0,
+          "Insgesamt": 14387.0
+        }
+      }
+    },
+    "2023 | Rheingau": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1624.0,
+          "Rotmost": 462.0,
+          "Insgesamt": 2086.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 100001.0,
+          "Rotmost": 26671.0,
+          "Insgesamt": 126672.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 88421.0,
+          "Rotmost": 6964.0,
+          "Insgesamt": 95385.0
+        }
+      }
+    },
+    "2023 | Ahr": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 62.0,
+          "Rotmost": 109.0,
+          "Insgesamt": 171.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 8030.0,
+          "Rotmost": 33447.0,
+          "Insgesamt": 41478.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 472.0,
+          "Rotmost": 270.0,
+          "Insgesamt": 741.0
+        }
+      }
+    },
+    "2023 | Mittelrhein": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 69.0,
+          "Rotmost": 71.0,
+          "Insgesamt": 139.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 11814.0,
+          "Rotmost": 3441.0,
+          "Insgesamt": 15255.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 6029.0,
+          "Rotmost": 418.0,
+          "Insgesamt": 6447.0
+        }
+      }
+    },
+    "2023 | Mosel": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1846.0,
+          "Rotmost": 628.0,
+          "Insgesamt": 2473.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 407912.0,
+          "Rotmost": 70278.0,
+          "Insgesamt": 478190.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 242314.0,
+          "Rotmost": 1170.0,
+          "Insgesamt": 243483.0
+        }
+      }
+    },
+    "2023 | Nahe": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 3564.0,
+          "Rotmost": 1027.0,
+          "Insgesamt": 4591.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 134832.0,
+          "Rotmost": 68632.0,
+          "Insgesamt": 203464.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 96780.0,
+          "Rotmost": 7130.0,
+          "Insgesamt": 103909.0
+        }
+      }
+    },
+    "2023 | Rheinhessen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 98088.0,
+          "Rotmost": 15896.0,
+          "Insgesamt": 113984.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1055141.0,
+          "Rotmost": 555669.0,
+          "Insgesamt": 1610810.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 628188.0,
+          "Rotmost": 67331.0,
+          "Insgesamt": 695519.0
+        }
+      }
+    },
+    "2023 | Pfalz": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 153043.0,
+          "Rotmost": 30167.0,
+          "Insgesamt": 183210.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1163487.0,
+          "Rotmost": 656683.0,
+          "Insgesamt": 1820171.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 228733.0,
+          "Rotmost": 54943.0,
+          "Insgesamt": 283676.0
+        }
+      }
+    },
+    "2023 | Saale-Unstrut": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 47.0,
+          "Rotmost": 5.0,
+          "Insgesamt": 53.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 25861.0,
+          "Rotmost": 10017.0,
+          "Insgesamt": 35878.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 10231.0,
+          "Rotmost": 1637.0,
+          "Insgesamt": 11868.0
+        }
+      }
+    },
+    "2023 | Sachsen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 600.0,
+          "Rotmost": 158.0,
+          "Insgesamt": 759.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 16173.0,
+          "Rotmost": 2934.0,
+          "Insgesamt": 19107.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 8476.0,
+          "Rotmost": 1268.0,
+          "Insgesamt": 9744.0
+        }
+      }
+    },
+    "2023 | Insgesamt": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 284681.0,
+          "Rotmost": 65421.0,
+          "Insgesamt": 350101.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 3810410.0,
+          "Rotmost": 2264458.0,
+          "Insgesamt": 6074868.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 1858809.0,
+          "Rotmost": 404190.0,
+          "Insgesamt": 2262999.0
+        }
+      }
+    },
+    "2024": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2024,
+          "Rotmost": 2024,
+          "Insgesamt": 2024
+        },
+        "Qualitätswein": {
+          "Weißmost": 2024,
+          "Rotmost": 2024,
+          "Insgesamt": 2024
+        },
+        "Prädikatswein": {
+          "Weißmost": 2024,
+          "Rotmost": 2024,
+          "Insgesamt": 2024
+        }
+      }
+    },
+    "2024 | Württemberg": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 950.0,
+          "Rotmost": 4884.0,
+          "Insgesamt": 5834.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 189042.0,
+          "Rotmost": 419502.0,
+          "Insgesamt": 608544.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 23399.0,
+          "Rotmost": 42192.0,
+          "Insgesamt": 65591.0
+        }
+      }
+    },
+    "2024 | Baden": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 9989.0,
+          "Rotmost": 3914.0,
+          "Insgesamt": 13903.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 442471.0,
+          "Rotmost": 225239.0,
+          "Insgesamt": 667710.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 168461.0,
+          "Rotmost": 104350.0,
+          "Insgesamt": 272811.0
+        }
+      }
+    },
+    "2024 | Franken": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1947.0,
+          "Rotmost": 308.0,
+          "Insgesamt": 2256.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 117691.0,
+          "Rotmost": 28582.0,
+          "Insgesamt": 146274.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 152830.0,
+          "Rotmost": 12200.0,
+          "Insgesamt": 165031.0
+        }
+      }
+    },
+    "2024 | Hessische Bergstraße": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 80.0,
+          "Rotmost": 25.0,
+          "Insgesamt": 105.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 12258.0,
+          "Rotmost": 2982.0,
+          "Insgesamt": 15240.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 6961.0,
+          "Rotmost": 1514.0,
+          "Insgesamt": 8474.0
+        }
+      }
+    },
+    "2024 | Rheingau": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 426.0,
+          "Rotmost": 171.0,
+          "Insgesamt": 596.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 111603.0,
+          "Rotmost": 17212.0,
+          "Insgesamt": 128816.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 63863.0,
+          "Rotmost": 6639.0,
+          "Insgesamt": 70502.0
+        }
+      }
+    },
+    "2024 | Ahr": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 6.0,
+          "Rotmost": 12.0,
+          "Insgesamt": 19.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 3579.0,
+          "Rotmost": 11893.0,
+          "Insgesamt": 15472.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 49.0,
+          "Rotmost": 10.0,
+          "Insgesamt": 60.0
+        }
+      }
+    },
+    "2024 | Mittelrhein": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 39.0,
+          "Rotmost": 44.0,
+          "Insgesamt": 83.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 10419.0,
+          "Rotmost": 2088.0,
+          "Insgesamt": 12507.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 3348.0,
+          "Rotmost": 158.0,
+          "Insgesamt": 3505.0
+        }
+      }
+    },
+    "2024 | Mosel": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 1251.0,
+          "Rotmost": 409.0,
+          "Insgesamt": 1660.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 363674.0,
+          "Rotmost": 39025.0,
+          "Insgesamt": 402699.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 107640.0,
+          "Rotmost": 1388.0,
+          "Insgesamt": 109027.0
+        }
+      }
+    },
+    "2024 | Nahe": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 2077.0,
+          "Rotmost": 1213.0,
+          "Insgesamt": 3290.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 130377.0,
+          "Rotmost": 55503.0,
+          "Insgesamt": 185880.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 59131.0,
+          "Rotmost": 5902.0,
+          "Insgesamt": 65032.0
+        }
+      }
+    },
+    "2024 | Rheinhessen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 270762.0,
+          "Rotmost": 60779.0,
+          "Insgesamt": 331542.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1323905.0,
+          "Rotmost": 568905.0,
+          "Insgesamt": 1892810.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 343388.0,
+          "Rotmost": 41318.0,
+          "Insgesamt": 384707.0
+        }
+      }
+    },
+    "2024 | Pfalz": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 129372.0,
+          "Rotmost": 26821.0,
+          "Insgesamt": 156192.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 1192237.0,
+          "Rotmost": 653581.0,
+          "Insgesamt": 1845819.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 184464.0,
+          "Rotmost": 42555.0,
+          "Insgesamt": 227019.0
+        }
+      }
+    },
+    "2024 | Saale-Unstrut": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 86.0,
+          "Rotmost": 102.0,
+          "Insgesamt": 188.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 8987.0,
+          "Rotmost": 3127.0,
+          "Insgesamt": 12113.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 4055.0,
+          "Rotmost": 391.0,
+          "Insgesamt": 4446.0
+        }
+      }
+    },
+    "2024 | Sachsen": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 164.0,
+          "Rotmost": 54.0,
+          "Insgesamt": 218.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 4217.0,
+          "Rotmost": 790.0,
+          "Insgesamt": 5007.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 1658.0,
+          "Rotmost": 330.0,
+          "Insgesamt": 1987.0
+        }
+      }
+    },
+    "2024 | Insgesamt": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": 424933.0,
+          "Rotmost": 100092.0,
+          "Insgesamt": 525025.0
+        },
+        "Qualitätswein": {
+          "Weißmost": 3910469.0,
+          "Rotmost": 2028490.0,
+          "Insgesamt": 5938958.0
+        },
+        "Prädikatswein": {
+          "Weißmost": 1119353.0,
+          "Rotmost": 258957.0,
+          "Insgesamt": 1378310.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Mostqualität": {
+        "Wein/Landwein": {
+          "Weißmost": "<value>",
+          "Rotmost": "<value>",
+          "Insgesamt": "<value>"
+        },
+        "Qualitätswein": {
+          "Weißmost": "<value>",
+          "Rotmost": "<value>",
+          "Insgesamt": "<value>"
+        },
+        "Prädikatswein": {
+          "Weißmost": "<value>",
+          "Rotmost": "<value>",
+          "Insgesamt": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 45,
+      "total_count": 45,
+      "sampled_headers": [
+        "2022",
+        "2022 | Württemberg",
+        "2022 | Baden",
+        "2022 | Franken",
+        "2022 | Hessische Bergstraße",
+        "2022 | Rheingau",
+        "2022 | Ahr",
+        "2022 | Mittelrhein",
+        "2022 | Mosel",
+        "2022 | Nahe",
+        "2022 | Rheinhessen",
+        "2022 | Pfalz",
+        "2022 | Saale-Unstrut",
+        "2022 | Sachsen",
+        "2022 | Insgesamt",
+        "2023",
+        "2023 | Württemberg",
+        "2023 | Baden",
+        "2023 | Franken",
+        "2023 | Hessische Bergstraße",
+        "2023 | Rheingau",
+        "2023 | Ahr",
+        "2023 | Mittelrhein",
+        "2023 | Mosel",
+        "2023 | Nahe",
+        "2023 | Rheinhessen",
+        "2023 | Pfalz",
+        "2023 | Saale-Unstrut",
+        "2023 | Sachsen",
+        "2023 | Insgesamt",
+        "2024",
+        "2024 | Württemberg",
+        "2024 | Baden",
+        "2024 | Franken",
+        "2024 | Hessische Bergstraße",
+        "2024 | Rheingau",
+        "2024 | Ahr",
+        "2024 | Mittelrhein",
+        "2024 | Mosel",
+        "2024 | Nahe",
+        "2024 | Rheinhessen",
+        "2024 | Pfalz",
+        "2024 | Saale-Unstrut",
+        "2024 | Sachsen",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Mostqualität']['Wein/Landwein']['Weißmost']",
+      "data['2023 | Mittelrhein']['Mostqualität']['Qualitätswein']['Rotmost']",
+      "data['2024 | Insgesamt']['Mostqualität']['Prädikatswein']['Insgesamt']"
+    ]
+  }
+}

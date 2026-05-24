@@ -1,0 +1,86 @@
+{
+  "file_name": "49911-0017.xlsx",
+  "sheet_name": "49911-0017",
+  "title": [
+    "Durchgeführte Trichinenuntersuchungen bei Schwarzwild: Deutschland, Halbjahre, Herkunft, Ergebnisse der Trichinenuntersuchungen",
+    "Fleischuntersuchungsstatistik",
+    "Deutschland",
+    "Durchgeführte Trichinenuntersuch. bei Schwarzwild Jahr Halbjahre Herkunft Ergebnisse der Trichinenuntersuchungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:32:24"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 2024
+      }
+    },
+    "1. Halbjahr | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 6.0
+      }
+    },
+    "1. Halbjahr | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 187812.0
+      }
+    },
+    "1. Halbjahr | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    },
+    "1. Halbjahr | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    },
+    "2. Halbjahr | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 0.0
+      }
+    },
+    "2. Halbjahr | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": 276316.0
+      }
+    },
+    "2. Halbjahr | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    },
+    "2. Halbjahr | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Durchgeführte Trichinenuntersuch. bei Schwarzwild": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2024 | 2024",
+        "1. Halbjahr | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen",
+        "1. Halbjahr | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen",
+        "1. Halbjahr | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen",
+        "1. Halbjahr | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen",
+        "2. Halbjahr | Tiere inländischer Herkunft | Positive Trichinenuntersuchungen",
+        "2. Halbjahr | Tiere inländischer Herkunft | Negative Trichinenuntersuchungen",
+        "2. Halbjahr | Tiere ausländischer Herkunft | Positive Trichinenuntersuchungen",
+        "2. Halbjahr | Tiere ausländischer Herkunft | Negative Trichinenuntersuchungen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Durchgeführte Trichinenuntersuch. bei Schwarzwild']['Anzahl']"
+    ]
+  }
+}

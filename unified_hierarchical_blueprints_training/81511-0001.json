@@ -1,0 +1,756 @@
+{
+  "file_name": "81511-0001.xlsx",
+  "sheet_name": "81511-0001",
+  "title": [
+    "Input-Output-Tabelle (Revision 2005) - Inländische Produktion (Herstellungspreise): Deutschland, Jahre (bis 2007)",
+    "Input-Output-Rechnung",
+    "Deutschland",
+    "Inländische Produktion (Herstellungspreise) (Mrd. EUR)",
+    "Gesamte Verwendung von Gütern Input der Produktionsbereiche Jahr Gütergruppen, Primärinput, Output Letzte Verwendung von Gütern"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:20:20"
+  ],
+  "data": {
+    "2007": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 2007,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 2007,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 2007,
+        "Erzeugung und Bearbeitung von Metallen": 2007,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 2007,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 2007,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 2007,
+        "Bauarbeiten": 2007,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 2007,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 2007,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 2007,
+        "Sonstige öffentliche und private DL": 2007,
+        "Input der Produktionsbereiche zusammen": 2007
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 2007,
+        "Konsumausgaben des Staates": 2007,
+        "Bruttoanlageinvestitionen": 2007,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 2007,
+        "Exporte": 2007,
+        "Letzte Verwendung von Gütern zusammen": 2007
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 2007
+      }
+    },
+    "2007 | Verwendung d. inländ. Produktion nach Gütergruppen": {},
+    "2007 | Erzeugn. der Land- und Forstwirtschaft, Fischerei": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 8.3,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": "-",
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": "-",
+        "Erzeugung und Bearbeitung von Metallen": "-",
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": "-",
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 2.3,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 23.2,
+        "Bauarbeiten": "-",
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 0.4,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 0.7,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 0.4,
+        "Sonstige öffentliche und private DL": 1.0,
+        "Input der Produktionsbereiche zusammen": 36.4
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 9.4,
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": 3.4,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 2.1,
+        "Exporte": 5.1,
+        "Letzte Verwendung von Gütern zusammen": 20.0
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 56.4
+      }
+    },
+    "2007 | Bergbauerzeugn., Steine u.Erden, Energie u.Wasser": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 1.0,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 26.9,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 11.5,
+        "Erzeugung und Bearbeitung von Metallen": 6.1,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 5.4,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 4.3,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 3.1,
+        "Bauarbeiten": 1.7,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 7.3,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 2.7,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 3.8,
+        "Sonstige öffentliche und private DL": 3.1,
+        "Input der Produktionsbereiche zusammen": 76.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 34.9,
+        "Konsumausgaben des Staates": 0.1,
+        "Bruttoanlageinvestitionen": 0.2,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 0.2,
+        "Exporte": 11.5,
+        "Letzte Verwendung von Gütern zusammen": 47.0
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 123.8
+      }
+    },
+    "2007 | Mineralöl-,chem.Erz.,Glas,Keramik,bearb.St.u.Erden": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 2.8,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 1.3,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 90.3,
+        "Erzeugung und Bearbeitung von Metallen": 7.0,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 23.0,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 8.0,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 3.6,
+        "Bauarbeiten": 23.1,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 11.1,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 1.8,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 4.1,
+        "Sonstige öffentliche und private DL": 1.8,
+        "Input der Produktionsbereiche zusammen": 177.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 28.8,
+        "Konsumausgaben des Staates": 5.6,
+        "Bruttoanlageinvestitionen": 0.8,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -10.0,
+        "Exporte": 152.7,
+        "Letzte Verwendung von Gütern zusammen": 177.9
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 355.6
+      }
+    },
+    "2007 | Metalle": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 0.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 1.6,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 2.4,
+        "Erzeugung und Bearbeitung von Metallen": 91.3,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 58.6,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 1.5,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 0.7,
+        "Bauarbeiten": 9.4,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 2.2,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 0.4,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 0.6,
+        "Sonstige öffentliche und private DL": 0.7,
+        "Input der Produktionsbereiche zusammen": 169.7
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 2.9,
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": 11.4,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -7.7,
+        "Exporte": 99.2,
+        "Letzte Verwendung von Gütern zusammen": 105.7
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 275.4
+      }
+    },
+    "2007 | Maschinen,Fahrzeuge,DV-Geräte,elektrotechn.Geräte": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 1.1,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 4.5,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 4.3,
+        "Erzeugung und Bearbeitung von Metallen": 4.4,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 185.2,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 1.5,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 1.1,
+        "Bauarbeiten": 9.7,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 11.0,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 1.7,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 2.4,
+        "Sonstige öffentliche und private DL": 4.9,
+        "Input der Produktionsbereiche zusammen": 231.6
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 45.0,
+        "Konsumausgaben des Staates": 2.2,
+        "Bruttoanlageinvestitionen": 95.5,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 7.6,
+        "Exporte": 400.1,
+        "Letzte Verwendung von Gütern zusammen": 550.5
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 782.1
+      }
+    },
+    "2007 | Textilien, Bekleidung, Leder, Holz, Papier u.Ä.": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 0.2,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 0.4,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 3.8,
+        "Erzeugung und Bearbeitung von Metallen": 3.1,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 7.5,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 33.7,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 2.4,
+        "Bauarbeiten": 5.1,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 7.3,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 7.4,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 3.5,
+        "Sonstige öffentliche und private DL": 2.5,
+        "Input der Produktionsbereiche zusammen": 76.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 40.5,
+        "Konsumausgaben des Staates": 0.1,
+        "Bruttoanlageinvestitionen": 8.9,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -8.3,
+        "Exporte": 63.2,
+        "Letzte Verwendung von Gütern zusammen": 104.5
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 181.2
+      }
+    },
+    "2007 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 3.7,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": "-",
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 1.0,
+        "Erzeugung und Bearbeitung von Metallen": "-",
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": "-",
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": "-",
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 24.2,
+        "Bauarbeiten": "-",
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 6.8,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": "-",
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 3.9,
+        "Sonstige öffentliche und private DL": 1.0,
+        "Input der Produktionsbereiche zusammen": 40.7
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 75.4,
+        "Konsumausgaben des Staates": 0.2,
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 3.1,
+        "Exporte": 35.0,
+        "Letzte Verwendung von Gütern zusammen": 113.7
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 154.4
+      }
+    },
+    "2007 | Bauarbeiten": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 0.3,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 1.4,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 0.9,
+        "Erzeugung und Bearbeitung von Metallen": 0.8,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 1.4,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 0.6,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 0.4,
+        "Bauarbeiten": 7.3,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 3.8,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 20.8,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 3.9,
+        "Sonstige öffentliche und private DL": 3.8,
+        "Input der Produktionsbereiche zusammen": 45.5
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 3.6,
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": 163.5,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": 0.2,
+        "Letzte Verwendung von Gütern zusammen": 167.3
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 212.7
+      }
+    },
+    "2007 | DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 3.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 5.0,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 17.5,
+        "Erzeugung und Bearbeitung von Metallen": 14.0,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 39.7,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 14.0,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 16.0,
+        "Bauarbeiten": 12.5,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 137.1,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 10.4,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 11.7,
+        "Sonstige öffentliche und private DL": 10.5,
+        "Input der Produktionsbereiche zusammen": 291.9
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 333.7,
+        "Konsumausgaben des Staates": 15.9,
+        "Bruttoanlageinvestitionen": 21.7,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -2.0,
+        "Exporte": 111.3,
+        "Letzte Verwendung von Gütern zusammen": 480.5
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 772.4
+      }
+    },
+    "2007 | DL d.Finanzierung, Vermietung und Unternehmens-DL": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 8.2,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 10.7,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 34.0,
+        "Erzeugung und Bearbeitung von Metallen": 14.2,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 72.6,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 19.2,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 19.2,
+        "Bauarbeiten": 32.3,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 108.7,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 240.7,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 30.1,
+        "Sonstige öffentliche und private DL": 25.1,
+        "Input der Produktionsbereiche zusammen": 614.9
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 319.1,
+        "Konsumausgaben des Staates": 7.1,
+        "Bruttoanlageinvestitionen": 36.0,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": 59.9,
+        "Letzte Verwendung von Gütern zusammen": 422.1
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 1037.0
+      }
+    },
+    "2007 | DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 0.7,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 0.6,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 3.6,
+        "Erzeugung und Bearbeitung von Metallen": 1.3,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 1.8,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 1.2,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 0.9,
+        "Bauarbeiten": 0.8,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 6.2,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 7.9,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 19.2,
+        "Sonstige öffentliche und private DL": 4.3,
+        "Input der Produktionsbereiche zusammen": 48.4
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 102.9,
+        "Konsumausgaben des Staates": 225.4,
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": 328.3
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 376.7
+      }
+    },
+    "2007 | Sonstige öffentliche und private DL": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 0.3,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 5.1,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 2.0,
+        "Erzeugung und Bearbeitung von Metallen": 0.9,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 4.0,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 3.9,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 1.2,
+        "Bauarbeiten": 1.7,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 6.8,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 18.8,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 4.0,
+        "Sonstige öffentliche und private DL": 23.7,
+        "Input der Produktionsbereiche zusammen": 72.4
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 77.5,
+        "Konsumausgaben des Staates": 166.3,
+        "Bruttoanlageinvestitionen": 4.3,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 0.3,
+        "Exporte": 2.0,
+        "Letzte Verwendung von Gütern zusammen": 250.4
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 322.8
+      }
+    },
+    "2007 | Gesamte Verwendung der inländischen Produktion": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 30.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 57.6,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 171.2,
+        "Erzeugung und Bearbeitung von Metallen": 142.9,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 399.1,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 90.1,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 96.3,
+        "Bauarbeiten": 103.6,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 308.6,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 313.2,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 87.5,
+        "Sonstige öffentliche und private DL": 82.3,
+        "Input der Produktionsbereiche zusammen": 1882.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 1073.6,
+        "Konsumausgaben des Staates": 422.9,
+        "Bruttoanlageinvestitionen": 345.8,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -14.7,
+        "Exporte": 940.1,
+        "Letzte Verwendung von Gütern zusammen": 2767.8
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 4650.6
+      }
+    },
+    "2007 | Verwendung der Importe": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 4.8,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 15.8,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 100.5,
+        "Erzeugung und Bearbeitung von Metallen": 60.7,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 154.7,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 31.6,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 22.3,
+        "Bauarbeiten": 17.1,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 53.0,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 39.4,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 13.9,
+        "Sonstige öffentliche und private DL": 11.9,
+        "Input der Produktionsbereiche zusammen": 525.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 124.6,
+        "Konsumausgaben des Staates": 7.0,
+        "Bruttoanlageinvestitionen": 73.9,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": 4.7,
+        "Exporte": 176.2,
+        "Letzte Verwendung von Gütern zusammen": 386.3
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 912.1
+      }
+    },
+    "2007 | Gütersteuern abzüglich Gütersubventionen": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 1.2,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 1.5,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 2.0,
+        "Erzeugung und Bearbeitung von Metallen": 1.6,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 3.6,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 1.6,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 2.2,
+        "Bauarbeiten": 1.6,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 11.8,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 15.0,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 12.1,
+        "Sonstige öffentliche und private DL": 11.2,
+        "Input der Produktionsbereiche zusammen": 65.5
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 144.8,
+        "Konsumausgaben des Staates": 5.7,
+        "Bruttoanlageinvestitionen": 35.9,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": -0.2,
+        "Letzte Verwendung von Gütern zusammen": 186.2
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 251.6
+      }
+    },
+    "2007 | Verwendung von Gütern zu Anschaffungspreisen": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 36.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 75.0,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 273.7,
+        "Erzeugung und Bearbeitung von Metallen": 205.2,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 557.5,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 123.3,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 120.8,
+        "Bauarbeiten": 122.3,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 373.3,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 367.6,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 113.5,
+        "Sonstige öffentliche und private DL": 105.5,
+        "Input der Produktionsbereiche zusammen": 2474.0
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": 1343.0,
+        "Konsumausgaben des Staates": 435.6,
+        "Bruttoanlageinvestitionen": 455.5,
+        "Vorratsveränderungen und Nettozugang an Wertsachen": -10.0,
+        "Exporte": 1116.2,
+        "Letzte Verwendung von Gütern zusammen": 3340.3
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": 5814.3
+      }
+    },
+    "2007 | Arbeitnehmerentgelt im Inland": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 8.2,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 19.2,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 49.0,
+        "Erzeugung und Bearbeitung von Metallen": 43.2,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 157.9,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 34.6,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 21.9,
+        "Bauarbeiten": 53.2,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 248.9,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 210.0,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 185.0,
+        "Sonstige öffentliche und private DL": 149.4,
+        "Input der Produktionsbereiche zusammen": 1180.4
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Sonst.Produktionsabgaben abzgl. sonst.Subventionen": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": -6.2,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": -0.1,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 1.9,
+        "Erzeugung und Bearbeitung von Metallen": 1.8,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 4.2,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 1.3,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 0.5,
+        "Bauarbeiten": 0.9,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 11.6,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 18.1,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": -4.7,
+        "Sonstige öffentliche und private DL": -0.8,
+        "Input der Produktionsbereiche zusammen": 28.3
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Abschreibungen": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 7.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 13.3,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 12.6,
+        "Erzeugung und Bearbeitung von Metallen": 7.4,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 24.4,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 8.4,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 5.2,
+        "Bauarbeiten": 4.8,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 46.5,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 160.1,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 34.9,
+        "Sonstige öffentliche und private DL": 34.7,
+        "Input der Produktionsbereiche zusammen": 359.6
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Nettobetriebsüberschuss": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 10.6,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 16.5,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 18.4,
+        "Erzeugung und Bearbeitung von Metallen": 17.9,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 38.2,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 13.7,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 5.9,
+        "Bauarbeiten": 31.6,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 92.1,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 281.2,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 48.1,
+        "Sonstige öffentliche und private DL": 34.1,
+        "Input der Produktionsbereiche zusammen": 608.3
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Bruttowertschöpfung": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 20.0,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 48.9,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 81.9,
+        "Erzeugung und Bearbeitung von Metallen": 70.2,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 224.6,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 58.0,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 33.6,
+        "Bauarbeiten": 90.4,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 399.1,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 669.4,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 263.3,
+        "Sonstige öffentliche und private DL": 217.3,
+        "Input der Produktionsbereiche zusammen": 2176.6
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Produktionswert": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 56.4,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 123.8,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 355.6,
+        "Erzeugung und Bearbeitung von Metallen": 275.4,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 782.1,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 181.2,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 154.4,
+        "Bauarbeiten": 212.7,
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": 772.4,
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": 1037.0,
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": 376.7,
+        "Sonstige öffentliche und private DL": 322.8,
+        "Input der Produktionsbereiche zusammen": 4650.6
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    },
+    "2007 | Produktionswert: firmenint. Lieferungen u. Leist.": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": 6.5,
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": 7.5,
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": 52.8,
+        "Erzeugung und Bearbeitung von Metallen": 50.4,
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": 27.4,
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": 5.6,
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": 5.6,
+        "Bauarbeiten": "-",
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": "-",
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": "-",
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": "-",
+        "Sonstige öffentliche und private DL": "-",
+        "Input der Produktionsbereiche zusammen": 155.8
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "-",
+        "Konsumausgaben des Staates": "-",
+        "Bruttoanlageinvestitionen": "-",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "-",
+        "Exporte": "-",
+        "Letzte Verwendung von Gütern zusammen": "-"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "-"
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Input der Produktionsbereiche": {
+        "Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei": "<value>",
+        "G.v.Bergbauerz.,St.u.Erd.,Erz.v.Energie,G.v.Wasser": "<value>",
+        "H.v.Mineralölerz.,chem.Erz.,Glas,Verarb.v.St.u.Erd": "<value>",
+        "Erzeugung und Bearbeitung von Metallen": "<value>",
+        "H.v.Maschinen,Fahrzeugen,DV-u.elektrotechn.Geräten": "<value>",
+        "H.v.Textilien,Bekleidung,Leder,Holz,Papier,u.Ä.": "<value>",
+        "H.v. Nahrungsmitteln, Getränken und Tabakwaren": "<value>",
+        "Bauarbeiten": "<value>",
+        "DL Handel, Verkehr, Nachrichtenüberm., Gaststätten": "<value>",
+        "DL d.Finanzierung, Vermietung und Unternehmens-DL": "<value>",
+        "DL Gesundheit, Sozialwesen, Unterricht, Entsorgung": "<value>",
+        "Sonstige öffentliche und private DL": "<value>",
+        "Input der Produktionsbereiche zusammen": "<value>"
+      },
+      "Letzte Verwendung von Gütern": {
+        "Private Konsumausgaben im Inland": "<value>",
+        "Konsumausgaben des Staates": "<value>",
+        "Bruttoanlageinvestitionen": "<value>",
+        "Vorratsveränderungen und Nettozugang an Wertsachen": "<value>",
+        "Exporte": "<value>",
+        "Letzte Verwendung von Gütern zusammen": "<value>"
+      },
+      "Gesamte Verwendung von Gütern": {
+        "Gesamte Verwendung von Gütern": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 25,
+      "total_count": 25,
+      "sampled_headers": [
+        "2007",
+        "2007 | Verwendung d. inländ. Produktion nach Gütergruppen",
+        "2007 | Erzeugn. der Land- und Forstwirtschaft, Fischerei",
+        "2007 | Bergbauerzeugn., Steine u.Erden, Energie u.Wasser",
+        "2007 | Mineralöl-,chem.Erz.,Glas,Keramik,bearb.St.u.Erden",
+        "2007 | Metalle",
+        "2007 | Maschinen,Fahrzeuge,DV-Geräte,elektrotechn.Geräte",
+        "2007 | Textilien, Bekleidung, Leder, Holz, Papier u.Ä.",
+        "2007 | Nahrungs- u. Futtermittel, Getränke, Tabakerzeugn.",
+        "2007 | Bauarbeiten",
+        "2007 | DL Handel, Verkehr, Nachrichtenüberm., Gaststätten",
+        "2007 | DL d.Finanzierung, Vermietung und Unternehmens-DL",
+        "2007 | DL Gesundheit, Sozialwesen, Unterricht, Entsorgung",
+        "2007 | Sonstige öffentliche und private DL",
+        "2007 | Gesamte Verwendung der inländischen Produktion",
+        "2007 | Verwendung der Importe",
+        "2007 | Gütersteuern abzüglich Gütersubventionen",
+        "2007 | Verwendung von Gütern zu Anschaffungspreisen",
+        "2007 | Arbeitnehmerentgelt im Inland",
+        "2007 | Sonst.Produktionsabgaben abzgl. sonst.Subventionen",
+        "2007 | Abschreibungen",
+        "2007 | Nettobetriebsüberschuss",
+        "2007 | Bruttowertschöpfung",
+        "2007 | Produktionswert",
+        "2007 | Produktionswert: firmenint. Lieferungen u. Leist."
+      ]
+    },
+    "example_access_paths": [
+      "data['2007']['Input der Produktionsbereiche']['Erz. v.Prod. d.Land- u.Forstwirtschaft, Fischerei']",
+      "data['2007 | DL Gesundheit, Sozialwesen, Unterricht, Entsorgung']['Input der Produktionsbereiche']['DL Gesundheit, Sozialwesen, Unterricht, Entsorgung']",
+      "data['2007 | Produktionswert: firmenint. Lieferungen u. Leist.']['Gesamte Verwendung von Gütern']['Gesamte Verwendung von Gütern']"
+    ]
+  }
+}

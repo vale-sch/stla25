@@ -1,0 +1,105 @@
+{
+  "file_name": "22522-0002_1758633651614_de_flat.csv",
+  "sheet_name": "22522-0002_1758633651614_de_flat",
+  "title": [
+    "Statistik der Pflegeerlaubnis, Vormundschaften etc",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "31.12.2012": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 54509
+      }
+    },
+    "31.12.2013": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 55130
+      }
+    },
+    "31.12.2014": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 55014
+      }
+    },
+    "31.12.2015": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 54849
+      }
+    },
+    "31.12.2016": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 53009
+      }
+    },
+    "31.12.2017": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 53164
+      }
+    },
+    "31.12.2018": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 52626
+      }
+    },
+    "31.12.2019": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 52668
+      }
+    },
+    "31.12.2020": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 51199
+      }
+    },
+    "31.12.2021": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 50423
+      }
+    },
+    "31.12.2022": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 48659
+      }
+    },
+    "31.12.2023": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 45882
+      }
+    },
+    "31.12.2024": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": 44196
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Tagespflegepersonen mit Pflegeerlaubnis": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "31.12.2012",
+        "31.12.2013",
+        "31.12.2014",
+        "31.12.2015",
+        "31.12.2016",
+        "31.12.2017",
+        "31.12.2018",
+        "31.12.2019",
+        "31.12.2020",
+        "31.12.2021",
+        "31.12.2022",
+        "31.12.2023",
+        "31.12.2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2012']['Tagespflegepersonen mit Pflegeerlaubnis']['Anzahl']"
+    ]
+  }
+}

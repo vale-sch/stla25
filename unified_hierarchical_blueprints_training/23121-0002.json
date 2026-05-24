@@ -1,0 +1,148 @@
+{
+  "file_name": "23121-0002.xlsx",
+  "sheet_name": "23121-0002",
+  "title": [
+    "Orientierungswert für Krankenhäuser: Deutschland, Jahre",
+    "Kostennachweis der Krankenhäuser",
+    "Deutschland",
+    "Jahr Orientierungswert für Krankenhäuser Teilorientierungswert für Personalkosten Teilorientierungswert für Sachkosten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:35:34"
+  ],
+  "data": {
+    "2012": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 1.89
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 2.17
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 2.0
+      }
+    },
+    "2013": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 2.65
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 1.04
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 2.02
+      }
+    },
+    "2014": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 1.89
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 0.74
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 1.44
+      }
+    },
+    "2015": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 2.22
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 0.55
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 1.57
+      }
+    },
+    "2016": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 2.39
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 0.19
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 1.54
+      }
+    },
+    "2017": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 2.73
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 1.11
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 2.11
+      }
+    },
+    "2018": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 2.39
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 1.26
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 1.96
+      }
+    },
+    "2019": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 3.79
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 1.68
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 2.99
+      }
+    },
+    "2020": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": 3.4
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": 1.3
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": 2.6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Teilorientierungswert für Personalkosten": {
+        "Prozent": "<value>"
+      },
+      "Teilorientierungswert für Sachkosten": {
+        "Prozent": "<value>"
+      },
+      "Orientierungswert für Krankenhäuser": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Teilorientierungswert für Personalkosten']['Prozent']",
+      "data['2016']['Teilorientierungswert für Sachkosten']['Prozent']",
+      "data['2020']['Orientierungswert für Krankenhäuser']['Prozent']"
+    ]
+  }
+}

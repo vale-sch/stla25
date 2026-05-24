@@ -1,0 +1,151 @@
+{
+  "file_name": "22111-0003.xlsx",
+  "sheet_name": "22111-0003",
+  "title": [
+    "Bruttoausgaben, Einnahmen, Nettoausgaben der Sozialhilfe: Deutschland, Jahre, Sozialhilfearten",
+    "Statistik d. Ausgaben u. Einnahmen der Sozialhilfe",
+    "Deutschland",
+    "Bruttoausgaben Einnahmen Jahr Sozialhilfearten Nettoausgaben"
+  ],
+  "footnotes": [
+    "______________",
+    "Hilfen zur Gesundheit:",
+    "Einschließlich Erstattungen an Krankenkassen für die",
+    "Übernahme der Krankenbehandlung (gem. § 264 Abs. 7 SGB V).",
+    "Ab 2017:",
+    "Ab 2017 werden die Ausgaben und Einnahmen für die",
+    "Grundsicherung im Alter und bei Erwerbsminderung nicht mehr",
+    "im Rahmen der Statistik der Ausgaben und Einnahmen der",
+    "Sozialhilfe nach dem SGB XII erfasst.",
+    "Ab 2020: ",
+    "Durch die Überführung der Eingliederungshilfe ins SGB IX zum",
+    "01.01.2020 werden die Ausgaben und Einnahmen der",
+    "Eingliederungshilfe nicht mehr in der \"Statistik der",
+    "Ausgaben und Einnahmen der Sozialhilfe\" (22111), sondern",
+    "separat in der \"Statistik der Ausgaben und Einnahmen der",
+    "Eingliederungshilfe nach dem SGB IX\" (22162) erfasst.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:59:50"
+  ],
+  "data": {
+    "2023 | 2023": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 2023
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 2023
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 2023
+      }
+    },
+    "2023 | 2023 | Hilfe zum Lebensunterhalt": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 1581888.0
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 97992.0
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 1483896.0
+      }
+    },
+    "2023 | 2023 | Grundsicherung im Alter und bei Erwerbsminderung": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": "-"
+      },
+      "Einnahmen": {
+        "Tsd. EUR": "-"
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2023 | 2023 | Hilfen zur Gesundheit": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 939564.0
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 14817.0
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 924747.0
+      }
+    },
+    "2023 | 2023 | Eingliederungshilfe für behinderte Menschen": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": "-"
+      },
+      "Einnahmen": {
+        "Tsd. EUR": "-"
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": "-"
+      }
+    },
+    "2023 | 2023 | Hilfe zur Pflege": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 5085890.0
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 602758.0
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 4483133.0
+      }
+    },
+    "2023 | SOZ-08-09 | Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 688617.0
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 38069.0
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 650548.0
+      }
+    },
+    "2023 | SOZ-08-09 | Insgesamt": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": 8295959.0
+      },
+      "Einnahmen": {
+        "Tsd. EUR": 753635.0
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": 7542324.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bruttoausgaben": {
+        "Tsd. EUR": "<value>"
+      },
+      "Einnahmen": {
+        "Tsd. EUR": "<value>"
+      },
+      "Nettoausgaben": {
+        "Tsd. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2023 | 2023",
+        "2023 | 2023 | Hilfe zum Lebensunterhalt",
+        "2023 | 2023 | Grundsicherung im Alter und bei Erwerbsminderung",
+        "2023 | 2023 | Hilfen zur Gesundheit",
+        "2023 | 2023 | Eingliederungshilfe für behinderte Menschen",
+        "2023 | 2023 | Hilfe zur Pflege",
+        "2023 | SOZ-08-09 | Hilfe z.Üb.bes.soz.Schwierigk.u.in and.Lebenslagen",
+        "2023 | SOZ-08-09 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023 | 2023']['Bruttoausgaben']['Tsd. EUR']",
+      "data['2023 | 2023 | Eingliederungshilfe für behinderte Menschen']['Einnahmen']['Tsd. EUR']",
+      "data['2023 | SOZ-08-09 | Insgesamt']['Nettoausgaben']['Tsd. EUR']"
+    ]
+  }
+}

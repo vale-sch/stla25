@@ -1,0 +1,148 @@
+{
+  "file_name": "22922-0101.xlsx",
+  "sheet_name": "22922-0101",
+  "title": [
+    "Elterngeldempfänger: Deutschland, Jahre, Geschlecht, Erwerbstätigkeit",
+    "Statistik zum Elterngeld",
+    "Deutschland",
+    "Elterngeldempfänger (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:56:41"
+  ],
+  "data": {
+    "männlich | Erwerbstätigkeit vor der Geburt": {
+      "2016": 252761.0,
+      "2017": 373000.0,
+      "2018": 399986.0,
+      "2019": 426528.0,
+      "2020": 437076.0,
+      "2021": 449030.0,
+      "2022": 461054.0,
+      "2023": 442445.0,
+      "2024": 413745.0
+    },
+    "männlich | Keine Erwerbstätigkeit vor der Geburt": {
+      "2016": 19566.0,
+      "2017": 31676.0,
+      "2018": 32933.0,
+      "2019": 29275.0,
+      "2020": 25224.0,
+      "2021": 22960.0,
+      "2022": 21012.0,
+      "2023": 19656.0,
+      "2024": 17763.0
+    },
+    "männlich | Insgesamt": {
+      "2016": 272327.0,
+      "2017": 404676.0,
+      "2018": 432919.0,
+      "2019": 455803.0,
+      "2020": 462300.0,
+      "2021": 471990.0,
+      "2022": 482066.0,
+      "2023": 462101.0,
+      "2024": 431508.0
+    },
+    "weiblich | Erwerbstätigkeit vor der Geburt": {
+      "2016": 663397.0,
+      "2017": 961010.0,
+      "2018": 1007826.0,
+      "2019": 1031023.0,
+      "2020": 1045099.0,
+      "2021": 1059771.0,
+      "2022": 1038336.0,
+      "2023": 993903.0,
+      "2024": 945551.0
+    },
+    "weiblich | Keine Erwerbstätigkeit vor der Geburt": {
+      "2016": 264694.0,
+      "2017": 379064.0,
+      "2018": 388287.0,
+      "2019": 378303.0,
+      "2020": 353759.0,
+      "2021": 337151.0,
+      "2022": 325785.0,
+      "2023": 310639.0,
+      "2024": 294088.0
+    },
+    "weiblich | Insgesamt": {
+      "2016": 928091.0,
+      "2017": 1340074.0,
+      "2018": 1396113.0,
+      "2019": 1409326.0,
+      "2020": 1398858.0,
+      "2021": 1396922.0,
+      "2022": 1364121.0,
+      "2023": 1304542.0,
+      "2024": 1239639.0
+    },
+    "Insgesamt | Erwerbstätigkeit vor der Geburt": {
+      "2016": 916158.0,
+      "2017": 1334010.0,
+      "2018": 1407812.0,
+      "2019": 1457551.0,
+      "2020": 1482175.0,
+      "2021": 1508801.0,
+      "2022": 1499390.0,
+      "2023": 1436348.0,
+      "2024": 1359296.0
+    },
+    "Insgesamt | Keine Erwerbstätigkeit vor der Geburt": {
+      "2016": 284260.0,
+      "2017": 410740.0,
+      "2018": 421220.0,
+      "2019": 407578.0,
+      "2020": 378983.0,
+      "2021": 360111.0,
+      "2022": 346797.0,
+      "2023": 330295.0,
+      "2024": 311851.0
+    },
+    "Insgesamt | Insgesamt": {
+      "2016": 1200418.0,
+      "2017": 1744750.0,
+      "2018": 1829032.0,
+      "2019": 1865129.0,
+      "2020": 1861158.0,
+      "2021": 1868912.0,
+      "2022": 1846187.0,
+      "2023": 1766643.0,
+      "2024": 1671147.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2016": "<value>",
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>",
+      "2024": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 9,
+      "total_count": 9,
+      "sampled_headers": [
+        "männlich | Erwerbstätigkeit vor der Geburt",
+        "männlich | Keine Erwerbstätigkeit vor der Geburt",
+        "männlich | Insgesamt",
+        "weiblich | Erwerbstätigkeit vor der Geburt",
+        "weiblich | Keine Erwerbstätigkeit vor der Geburt",
+        "weiblich | Insgesamt",
+        "Insgesamt | Erwerbstätigkeit vor der Geburt",
+        "Insgesamt | Keine Erwerbstätigkeit vor der Geburt",
+        "Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['männlich | Erwerbstätigkeit vor der Geburt']['2016']",
+      "data['weiblich | Keine Erwerbstätigkeit vor der Geburt']['2020']",
+      "data['Insgesamt | Insgesamt']['2024']"
+    ]
+  }
+}

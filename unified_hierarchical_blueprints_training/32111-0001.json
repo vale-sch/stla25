@@ -1,0 +1,172 @@
+{
+  "file_name": "32111-0001.xlsx",
+  "sheet_name": "32111-0001",
+  "title": [
+    "Abfallentsorgung: Deutschland, Jahre",
+    "Erhebung der Abfallentsorgung",
+    "Deutschland",
+    "Abfallentsorgungsanlagen Aus dem Ausland angelieferter Abfall Aus dem Inland angelieferter Abfall Im eigenen Betrieb erzeugte Abfälle Input von Abfallentsorgungsanlagen Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:32:30"
+  ],
+  "data": {
+    "2017": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 14625.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 417337.7
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 56730.8
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 351899.4
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 8707.5
+      }
+    },
+    "2018": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 14196.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 421391.0
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 54037.8
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 359142.8
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 8210.4
+      }
+    },
+    "2019": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 13876.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 420258.0
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 50261.1
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 362098.7
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 7898.3
+      }
+    },
+    "2020": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 13744.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 417093.4
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 49541.7
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 360038.3
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 7513.4
+      }
+    },
+    "2021": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 13660.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 414740.6
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 50852.9
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 356110.4
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 7777.2
+      }
+    },
+    "2022": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 13689.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 403253.9
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 50303.0
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 344978.8
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 7972.1
+      }
+    },
+    "2023": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": 13566.0
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": 384343.7
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": 47669.8
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": 328866.2
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": 7807.6
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Abfallentsorgungsanlagen": {
+        "Anzahl": "<value>"
+      },
+      "Input von Abfallentsorgungsanlagen": {
+        "1000 t": "<value>"
+      },
+      "Im eigenen Betrieb erzeugte Abfälle": {
+        "1000 t": "<value>"
+      },
+      "Aus dem Inland angelieferter Abfall": {
+        "1000 t": "<value>"
+      },
+      "Aus dem Ausland angelieferter Abfall": {
+        "1000 t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 7,
+      "total_count": 7,
+      "sampled_headers": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2017']['Abfallentsorgungsanlagen']['Anzahl']",
+      "data['2020']['Im eigenen Betrieb erzeugte Abfälle']['1000 t']",
+      "data['2023']['Aus dem Ausland angelieferter Abfall']['1000 t']"
+    ]
+  }
+}

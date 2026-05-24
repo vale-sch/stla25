@@ -1,0 +1,203 @@
+{
+  "file_name": "41322-0009_1758638720444_de_flat.csv",
+  "sheet_name": "41322-0009_1758638720444_de_flat",
+  "title": [
+    "Geflügelstatistik: Erh. in Geflügelschlachtereien",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Baden-Württemberg": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 16
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 442032
+      },
+      "Schlachtmenge": {
+        "kg": 2299800
+      }
+    },
+    "Bayern": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 29
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 73579675
+      },
+      "Schlachtmenge": {
+        "kg": 188147157
+      }
+    },
+    "Brandenburg": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Hessen": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Insgesamt": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 164
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 693907669
+      },
+      "Schlachtmenge": {
+        "kg": 1569773984
+      }
+    },
+    "Mecklenburg-Vorpommern": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Niedersachsen": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 22
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 326045368
+      },
+      "Schlachtmenge": {
+        "kg": 927185566
+      }
+    },
+    "Nordrhein-Westfalen": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 27
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 36786081
+      },
+      "Schlachtmenge": {
+        "kg": 58307668
+      }
+    },
+    "Rheinland-Pfalz": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 5
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 35558
+      },
+      "Schlachtmenge": {
+        "kg": 115205
+      }
+    },
+    "Saarland": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Sachsen": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Sachsen-Anhalt": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    },
+    "Schleswig-Holstein": {
+      "Geflügelschlachtereien": {
+        "Anzahl": 4
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": 204077
+      },
+      "Schlachtmenge": {
+        "kg": 1414238
+      }
+    },
+    "Thüringen": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "."
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "."
+      },
+      "Schlachtmenge": {
+        "kg": "."
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geflügelschlachtereien": {
+        "Anzahl": "<value>"
+      },
+      "Geschlachtete Tiere": {
+        "Anzahl": "<value>"
+      },
+      "Schlachtmenge": {
+        "kg": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 14,
+      "total_count": 14,
+      "sampled_headers": [
+        "Baden-Württemberg",
+        "Bayern",
+        "Brandenburg",
+        "Hessen",
+        "Insgesamt",
+        "Mecklenburg-Vorpommern",
+        "Niedersachsen",
+        "Nordrhein-Westfalen",
+        "Rheinland-Pfalz",
+        "Saarland",
+        "Sachsen",
+        "Sachsen-Anhalt",
+        "Schleswig-Holstein",
+        "Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Baden-Württemberg']['Geflügelschlachtereien']['Anzahl']",
+      "data['Nordrhein-Westfalen']['Geschlachtete Tiere']['Anzahl']",
+      "data['Thüringen']['Schlachtmenge']['kg']"
+    ]
+  }
+}

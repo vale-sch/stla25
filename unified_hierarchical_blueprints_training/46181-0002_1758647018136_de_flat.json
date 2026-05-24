@@ -1,0 +1,139 @@
+{
+  "file_name": "46181-0002_1758647018136_de_flat.csv",
+  "sheet_name": "46181-0002_1758647018136_de_flat",
+  "title": [
+    "Personenverkehr mit Bussen und Bahnen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Gelegenheitsverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 3273545000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 64725000
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 10647050000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 229825000
+          }
+        }
+      },
+      "Linienfernverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 1800188000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 28033000
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 2974944000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 48284000
+          }
+        }
+      }
+    },
+    "2023": {
+      "Gelegenheitsverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 4072067000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 85639000
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 11763275000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 266776000
+          }
+        }
+      },
+      "Linienfernverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 2629346000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 41356000
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": 3934927000
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": 63452000
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Gelegenheitsverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": "<value>"
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": "<value>"
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": "<value>"
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": "<value>"
+          }
+        }
+      },
+      "Linienfernverkehr mit Omnibussen": {
+        "Ausländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": "<value>"
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": "<value>"
+          }
+        },
+        "Inländisches Gebiet": {
+          "Beförderungsangebot": {
+            "Platz-km": "<value>"
+          },
+          "Fahrleistung": {
+            "Fahrzg-km": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Gelegenheitsverkehr mit Omnibussen']['Ausländisches Gebiet']['Beförderungsangebot']['Platz-km']",
+      "data['2023']['Linienfernverkehr mit Omnibussen']['Ausländisches Gebiet']['Beförderungsangebot']['Platz-km']"
+    ]
+  }
+}

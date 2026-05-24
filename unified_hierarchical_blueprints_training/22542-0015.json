@@ -1,0 +1,101 @@
+{
+  "file_name": "22542-0015.xlsx",
+  "sheet_name": "22542-0015",
+  "title": [
+    "Pädagogisches, Leitungs- und Verwaltungspersonal: Deutschland, Stichtag, Art des Trägers, Stellung im Beruf",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Pädagogisches, Leitungs- und Verwaltungspersonal (Anzahl)",
+    "Art des Trägers Stichtag Stellung im Beruf"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:28"
+  ],
+  "data": {
+    "15.12.2022 | Selbstständige und Freiberufler": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 127.0,
+        "Freie Träger": 2317.0,
+        "Insgesamt": 2444.0
+      }
+    },
+    "15.12.2022 | Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 69890.0,
+        "Freie Träger": 159576.0,
+        "Insgesamt": 229466.0
+      }
+    },
+    "15.12.2022 | Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 4497.0,
+        "Freie Träger": 26419.0,
+        "Insgesamt": 30916.0
+      }
+    },
+    "15.12.2022 | Personen im Anerkennungsjahr/Berufspraktikum": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 431.0,
+        "Freie Träger": 2206.0,
+        "Insgesamt": 2637.0
+      }
+    },
+    "15.12.2022 | Personen in sonstigem Ausbildungsverhältnis": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 715.0,
+        "Freie Träger": 4236.0,
+        "Insgesamt": 4951.0
+      }
+    },
+    "15.12.2022 | Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 317.0,
+        "Freie Träger": 1808.0,
+        "Insgesamt": 2125.0
+      }
+    },
+    "15.12.2022 | Sonstige": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 290.0,
+        "Freie Träger": 1936.0,
+        "Insgesamt": 2226.0
+      }
+    },
+    "15.12.2022 | Insgesamt": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 76267.0,
+        "Freie Träger": 198498.0,
+        "Insgesamt": 274765.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art des Trägers": {
+        "Öffentliche Träger": "<value>",
+        "Freie Träger": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "15.12.2022 | Selbstständige und Freiberufler",
+        "15.12.2022 | Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.",
+        "15.12.2022 | Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.",
+        "15.12.2022 | Personen im Anerkennungsjahr/Berufspraktikum",
+        "15.12.2022 | Personen in sonstigem Ausbildungsverhältnis",
+        "15.12.2022 | Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst",
+        "15.12.2022 | Sonstige",
+        "15.12.2022 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Selbstständige und Freiberufler']['Art des Trägers']['Öffentliche Träger']",
+      "data['15.12.2022 | Personen in sonstigem Ausbildungsverhältnis']['Art des Trägers']['Freie Träger']",
+      "data['15.12.2022 | Insgesamt']['Art des Trägers']['Insgesamt']"
+    ]
+  }
+}

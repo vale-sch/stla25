@@ -1,0 +1,100 @@
+{
+  "file_name": "41243-0002_1758638326090_de_flat.csv",
+  "sheet_name": "41243-0002_1758638326090_de_flat",
+  "title": [
+    "Ernte- und Betriebsbericht: Baumobst",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2025"
+  ],
+  "footnotes": [],
+  "data": {
+    "Nicht vermarktet": {
+      "Sauerkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 2.1
+        },
+        "Erntemenge": {
+          "dt": 2080.0
+        }
+      },
+      "Süßkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 4.5
+        },
+        "Erntemenge": {
+          "dt": 16806.0
+        }
+      }
+    },
+    "Tafelobst": {
+      "Sauerkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 5.8
+        },
+        "Erntemenge": {
+          "dt": 5659.0
+        }
+      },
+      "Süßkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 69.5
+        },
+        "Erntemenge": {
+          "dt": 259068.0
+        }
+      }
+    },
+    "Verwertungs-/Industrieobst": {
+      "Sauerkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 92.1
+        },
+        "Erntemenge": {
+          "dt": 90424.0
+        }
+      },
+      "Süßkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": 26.0
+        },
+        "Erntemenge": {
+          "dt": 96795.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Sauerkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": "<value>"
+        },
+        "Erntemenge": {
+          "dt": "<value>"
+        }
+      },
+      "Süßkirschen": {
+        "Anteil der Erntemenge": {
+          "Prozent": "<value>"
+        },
+        "Erntemenge": {
+          "dt": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Nicht vermarktet",
+        "Tafelobst",
+        "Verwertungs-/Industrieobst"
+      ]
+    },
+    "example_access_paths": [
+      "data['Nicht vermarktet']['Sauerkirschen']['Anteil der Erntemenge']['Prozent']",
+      "data['Tafelobst']['Süßkirschen']['Anteil der Erntemenge']['Prozent']",
+      "data['Verwertungs-/Industrieobst']['Süßkirschen']['Erntemenge']['dt']"
+    ]
+  }
+}

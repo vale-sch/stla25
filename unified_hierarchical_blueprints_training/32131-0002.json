@@ -1,0 +1,117 @@
+{
+  "file_name": "32131-0002.xlsx",
+  "sheet_name": "32131-0002",
+  "title": [
+    "Eingesammelte Transport- und Umverpackungen: Deutschland, Jahre, Verbleib der Verpackungen, Verpackungsarten",
+    "Erh. d. Einsammlung v. Transport- u.Umverpackungen",
+    "Deutschland",
+    "Eingesammelte Transport- und Umverpackungen (1000 t)",
+    "Jahr Verpackungsarten Verbleib der Verpackungen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:37:52"
+  ],
+  "data": {
+    "2020": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 2020,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 2020,
+        "Insgesamt": 2020
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Glas": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 159.6,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 54.5,
+        "Insgesamt": 214.0
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter a. Papier, Pappe": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 1234.0,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 1712.0,
+        "Insgesamt": 2946.1
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Metallen": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 23.9,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 24.9,
+        "Insgesamt": 48.8
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Kunststoffen": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 135.0,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 195.0,
+        "Insgesamt": 329.9
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Holz": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 208.1,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 318.0,
+        "Insgesamt": 526.1
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Verbunden": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 39.7,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 18.4,
+        "Insgesamt": 58.1
+      }
+    },
+    "2020 | Verpack.f.n.schadstoffh.Füllgüter a. sonst. Mater.": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 418.1,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 190.7,
+        "Insgesamt": 608.8
+      }
+    },
+    "2020 | Verpackungen für schadstoffhaltige Füllgüter": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 5.8,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 7.4,
+        "Insgesamt": 13.2
+      }
+    },
+    "2020 | Insgesamt": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": 2224.0,
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": 2521.0,
+        "Insgesamt": 4745.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verbleib der Verpackungen": {
+        "Sortieranlagen (betriebseigene und -fremde)": "<value>",
+        "Verwerterbetriebe (einschließlich Altstoffhandel)": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2020",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Glas",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter a. Papier, Pappe",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Metallen",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Kunststoffen",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Holz",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter aus Verbunden",
+        "2020 | Verpack.f.n.schadstoffh.Füllgüter a. sonst. Mater.",
+        "2020 | Verpackungen für schadstoffhaltige Füllgüter",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Verbleib der Verpackungen']['Sortieranlagen (betriebseigene und -fremde)']",
+      "data['2020 | Verpack.f.n.schadstoffh.Füllgüter aus Holz']['Verbleib der Verpackungen']['Verwerterbetriebe (einschließlich Altstoffhandel)']",
+      "data['2020 | Insgesamt']['Verbleib der Verpackungen']['Insgesamt']"
+    ]
+  }
+}

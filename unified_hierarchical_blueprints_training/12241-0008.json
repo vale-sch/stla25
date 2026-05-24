@@ -1,0 +1,117 @@
+{
+  "file_name": "12241-0008.xlsx",
+  "sheet_name": "12241-0008",
+  "title": [
+    "EU-SILC - Personen in Hauptwohnsitzhaushalten: Deutschland, Jahre, Haushaltstyp, Art der Nutzung der Wohnung",
+    "Einkommen und Lebensbedingungen (EU-SILC)",
+    "Deutschland",
+    "Personen in Hauptwohnsitzhaushalten (1000)",
+    "Art der Nutzung der Wohnung Jahr Haushaltstyp"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:26:19"
+  ],
+  "data": {
+    "2024": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 2024,
+        "Mieterhaushalt": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "2024 | Haushalte ohne Kind(er)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 21887.0,
+        "Mieterhaushalt": 26214.0,
+        "Insgesamt": 48312.0
+      }
+    },
+    "2024 | Alleinlebende": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 4365.0,
+        "Mieterhaushalt": 12656.0,
+        "Insgesamt": 17190.0
+      }
+    },
+    "2024 | Zwei Erwachsene ohne Kind(er)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 13509.0,
+        "Mieterhaushalt": 11887.0,
+        "Insgesamt": 25429.0
+      }
+    },
+    "2024 | Drei oder mehr Erwachsene ohne Kind(er)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 4013.0,
+        "Mieterhaushalt": 1671.0,
+        "Insgesamt": 5693.0
+      }
+    },
+    "2024 | Haushalte mit Kind(ern)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 17598.0,
+        "Mieterhaushalt": 17983.0,
+        "Insgesamt": 35641.0
+      }
+    },
+    "2024 | Alleinerziehende": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 980.0,
+        "Mieterhaushalt": 3365.0,
+        "Insgesamt": 4356.0
+      }
+    },
+    "2024 | Zwei Erwachsene mit Kind(ern)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 13955.0,
+        "Mieterhaushalt": 13146.0,
+        "Insgesamt": 27140.0
+      }
+    },
+    "2024 | Drei oder mehr Erwachsene mit Kind(ern)": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 2662.0,
+        "Mieterhaushalt": 1472.0,
+        "Insgesamt": 4144.0
+      }
+    },
+    "2024 | Insgesamt": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": 39485.0,
+        "Mieterhaushalt": 44198.0,
+        "Insgesamt": 83953.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art der Nutzung der Wohnung": {
+        "Eigentümerhaushalt": "<value>",
+        "Mieterhaushalt": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2024",
+        "2024 | Haushalte ohne Kind(er)",
+        "2024 | Alleinlebende",
+        "2024 | Zwei Erwachsene ohne Kind(er)",
+        "2024 | Drei oder mehr Erwachsene ohne Kind(er)",
+        "2024 | Haushalte mit Kind(ern)",
+        "2024 | Alleinerziehende",
+        "2024 | Zwei Erwachsene mit Kind(ern)",
+        "2024 | Drei oder mehr Erwachsene mit Kind(ern)",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Art der Nutzung der Wohnung']['Eigentümerhaushalt']",
+      "data['2024 | Haushalte mit Kind(ern)']['Art der Nutzung der Wohnung']['Mieterhaushalt']",
+      "data['2024 | Insgesamt']['Art der Nutzung der Wohnung']['Insgesamt']"
+    ]
+  }
+}

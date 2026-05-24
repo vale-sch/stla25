@@ -1,0 +1,196 @@
+{
+  "file_name": "22542-0015_1758633865072_de_flat.csv",
+  "sheet_name": "22542-0015_1758633865072_de_flat",
+  "title": [
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 15.12.2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Freie Träger": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 26419
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 159576
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 198498
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1808
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2206
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 4236
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2317
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 1936
+        }
+      }
+    },
+    "Insgesamt": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 30916
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 229466
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 274765
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2125
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2637
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 4951
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2444
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 2226
+        }
+      }
+    },
+    "Öffentliche Träger": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 4497
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 69890
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 76267
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 317
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 431
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 715
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 127
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": 290
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Angestellte, Arbeiter, Beamte, unbefr.Arbeitsverh.": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen i.freiw.soz.Jahr/Bundesfreiwilligendienst": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen im Anerkennungsjahr/Berufspraktikum": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Personen in sonstigem Ausbildungsverhältnis": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Selbstständige und Freiberufler": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      },
+      "Sonstige": {
+        "Pädagogisches, Leitungs- und Verwaltungspersonal": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Freie Träger",
+        "Insgesamt",
+        "Öffentliche Träger"
+      ]
+    },
+    "example_access_paths": [
+      "data['Freie Träger']['Angestellte, Arbeiter, Beamte, befr.Arbeitsverh.']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']",
+      "data['Insgesamt']['Personen im Anerkennungsjahr/Berufspraktikum']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']",
+      "data['Öffentliche Träger']['Sonstige']['Pädagogisches, Leitungs- und Verwaltungspersonal']['Anzahl']"
+    ]
+  }
+}

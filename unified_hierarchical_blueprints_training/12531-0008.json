@@ -1,0 +1,1682 @@
+{
+  "file_name": "12531-0008.xlsx",
+  "sheet_name": "12531-0008",
+  "title": [
+    "Schutzsuchende: Deutschland, Stichtag, Geschlecht, Schutzstatus/Schutzstatuskategorie, Ländergruppierungen/ Staatsangehörigkeit",
+    "Statistik über Schutzsuchende",
+    "Deutschland",
+    "Schutzsuchende (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:32:12"
+  ],
+  "data": {
+    "31.12.2024 | Europa | Offener Schutzstatus": {
+      "männlich": 93280.0,
+      "weiblich": 63260.0
+    },
+    "31.12.2024 | Europa | Anerkannter Schutzstatus": {
+      "männlich": 528155.0,
+      "weiblich": 728130.0
+    },
+    "31.12.2024 | Europa | Befristet anerkannter Schutzstatus": {
+      "männlich": 454035.0,
+      "weiblich": 655375.0
+    },
+    "31.12.2024 | Europa | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 22000.0,
+      "weiblich": 19070.0
+    },
+    "31.12.2024 | Europa | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 432035.0,
+      "weiblich": 636310.0
+    },
+    "31.12.2024 | Europa | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 74125.0,
+      "weiblich": 72755.0
+    },
+    "31.12.2024 | Europa | Ohne Schutzsstatus": {
+      "männlich": 30190.0,
+      "weiblich": 19585.0
+    },
+    "31.12.2024 | Europa | Geduldet ausreisepflichtig": {
+      "männlich": 20715.0,
+      "weiblich": 14610.0
+    },
+    "31.12.2024 | Europa | Latent ausreispflichtig": {
+      "männlich": 3930.0,
+      "weiblich": 2020.0
+    },
+    "31.12.2024 | Europa | Vollziehbar ausreisepflichtig": {
+      "männlich": 5540.0,
+      "weiblich": 2955.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Offener Schutzstatus": {
+      "männlich": 65.0,
+      "weiblich": 35.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Anerkannter Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Ohne Schutzsstatus": {
+      "männlich": 15.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Latent ausreispflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EU-27 (seit 01.02.2020) | Vollziehbar ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Offener Schutzstatus": {
+      "männlich": 280755.0,
+      "weiblich": 146565.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Anerkannter Schutzstatus": {
+      "männlich": 1410240.0,
+      "weiblich": 1296065.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209690.0,
+      "weiblich": 1167410.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674695.0,
+      "weiblich": 457565.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534995.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128655.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Ohne Schutzsstatus": {
+      "männlich": 118660.0,
+      "weiblich": 52290.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Geduldet ausreisepflichtig": {
+      "männlich": 93720.0,
+      "weiblich": 42450.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Latent ausreispflichtig": {
+      "männlich": 10535.0,
+      "weiblich": 4030.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (seit 01.02.2020) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Offener Schutzstatus": {
+      "männlich": 80.0,
+      "weiblich": 40.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Anerkannter Schutzstatus": {
+      "männlich": 20.0,
+      "weiblich": 20.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus": {
+      "männlich": 20.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Ohne Schutzsstatus": {
+      "männlich": 35.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Geduldet ausreisepflichtig": {
+      "männlich": 20.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-28 (bis 31.01.2020) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Offener Schutzstatus": {
+      "männlich": 280740.0,
+      "weiblich": 146560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Anerkannter Schutzstatus": {
+      "männlich": 1410225.0,
+      "weiblich": 1296050.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209680.0,
+      "weiblich": 1167400.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Ohne Schutzsstatus": {
+      "männlich": 118640.0,
+      "weiblich": 52280.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Geduldet ausreisepflichtig": {
+      "männlich": 93715.0,
+      "weiblich": 42445.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-28 (bis 31.01.2020) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14400.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Offener Schutzstatus": {
+      "männlich": 75.0,
+      "weiblich": 40.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Anerkannter Schutzstatus": {
+      "männlich": 20.0,
+      "weiblich": 20.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Ohne Schutzsstatus": {
+      "männlich": 30.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Geduldet ausreisepflichtig": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-27 (bis 30.06.2013) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Offener Schutzstatus": {
+      "männlich": 280745.0,
+      "weiblich": 146560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Anerkannter Schutzstatus": {
+      "männlich": 1410225.0,
+      "weiblich": 1296050.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209680.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Ohne Schutzsstatus": {
+      "männlich": 118640.0,
+      "weiblich": 52280.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Geduldet ausreisepflichtig": {
+      "männlich": 93720.0,
+      "weiblich": 42445.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-27 (bis 30.06.2013) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14400.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Offener Schutzstatus": {
+      "männlich": 65.0,
+      "weiblich": 35.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 20.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Ohne Schutzsstatus": {
+      "männlich": 30.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-25 (bis 31.12.2006) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Offener Schutzstatus": {
+      "männlich": 280755.0,
+      "weiblich": 146560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Anerkannter Schutzstatus": {
+      "männlich": 1410230.0,
+      "weiblich": 1296055.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209680.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Ohne Schutzsstatus": {
+      "männlich": 118645.0,
+      "weiblich": 52285.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Geduldet ausreisepflichtig": {
+      "männlich": 93720.0,
+      "weiblich": 42445.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-25 (bis 31.12.2006) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14400.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Offener Schutzstatus": {
+      "männlich": 60.0,
+      "weiblich": 35.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Ohne Schutzsstatus": {
+      "männlich": 25.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EU-15 (bis 30.04.2004) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Offener Schutzstatus": {
+      "männlich": 280760.0,
+      "weiblich": 146565.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Anerkannter Schutzstatus": {
+      "männlich": 1410230.0,
+      "weiblich": 1296055.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209680.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Ohne Schutzsstatus": {
+      "männlich": 118650.0,
+      "weiblich": 52285.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Geduldet ausreisepflichtig": {
+      "männlich": 93725.0,
+      "weiblich": 42450.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EU-15 (bis 30.04.2004) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Offener Schutzstatus": {
+      "männlich": 55.0,
+      "weiblich": 30.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Ohne Schutzsstatus": {
+      "männlich": 25.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-12 (bis 31.12.1994) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Offener Schutzstatus": {
+      "männlich": 280765.0,
+      "weiblich": 146565.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Anerkannter Schutzstatus": {
+      "männlich": 1410230.0,
+      "weiblich": 1296055.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209680.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709845.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Ohne Schutzsstatus": {
+      "männlich": 118650.0,
+      "weiblich": 52285.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Geduldet ausreisepflichtig": {
+      "männlich": 93725.0,
+      "weiblich": 42450.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-12 (bis 31.12.1994) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Offener Schutzstatus": {
+      "männlich": 50.0,
+      "weiblich": 30.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Ohne Schutzsstatus": {
+      "männlich": 25.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-10 (bis 31.12.1985) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Offener Schutzstatus": {
+      "männlich": 280770.0,
+      "weiblich": 146570.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Anerkannter Schutzstatus": {
+      "männlich": 1410235.0,
+      "weiblich": 1296060.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209685.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709850.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Ohne Schutzsstatus": {
+      "männlich": 118650.0,
+      "weiblich": 52285.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Geduldet ausreisepflichtig": {
+      "männlich": 93725.0,
+      "weiblich": 42450.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-10 (bis 31.12.1985) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Offener Schutzstatus": {
+      "männlich": 50.0,
+      "weiblich": 30.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Ohne Schutzsstatus": {
+      "männlich": 25.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Geduldet ausreisepflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | EG-9 (bis 31.12.1980) | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Offener Schutzstatus": {
+      "männlich": 280770.0,
+      "weiblich": 146570.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Anerkannter Schutzstatus": {
+      "männlich": 1410235.0,
+      "weiblich": 1296060.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209685.0,
+      "weiblich": 1167405.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674690.0,
+      "weiblich": 457560.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 534990.0,
+      "weiblich": 709850.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128650.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Ohne Schutzsstatus": {
+      "männlich": 118650.0,
+      "weiblich": 52285.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Geduldet ausreisepflichtig": {
+      "männlich": 93725.0,
+      "weiblich": 42450.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Latent ausreispflichtig": {
+      "männlich": 10520.0,
+      "weiblich": 4025.0
+    },
+    "31.12.2024 | Drittstaaten zu EG-9 (bis 31.12.1980) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Offener Schutzstatus": {
+      "männlich": 35.0,
+      "weiblich": 25.0
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Befristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Ohne Schutzsstatus": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Geduldet ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Latent ausreispflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | EWG-6 (bis 31.12.1972) | Vollziehbar ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Offener Schutzstatus": {
+      "männlich": 280785.0,
+      "weiblich": 146575.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Anerkannter Schutzstatus": {
+      "männlich": 1410245.0,
+      "weiblich": 1296070.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Befristet anerkannter Schutzstatus": {
+      "männlich": 1209695.0,
+      "weiblich": 1167415.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 674695.0,
+      "weiblich": 457565.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 535000.0,
+      "weiblich": 709850.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 200550.0,
+      "weiblich": 128655.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Ohne Schutzsstatus": {
+      "männlich": 118670.0,
+      "weiblich": 52295.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Geduldet ausreisepflichtig": {
+      "männlich": 93730.0,
+      "weiblich": 42455.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Latent ausreispflichtig": {
+      "männlich": 10535.0,
+      "weiblich": 4030.0
+    },
+    "31.12.2024 | Drittstaaten zu EWG-6 (bis 31.12.1972) | Vollziehbar ausreisepflichtig": {
+      "männlich": 14405.0,
+      "weiblich": 5810.0
+    },
+    "31.12.2024 | Afrika | Offener Schutzstatus": {
+      "männlich": 36735.0,
+      "weiblich": 20960.0
+    },
+    "31.12.2024 | Afrika | Anerkannter Schutzstatus": {
+      "männlich": 105060.0,
+      "weiblich": 71830.0
+    },
+    "31.12.2024 | Afrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 87550.0,
+      "weiblich": 64685.0
+    },
+    "31.12.2024 | Afrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 67650.0,
+      "weiblich": 56150.0
+    },
+    "31.12.2024 | Afrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 19900.0,
+      "weiblich": 8535.0
+    },
+    "31.12.2024 | Afrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 17515.0,
+      "weiblich": 7145.0
+    },
+    "31.12.2024 | Afrika | Ohne Schutzsstatus": {
+      "männlich": 31865.0,
+      "weiblich": 10240.0
+    },
+    "31.12.2024 | Afrika | Geduldet ausreisepflichtig": {
+      "männlich": 27260.0,
+      "weiblich": 8925.0
+    },
+    "31.12.2024 | Afrika | Latent ausreispflichtig": {
+      "männlich": 1350.0,
+      "weiblich": 585.0
+    },
+    "31.12.2024 | Afrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 3255.0,
+      "weiblich": 730.0
+    },
+    "31.12.2024 | Nordafrika | Offener Schutzstatus": {
+      "männlich": 7505.0,
+      "weiblich": 2045.0
+    },
+    "31.12.2024 | Nordafrika | Anerkannter Schutzstatus": {
+      "männlich": 7405.0,
+      "weiblich": 4380.0
+    },
+    "31.12.2024 | Nordafrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 6290.0,
+      "weiblich": 3760.0
+    },
+    "31.12.2024 | Nordafrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 3105.0,
+      "weiblich": 2580.0
+    },
+    "31.12.2024 | Nordafrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 3185.0,
+      "weiblich": 1180.0
+    },
+    "31.12.2024 | Nordafrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 1115.0,
+      "weiblich": 620.0
+    },
+    "31.12.2024 | Nordafrika | Ohne Schutzsstatus": {
+      "männlich": 7845.0,
+      "weiblich": 1215.0
+    },
+    "31.12.2024 | Nordafrika | Geduldet ausreisepflichtig": {
+      "männlich": 5860.0,
+      "weiblich": 1045.0
+    },
+    "31.12.2024 | Nordafrika | Latent ausreispflichtig": {
+      "männlich": 340.0,
+      "weiblich": 50.0
+    },
+    "31.12.2024 | Nordafrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 1650.0,
+      "weiblich": 120.0
+    },
+    "31.12.2024 | Westafrika | Offener Schutzstatus": {
+      "männlich": 13175.0,
+      "weiblich": 7475.0
+    },
+    "31.12.2024 | Westafrika | Anerkannter Schutzstatus": {
+      "männlich": 22920.0,
+      "weiblich": 16310.0
+    },
+    "31.12.2024 | Westafrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 19740.0,
+      "weiblich": 15005.0
+    },
+    "31.12.2024 | Westafrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 9140.0,
+      "weiblich": 11825.0
+    },
+    "31.12.2024 | Westafrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 10600.0,
+      "weiblich": 3180.0
+    },
+    "31.12.2024 | Westafrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 3175.0,
+      "weiblich": 1305.0
+    },
+    "31.12.2024 | Westafrika | Ohne Schutzsstatus": {
+      "männlich": 16385.0,
+      "weiblich": 5795.0
+    },
+    "31.12.2024 | Westafrika | Geduldet ausreisepflichtig": {
+      "männlich": 14875.0,
+      "weiblich": 5135.0
+    },
+    "31.12.2024 | Westafrika | Latent ausreispflichtig": {
+      "männlich": 525.0,
+      "weiblich": 270.0
+    },
+    "31.12.2024 | Westafrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 985.0,
+      "weiblich": 390.0
+    },
+    "31.12.2024 | Zentralafrika | Offener Schutzstatus": {
+      "männlich": 3810.0,
+      "weiblich": 2145.0
+    },
+    "31.12.2024 | Zentralafrika | Anerkannter Schutzstatus": {
+      "männlich": 7975.0,
+      "weiblich": 4865.0
+    },
+    "31.12.2024 | Zentralafrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 6285.0,
+      "weiblich": 3885.0
+    },
+    "31.12.2024 | Zentralafrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 3590.0,
+      "weiblich": 1975.0
+    },
+    "31.12.2024 | Zentralafrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 2695.0,
+      "weiblich": 1910.0
+    },
+    "31.12.2024 | Zentralafrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 1695.0,
+      "weiblich": 985.0
+    },
+    "31.12.2024 | Zentralafrika | Ohne Schutzsstatus": {
+      "männlich": 2170.0,
+      "weiblich": 765.0
+    },
+    "31.12.2024 | Zentralafrika | Geduldet ausreisepflichtig": {
+      "männlich": 1900.0,
+      "weiblich": 655.0
+    },
+    "31.12.2024 | Zentralafrika | Latent ausreispflichtig": {
+      "männlich": 85.0,
+      "weiblich": 60.0
+    },
+    "31.12.2024 | Zentralafrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 180.0,
+      "weiblich": 50.0
+    },
+    "31.12.2024 | Ostafrika | Offener Schutzstatus": {
+      "männlich": 11370.0,
+      "weiblich": 8285.0
+    },
+    "31.12.2024 | Ostafrika | Anerkannter Schutzstatus": {
+      "männlich": 65625.0,
+      "weiblich": 45200.0
+    },
+    "31.12.2024 | Ostafrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 54630.0,
+      "weiblich": 41315.0
+    },
+    "31.12.2024 | Ostafrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 51415.0,
+      "weiblich": 39245.0
+    },
+    "31.12.2024 | Ostafrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 3215.0,
+      "weiblich": 2070.0
+    },
+    "31.12.2024 | Ostafrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 10995.0,
+      "weiblich": 3885.0
+    },
+    "31.12.2024 | Ostafrika | Ohne Schutzsstatus": {
+      "männlich": 5090.0,
+      "weiblich": 2135.0
+    },
+    "31.12.2024 | Ostafrika | Geduldet ausreisepflichtig": {
+      "männlich": 4310.0,
+      "weiblich": 1805.0
+    },
+    "31.12.2024 | Ostafrika | Latent ausreispflichtig": {
+      "männlich": 370.0,
+      "weiblich": 180.0
+    },
+    "31.12.2024 | Ostafrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 410.0,
+      "weiblich": 150.0
+    },
+    "31.12.2024 | Südafrika | Offener Schutzstatus": {
+      "männlich": 875.0,
+      "weiblich": 1010.0
+    },
+    "31.12.2024 | Südafrika | Anerkannter Schutzstatus": {
+      "männlich": 1135.0,
+      "weiblich": 1075.0
+    },
+    "31.12.2024 | Südafrika | Befristet anerkannter Schutzstatus": {
+      "männlich": 600.0,
+      "weiblich": 720.0
+    },
+    "31.12.2024 | Südafrika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 400.0,
+      "weiblich": 530.0
+    },
+    "31.12.2024 | Südafrika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 205.0,
+      "weiblich": 195.0
+    },
+    "31.12.2024 | Südafrika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 530.0,
+      "weiblich": 355.0
+    },
+    "31.12.2024 | Südafrika | Ohne Schutzsstatus": {
+      "männlich": 375.0,
+      "weiblich": 330.0
+    },
+    "31.12.2024 | Südafrika | Geduldet ausreisepflichtig": {
+      "männlich": 315.0,
+      "weiblich": 285.0
+    },
+    "31.12.2024 | Südafrika | Latent ausreispflichtig": {
+      "männlich": 35.0,
+      "weiblich": 25.0
+    },
+    "31.12.2024 | Südafrika | Vollziehbar ausreisepflichtig": {
+      "männlich": 30.0,
+      "weiblich": 20.0
+    },
+    "31.12.2024 | Amerika | Offener Schutzstatus": {
+      "männlich": 7695.0,
+      "weiblich": 6845.0
+    },
+    "31.12.2024 | Amerika | Anerkannter Schutzstatus": {
+      "männlich": 2435.0,
+      "weiblich": 2200.0
+    },
+    "31.12.2024 | Amerika | Befristet anerkannter Schutzstatus": {
+      "männlich": 2100.0,
+      "weiblich": 1965.0
+    },
+    "31.12.2024 | Amerika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 1720.0,
+      "weiblich": 1670.0
+    },
+    "31.12.2024 | Amerika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 380.0,
+      "weiblich": 295.0
+    },
+    "31.12.2024 | Amerika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 335.0,
+      "weiblich": 235.0
+    },
+    "31.12.2024 | Amerika | Ohne Schutzsstatus": {
+      "männlich": 1630.0,
+      "weiblich": 1335.0
+    },
+    "31.12.2024 | Amerika | Geduldet ausreisepflichtig": {
+      "männlich": 1265.0,
+      "weiblich": 1010.0
+    },
+    "31.12.2024 | Amerika | Latent ausreispflichtig": {
+      "männlich": 100.0,
+      "weiblich": 105.0
+    },
+    "31.12.2024 | Amerika | Vollziehbar ausreisepflichtig": {
+      "männlich": 265.0,
+      "weiblich": 220.0
+    },
+    "31.12.2024 | Nordamerika | Offener Schutzstatus": {
+      "männlich": 30.0,
+      "weiblich": 30.0
+    },
+    "31.12.2024 | Nordamerika | Anerkannter Schutzstatus": {
+      "männlich": 155.0,
+      "weiblich": 95.0
+    },
+    "31.12.2024 | Nordamerika | Befristet anerkannter Schutzstatus": {
+      "männlich": 115.0,
+      "weiblich": 65.0
+    },
+    "31.12.2024 | Nordamerika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 30.0,
+      "weiblich": 25.0
+    },
+    "31.12.2024 | Nordamerika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 85.0,
+      "weiblich": 45.0
+    },
+    "31.12.2024 | Nordamerika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 40.0,
+      "weiblich": 30.0
+    },
+    "31.12.2024 | Nordamerika | Ohne Schutzsstatus": {
+      "männlich": 20.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | Nordamerika | Geduldet ausreisepflichtig": {
+      "männlich": 15.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Nordamerika | Latent ausreispflichtig": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Nordamerika | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Offener Schutzstatus": {
+      "männlich": 755.0,
+      "weiblich": 640.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Anerkannter Schutzstatus": {
+      "männlich": 525.0,
+      "weiblich": 345.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Befristet anerkannter Schutzstatus": {
+      "männlich": 420.0,
+      "weiblich": 300.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 330.0,
+      "weiblich": 250.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 90.0,
+      "weiblich": 50.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 105.0,
+      "weiblich": 45.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Ohne Schutzsstatus": {
+      "männlich": 220.0,
+      "weiblich": 135.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Geduldet ausreisepflichtig": {
+      "männlich": 170.0,
+      "weiblich": 100.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Latent ausreispflichtig": {
+      "männlich": 20.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | Mittelamerika und Karibik | Vollziehbar ausreisepflichtig": {
+      "männlich": 30.0,
+      "weiblich": 20.0
+    },
+    "31.12.2024 | Südamerika | Offener Schutzstatus": {
+      "männlich": 6910.0,
+      "weiblich": 6170.0
+    },
+    "31.12.2024 | Südamerika | Anerkannter Schutzstatus": {
+      "männlich": 1755.0,
+      "weiblich": 1760.0
+    },
+    "31.12.2024 | Südamerika | Befristet anerkannter Schutzstatus": {
+      "männlich": 1565.0,
+      "weiblich": 1600.0
+    },
+    "31.12.2024 | Südamerika | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 1360.0,
+      "weiblich": 1395.0
+    },
+    "31.12.2024 | Südamerika | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 205.0,
+      "weiblich": 200.0
+    },
+    "31.12.2024 | Südamerika | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 190.0,
+      "weiblich": 165.0
+    },
+    "31.12.2024 | Südamerika | Ohne Schutzsstatus": {
+      "männlich": 1390.0,
+      "weiblich": 1190.0
+    },
+    "31.12.2024 | Südamerika | Geduldet ausreisepflichtig": {
+      "männlich": 1080.0,
+      "weiblich": 905.0
+    },
+    "31.12.2024 | Südamerika | Latent ausreispflichtig": {
+      "männlich": 80.0,
+      "weiblich": 85.0
+    },
+    "31.12.2024 | Südamerika | Vollziehbar ausreisepflichtig": {
+      "männlich": 230.0,
+      "weiblich": 195.0
+    },
+    "31.12.2024 | Asien | Offener Schutzstatus": {
+      "männlich": 137820.0,
+      "weiblich": 53730.0
+    },
+    "31.12.2024 | Asien | Anerkannter Schutzstatus": {
+      "männlich": 743075.0,
+      "weiblich": 472020.0
+    },
+    "31.12.2024 | Asien | Befristet anerkannter Schutzstatus": {
+      "männlich": 640770.0,
+      "weiblich": 426500.0
+    },
+    "31.12.2024 | Asien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 561045.0,
+      "weiblich": 364075.0
+    },
+    "31.12.2024 | Asien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 79720.0,
+      "weiblich": 62425.0
+    },
+    "31.12.2024 | Asien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 102305.0,
+      "weiblich": 45520.0
+    },
+    "31.12.2024 | Asien | Ohne Schutzsstatus": {
+      "männlich": 51635.0,
+      "weiblich": 20030.0
+    },
+    "31.12.2024 | Asien | Geduldet ausreisepflichtig": {
+      "männlich": 41515.0,
+      "weiblich": 16970.0
+    },
+    "31.12.2024 | Asien | Latent ausreispflichtig": {
+      "männlich": 5010.0,
+      "weiblich": 1225.0
+    },
+    "31.12.2024 | Asien | Vollziehbar ausreisepflichtig": {
+      "männlich": 5105.0,
+      "weiblich": 1830.0
+    },
+    "31.12.2024 | Vorderasien | Offener Schutzstatus": {
+      "männlich": 87020.0,
+      "weiblich": 38410.0
+    },
+    "31.12.2024 | Vorderasien | Anerkannter Schutzstatus": {
+      "männlich": 537195.0,
+      "weiblich": 345125.0
+    },
+    "31.12.2024 | Vorderasien | Befristet anerkannter Schutzstatus": {
+      "männlich": 464190.0,
+      "weiblich": 314785.0
+    },
+    "31.12.2024 | Vorderasien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 419485.0,
+      "weiblich": 277260.0
+    },
+    "31.12.2024 | Vorderasien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 44705.0,
+      "weiblich": 37525.0
+    },
+    "31.12.2024 | Vorderasien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 73005.0,
+      "weiblich": 30340.0
+    },
+    "31.12.2024 | Vorderasien | Ohne Schutzsstatus": {
+      "männlich": 32215.0,
+      "weiblich": 15905.0
+    },
+    "31.12.2024 | Vorderasien | Geduldet ausreisepflichtig": {
+      "männlich": 27660.0,
+      "weiblich": 13770.0
+    },
+    "31.12.2024 | Vorderasien | Latent ausreispflichtig": {
+      "männlich": 1325.0,
+      "weiblich": 710.0
+    },
+    "31.12.2024 | Vorderasien | Vollziehbar ausreisepflichtig": {
+      "männlich": 3230.0,
+      "weiblich": 1425.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Offener Schutzstatus": {
+      "männlich": 6650.0,
+      "weiblich": 2385.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Anerkannter Schutzstatus": {
+      "männlich": 24265.0,
+      "weiblich": 12490.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Befristet anerkannter Schutzstatus": {
+      "männlich": 13755.0,
+      "weiblich": 6840.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5910.0,
+      "weiblich": 3610.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 7845.0,
+      "weiblich": 3230.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 10505.0,
+      "weiblich": 5650.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Ohne Schutzsstatus": {
+      "männlich": 7265.0,
+      "weiblich": 1985.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Geduldet ausreisepflichtig": {
+      "männlich": 5835.0,
+      "weiblich": 1600.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Latent ausreispflichtig": {
+      "männlich": 380.0,
+      "weiblich": 140.0
+    },
+    "31.12.2024 | Süd- und Südostasien | Vollziehbar ausreisepflichtig": {
+      "männlich": 1050.0,
+      "weiblich": 245.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Offener Schutzstatus": {
+      "männlich": 44155.0,
+      "weiblich": 12935.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Anerkannter Schutzstatus": {
+      "männlich": 181615.0,
+      "weiblich": 114405.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Befristet anerkannter Schutzstatus": {
+      "männlich": 162820.0,
+      "weiblich": 104875.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 135650.0,
+      "weiblich": 83205.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 27170.0,
+      "weiblich": 21670.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 18795.0,
+      "weiblich": 9530.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Ohne Schutzsstatus": {
+      "männlich": 12155.0,
+      "weiblich": 2140.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Geduldet ausreisepflichtig": {
+      "männlich": 8020.0,
+      "weiblich": 1605.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Latent ausreispflichtig": {
+      "männlich": 3305.0,
+      "weiblich": 375.0
+    },
+    "31.12.2024 | Ost- und Zentralasien | Vollziehbar ausreisepflichtig": {
+      "männlich": 825.0,
+      "weiblich": 160.0
+    },
+    "31.12.2024 | Australien und Ozeanien | Offener Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Australien und Ozeanien | Anerkannter Schutzstatus": {
+      "männlich": 10.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | Australien und Ozeanien | Befristet anerkannter Schutzstatus": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Australien und Ozeanien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Australien und Ozeanien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    },
+    "31.12.2024 | Australien und Ozeanien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Australien und Ozeanien | Ohne Schutzsstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Australien und Ozeanien | Geduldet ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Australien und Ozeanien | Latent ausreispflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Australien und Ozeanien | Vollziehbar ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gastarbeiterländer | Offener Schutzstatus": {
+      "männlich": 61300.0,
+      "weiblich": 29760.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Anerkannter Schutzstatus": {
+      "männlich": 83290.0,
+      "weiblich": 70405.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Befristet anerkannter Schutzstatus": {
+      "männlich": 35605.0,
+      "weiblich": 30930.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 17715.0,
+      "weiblich": 13850.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 17890.0,
+      "weiblich": 17080.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 47685.0,
+      "weiblich": 39475.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Ohne Schutzsstatus": {
+      "männlich": 23670.0,
+      "weiblich": 12435.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Geduldet ausreisepflichtig": {
+      "männlich": 16055.0,
+      "weiblich": 9125.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Latent ausreispflichtig": {
+      "männlich": 2825.0,
+      "weiblich": 1335.0
+    },
+    "31.12.2024 | Gastarbeiterländer | Vollziehbar ausreisepflichtig": {
+      "männlich": 4795.0,
+      "weiblich": 1975.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Offener Schutzstatus": {
+      "männlich": 2370.0,
+      "weiblich": 1885.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Anerkannter Schutzstatus": {
+      "männlich": 45855.0,
+      "weiblich": 43495.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Befristet anerkannter Schutzstatus": {
+      "männlich": 14195.0,
+      "weiblich": 15430.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 1490.0,
+      "weiblich": 2115.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 12710.0,
+      "weiblich": 13315.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 31660.0,
+      "weiblich": 28065.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Ohne Schutzsstatus": {
+      "männlich": 10730.0,
+      "weiblich": 8405.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Geduldet ausreisepflichtig": {
+      "männlich": 6760.0,
+      "weiblich": 5910.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Latent ausreispflichtig": {
+      "männlich": 2080.0,
+      "weiblich": 1150.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Jugoslawien | Vollziehbar ausreisepflichtig": {
+      "männlich": 1890.0,
+      "weiblich": 1345.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Offener Schutzstatus": {
+      "männlich": 1470.0,
+      "weiblich": 1175.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Anerkannter Schutzstatus": {
+      "männlich": 34465.0,
+      "weiblich": 31795.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Befristet anerkannter Schutzstatus": {
+      "männlich": 10530.0,
+      "weiblich": 11610.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 1035.0,
+      "weiblich": 1555.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 9500.0,
+      "weiblich": 10055.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 23935.0,
+      "weiblich": 20185.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Ohne Schutzsstatus": {
+      "männlich": 6540.0,
+      "weiblich": 5000.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Geduldet ausreisepflichtig": {
+      "männlich": 4195.0,
+      "weiblich": 3575.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Latent ausreispflichtig": {
+      "männlich": 1185.0,
+      "weiblich": 645.0
+    },
+    "31.12.2024 | Gebiet des ehemaligen Serbien und Montenegro | Vollziehbar ausreisepflichtig": {
+      "männlich": 1160.0,
+      "weiblich": 780.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Offener Schutzstatus": {
+      "männlich": 40065.0,
+      "weiblich": 38590.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Anerkannter Schutzstatus": {
+      "männlich": 463255.0,
+      "weiblich": 674400.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Befristet anerkannter Schutzstatus": {
+      "männlich": 432110.0,
+      "weiblich": 636020.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 7775.0,
+      "weiblich": 8700.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 424335.0,
+      "weiblich": 627320.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Unbefristet anerkannter Schutzstatus": {
+      "männlich": 31145.0,
+      "weiblich": 38380.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Ohne Schutzsstatus": {
+      "männlich": 14535.0,
+      "weiblich": 11550.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Geduldet ausreisepflichtig": {
+      "männlich": 11515.0,
+      "weiblich": 9605.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Latent ausreispflichtig": {
+      "männlich": 830.0,
+      "weiblich": 545.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Sowjetunion | Vollziehbar ausreisepflichtig": {
+      "männlich": 2195.0,
+      "weiblich": 1400.0
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Offener Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Befristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Ohne Schutzsstatus": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Geduldet ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Latent ausreispflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Gebiet der ehemaligen Tschechoslowakei | Vollziehbar ausreisepflichtig": {
+      "männlich": "-",
+      "weiblich": "-"
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Offener Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 15.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Befristet anerkannter Schutzstatus": {
+      "männlich": 15.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Befristet anerkannter Schutzstatus aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Befristet anerk. Schutzstatus nicht aus Asylverf.": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Unbefristet anerkannter Schutzstatus": {
+      "männlich": "-",
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Ohne Schutzsstatus": {
+      "männlich": 20.0,
+      "weiblich": 10.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Geduldet ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Latent ausreispflichtig": {
+      "männlich": 10.0,
+      "weiblich": 5.0
+    },
+    "31.12.2024 | Vereinigtes Königreich einschl.brit.Überseegebiete | Vollziehbar ausreisepflichtig": {
+      "männlich": 5.0,
+      "weiblich": "-"
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "männlich": "<value>",
+      "weiblich": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 400,
+      "sampled_headers": [
+        "31.12.2024 | Europa | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Offener Schutzstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerkannter Schutzstatus aus Asylverf.",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Unbefristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Ohne Schutzsstatus",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Geduldet ausreisepflichtig",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Latent ausreispflichtig",
+        "31.12.2024 | EU-27 (seit 01.02.2020) | Vollziehbar ausreisepflichtig",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Offener Schutzstatus",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerkannter Schutzstatus aus Asylverf.",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Befristet anerk. Schutzstatus nicht aus Asylverf.",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Unbefristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Ohne Schutzsstatus",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Geduldet ausreisepflichtig",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Latent ausreispflichtig",
+        "31.12.2024 | EU-28 (bis 31.01.2020) | Vollziehbar ausreisepflichtig",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Offener Schutzstatus",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerkannter Schutzstatus aus Asylverf.",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Befristet anerk. Schutzstatus nicht aus Asylverf.",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Unbefristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Ohne Schutzsstatus",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Geduldet ausreisepflichtig",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Latent ausreispflichtig",
+        "31.12.2024 | EU-27 (bis 30.06.2013) | Vollziehbar ausreisepflichtig",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Offener Schutzstatus",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerkannter Schutzstatus aus Asylverf.",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Befristet anerk. Schutzstatus nicht aus Asylverf.",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Unbefristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Ohne Schutzsstatus",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Geduldet ausreisepflichtig",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Latent ausreispflichtig",
+        "31.12.2024 | EU-25 (bis 31.12.2006) | Vollziehbar ausreisepflichtig",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Offener Schutzstatus",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Anerkannter Schutzstatus",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerkannter Schutzstatus aus Asylverf.",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Befristet anerk. Schutzstatus nicht aus Asylverf.",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Unbefristet anerkannter Schutzstatus",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Ohne Schutzsstatus",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Geduldet ausreisepflichtig",
+        "31.12.2024 | EU-15 (bis 30.04.2004) | Latent ausreispflichtig"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Europa | Offener Schutzstatus']['männlich']",
+      "data['31.12.2024 | Nordafrika | Offener Schutzstatus']['weiblich']"
+    ]
+  }
+}

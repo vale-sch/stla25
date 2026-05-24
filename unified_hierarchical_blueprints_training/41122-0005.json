@@ -1,0 +1,625 @@
+{
+  "file_name": "41122-0005.xlsx",
+  "sheet_name": "41122-0005",
+  "title": [
+    "Landwirtschaftliche Betriebe, Landwirtsch. genutzte Fläche (Rep. ASE): Bundesländer, Jahre (bis 2007), Rechtsform, Größenklassen der landwirtschaftlich genutzten Fläche",
+    "Repräsentative Argarstrukturerhebung (ASE)",
+    "Größenklassen d. landwirtschaftl. genutzten Fläche Landwirtschaftlich genutzte Fläche Landwirtschaftliche Betriebe"
+  ],
+  "footnotes": [
+    "______________",
+    "1997:",
+    "Größenklassen der landwirtschaftlich genutzten Fläche:",
+    "Der Wert für die nicht aufgeführte Größenklasse",
+    "\"1 bis unter 5 ha\" ist im \"Insgesamt\" enthalten.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:38:04"
+  ],
+  "data": {
+    "2007": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 2007
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 2007
+      }
+    },
+    "Einzelunternehmen | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Einzelunternehmen | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 1.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 3.9
+      }
+    },
+    "Einzelunternehmen | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.6
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 4.5
+      }
+    },
+    "Einzelunternehmen | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.6
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 9.0
+      }
+    },
+    "Einzelunternehmen | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 5.9
+      }
+    },
+    "Einzelunternehmen | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 8.6
+      }
+    },
+    "Einzelunternehmen | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.3
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 18.2
+      }
+    },
+    "Einzelunternehmen | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.4
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 100.8
+      }
+    },
+    "Einzelunternehmen | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 3.8
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 151.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.4
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 1.5
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 1.9
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 5.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 15.1
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.4
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 98.8
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 1.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 122.9
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.0
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 1.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 3.8
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.6
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 4.1
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.5
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 7.5
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 3.9
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 3.5
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 3.1
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 2.0
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 2.6
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 28.1
+      }
+    },
+    "Personengesellschaften | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Personengesellschaften | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Personengesellschaften | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.0
+      }
+    },
+    "Personengesellschaften | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.0
+      }
+    },
+    "Personengesellschaften | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.2
+      }
+    },
+    "Personengesellschaften | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Personengesellschaften | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Personengesellschaften | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.5
+      }
+    },
+    "Personengesellschaften | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 2.1
+      }
+    },
+    "Personengesellschaften | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 118.9
+      }
+    },
+    "Personengesellschaften | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.4
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 122.0
+      }
+    },
+    "Juristische Personen | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Juristische Personen | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Juristische Personen | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.0
+      }
+    },
+    "Juristische Personen | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.0
+      }
+    },
+    "Juristische Personen | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Juristische Personen | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.3
+      }
+    },
+    "Juristische Personen | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Juristische Personen | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.6
+      }
+    },
+    "Juristische Personen | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.0
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 1.6
+      }
+    },
+    "Juristische Personen | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.5
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 517.9
+      }
+    },
+    "Juristische Personen | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.6
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 520.7
+      }
+    },
+    "Insgesamt | unter 1 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Insgesamt | 1 bis unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "-"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "-"
+      }
+    },
+    "Insgesamt | unter 2 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.3
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 0.1
+      }
+    },
+    "Insgesamt | 2 bis unter 5 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 1.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 4.0
+      }
+    },
+    "Insgesamt | 5 bis unter 10 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.7
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 4.7
+      }
+    },
+    "Insgesamt | 10 bis unter 20 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.7
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 9.5
+      }
+    },
+    "Insgesamt | 20 bis unter 30 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 6.1
+      }
+    },
+    "Insgesamt | 30 bis unter 50 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.2
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 9.7
+      }
+    },
+    "Insgesamt | 50 bis unter 100 ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 0.3
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 22.0
+      }
+    },
+    "Insgesamt | 100 und mehr ha": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 1.1
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 737.6
+      }
+    },
+    "Insgesamt | Insgesamt": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": 4.7
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": 793.7
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Landwirtschaftliche Betriebe": {
+        "1000": "<value>"
+      },
+      "Landwirtschaftlich genutzte Fläche": {
+        "1000 ha": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 67,
+      "sampled_headers": [
+        "2007",
+        "Einzelunternehmen | unter 1 ha",
+        "Einzelunternehmen | 1 bis unter 2 ha",
+        "Einzelunternehmen | unter 2 ha",
+        "Einzelunternehmen | 2 bis unter 5 ha",
+        "Einzelunternehmen | 5 bis unter 10 ha",
+        "Einzelunternehmen | 10 bis unter 20 ha",
+        "Einzelunternehmen | 20 bis unter 30 ha",
+        "Einzelunternehmen | 30 bis unter 50 ha",
+        "Einzelunternehmen | 50 bis unter 100 ha",
+        "Einzelunternehmen | 100 und mehr ha",
+        "Einzelunternehmen | Insgesamt",
+        "Einzelunternehmen, Haupterwerb | unter 1 ha",
+        "Einzelunternehmen, Haupterwerb | 1 bis unter 2 ha",
+        "Einzelunternehmen, Haupterwerb | unter 2 ha",
+        "Einzelunternehmen, Haupterwerb | 2 bis unter 5 ha",
+        "Einzelunternehmen, Haupterwerb | 5 bis unter 10 ha",
+        "Einzelunternehmen, Haupterwerb | 10 bis unter 20 ha",
+        "Einzelunternehmen, Haupterwerb | 20 bis unter 30 ha",
+        "Einzelunternehmen, Haupterwerb | 30 bis unter 50 ha",
+        "Einzelunternehmen, Haupterwerb | 50 bis unter 100 ha",
+        "Einzelunternehmen, Haupterwerb | 100 und mehr ha",
+        "Einzelunternehmen, Haupterwerb | Insgesamt",
+        "Einzelunternehmen, Nebenerwerb | unter 1 ha",
+        "Einzelunternehmen, Nebenerwerb | 1 bis unter 2 ha",
+        "Einzelunternehmen, Nebenerwerb | unter 2 ha",
+        "Einzelunternehmen, Nebenerwerb | 2 bis unter 5 ha",
+        "Einzelunternehmen, Nebenerwerb | 5 bis unter 10 ha",
+        "Einzelunternehmen, Nebenerwerb | 10 bis unter 20 ha",
+        "Einzelunternehmen, Nebenerwerb | 20 bis unter 30 ha",
+        "Einzelunternehmen, Nebenerwerb | 30 bis unter 50 ha",
+        "Einzelunternehmen, Nebenerwerb | 50 bis unter 100 ha",
+        "Einzelunternehmen, Nebenerwerb | 100 und mehr ha",
+        "Einzelunternehmen, Nebenerwerb | Insgesamt",
+        "Personengesellschaften | unter 1 ha",
+        "Personengesellschaften | 1 bis unter 2 ha",
+        "Personengesellschaften | unter 2 ha",
+        "Personengesellschaften | 2 bis unter 5 ha",
+        "Personengesellschaften | 5 bis unter 10 ha",
+        "Personengesellschaften | 10 bis unter 20 ha",
+        "Personengesellschaften | 20 bis unter 30 ha",
+        "Personengesellschaften | 30 bis unter 50 ha",
+        "Personengesellschaften | 50 bis unter 100 ha",
+        "Personengesellschaften | 100 und mehr ha",
+        "Personengesellschaften | Insgesamt",
+        "Juristische Personen | unter 1 ha",
+        "Juristische Personen | 1 bis unter 2 ha",
+        "Juristische Personen | unter 2 ha",
+        "Juristische Personen | 2 bis unter 5 ha",
+        "Juristische Personen | 5 bis unter 10 ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2007']['Landwirtschaftliche Betriebe']['1000']",
+      "data['Einzelunternehmen, Nebenerwerb | Insgesamt']['Landwirtschaftlich genutzte Fläche']['1000 ha']"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "file_name": "61243-0007.xlsx",
+  "sheet_name": "61243-0007",
+  "title": [
+    "Netzkosten für den Stromverbrauch von Nicht-Haushalten: Deutschland, Jahre, Art der Netzkosten",
+    "Durchschnittspreise für Strom und Gas",
+    "Deutschland",
+    "Jahr Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten",
+    "Jahr Vertriebskosten Übertragungskosten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:49:48"
+  ],
+  "data": {
+    "2019": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 24.46
+        },
+        "Vertriebskosten": {
+          "Prozent": 75.54
+        }
+      }
+    },
+    "2020": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 23.39
+        },
+        "Vertriebskosten": {
+          "Prozent": 76.61
+        }
+      }
+    },
+    "2021": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 24.4
+        },
+        "Vertriebskosten": {
+          "Prozent": 75.6
+        }
+      }
+    },
+    "2022": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 23.7
+        },
+        "Vertriebskosten": {
+          "Prozent": 76.3
+        }
+      }
+    },
+    "2023": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 32.6
+        },
+        "Vertriebskosten": {
+          "Prozent": 67.4
+        }
+      }
+    },
+    "2024": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": 34.8
+        },
+        "Vertriebskosten": {
+          "Prozent": 65.2
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten": {
+        "Übertragungskosten": {
+          "Prozent": "<value>"
+        },
+        "Vertriebskosten": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten']['Übertragungskosten']['Prozent']",
+      "data['2022']['Netzkosten f.d. Stromverbrauch v. Nicht-Haushalten']['Vertriebskosten']['Prozent']"
+    ]
+  }
+}

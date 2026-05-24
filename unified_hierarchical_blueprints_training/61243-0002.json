@@ -1,0 +1,631 @@
+{
+  "file_name": "61243-0002.xlsx",
+  "sheet_name": "61243-0002",
+  "title": [
+    "Strompreise für Haushalte: Deutschland, Jahre, Jahresverbrauchsklassen, Preisbestandteile",
+    "Durchschnittspreise für Strom und Gas",
+    "Deutschland",
+    "Jahr Jahresverbrauchsklassen Strompreise für Haushalte",
+    "Energie und Vertrieb Jahr Jahresverbrauchsklassen Netzkosten Steuern, Abgaben und Umlagen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:49:53"
+  ],
+  "data": {
+    "2019": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2019
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2019
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2019
+        }
+      }
+    },
+    "2019 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0925
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1808
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1837
+        }
+      }
+    },
+    "2019 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0683
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0938
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1622
+        }
+      }
+    },
+    "2019 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0581
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.074
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1556
+        }
+      }
+    },
+    "2019 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0547
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0592
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1504
+        }
+      }
+    },
+    "2019 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0492
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0444
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1432
+        }
+      }
+    },
+    "2019 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0617
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0804
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1571
+        }
+      }
+    },
+    "2020": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2020
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2020
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2020
+        }
+      }
+    },
+    "2020 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1213
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1546
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1849
+        }
+      }
+    },
+    "2020 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0742
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0992
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1659
+        }
+      }
+    },
+    "2020 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0574
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0864
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1589
+        }
+      }
+    },
+    "2020 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0577
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0715
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1545
+        }
+      }
+    },
+    "2020 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0502
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0579
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1472
+        }
+      }
+    },
+    "2020 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0659
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0894
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1608
+        }
+      }
+    },
+    "2021": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2021
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2021
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2021
+        }
+      }
+    },
+    "2021 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.121
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1574
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1891
+        }
+      }
+    },
+    "2021 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0914
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0937
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1705
+        }
+      }
+    },
+    "2021 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0803
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0776
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1634
+        }
+      }
+    },
+    "2021 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0735
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0632
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1566
+        }
+      }
+    },
+    "2021 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0582
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0487
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.146
+        }
+      }
+    },
+    "2021 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.0824
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0811
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1639
+        }
+      }
+    },
+    "2022": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2022
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2022
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2022
+        }
+      }
+    },
+    "2022 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1846
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1663
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1481
+        }
+      }
+    },
+    "2022 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1435
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0976
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1279
+        }
+      }
+    },
+    "2022 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1303
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0804
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.121
+        }
+      }
+    },
+    "2022 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1214
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0656
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1146
+        }
+      }
+    },
+    "2022 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1177
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0542
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1091
+        }
+      }
+    },
+    "2022 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1345
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0853
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1223
+        }
+      }
+    },
+    "2023": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2023
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2023
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2023
+        }
+      }
+    },
+    "2023 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.2516
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1804
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1441
+        }
+      }
+    },
+    "2023 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.2138
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.113
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1229
+        }
+      }
+    },
+    "2023 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1992
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0937
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1145
+        }
+      }
+    },
+    "2023 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1993
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0742
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1076
+        }
+      }
+    },
+    "2023 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1911
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0559
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.0986
+        }
+      }
+    },
+    "2023 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.2063
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0978
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1161
+        }
+      }
+    },
+    "2024": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 2024
+        },
+        "Netzkosten": {
+          "EUR/kWh": 2024
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 2024
+        }
+      }
+    },
+    "2024 | unter 1 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.2153
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.2215
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1478
+        }
+      }
+    },
+    "2024 | 1 000 bis unter 2 500 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1806
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1383
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1241
+        }
+      }
+    },
+    "2024 | 2 500 bis unter 5 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1654
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1147
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1147
+        }
+      }
+    },
+    "2024 | 5 000 bis unter 15 000 KWh": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.164
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0909
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1064
+        }
+      }
+    },
+    "2024 | 15 000 KWh und mehr": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1554
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.0827
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1031
+        }
+      }
+    },
+    "2024 | Insgesamt": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": 0.1724
+        },
+        "Netzkosten": {
+          "EUR/kWh": 0.1217
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": 0.1172
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Strompreise für Haushalte": {
+        "Energie und Vertrieb": {
+          "EUR/kWh": "<value>"
+        },
+        "Netzkosten": {
+          "EUR/kWh": "<value>"
+        },
+        "Steuern, Abgaben und Umlagen": {
+          "EUR/kWh": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 42,
+      "total_count": 42,
+      "sampled_headers": [
+        "2019",
+        "2019 | unter 1 000 KWh",
+        "2019 | 1 000 bis unter 2 500 KWh",
+        "2019 | 2 500 bis unter 5 000 KWh",
+        "2019 | 5 000 bis unter 15 000 KWh",
+        "2019 | 15 000 KWh und mehr",
+        "2019 | Insgesamt",
+        "2020",
+        "2020 | unter 1 000 KWh",
+        "2020 | 1 000 bis unter 2 500 KWh",
+        "2020 | 2 500 bis unter 5 000 KWh",
+        "2020 | 5 000 bis unter 15 000 KWh",
+        "2020 | 15 000 KWh und mehr",
+        "2020 | Insgesamt",
+        "2021",
+        "2021 | unter 1 000 KWh",
+        "2021 | 1 000 bis unter 2 500 KWh",
+        "2021 | 2 500 bis unter 5 000 KWh",
+        "2021 | 5 000 bis unter 15 000 KWh",
+        "2021 | 15 000 KWh und mehr",
+        "2021 | Insgesamt",
+        "2022",
+        "2022 | unter 1 000 KWh",
+        "2022 | 1 000 bis unter 2 500 KWh",
+        "2022 | 2 500 bis unter 5 000 KWh",
+        "2022 | 5 000 bis unter 15 000 KWh",
+        "2022 | 15 000 KWh und mehr",
+        "2022 | Insgesamt",
+        "2023",
+        "2023 | unter 1 000 KWh",
+        "2023 | 1 000 bis unter 2 500 KWh",
+        "2023 | 2 500 bis unter 5 000 KWh",
+        "2023 | 5 000 bis unter 15 000 KWh",
+        "2023 | 15 000 KWh und mehr",
+        "2023 | Insgesamt",
+        "2024",
+        "2024 | unter 1 000 KWh",
+        "2024 | 1 000 bis unter 2 500 KWh",
+        "2024 | 2 500 bis unter 5 000 KWh",
+        "2024 | 5 000 bis unter 15 000 KWh",
+        "2024 | 15 000 KWh und mehr",
+        "2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Strompreise für Haushalte']['Energie und Vertrieb']['EUR/kWh']",
+      "data['2022']['Strompreise für Haushalte']['Netzkosten']['EUR/kWh']",
+      "data['2024 | Insgesamt']['Strompreise für Haushalte']['Steuern, Abgaben und Umlagen']['EUR/kWh']"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "file_name": "41271-0002_1758638515120_de_flat.csv",
+  "sheet_name": "41271-0002_1758638515120_de_flat",
+  "title": [
+    "Bodennutzungshaupterhebung",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2023"
+  ],
+  "footnotes": [],
+  "data": {
+    "10 bis unter 20 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 745600
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 50290
+      }
+    },
+    "100 bis unter 200 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 3443500
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 25090
+      }
+    },
+    "1000 und mehr ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 2400700
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 1470
+      }
+    },
+    "20 bis unter 50 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1952500
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 58510
+      }
+    },
+    "200 bis unter 500 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 2894200
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 9930
+      }
+    },
+    "5 bis unter 10 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 323900
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 44530
+      }
+    },
+    "50 bis unter 100 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 3026800
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 42590
+      }
+    },
+    "500 bis unter 1000 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 1764600
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 2510
+      }
+    },
+    "Insgesamt": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 16585500
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 255010
+      }
+    },
+    "unter 5 ha": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": 33700
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": 20090
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Landwirtschaftlich genutzte Fläche": {
+        "ha": "<value>"
+      },
+      "Landwirtschaftliche Betriebe": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "10 bis unter 20 ha",
+        "100 bis unter 200 ha",
+        "1000 und mehr ha",
+        "20 bis unter 50 ha",
+        "200 bis unter 500 ha",
+        "5 bis unter 10 ha",
+        "50 bis unter 100 ha",
+        "500 bis unter 1000 ha",
+        "Insgesamt",
+        "unter 5 ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['10 bis unter 20 ha']['Landwirtschaftlich genutzte Fläche']['ha']",
+      "data['5 bis unter 10 ha']['Landwirtschaftliche Betriebe']['Anzahl']"
+    ]
+  }
+}

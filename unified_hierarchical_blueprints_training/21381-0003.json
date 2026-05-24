@@ -1,0 +1,229 @@
+{
+  "file_name": "21381-0003.xlsx",
+  "sheet_name": "21381-0003",
+  "title": [
+    "Studienanfängerquote: Deutschland, Jahre, Geschlecht",
+    "Hochschulstatistische Kennzahlen",
+    "Deutschland",
+    "Studienanfängerquote (Prozent)",
+    "Geschlecht Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:59:00"
+  ],
+  "data": {
+    "2000": {
+      "Geschlecht": {
+        "männlich": 33.2,
+        "weiblich": 33.5,
+        "Insgesamt": 33.3
+      }
+    },
+    "2001": {
+      "Geschlecht": {
+        "männlich": 35.8,
+        "weiblich": 36.4,
+        "Insgesamt": 36.1
+      }
+    },
+    "2002": {
+      "Geschlecht": {
+        "männlich": 36.0,
+        "weiblich": 38.7,
+        "Insgesamt": 37.3
+      }
+    },
+    "2003": {
+      "Geschlecht": {
+        "männlich": 39.8,
+        "weiblich": 38.8,
+        "Insgesamt": 39.3
+      }
+    },
+    "2004": {
+      "Geschlecht": {
+        "männlich": 37.5,
+        "weiblich": 37.4,
+        "Insgesamt": 37.4
+      }
+    },
+    "2005": {
+      "Geschlecht": {
+        "männlich": 37.2,
+        "weiblich": 37.0,
+        "Insgesamt": 37.1
+      }
+    },
+    "2006": {
+      "Geschlecht": {
+        "männlich": 35.4,
+        "weiblich": 35.9,
+        "Insgesamt": 35.6
+      }
+    },
+    "2007": {
+      "Geschlecht": {
+        "männlich": 36.5,
+        "weiblich": 37.6,
+        "Insgesamt": 37.0
+      }
+    },
+    "2008": {
+      "Geschlecht": {
+        "männlich": 39.8,
+        "weiblich": 40.9,
+        "Insgesamt": 40.3
+      }
+    },
+    "2009": {
+      "Geschlecht": {
+        "männlich": 42.4,
+        "weiblich": 44.2,
+        "Insgesamt": 43.3
+      }
+    },
+    "2010": {
+      "Geschlecht": {
+        "männlich": 45.3,
+        "weiblich": 46.8,
+        "Insgesamt": 46.0
+      }
+    },
+    "2011": {
+      "Geschlecht": {
+        "männlich": 57.9,
+        "weiblich": 53.3,
+        "Insgesamt": 55.6
+      }
+    },
+    "2012": {
+      "Geschlecht": {
+        "männlich": 55.1,
+        "weiblich": 56.7,
+        "Insgesamt": 55.9
+      }
+    },
+    "2013": {
+      "Geschlecht": {
+        "männlich": 57.1,
+        "weiblich": 59.9,
+        "Insgesamt": 58.5
+      }
+    },
+    "2014": {
+      "Geschlecht": {
+        "männlich": 56.6,
+        "weiblich": 60.2,
+        "Insgesamt": 58.3
+      }
+    },
+    "2015": {
+      "Geschlecht": {
+        "männlich": 56.1,
+        "weiblich": 60.5,
+        "Insgesamt": 58.2
+      }
+    },
+    "2016": {
+      "Geschlecht": {
+        "männlich": 53.5,
+        "weiblich": 60.4,
+        "Insgesamt": 56.7
+      }
+    },
+    "2017": {
+      "Geschlecht": {
+        "männlich": 53.3,
+        "weiblich": 61.1,
+        "Insgesamt": 57.0
+      }
+    },
+    "2018": {
+      "Geschlecht": {
+        "männlich": 53.1,
+        "weiblich": 62.0,
+        "Insgesamt": 57.3
+      }
+    },
+    "2019": {
+      "Geschlecht": {
+        "männlich": 52.9,
+        "weiblich": 62.6,
+        "Insgesamt": 57.6
+      }
+    },
+    "2020": {
+      "Geschlecht": {
+        "männlich": 51.4,
+        "weiblich": 62.2,
+        "Insgesamt": 56.6
+      }
+    },
+    "2021": {
+      "Geschlecht": {
+        "männlich": 50.7,
+        "weiblich": 60.6,
+        "Insgesamt": 55.5
+      }
+    },
+    "2022": {
+      "Geschlecht": {
+        "männlich": 51.7,
+        "weiblich": 61.5,
+        "Insgesamt": 56.4
+      }
+    },
+    "2023": {
+      "Geschlecht": {
+        "männlich": 53.1,
+        "weiblich": 63.1,
+        "Insgesamt": 58.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 24,
+      "total_count": 24,
+      "sampled_headers": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2000']['Geschlecht']['männlich']",
+      "data['2012']['Geschlecht']['weiblich']",
+      "data['2023']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

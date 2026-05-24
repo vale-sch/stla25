@@ -1,0 +1,171 @@
+{
+  "file_name": "46321-0019.xlsx",
+  "sheet_name": "46321-0019",
+  "title": [
+    "Beförderte Güter, Beförderungsleistung (Binnenschifffahrt): Deutschland, Jahre, Gefahrgutklasse",
+    "Güterverkehrsstatistik der Binnenschifffahrt",
+    "Deutschland",
+    "Beförderte Güter Beförderungsleistung Jahr Gefahrgutklasse"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 15:25:55"
+  ],
+  "data": {
+    "2024 | 2024": {
+      "Beförderte Güter": {
+        "t": 2024
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 2024
+      }
+    },
+    "2024 | 2024 | Explosive Stoffe": {
+      "Beförderte Güter": {
+        "t": 3826.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 1.0
+      }
+    },
+    "2024 | 2024 | Verdichtete, verflüss. o. unter Druck gelöste Gase": {
+      "Beförderte Güter": {
+        "t": 2764036.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 641.0
+      }
+    },
+    "2024 | 2024 | Entzündbare flüssige Stoffe": {
+      "Beförderte Güter": {
+        "t": 34663960.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 8764.0
+      }
+    },
+    "2024 | 2024 | Entzündbare feste Stoffe": {
+      "Beförderte Güter": {
+        "t": 136822.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 51.0
+      }
+    },
+    "2024 | 2024 | Selbstentzündliche Stoffe": {
+      "Beförderte Güter": {
+        "t": 1108720.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 500.0
+      }
+    },
+    "2024 | 2024 | Stoffe, die mit Wasser entzündl. Gase entwickeln": {
+      "Beförderte Güter": {
+        "t": 4804.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 2.0
+      }
+    },
+    "2024 | 2024 | Entzündend (oxidierend) wirkende Stoffe": {
+      "Beförderte Güter": {
+        "t": 105127.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 47.0
+      }
+    },
+    "2024 | 2024 | Organische Peroxide": {
+      "Beförderte Güter": {
+        "t": "-"
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": "-"
+      }
+    },
+    "2024 | 2024 | Giftige Stoffe": {
+      "Beförderte Güter": {
+        "t": 408486.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 104.0
+      }
+    },
+    "2024 | 2024 | Ansteckungsgefährliche Stoffe": {
+      "Beförderte Güter": {
+        "t": "-"
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": "-"
+      }
+    },
+    "2024 | 2024 | Radioaktive Stoffe": {
+      "Beförderte Güter": {
+        "t": "-"
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": "-"
+      }
+    },
+    "2024 | 2024 | Ätzende Stoffe": {
+      "Beförderte Güter": {
+        "t": 3210926.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 787.0
+      }
+    },
+    "2024 | GGUT-09 | Verschiedene gefährliche Stoffe und Gegenstände": {
+      "Beförderte Güter": {
+        "t": 2705644.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 762.0
+      }
+    },
+    "2024 | GGUT-09 | Insgesamt": {
+      "Beförderte Güter": {
+        "t": 173778020.0
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": 43443.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Beförderte Güter": {
+        "t": "<value>"
+      },
+      "Beförderungsleistung": {
+        "Mill. Tkm": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "2024 | 2024",
+        "2024 | 2024 | Explosive Stoffe",
+        "2024 | 2024 | Verdichtete, verflüss. o. unter Druck gelöste Gase",
+        "2024 | 2024 | Entzündbare flüssige Stoffe",
+        "2024 | 2024 | Entzündbare feste Stoffe",
+        "2024 | 2024 | Selbstentzündliche Stoffe",
+        "2024 | 2024 | Stoffe, die mit Wasser entzündl. Gase entwickeln",
+        "2024 | 2024 | Entzündend (oxidierend) wirkende Stoffe",
+        "2024 | 2024 | Organische Peroxide",
+        "2024 | 2024 | Giftige Stoffe",
+        "2024 | 2024 | Ansteckungsgefährliche Stoffe",
+        "2024 | 2024 | Radioaktive Stoffe",
+        "2024 | 2024 | Ätzende Stoffe",
+        "2024 | GGUT-09 | Verschiedene gefährliche Stoffe und Gegenstände",
+        "2024 | GGUT-09 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024 | 2024']['Beförderte Güter']['t']",
+      "data['2024 | 2024 | Entzündend (oxidierend) wirkende Stoffe']['Beförderungsleistung']['Mill. Tkm']"
+    ]
+  }
+}

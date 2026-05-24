@@ -1,0 +1,149 @@
+{
+  "file_name": "21354-0004_1758632511429_de_flat.csv",
+  "sheet_name": "21354-0004_1758632511429_de_flat",
+  "title": [
+    "Statistik der Berufsakademien",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Hamburg": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 4.7
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.1
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 7.1
+        }
+      }
+    },
+    "Hessen": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 6.6
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 4.1
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 10.4
+        }
+      }
+    },
+    "Insgesamt": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.3
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.2
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.4
+        }
+      }
+    },
+    "Niedersachsen": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 5.2
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.0
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 11.8
+        }
+      }
+    },
+    "Saarland": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 2.3
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 0.9
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 5.2
+        }
+      }
+    },
+    "Sachsen": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 2.0
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 3.8
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": 1.1
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "männlich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": "<value>"
+        }
+      },
+      "weiblich": {
+        "Studierende je Lehrperson (Betreuungsrelation)": {
+          "Anzahl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "Hamburg",
+        "Hessen",
+        "Insgesamt",
+        "Niedersachsen",
+        "Saarland",
+        "Sachsen"
+      ]
+    },
+    "example_access_paths": [
+      "data['Hamburg']['Insgesamt']['Studierende je Lehrperson (Betreuungsrelation)']['Anzahl']",
+      "data['Niedersachsen']['männlich']['Studierende je Lehrperson (Betreuungsrelation)']['Anzahl']",
+      "data['Sachsen']['weiblich']['Studierende je Lehrperson (Betreuungsrelation)']['Anzahl']"
+    ]
+  }
+}

@@ -1,0 +1,628 @@
+{
+  "file_name": "41122-0007.xlsx",
+  "sheet_name": "41122-0007",
+  "title": [
+    "Betriebliche Arbeitsleistung (Rep. ASE): Bundesländer, Jahre (bis 2007), Arbeitskräftegruppen, Rechtsform, Größenklassen der landwirtschaftlich genutzten Fläche",
+    "Repräsentative Argarstrukturerhebung (ASE)",
+    "Betriebliche Arbeitsleistung (Tsd. AKE)",
+    "Arbeitskräftegruppen Größenklassen d. landwirtschaftl. genutzten Fläche"
+  ],
+  "footnotes": [
+    "______________",
+    "AKE = Arbeitskräfteeinheiten",
+    "1997:",
+    "Größenklassen der landwirtschaftlich genutzten Fläche:",
+    "Der Wert für die nicht aufgeführte Größenklasse",
+    "\"1 bis unter 5 ha\" ist im \"Insgesamt\" enthalten.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 14:38:14"
+  ],
+  "data": {
+    "2007": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 2007,
+        "Familienarbeitskräfte insgesamt": 2007,
+        "Ständige familienfremde Arbeitskräfte": 2007,
+        "Nichtständige familienfremde Arbeitskräfte": 2007
+      }
+    },
+    "Einzelunternehmen | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.6,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.3,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.5,
+        "Familienarbeitskräfte insgesamt": 0.4,
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.3,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.4,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.3,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.4,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.9,
+        "Familienarbeitskräfte insgesamt": 0.6,
+        "Ständige familienfremde Arbeitskräfte": 0.3,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Einzelunternehmen | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 3.5,
+        "Familienarbeitskräfte insgesamt": 2.6,
+        "Ständige familienfremde Arbeitskräfte": 0.8,
+        "Nichtständige familienfremde Arbeitskräfte": 0.2
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.6,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.3,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": 0.1,
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": 0.1,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": 0.1,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": 0.1,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.3,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.9,
+        "Familienarbeitskräfte insgesamt": 0.6,
+        "Ständige familienfremde Arbeitskräfte": 0.3,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Einzelunternehmen, Haupterwerb | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 2.6,
+        "Familienarbeitskräfte insgesamt": 1.7,
+        "Ständige familienfremde Arbeitskräfte": 0.7,
+        "Nichtständige familienfremde Arbeitskräfte": 0.2
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": 0.0,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.3,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": 0.1,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": 0.0,
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": 0.0,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": 0.0,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Einzelunternehmen, Nebenerwerb | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.9,
+        "Familienarbeitskräfte insgesamt": 0.9,
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Personengesellschaften | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Personengesellschaften | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.2,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Personengesellschaften | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Personengesellschaften | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.0,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Personengesellschaften | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 1.8,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 1.6,
+        "Nichtständige familienfremde Arbeitskräfte": 0.2
+      }
+    },
+    "Personengesellschaften | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 2.2,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 2.0,
+        "Nichtständige familienfremde Arbeitskräfte": 0.2
+      }
+    },
+    "Juristische Personen | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Juristische Personen | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Juristische Personen | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.4,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.4,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.2,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Juristische Personen | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.1,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Juristische Personen | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 9.8,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 9.5,
+        "Nichtständige familienfremde Arbeitskräfte": 0.3
+      }
+    },
+    "Juristische Personen | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 10.9,
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": 10.4,
+        "Nichtständige familienfremde Arbeitskräfte": 0.5
+      }
+    },
+    "Insgesamt | unter 1 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Insgesamt | 1 bis unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "-",
+        "Familienarbeitskräfte insgesamt": "-",
+        "Ständige familienfremde Arbeitskräfte": "-",
+        "Nichtständige familienfremde Arbeitskräfte": "-"
+      }
+    },
+    "Insgesamt | unter 2 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 1.2,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.8,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Insgesamt | 2 bis unter 5 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.6,
+        "Familienarbeitskräfte insgesamt": 0.4,
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Insgesamt | 5 bis unter 10 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.5,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.2,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Insgesamt | 10 bis unter 20 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.5,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.2,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Insgesamt | 20 bis unter 30 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.3,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.0
+      }
+    },
+    "Insgesamt | 30 bis unter 50 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.4,
+        "Familienarbeitskräfte insgesamt": 0.2,
+        "Ständige familienfremde Arbeitskräfte": 0.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Insgesamt | 50 bis unter 100 ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 0.6,
+        "Familienarbeitskräfte insgesamt": 0.3,
+        "Ständige familienfremde Arbeitskräfte": 0.2,
+        "Nichtständige familienfremde Arbeitskräfte": 0.1
+      }
+    },
+    "Insgesamt | 100 und mehr ha": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 12.6,
+        "Familienarbeitskräfte insgesamt": 0.6,
+        "Ständige familienfremde Arbeitskräfte": 11.4,
+        "Nichtständige familienfremde Arbeitskräfte": 0.6
+      }
+    },
+    "Insgesamt | Insgesamt": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": 16.6,
+        "Familienarbeitskräfte insgesamt": 2.6,
+        "Ständige familienfremde Arbeitskräfte": 13.1,
+        "Nichtständige familienfremde Arbeitskräfte": 0.9
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Arbeitskräftegruppen": {
+        "Arbeitskräfte insgesamt": "<value>",
+        "Familienarbeitskräfte insgesamt": "<value>",
+        "Ständige familienfremde Arbeitskräfte": "<value>",
+        "Nichtständige familienfremde Arbeitskräfte": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 67,
+      "sampled_headers": [
+        "2007",
+        "Einzelunternehmen | unter 1 ha",
+        "Einzelunternehmen | 1 bis unter 2 ha",
+        "Einzelunternehmen | unter 2 ha",
+        "Einzelunternehmen | 2 bis unter 5 ha",
+        "Einzelunternehmen | 5 bis unter 10 ha",
+        "Einzelunternehmen | 10 bis unter 20 ha",
+        "Einzelunternehmen | 20 bis unter 30 ha",
+        "Einzelunternehmen | 30 bis unter 50 ha",
+        "Einzelunternehmen | 50 bis unter 100 ha",
+        "Einzelunternehmen | 100 und mehr ha",
+        "Einzelunternehmen | Insgesamt",
+        "Einzelunternehmen, Haupterwerb | unter 1 ha",
+        "Einzelunternehmen, Haupterwerb | 1 bis unter 2 ha",
+        "Einzelunternehmen, Haupterwerb | unter 2 ha",
+        "Einzelunternehmen, Haupterwerb | 2 bis unter 5 ha",
+        "Einzelunternehmen, Haupterwerb | 5 bis unter 10 ha",
+        "Einzelunternehmen, Haupterwerb | 10 bis unter 20 ha",
+        "Einzelunternehmen, Haupterwerb | 20 bis unter 30 ha",
+        "Einzelunternehmen, Haupterwerb | 30 bis unter 50 ha",
+        "Einzelunternehmen, Haupterwerb | 50 bis unter 100 ha",
+        "Einzelunternehmen, Haupterwerb | 100 und mehr ha",
+        "Einzelunternehmen, Haupterwerb | Insgesamt",
+        "Einzelunternehmen, Nebenerwerb | unter 1 ha",
+        "Einzelunternehmen, Nebenerwerb | 1 bis unter 2 ha",
+        "Einzelunternehmen, Nebenerwerb | unter 2 ha",
+        "Einzelunternehmen, Nebenerwerb | 2 bis unter 5 ha",
+        "Einzelunternehmen, Nebenerwerb | 5 bis unter 10 ha",
+        "Einzelunternehmen, Nebenerwerb | 10 bis unter 20 ha",
+        "Einzelunternehmen, Nebenerwerb | 20 bis unter 30 ha",
+        "Einzelunternehmen, Nebenerwerb | 30 bis unter 50 ha",
+        "Einzelunternehmen, Nebenerwerb | 50 bis unter 100 ha",
+        "Einzelunternehmen, Nebenerwerb | 100 und mehr ha",
+        "Einzelunternehmen, Nebenerwerb | Insgesamt",
+        "Personengesellschaften | unter 1 ha",
+        "Personengesellschaften | 1 bis unter 2 ha",
+        "Personengesellschaften | unter 2 ha",
+        "Personengesellschaften | 2 bis unter 5 ha",
+        "Personengesellschaften | 5 bis unter 10 ha",
+        "Personengesellschaften | 10 bis unter 20 ha",
+        "Personengesellschaften | 20 bis unter 30 ha",
+        "Personengesellschaften | 30 bis unter 50 ha",
+        "Personengesellschaften | 50 bis unter 100 ha",
+        "Personengesellschaften | 100 und mehr ha",
+        "Personengesellschaften | Insgesamt",
+        "Juristische Personen | unter 1 ha",
+        "Juristische Personen | 1 bis unter 2 ha",
+        "Juristische Personen | unter 2 ha",
+        "Juristische Personen | 2 bis unter 5 ha",
+        "Juristische Personen | 5 bis unter 10 ha"
+      ]
+    },
+    "example_access_paths": [
+      "data['2007']['Arbeitskräftegruppen']['Arbeitskräfte insgesamt']",
+      "data['Einzelunternehmen, Nebenerwerb | Insgesamt']['Arbeitskräftegruppen']['Ständige familienfremde Arbeitskräfte']",
+      "data['Insgesamt | Insgesamt']['Arbeitskräftegruppen']['Nichtständige familienfremde Arbeitskräfte']"
+    ]
+  }
+}

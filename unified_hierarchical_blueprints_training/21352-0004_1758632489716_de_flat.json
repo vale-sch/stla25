@@ -1,0 +1,236 @@
+{
+  "file_name": "21352-0004_1758632489716_de_flat.csv",
+  "sheet_name": "21352-0004_1758632489716_de_flat",
+  "title": [
+    "Statistik der Promovierenden",
+    "Deutschland insgesamt: Deutschland",
+    "Stichtag: 01.12.2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Außerhalb der Studienbereichsgliederung": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 33.0
+        }
+      },
+      "Geisteswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 35.0
+        }
+      },
+      "Humanmedizin/Gesundheitswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 29.0
+        }
+      },
+      "Ingenieurwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 31.0
+        }
+      },
+      "Kunst, Kunstwissenschaft": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 37.0
+        }
+      },
+      "Mathematik, Naturwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 29.0
+        }
+      },
+      "Rechts-, Wirtschafts- und Sozialwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Sport": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 34.0
+        }
+      }
+    },
+    "männlich": {
+      "Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 33.0
+        }
+      },
+      "Außerhalb der Studienbereichsgliederung": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 34.0
+        }
+      },
+      "Geisteswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 36.0
+        }
+      },
+      "Humanmedizin/Gesundheitswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 30.0
+        }
+      },
+      "Ingenieurwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 31.0
+        }
+      },
+      "Kunst, Kunstwissenschaft": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 38.0
+        }
+      },
+      "Mathematik, Naturwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 29.0
+        }
+      },
+      "Rechts-, Wirtschafts- und Sozialwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 33.0
+        }
+      },
+      "Sport": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 35.0
+        }
+      }
+    },
+    "weiblich": {
+      "Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Außerhalb der Studienbereichsgliederung": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Geisteswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 35.0
+        }
+      },
+      "Humanmedizin/Gesundheitswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 29.0
+        }
+      },
+      "Ingenieurwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 31.0
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 31.0
+        }
+      },
+      "Kunst, Kunstwissenschaft": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 37.0
+        }
+      },
+      "Mathematik, Naturwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 29.0
+        }
+      },
+      "Rechts-, Wirtschafts- und Sozialwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      },
+      "Sport": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": 32.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Außerhalb der Studienbereichsgliederung": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Geisteswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Humanmedizin/Gesundheitswissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Ingenieurwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Kunst, Kunstwissenschaft": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Mathematik, Naturwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Rechts-, Wirtschafts- und Sozialwissenschaften": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      },
+      "Sport": {
+        "Durchschnittsalter der Promovierenden": {
+          "Jahre": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Agrar-, Forst- u.Ernährungswiss., Veterinärmedizin']['Durchschnittsalter der Promovierenden']['Jahre']",
+      "data['männlich']['Insgesamt']['Durchschnittsalter der Promovierenden']['Jahre']",
+      "data['weiblich']['Sport']['Durchschnittsalter der Promovierenden']['Jahre']"
+    ]
+  }
+}

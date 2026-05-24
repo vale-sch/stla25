@@ -1,0 +1,146 @@
+{
+  "file_name": "21521-0002.xlsx",
+  "sheet_name": "21521-0002",
+  "title": [
+    "Betriebliche Weiterbildung in Unternehmen: Deutschland, Jahre, Weiterbildungsangebot, Beschäftigtengrößenklassen",
+    "Europ. Erheb. über betriebl. Weiterbildung (CVTS)",
+    "Deutschland",
+    "Betriebliche Weiterbildung in Unternehmen (Prozent)",
+    "Jahr Beschäftigtengrößenklassen Weiterbildungsangebot"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:32:28"
+  ],
+  "data": {
+    "2020": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 2020,
+        "Lehrveranstaltungen": 2020,
+        "Weiterbildung am Arbeitsplatz": 2020,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 2020,
+        "Informationsveranstaltungen": 2020,
+        "Lern- und Qualitätszirkel": 2020,
+        "Selbstgesteuertes Lernen": 2020,
+        "Unternehmen ohne Weiterbildung": 2020
+      }
+    },
+    "2020 | 10-19 Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 69.4,
+        "Lehrveranstaltungen": 56.6,
+        "Weiterbildung am Arbeitsplatz": 50.0,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 4.8,
+        "Informationsveranstaltungen": 45.8,
+        "Lern- und Qualitätszirkel": 12.9,
+        "Selbstgesteuertes Lernen": 34.3,
+        "Unternehmen ohne Weiterbildung": 30.6
+      }
+    },
+    "2020 | 20-49 Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 78.7,
+        "Lehrveranstaltungen": 62.8,
+        "Weiterbildung am Arbeitsplatz": 62.2,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 11.9,
+        "Informationsveranstaltungen": 49.7,
+        "Lern- und Qualitätszirkel": 15.2,
+        "Selbstgesteuertes Lernen": 37.6,
+        "Unternehmen ohne Weiterbildung": 21.3
+      }
+    },
+    "2020 | 50-249 Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 87.0,
+        "Lehrveranstaltungen": 71.6,
+        "Weiterbildung am Arbeitsplatz": 74.2,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 13.2,
+        "Informationsveranstaltungen": 55.2,
+        "Lern- und Qualitätszirkel": 21.7,
+        "Selbstgesteuertes Lernen": 56.6,
+        "Unternehmen ohne Weiterbildung": 13.0
+      }
+    },
+    "2020 | 250-499 Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 93.5,
+        "Lehrveranstaltungen": 90.4,
+        "Weiterbildung am Arbeitsplatz": 89.1,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 22.2,
+        "Informationsveranstaltungen": 75.0,
+        "Lern- und Qualitätszirkel": 35.3,
+        "Selbstgesteuertes Lernen": 73.1,
+        "Unternehmen ohne Weiterbildung": 6.5
+      }
+    },
+    "2020 | 500-999 Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 94.5,
+        "Lehrveranstaltungen": 91.3,
+        "Weiterbildung am Arbeitsplatz": 90.3,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 27.7,
+        "Informationsveranstaltungen": 78.5,
+        "Lern- und Qualitätszirkel": 35.9,
+        "Selbstgesteuertes Lernen": 73.2,
+        "Unternehmen ohne Weiterbildung": 5.5
+      }
+    },
+    "2020 | 1000 und mehr Beschäftigte": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 95.6,
+        "Lehrveranstaltungen": 95.1,
+        "Weiterbildung am Arbeitsplatz": 93.5,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 55.5,
+        "Informationsveranstaltungen": 72.3,
+        "Lern- und Qualitätszirkel": 45.7,
+        "Selbstgesteuertes Lernen": 88.5,
+        "Unternehmen ohne Weiterbildung": 4.4
+      }
+    },
+    "2020 | Insgesamt": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": 77.2,
+        "Lehrveranstaltungen": 63.2,
+        "Weiterbildung am Arbeitsplatz": 60.8,
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": 10.2,
+        "Informationsveranstaltungen": 50.3,
+        "Lern- und Qualitätszirkel": 16.5,
+        "Selbstgesteuertes Lernen": 41.7,
+        "Unternehmen ohne Weiterbildung": 22.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Weiterbildungsangebot": {
+        "Unternehmen mit Weiterbildung": "<value>",
+        "Lehrveranstaltungen": "<value>",
+        "Weiterbildung am Arbeitsplatz": "<value>",
+        "Job-Rotation, Austauschprog.,Abord.,Studienbesuche": "<value>",
+        "Informationsveranstaltungen": "<value>",
+        "Lern- und Qualitätszirkel": "<value>",
+        "Selbstgesteuertes Lernen": "<value>",
+        "Unternehmen ohne Weiterbildung": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 8,
+      "total_count": 8,
+      "sampled_headers": [
+        "2020",
+        "2020 | 10-19 Beschäftigte",
+        "2020 | 20-49 Beschäftigte",
+        "2020 | 50-249 Beschäftigte",
+        "2020 | 250-499 Beschäftigte",
+        "2020 | 500-999 Beschäftigte",
+        "2020 | 1000 und mehr Beschäftigte",
+        "2020 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2020']['Weiterbildungsangebot']['Unternehmen mit Weiterbildung']",
+      "data['2020 | 250-499 Beschäftigte']['Weiterbildungsangebot']['Informationsveranstaltungen']",
+      "data['2020 | Insgesamt']['Weiterbildungsangebot']['Unternehmen ohne Weiterbildung']"
+    ]
+  }
+}

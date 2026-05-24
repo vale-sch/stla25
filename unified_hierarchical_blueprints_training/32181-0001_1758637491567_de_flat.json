@@ -1,0 +1,181 @@
+{
+  "file_name": "32181-0001_1758637491567_de_flat.csv",
+  "sheet_name": "32181-0001_1758637491567_de_flat",
+  "title": [
+    "Erh. systembeteiligungspflichtiger Verpackungen",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2022": {
+      "Aluminium": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 44.459
+        }
+      },
+      "Eisenmetalle": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 265.023
+        }
+      },
+      "Getränkekartonverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 157.217
+        }
+      },
+      "Glas": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 2382.718
+        }
+      },
+      "Insgesamt": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 6452.034
+        }
+      },
+      "Kunststoffe": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 1093.378
+        }
+      },
+      "Leichtverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 1794.029
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 2233.136
+        }
+      },
+      "Sonstige Materialien": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 42.151
+        }
+      },
+      "Sonstige Verbundverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 233.951
+        }
+      }
+    },
+    "2023": {
+      "Aluminium": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 41.7
+        }
+      },
+      "Eisenmetalle": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 242.819
+        }
+      },
+      "Getränkekartonverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 156.259
+        }
+      },
+      "Glas": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 2272.922
+        }
+      },
+      "Insgesamt": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 6175.438
+        }
+      },
+      "Kunststoffe": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 1066.51
+        }
+      },
+      "Leichtverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 1742.727
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 2118.448
+        }
+      },
+      "Sonstige Materialien": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 41.341
+        }
+      },
+      "Sonstige Verbundverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": 235.439
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aluminium": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Eisenmetalle": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Getränkekartonverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Glas": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Kunststoffe": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Leichtverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Papier, Pappe, Karton": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Sonstige Materialien": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      },
+      "Sonstige Verbundverpackungen": {
+        "Erstmals in Verkehr gebrachte Verpackungen": {
+          "1000 t": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 2,
+      "total_count": 2,
+      "sampled_headers": [
+        "2022",
+        "2023"
+      ]
+    },
+    "example_access_paths": [
+      "data['2022']['Aluminium']['Erstmals in Verkehr gebrachte Verpackungen']['1000 t']",
+      "data['2023']['Kunststoffe']['Erstmals in Verkehr gebrachte Verpackungen']['1000 t']"
+    ]
+  }
+}

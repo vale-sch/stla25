@@ -1,0 +1,580 @@
+{
+  "file_name": "32221-0001.xlsx",
+  "sheet_name": "32221-0001",
+  "title": [
+    "Wasseraufkommen, Betriebe mit Wasseraufkommen: Bundesländer, Jahre (bis 2019), Wassergewinnung und -bezug",
+    "Erh. nichtöff. Wasserversorgung,Abwasserentsorgung",
+    "Jahr Bundesländer Wassergewinnung und -bezug",
+    "Eigengewinnung Fremdbezug Insgesamt Jahr Bundesländer",
+    "Betriebe mit Wasseraufkommen Jahr Bundesländer Wasseraufkommen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:33:26"
+  ],
+  "data": {
+    "2019": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2019
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2019
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2019
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2019
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2019
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2019
+          }
+        }
+      }
+    },
+    "2019 | Baden-Württemberg": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2664346.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1875.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 67099.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1771.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2731445.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2520.0
+          }
+        }
+      }
+    },
+    "2019 | Bayern": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1853311.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1422.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 207121.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1744.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2060433.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2162.0
+          }
+        }
+      }
+    },
+    "2019 | Berlin": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 196681.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 70.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 11456.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 202.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 208138.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 209.0
+          }
+        }
+      }
+    },
+    "2019 | Brandenburg": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 450691.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 311.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 55027.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 298.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 505718.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 423.0
+          }
+        }
+      }
+    },
+    "2019 | Bremen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 743761.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 51.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 10652.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 110.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 754412.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 111.0
+          }
+        }
+      }
+    },
+    "2019 | Hamburg": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 348483.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 137.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 11079.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 194.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 359561.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 246.0
+          }
+        }
+      }
+    },
+    "2019 | Hessen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 688820.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 288.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 136223.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 435.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 825043.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 511.0
+          }
+        }
+      }
+    },
+    "2019 | Mecklenburg-Vorpommern": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 80531.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 748.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 28562.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 723.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 109093.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1072.0
+          }
+        }
+      }
+    },
+    "2019 | Niedersachsen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1053763.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1644.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 143320.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1252.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1197084.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2181.0
+          }
+        }
+      }
+    },
+    "2019 | Nordrhein-Westfalen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2835881.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1737.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1194342.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 1964.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 4030224.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 2597.0
+          }
+        }
+      }
+    },
+    "2019 | Rheinland-Pfalz": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1717161.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 635.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 76337.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 811.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 1793498.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 997.0
+          }
+        }
+      }
+    },
+    "2019 | Saarland": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 43083.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 116.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 10071.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 168.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 53154.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 197.0
+          }
+        }
+      }
+    },
+    "2019 | Sachsen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 324000.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 508.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 44336.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 718.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 368335.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 827.0
+          }
+        }
+      }
+    },
+    "2019 | Sachsen-Anhalt": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 266167.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 525.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 105388.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 604.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 371554.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 767.0
+          }
+        }
+      }
+    },
+    "2019 | Schleswig-Holstein": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2037121.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 512.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 31141.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 394.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2068261.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 679.0
+          }
+        }
+      }
+    },
+    "2019 | Thüringen": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 57236.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 214.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 13867.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 334.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 71103.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 384.0
+          }
+        }
+      }
+    },
+    "2019 | Insgesamt": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": 15361035.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 10793.0
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": 2146021.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 11722.0
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": 17507057.0
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": 15883.0
+          }
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Wassergewinnung und -bezug": {
+        "Eigengewinnung": {
+          "Wasseraufkommen": {
+            "1000 cbm": "<value>"
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Fremdbezug": {
+          "Wasseraufkommen": {
+            "1000 cbm": "<value>"
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": "<value>"
+          }
+        },
+        "Insgesamt": {
+          "Wasseraufkommen": {
+            "1000 cbm": "<value>"
+          },
+          "Betriebe mit Wasseraufkommen": {
+            "Anzahl": "<value>"
+          }
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 18,
+      "total_count": 18,
+      "sampled_headers": [
+        "2019",
+        "2019 | Baden-Württemberg",
+        "2019 | Bayern",
+        "2019 | Berlin",
+        "2019 | Brandenburg",
+        "2019 | Bremen",
+        "2019 | Hamburg",
+        "2019 | Hessen",
+        "2019 | Mecklenburg-Vorpommern",
+        "2019 | Niedersachsen",
+        "2019 | Nordrhein-Westfalen",
+        "2019 | Rheinland-Pfalz",
+        "2019 | Saarland",
+        "2019 | Sachsen",
+        "2019 | Sachsen-Anhalt",
+        "2019 | Schleswig-Holstein",
+        "2019 | Thüringen",
+        "2019 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2019']['Wassergewinnung und -bezug']['Eigengewinnung']['Wasseraufkommen']['1000 cbm']",
+      "data['2019 | Niedersachsen']['Wassergewinnung und -bezug']['Fremdbezug']['Betriebe mit Wasseraufkommen']['Anzahl']",
+      "data['2019 | Insgesamt']['Wassergewinnung und -bezug']['Insgesamt']['Betriebe mit Wasseraufkommen']['Anzahl']"
+    ]
+  }
+}

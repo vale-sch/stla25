@@ -1,0 +1,221 @@
+{
+  "file_name": "22631-0002_1758633965869_de_flat.csv",
+  "sheet_name": "22631-0002_1758633965869_de_flat",
+  "title": [
+    "Statistik der gesetzlichen Unfallversicherung",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2008": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10533
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14657
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14723
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 4125
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 18360
+      }
+    },
+    "2009": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10225
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14027
+      },
+      "Einnahmen": {
+        "Mill. EUR": 13924
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3802
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 18267
+      }
+    },
+    "2010": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10472
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14401
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14498
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3929
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 18547
+      }
+    },
+    "2011": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10590
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14323
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14362
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3733
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 19109
+      }
+    },
+    "2012": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10723
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14564
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14605
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3841
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 19542
+      }
+    },
+    "2013": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 10884
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14675
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14652
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3791
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 19830
+      }
+    },
+    "2014": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 11082
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14758
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14776
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3676
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 20278
+      }
+    },
+    "2015": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 11293
+      },
+      "Ausgaben": {
+        "Mill. EUR": 14989
+      },
+      "Einnahmen": {
+        "Mill. EUR": 14976
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3696
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 20572
+      }
+    },
+    "2016": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 11633
+      },
+      "Ausgaben": {
+        "Mill. EUR": 15479
+      },
+      "Einnahmen": {
+        "Mill. EUR": 15568
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 3846
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 20842
+      }
+    },
+    "2017": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": 11888
+      },
+      "Ausgaben": {
+        "Mill. EUR": 16142
+      },
+      "Einnahmen": {
+        "Mill. EUR": 16079
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": 4254
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": 20879
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Aufwendungen für Leistungen": {
+        "Mill. EUR": "<value>"
+      },
+      "Ausgaben": {
+        "Mill. EUR": "<value>"
+      },
+      "Einnahmen": {
+        "Mill. EUR": "<value>"
+      },
+      "Sonstige Ausgaben": {
+        "Mill. EUR": "<value>"
+      },
+      "Vermögen am Jahresende": {
+        "Mill. EUR": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ]
+    },
+    "example_access_paths": [
+      "data['2008']['Aufwendungen für Leistungen']['Mill. EUR']",
+      "data['2013']['Einnahmen']['Mill. EUR']",
+      "data['2017']['Vermögen am Jahresende']['Mill. EUR']"
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "file_name": "41232-0001.xlsx",
+  "sheet_name": "41232-0001",
+  "title": [
+    "Betriebe mit Strauchbeerenanbau, Anbaufläche, Erntemenge: Deutschland, Jahre",
+    "Erhebung über Strauchbeeren",
+    "Deutschland",
+    "Anbaufläche Betriebe mit Strauchbeerenanbau Erntemenge Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:34:44"
+  ],
+  "data": {
+    "2012": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1240.0
+      },
+      "Anbaufläche": {
+        "ha": 6838.9
+      },
+      "Erntemenge": {
+        "t": 27962.6
+      }
+    },
+    "2013": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1276.0
+      },
+      "Anbaufläche": {
+        "ha": 7302.87
+      },
+      "Erntemenge": {
+        "t": 32610.4
+      }
+    },
+    "2014": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1287.0
+      },
+      "Anbaufläche": {
+        "ha": 7716.27
+      },
+      "Erntemenge": {
+        "t": 35577.4
+      }
+    },
+    "2015": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1306.0
+      },
+      "Anbaufläche": {
+        "ha": 8119.2
+      },
+      "Erntemenge": {
+        "t": 37454.3
+      }
+    },
+    "2016": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1285.0
+      },
+      "Anbaufläche": {
+        "ha": 8458.61
+      },
+      "Erntemenge": {
+        "t": 36094.8
+      }
+    },
+    "2017": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1303.0
+      },
+      "Anbaufläche": {
+        "ha": 8867.5
+      },
+      "Erntemenge": {
+        "t": 40083.5
+      }
+    },
+    "2018": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1298.0
+      },
+      "Anbaufläche": {
+        "ha": 9205.47
+      },
+      "Erntemenge": {
+        "t": 43020.1
+      }
+    },
+    "2019": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1304.0
+      },
+      "Anbaufläche": {
+        "ha": 9310.3
+      },
+      "Erntemenge": {
+        "t": 39325.8
+      }
+    },
+    "2020": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1291.0
+      },
+      "Anbaufläche": {
+        "ha": 9384.7
+      },
+      "Erntemenge": {
+        "t": 35829.6
+      }
+    },
+    "2021": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1312.0
+      },
+      "Anbaufläche": {
+        "ha": 9440.19
+      },
+      "Erntemenge": {
+        "t": 45561.5
+      }
+    },
+    "2022": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1290.0
+      },
+      "Anbaufläche": {
+        "ha": 9342.84
+      },
+      "Erntemenge": {
+        "t": 43043.9
+      }
+    },
+    "2023": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1263.0
+      },
+      "Anbaufläche": {
+        "ha": 9288.82
+      },
+      "Erntemenge": {
+        "t": 41434.1
+      }
+    },
+    "2024": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": 1204.0
+      },
+      "Anbaufläche": {
+        "ha": 9197.21
+      },
+      "Erntemenge": {
+        "t": 37044.8
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Strauchbeerenanbau": {
+        "Anzahl": "<value>"
+      },
+      "Anbaufläche": {
+        "ha": "<value>"
+      },
+      "Erntemenge": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2012']['Betriebe mit Strauchbeerenanbau']['Anzahl']",
+      "data['2018']['Anbaufläche']['ha']",
+      "data['2024']['Erntemenge']['t']"
+    ]
+  }
+}

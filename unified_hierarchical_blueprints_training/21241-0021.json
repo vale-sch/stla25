@@ -1,0 +1,164 @@
+{
+  "file_name": "21241-0021.xlsx",
+  "sheet_name": "21241-0021",
+  "title": [
+    "Auszubildende in Pflegeberufen mit neu abgeschlossenem Ausbildungsvertrag: Bundesländer, Stichtag, Geschlecht",
+    "Pflegeausbildungsstatistik",
+    "Auszubildende m.neu abgeschloss.Ausbildungsvertrag (Anzahl)",
+    "Geschlecht Stichtag Bundesländer"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:39:15"
+  ],
+  "data": {
+    "31.12.2024 | Baden-Württemberg": {
+      "Geschlecht": {
+        "männlich": 1917.0,
+        "weiblich": 5334.0,
+        "Insgesamt": 7251.0
+      }
+    },
+    "31.12.2024 | Bayern": {
+      "Geschlecht": {
+        "männlich": 1650.0,
+        "weiblich": 5319.0,
+        "Insgesamt": 6969.0
+      }
+    },
+    "31.12.2024 | Berlin": {
+      "Geschlecht": {
+        "männlich": 696.0,
+        "weiblich": 1623.0,
+        "Insgesamt": 2319.0
+      }
+    },
+    "31.12.2024 | Brandenburg": {
+      "Geschlecht": {
+        "männlich": 447.0,
+        "weiblich": 1182.0,
+        "Insgesamt": 1629.0
+      }
+    },
+    "31.12.2024 | Bremen": {
+      "Geschlecht": {
+        "männlich": 171.0,
+        "weiblich": 423.0,
+        "Insgesamt": 594.0
+      }
+    },
+    "31.12.2024 | Hamburg": {
+      "Geschlecht": {
+        "männlich": 357.0,
+        "weiblich": 960.0,
+        "Insgesamt": 1317.0
+      }
+    },
+    "31.12.2024 | Hessen": {
+      "Geschlecht": {
+        "männlich": 936.0,
+        "weiblich": 2658.0,
+        "Insgesamt": 3594.0
+      }
+    },
+    "31.12.2024 | Mecklenburg-Vorpommern": {
+      "Geschlecht": {
+        "männlich": 282.0,
+        "weiblich": 804.0,
+        "Insgesamt": 1086.0
+      }
+    },
+    "31.12.2024 | Niedersachsen": {
+      "Geschlecht": {
+        "männlich": 1641.0,
+        "weiblich": 4239.0,
+        "Insgesamt": 5880.0
+      }
+    },
+    "31.12.2024 | Nordrhein-Westfalen": {
+      "Geschlecht": {
+        "männlich": 4965.0,
+        "weiblich": 11973.0,
+        "Insgesamt": 16938.0
+      }
+    },
+    "31.12.2024 | Rheinland-Pfalz": {
+      "Geschlecht": {
+        "männlich": 579.0,
+        "weiblich": 1803.0,
+        "Insgesamt": 2382.0
+      }
+    },
+    "31.12.2024 | Saarland": {
+      "Geschlecht": {
+        "männlich": 279.0,
+        "weiblich": 648.0,
+        "Insgesamt": 927.0
+      }
+    },
+    "31.12.2024 | Sachsen": {
+      "Geschlecht": {
+        "männlich": 993.0,
+        "weiblich": 2607.0,
+        "Insgesamt": 3600.0
+      }
+    },
+    "31.12.2024 | Sachsen-Anhalt": {
+      "Geschlecht": {
+        "männlich": 375.0,
+        "weiblich": 1218.0,
+        "Insgesamt": 1593.0
+      }
+    },
+    "31.12.2024 | Schleswig-Holstein": {
+      "Geschlecht": {
+        "männlich": 450.0,
+        "weiblich": 1182.0,
+        "Insgesamt": 1632.0
+      }
+    },
+    "31.12.2024 | Thüringen": {
+      "Geschlecht": {
+        "männlich": 432.0,
+        "weiblich": 1251.0,
+        "Insgesamt": 1683.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "31.12.2024 | Baden-Württemberg",
+        "31.12.2024 | Bayern",
+        "31.12.2024 | Berlin",
+        "31.12.2024 | Brandenburg",
+        "31.12.2024 | Bremen",
+        "31.12.2024 | Hamburg",
+        "31.12.2024 | Hessen",
+        "31.12.2024 | Mecklenburg-Vorpommern",
+        "31.12.2024 | Niedersachsen",
+        "31.12.2024 | Nordrhein-Westfalen",
+        "31.12.2024 | Rheinland-Pfalz",
+        "31.12.2024 | Saarland",
+        "31.12.2024 | Sachsen",
+        "31.12.2024 | Sachsen-Anhalt",
+        "31.12.2024 | Schleswig-Holstein",
+        "31.12.2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Baden-Württemberg']['Geschlecht']['männlich']",
+      "data['31.12.2024 | Niedersachsen']['Geschlecht']['weiblich']",
+      "data['31.12.2024 | Thüringen']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

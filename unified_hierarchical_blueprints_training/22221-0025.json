@@ -1,0 +1,92 @@
+{
+  "file_name": "22221-0025.xlsx",
+  "sheet_name": "22221-0025",
+  "title": [
+    "Empfänger von besonderen Asylbewerberleistungen: Deutschland, Stichtag, Aufenthaltsrechtlicher Status",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger von besonderen Asylbewerberleistungen Stichtag Aufenthaltsrechtlicher Status"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:48:28"
+  ],
+  "data": {
+    "31.12.2024 | Aufenthaltsgestattung": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 174670.0
+      }
+    },
+    "31.12.2024 | Asylgesuch": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 13100.0
+      }
+    },
+    "31.12.2024 | Einreise über einen Flughafen": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 110.0
+      }
+    },
+    "31.12.2024 | Aufenthaltserlaubnis": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 8845.0
+      }
+    },
+    "31.12.2024 | Duldung": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 32375.0
+      }
+    },
+    "31.12.2024 | Vollziehbar zur Ausreise verpflichtet": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 5265.0
+      }
+    },
+    "31.12.2024 | Familienangehöriger": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 8100.0
+      }
+    },
+    "31.12.2024 | Folge- oder Zweitantrag": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 2205.0
+      }
+    },
+    "31.12.2024 | Ohne Angabe": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 7630.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": 252295.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Empfänger von besonderen Asylbewerberleistungen": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 10,
+      "total_count": 10,
+      "sampled_headers": [
+        "31.12.2024 | Aufenthaltsgestattung",
+        "31.12.2024 | Asylgesuch",
+        "31.12.2024 | Einreise über einen Flughafen",
+        "31.12.2024 | Aufenthaltserlaubnis",
+        "31.12.2024 | Duldung",
+        "31.12.2024 | Vollziehbar zur Ausreise verpflichtet",
+        "31.12.2024 | Familienangehöriger",
+        "31.12.2024 | Folge- oder Zweitantrag",
+        "31.12.2024 | Ohne Angabe",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | Aufenthaltsgestattung']['Empfänger von besonderen Asylbewerberleistungen']['Anzahl']"
+    ]
+  }
+}

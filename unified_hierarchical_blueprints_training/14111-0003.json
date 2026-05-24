@@ -1,0 +1,639 @@
+{
+  "file_name": "14111-0003.xlsx",
+  "sheet_name": "14111-0003",
+  "title": [
+    "Wahlberechtigte, Wähler, Wahlbeteiligung, Erststimmen, Zweitstimmen (Allgemeine Bundestagswahlstatistik): Bundesländer, Stichtag",
+    "Allgemeine Bundestagswahlstatistik",
+    "Anteil gültiger Erststimmen Anteil gültiger Zweitstimmen Anteil ungültiger Erststimmen Anteil ungültiger Zweitstimmen Gültige Erststimmen Gültige Zweitstimmen Stichtag Bundesländer Ungültige Erststimmen Ungültige Zweitstimmen Wahlberechtigte Wahlbeteiligung Wähler"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:57:49"
+  ],
+  "data": {
+    "23.02.2025 | Baden-Württemberg": {
+      "Wahlberechtigte": {
+        "Anzahl": 7653811.0
+      },
+      "Wähler": {
+        "Anzahl": 6382446.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 83.4
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 6332714.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.2
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 6349998.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.5
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 49732.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.8
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 32448.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.5
+      }
+    },
+    "23.02.2025 | Bayern": {
+      "Wahlberechtigte": {
+        "Anzahl": 9481659.0
+      },
+      "Wähler": {
+        "Anzahl": 7996557.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 84.3
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 7949200.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.4
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 7972054.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.7
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 47357.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.6
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 24503.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.3
+      }
+    },
+    "23.02.2025 | Berlin": {
+      "Wahlberechtigte": {
+        "Anzahl": 2442042.0
+      },
+      "Wähler": {
+        "Anzahl": 1961177.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 80.3
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1942638.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.1
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1949533.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.4
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 18539.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.9
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 11644.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.6
+      }
+    },
+    "23.02.2025 | Brandenburg": {
+      "Wahlberechtigte": {
+        "Anzahl": 2033539.0
+      },
+      "Wähler": {
+        "Anzahl": 1658681.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 81.6
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1642193.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.0
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1647338.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.3
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 16488.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.0
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 11343.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.7
+      }
+    },
+    "23.02.2025 | Bremen": {
+      "Wahlberechtigte": {
+        "Anzahl": 450564.0
+      },
+      "Wähler": {
+        "Anzahl": 350366.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 77.8
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 347080.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.1
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 348256.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.4
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 3286.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.9
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 2110.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.6
+      }
+    },
+    "23.02.2025 | Hamburg": {
+      "Wahlberechtigte": {
+        "Anzahl": 1299289.0
+      },
+      "Wähler": {
+        "Anzahl": 1050805.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 80.9
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1042298.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.2
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1045620.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.5
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 8507.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.8
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 5185.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.5
+      }
+    },
+    "23.02.2025 | Hessen": {
+      "Wahlberechtigte": {
+        "Anzahl": 4341919.0
+      },
+      "Wähler": {
+        "Anzahl": 3608634.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 83.1
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 3572832.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.0
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 3580834.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.2
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 35802.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.0
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 27800.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.8
+      }
+    },
+    "23.02.2025 | Mecklenburg-Vorpommern": {
+      "Wahlberechtigte": {
+        "Anzahl": 1294729.0
+      },
+      "Wähler": {
+        "Anzahl": 1029038.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 79.5
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1017723.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 98.9
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1021242.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.2
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 11315.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.1
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 7796.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.8
+      }
+    },
+    "23.02.2025 | Niedersachsen": {
+      "Wahlberechtigte": {
+        "Anzahl": 6043412.0
+      },
+      "Wähler": {
+        "Anzahl": 5041312.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 83.4
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 5005215.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.3
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 5015336.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.5
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 36097.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.7
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 25976.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.5
+      }
+    },
+    "23.02.2025 | Nordrhein-Westfalen": {
+      "Wahlberechtigte": {
+        "Anzahl": 12884209.0
+      },
+      "Wähler": {
+        "Anzahl": 10587740.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 82.2
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 10490429.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.1
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 10526134.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.4
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 97311.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.9
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 61606.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.6
+      }
+    },
+    "23.02.2025 | Rheinland-Pfalz": {
+      "Wahlberechtigte": {
+        "Anzahl": 3014482.0
+      },
+      "Wähler": {
+        "Anzahl": 2500548.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 83.0
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 2473051.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 98.9
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 2482358.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.3
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 27497.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.1
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 18190.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.7
+      }
+    },
+    "23.02.2025 | Saarland": {
+      "Wahlberechtigte": {
+        "Anzahl": 734204.0
+      },
+      "Wähler": {
+        "Anzahl": 605293.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 82.4
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 597242.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 98.7
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 599723.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.1
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 8051.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.3
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 5570.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.9
+      }
+    },
+    "23.02.2025 | Sachsen": {
+      "Wahlberechtigte": {
+        "Anzahl": 3186780.0
+      },
+      "Wähler": {
+        "Anzahl": 2584777.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 81.1
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 2562775.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.1
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 2569572.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.4
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 22002.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.9
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 15205.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.6
+      }
+    },
+    "23.02.2025 | Sachsen-Anhalt": {
+      "Wahlberechtigte": {
+        "Anzahl": 1734719.0
+      },
+      "Wähler": {
+        "Anzahl": 1347837.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 77.7
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1330544.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 98.7
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1337349.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.2
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 17293.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 1.3
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 10488.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.8
+      }
+    },
+    "23.02.2025 | Schleswig-Holstein": {
+      "Wahlberechtigte": {
+        "Anzahl": 2262811.0
+      },
+      "Wähler": {
+        "Anzahl": 1889968.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 83.5
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1876229.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.3
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1880005.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.5
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 13739.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.7
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 9963.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.5
+      }
+    },
+    "23.02.2025 | Thüringen": {
+      "Wahlberechtigte": {
+        "Anzahl": 1652462.0
+      },
+      "Wähler": {
+        "Anzahl": 1333474.0
+      },
+      "Wahlbeteiligung": {
+        "Prozent": 80.7
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": 1323226.0
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": 99.2
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": 1324160.0
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": 99.3
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": 10248.0
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": 0.8
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": 9314.0
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": 0.7
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Wahlberechtigte": {
+        "Anzahl": "<value>"
+      },
+      "Wähler": {
+        "Anzahl": "<value>"
+      },
+      "Wahlbeteiligung": {
+        "Prozent": "<value>"
+      },
+      "Gültige Erststimmen": {
+        "Anzahl": "<value>"
+      },
+      "Anteil gültiger Erststimmen": {
+        "Prozent": "<value>"
+      },
+      "Gültige Zweitstimmen": {
+        "Anzahl": "<value>"
+      },
+      "Anteil gültiger Zweitstimmen": {
+        "Prozent": "<value>"
+      },
+      "Ungültige Erststimmen": {
+        "Anzahl": "<value>"
+      },
+      "Anteil ungültiger Erststimmen": {
+        "Prozent": "<value>"
+      },
+      "Ungültige Zweitstimmen": {
+        "Anzahl": "<value>"
+      },
+      "Anteil ungültiger Zweitstimmen": {
+        "Prozent": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "23.02.2025 | Baden-Württemberg",
+        "23.02.2025 | Bayern",
+        "23.02.2025 | Berlin",
+        "23.02.2025 | Brandenburg",
+        "23.02.2025 | Bremen",
+        "23.02.2025 | Hamburg",
+        "23.02.2025 | Hessen",
+        "23.02.2025 | Mecklenburg-Vorpommern",
+        "23.02.2025 | Niedersachsen",
+        "23.02.2025 | Nordrhein-Westfalen",
+        "23.02.2025 | Rheinland-Pfalz",
+        "23.02.2025 | Saarland",
+        "23.02.2025 | Sachsen",
+        "23.02.2025 | Sachsen-Anhalt",
+        "23.02.2025 | Schleswig-Holstein",
+        "23.02.2025 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['23.02.2025 | Baden-Württemberg']['Wahlberechtigte']['Anzahl']",
+      "data['23.02.2025 | Niedersachsen']['Gültige Zweitstimmen']['Anzahl']",
+      "data['23.02.2025 | Thüringen']['Anteil ungültiger Zweitstimmen']['Prozent']"
+    ]
+  }
+}

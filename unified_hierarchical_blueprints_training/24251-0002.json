@@ -1,0 +1,82 @@
+{
+  "file_name": "24251-0002.xlsx",
+  "sheet_name": "24251-0002",
+  "title": [
+    "Hauptverfahren vor dem Verwaltungsgericht: Deutschland, Jahre, Stand der Erledigung",
+    "Statistik in der Verwaltungsgerichtsbarkeit",
+    "Deutschland",
+    "Hauptverfahren vor dem Verwaltungsgericht (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:44"
+  ],
+  "data": {
+    "Anhängige Verfahren zu Jahresbeginn": {
+      "2018": 338075.0,
+      "2019": 316585.0,
+      "2020": 278934.0,
+      "2021": 243062.0,
+      "2022": 225186.0,
+      "2023": 202857.0
+    },
+    "Neuzugänge (ohne Abgaben innerhalb des Gerichts)": {
+      "2018": 199170.0,
+      "2019": 170379.0,
+      "2020": 150041.0,
+      "2021": 153720.0,
+      "2022": 145155.0,
+      "2023": 156022.0
+    },
+    "Abgaben innerhalb des Gerichts": {
+      "2018": 108160.0,
+      "2019": 35207.0,
+      "2020": 22971.0,
+      "2021": 25656.0,
+      "2022": 23010.0,
+      "2023": 21089.0
+    },
+    "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)": {
+      "2018": 220802.0,
+      "2019": 208155.0,
+      "2020": 186020.0,
+      "2021": 171777.0,
+      "2022": 167600.0,
+      "2023": 163498.0
+    },
+    "Anhängige Verfahren am Jahresende": {
+      "2018": 316576.0,
+      "2019": 278942.0,
+      "2020": 243052.0,
+      "2021": 225162.0,
+      "2022": 202833.0,
+      "2023": 195474.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anhängige Verfahren zu Jahresbeginn",
+        "Neuzugänge (ohne Abgaben innerhalb des Gerichts)",
+        "Abgaben innerhalb des Gerichts",
+        "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)",
+        "Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anhängige Verfahren zu Jahresbeginn']['2018']",
+      "data['Abgaben innerhalb des Gerichts']['2021']",
+      "data['Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

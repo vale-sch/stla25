@@ -1,0 +1,135 @@
+{
+  "file_name": "32521-0007_1758637734849_de_flat.csv",
+  "sheet_name": "32521-0007_1758637734849_de_flat",
+  "title": [
+    "Erh. der laufenden Aufwendungen f.d. Umweltschutz",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2013": {
+      "Energiegüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 5386807
+        }
+      },
+      "Gebrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 67691
+        }
+      },
+      "Investitionsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 1447010
+        }
+      },
+      "Verbrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 1259512
+        }
+      },
+      "Vorleistungsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 5563717
+        }
+      }
+    },
+    "2016": {
+      "Energiegüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 6476307
+        }
+      },
+      "Gebrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 83371
+        }
+      },
+      "Investitionsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 1859943
+        }
+      },
+      "Verbrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 1309385
+        }
+      },
+      "Vorleistungsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 5708423
+        }
+      }
+    },
+    "2019": {
+      "Energiegüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 7609597
+        }
+      },
+      "Gebrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 178896
+        }
+      },
+      "Investitionsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 3313321
+        }
+      },
+      "Verbrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 2469486
+        }
+      },
+      "Vorleistungsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": 8637850
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Energiegüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Gebrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Investitionsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Verbrauchsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      },
+      "Vorleistungsgüterproduzenten": {
+        "Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.": {
+          "Tsd. EUR": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "2013",
+        "2016",
+        "2019"
+      ]
+    },
+    "example_access_paths": [
+      "data['2013']['Energiegüterproduzenten']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']",
+      "data['2016']['Investitionsgüterproduzenten']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']",
+      "data['2019']['Vorleistungsgüterproduzenten']['Lfd. Aufwendungen f. d. Umweltschutz im Prod. Gew.']['Tsd. EUR']"
+    ]
+  }
+}

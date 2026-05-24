@@ -1,0 +1,805 @@
+{
+  "file_name": "21121-0011.xlsx",
+  "sheet_name": "21121-0011",
+  "title": [
+    "Schüler in beruflichen Schulen: Bundesländer, Schuljahr, Geschlecht, Schulart",
+    "Statistik der beruflichen Schulen",
+    "Schüler (Anzahl)",
+    "Bundesländer Schuljahr Schulart Geschlecht"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:38:05"
+  ],
+  "data": {
+    "2023/24 | Teilzeit-Berufsschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 112661.0,
+        "Bayern": 141717.0,
+        "Berlin": 25081.0,
+        "Brandenburg": 17783.0,
+        "Bremen": 9721.0,
+        "Hamburg": 19836.0,
+        "Hessen": 61521.0,
+        "Mecklenburg-Vorpommern": 13394.0,
+        "Niedersachsen": 89404.0,
+        "Nordrhein-Westfalen": 196595.0,
+        "Rheinland-Pfalz": 40396.0,
+        "Saarland": 10055.0,
+        "Sachsen": 35668.0,
+        "Sachsen-Anhalt": 18615.0,
+        "Schleswig-Holstein": 30583.0,
+        "Thüringen": 18078.0
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 61754.0,
+        "Bayern": 80212.0,
+        "Berlin": 15878.0,
+        "Brandenburg": 8180.0,
+        "Bremen": 5889.0,
+        "Hamburg": 11890.0,
+        "Hessen": 33851.0,
+        "Mecklenburg-Vorpommern": 6997.0,
+        "Niedersachsen": 47483.0,
+        "Nordrhein-Westfalen": 100910.0,
+        "Rheinland-Pfalz": 20877.0,
+        "Saarland": 4905.0,
+        "Sachsen": 16830.0,
+        "Sachsen-Anhalt": 8091.0,
+        "Schleswig-Holstein": 17647.0,
+        "Thüringen": 8350.0
+      }
+    },
+    "2023/24 | Teilzeit-Berufsschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 174415.0,
+        "Bayern": 221929.0,
+        "Berlin": 40959.0,
+        "Brandenburg": 25963.0,
+        "Bremen": 15610.0,
+        "Hamburg": 31726.0,
+        "Hessen": 95372.0,
+        "Mecklenburg-Vorpommern": 20391.0,
+        "Niedersachsen": 136887.0,
+        "Nordrhein-Westfalen": 297510.0,
+        "Rheinland-Pfalz": 61273.0,
+        "Saarland": 14960.0,
+        "Sachsen": 52498.0,
+        "Sachsen-Anhalt": 26706.0,
+        "Schleswig-Holstein": 48230.0,
+        "Thüringen": 26428.0
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 9163.0,
+        "Bayern": 13173.0,
+        "Berlin": 5354.0,
+        "Brandenburg": "-",
+        "Bremen": 1576.0,
+        "Hamburg": 3073.0,
+        "Hessen": 5238.0,
+        "Mecklenburg-Vorpommern": 1743.0,
+        "Niedersachsen": 8209.0,
+        "Nordrhein-Westfalen": 16050.0,
+        "Rheinland-Pfalz": 3054.0,
+        "Saarland": 860.0,
+        "Sachsen": 3886.0,
+        "Sachsen-Anhalt": 1830.0,
+        "Schleswig-Holstein": 5542.0,
+        "Thüringen": 1097.0
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 4463.0,
+        "Bayern": 6659.0,
+        "Berlin": 2893.0,
+        "Brandenburg": "-",
+        "Bremen": 757.0,
+        "Hamburg": 1694.0,
+        "Hessen": 2443.0,
+        "Mecklenburg-Vorpommern": 947.0,
+        "Niedersachsen": 4727.0,
+        "Nordrhein-Westfalen": 8980.0,
+        "Rheinland-Pfalz": 1708.0,
+        "Saarland": 542.0,
+        "Sachsen": 2256.0,
+        "Sachsen-Anhalt": 1023.0,
+        "Schleswig-Holstein": 3438.0,
+        "Thüringen": 558.0
+      }
+    },
+    "2023/24 | Berufsvorbereitungsjahr (BVJ) | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 13626.0,
+        "Bayern": 19832.0,
+        "Berlin": 8247.0,
+        "Brandenburg": "-",
+        "Bremen": 2333.0,
+        "Hamburg": 4767.0,
+        "Hessen": 7681.0,
+        "Mecklenburg-Vorpommern": 2690.0,
+        "Niedersachsen": 12936.0,
+        "Nordrhein-Westfalen": 25030.0,
+        "Rheinland-Pfalz": 4762.0,
+        "Saarland": 1402.0,
+        "Sachsen": 6142.0,
+        "Sachsen-Anhalt": 2853.0,
+        "Schleswig-Holstein": 8980.0,
+        "Thüringen": 1655.0
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 224.0,
+        "Bayern": 2899.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 384.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 156.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 93.0,
+        "Bayern": 722.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 271.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 46.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 317.0,
+        "Bayern": 3621.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": 655.0,
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 202.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsaufbauschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsfachschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 47328.0,
+        "Bayern": 4296.0,
+        "Berlin": 4362.0,
+        "Brandenburg": 1971.0,
+        "Bremen": 1294.0,
+        "Hamburg": 1676.0,
+        "Hessen": 7855.0,
+        "Mecklenburg-Vorpommern": 2275.0,
+        "Niedersachsen": 15111.0,
+        "Nordrhein-Westfalen": 49165.0,
+        "Rheinland-Pfalz": 8357.0,
+        "Saarland": 1951.0,
+        "Sachsen": 5806.0,
+        "Sachsen-Anhalt": 1755.0,
+        "Schleswig-Holstein": 5547.0,
+        "Thüringen": 3514.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 57844.0,
+        "Bayern": 11702.0,
+        "Berlin": 5555.0,
+        "Brandenburg": 2363.0,
+        "Bremen": 1383.0,
+        "Hamburg": 2730.0,
+        "Hessen": 9176.0,
+        "Mecklenburg-Vorpommern": 6667.0,
+        "Niedersachsen": 23627.0,
+        "Nordrhein-Westfalen": 46125.0,
+        "Rheinland-Pfalz": 9819.0,
+        "Saarland": 1816.0,
+        "Sachsen": 16154.0,
+        "Sachsen-Anhalt": 4497.0,
+        "Schleswig-Holstein": 6579.0,
+        "Thüringen": 8410.0
+      }
+    },
+    "2023/24 | Berufsfachschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 105172.0,
+        "Bayern": 15998.0,
+        "Berlin": 9917.0,
+        "Brandenburg": 4334.0,
+        "Bremen": 2677.0,
+        "Hamburg": 4406.0,
+        "Hessen": 17031.0,
+        "Mecklenburg-Vorpommern": 8942.0,
+        "Niedersachsen": 38738.0,
+        "Nordrhein-Westfalen": 95290.0,
+        "Rheinland-Pfalz": 18176.0,
+        "Saarland": 3767.0,
+        "Sachsen": 21960.0,
+        "Sachsen-Anhalt": 6252.0,
+        "Schleswig-Holstein": 12126.0,
+        "Thüringen": 11924.0
+      }
+    },
+    "2023/24 | Fachoberschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 20979.0,
+        "Berlin": 1735.0,
+        "Brandenburg": 1365.0,
+        "Bremen": 443.0,
+        "Hamburg": 144.0,
+        "Hessen": 8520.0,
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 7289.0,
+        "Nordrhein-Westfalen": 5015.0,
+        "Rheinland-Pfalz": 990.0,
+        "Saarland": 1870.0,
+        "Sachsen": 2698.0,
+        "Sachsen-Anhalt": 1050.0,
+        "Schleswig-Holstein": 210.0,
+        "Thüringen": 730.0
+      }
+    },
+    "2023/24 | Fachoberschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 26294.0,
+        "Berlin": 1687.0,
+        "Brandenburg": 1405.0,
+        "Bremen": 507.0,
+        "Hamburg": 144.0,
+        "Hessen": 7536.0,
+        "Mecklenburg-Vorpommern": 6.0,
+        "Niedersachsen": 7867.0,
+        "Nordrhein-Westfalen": 9460.0,
+        "Rheinland-Pfalz": 1006.0,
+        "Saarland": 1535.0,
+        "Sachsen": 3307.0,
+        "Sachsen-Anhalt": 1293.0,
+        "Schleswig-Holstein": 141.0,
+        "Thüringen": 739.0
+      }
+    },
+    "2023/24 | Fachoberschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 47273.0,
+        "Berlin": 3422.0,
+        "Brandenburg": 2770.0,
+        "Bremen": 950.0,
+        "Hamburg": 288.0,
+        "Hessen": 16056.0,
+        "Mecklenburg-Vorpommern": 12.0,
+        "Niedersachsen": 15156.0,
+        "Nordrhein-Westfalen": 14475.0,
+        "Rheinland-Pfalz": 1996.0,
+        "Saarland": 3405.0,
+        "Sachsen": 6005.0,
+        "Sachsen-Anhalt": 2343.0,
+        "Schleswig-Holstein": 351.0,
+        "Thüringen": 1469.0
+      }
+    },
+    "2023/24 | Fachgymnasien | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 25938.0,
+        "Bayern": "-",
+        "Berlin": 2283.0,
+        "Brandenburg": 1781.0,
+        "Bremen": 351.0,
+        "Hamburg": 457.0,
+        "Hessen": 6820.0,
+        "Mecklenburg-Vorpommern": 1003.0,
+        "Niedersachsen": 8279.0,
+        "Nordrhein-Westfalen": 12795.0,
+        "Rheinland-Pfalz": 3911.0,
+        "Saarland": 394.0,
+        "Sachsen": 3743.0,
+        "Sachsen-Anhalt": 801.0,
+        "Schleswig-Holstein": 2870.0,
+        "Thüringen": 1199.0
+      }
+    },
+    "2023/24 | Fachgymnasien | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 31242.0,
+        "Bayern": "-",
+        "Berlin": 2281.0,
+        "Brandenburg": 2292.0,
+        "Bremen": 566.0,
+        "Hamburg": 424.0,
+        "Hessen": 7744.0,
+        "Mecklenburg-Vorpommern": 1067.0,
+        "Niedersachsen": 9591.0,
+        "Nordrhein-Westfalen": 17245.0,
+        "Rheinland-Pfalz": 4105.0,
+        "Saarland": 677.0,
+        "Sachsen": 5121.0,
+        "Sachsen-Anhalt": 1050.0,
+        "Schleswig-Holstein": 3898.0,
+        "Thüringen": 1703.0
+      }
+    },
+    "2023/24 | Fachgymnasien | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 57180.0,
+        "Bayern": "-",
+        "Berlin": 4564.0,
+        "Brandenburg": 4073.0,
+        "Bremen": 917.0,
+        "Hamburg": 881.0,
+        "Hessen": 14564.0,
+        "Mecklenburg-Vorpommern": 2070.0,
+        "Niedersachsen": 17870.0,
+        "Nordrhein-Westfalen": 30040.0,
+        "Rheinland-Pfalz": 8016.0,
+        "Saarland": 1071.0,
+        "Sachsen": 8864.0,
+        "Sachsen-Anhalt": 1851.0,
+        "Schleswig-Holstein": 6768.0,
+        "Thüringen": 2902.0
+      }
+    },
+    "2023/24 | Kollegschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Kollegschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": "-",
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 362.0,
+        "Bayern": 3016.0,
+        "Berlin": 181.0,
+        "Brandenburg": "-",
+        "Bremen": 18.0,
+        "Hamburg": 91.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 6.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 666.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 269.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 379.0,
+        "Bayern": 2253.0,
+        "Berlin": 174.0,
+        "Brandenburg": "-",
+        "Bremen": 18.0,
+        "Hamburg": 108.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 20.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 472.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 210.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Berufsoberschulen/Technische Oberschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 741.0,
+        "Bayern": 5269.0,
+        "Berlin": 355.0,
+        "Brandenburg": "-",
+        "Bremen": 36.0,
+        "Hamburg": 199.0,
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": 26.0,
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": 1138.0,
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": 479.0,
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fachschulen | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 10568.0,
+        "Bayern": 8415.0,
+        "Berlin": 3233.0,
+        "Brandenburg": 1450.0,
+        "Bremen": 481.0,
+        "Hamburg": 1512.0,
+        "Hessen": 5039.0,
+        "Mecklenburg-Vorpommern": 515.0,
+        "Niedersachsen": 5303.0,
+        "Nordrhein-Westfalen": 18765.0,
+        "Rheinland-Pfalz": 3949.0,
+        "Saarland": 1074.0,
+        "Sachsen": 2780.0,
+        "Sachsen-Anhalt": 1161.0,
+        "Schleswig-Holstein": 1980.0,
+        "Thüringen": 1400.0
+      }
+    },
+    "2023/24 | Fachschulen | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 5677.0,
+        "Bayern": 4369.0,
+        "Berlin": 7313.0,
+        "Brandenburg": 4112.0,
+        "Bremen": 885.0,
+        "Hamburg": 2378.0,
+        "Hessen": 7863.0,
+        "Mecklenburg-Vorpommern": 1202.0,
+        "Niedersachsen": 8233.0,
+        "Nordrhein-Westfalen": 24725.0,
+        "Rheinland-Pfalz": 7088.0,
+        "Saarland": 1537.0,
+        "Sachsen": 6667.0,
+        "Sachsen-Anhalt": 3432.0,
+        "Schleswig-Holstein": 3681.0,
+        "Thüringen": 2971.0
+      }
+    },
+    "2023/24 | Fachschulen | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 16245.0,
+        "Bayern": 12784.0,
+        "Berlin": 10546.0,
+        "Brandenburg": 5562.0,
+        "Bremen": 1366.0,
+        "Hamburg": 3890.0,
+        "Hessen": 12902.0,
+        "Mecklenburg-Vorpommern": 1717.0,
+        "Niedersachsen": 13536.0,
+        "Nordrhein-Westfalen": 43490.0,
+        "Rheinland-Pfalz": 11037.0,
+        "Saarland": 2611.0,
+        "Sachsen": 9447.0,
+        "Sachsen-Anhalt": 4593.0,
+        "Schleswig-Holstein": 5661.0,
+        "Thüringen": 4371.0
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 2566.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 12137.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Fach-/Berufsakademien | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": "-",
+        "Bayern": 14703.0,
+        "Berlin": "-",
+        "Brandenburg": "-",
+        "Bremen": "-",
+        "Hamburg": "-",
+        "Hessen": "-",
+        "Mecklenburg-Vorpommern": "-",
+        "Niedersachsen": "-",
+        "Nordrhein-Westfalen": "-",
+        "Rheinland-Pfalz": "-",
+        "Saarland": "-",
+        "Sachsen": "-",
+        "Sachsen-Anhalt": "-",
+        "Schleswig-Holstein": "-",
+        "Thüringen": "-"
+      }
+    },
+    "2023/24 | Insgesamt | männlich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 206244.0,
+        "Bayern": 197061.0,
+        "Berlin": 42229.0,
+        "Brandenburg": 24350.0,
+        "Bremen": 13884.0,
+        "Hamburg": 26789.0,
+        "Hessen": 94993.0,
+        "Mecklenburg-Vorpommern": 18936.0,
+        "Niedersachsen": 133601.0,
+        "Nordrhein-Westfalen": 298385.0,
+        "Rheinland-Pfalz": 61323.0,
+        "Saarland": 16204.0,
+        "Sachsen": 54965.0,
+        "Sachsen-Anhalt": 25215.0,
+        "Schleswig-Holstein": 47157.0,
+        "Thüringen": 26018.0
+      }
+    },
+    "2023/24 | Insgesamt | weiblich": {
+      "Bundesländer": {
+        "Baden-Württemberg": 161452.0,
+        "Bayern": 144348.0,
+        "Berlin": 35781.0,
+        "Brandenburg": 18352.0,
+        "Bremen": 10005.0,
+        "Hamburg": 19368.0,
+        "Hessen": 68613.0,
+        "Mecklenburg-Vorpommern": 16886.0,
+        "Niedersachsen": 101548.0,
+        "Nordrhein-Westfalen": 207445.0,
+        "Rheinland-Pfalz": 45075.0,
+        "Saarland": 11012.0,
+        "Sachsen": 50606.0,
+        "Sachsen-Anhalt": 19383.0,
+        "Schleswig-Holstein": 35640.0,
+        "Thüringen": 22731.0
+      }
+    },
+    "2023/24 | Insgesamt | Insgesamt": {
+      "Bundesländer": {
+        "Baden-Württemberg": 367696.0,
+        "Bayern": 341409.0,
+        "Berlin": 78010.0,
+        "Brandenburg": 42702.0,
+        "Bremen": 23889.0,
+        "Hamburg": 46157.0,
+        "Hessen": 163606.0,
+        "Mecklenburg-Vorpommern": 35822.0,
+        "Niedersachsen": 235149.0,
+        "Nordrhein-Westfalen": 505830.0,
+        "Rheinland-Pfalz": 106398.0,
+        "Saarland": 27216.0,
+        "Sachsen": 105571.0,
+        "Sachsen-Anhalt": 44598.0,
+        "Schleswig-Holstein": 82797.0,
+        "Thüringen": 48749.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 36,
+      "total_count": 36,
+      "sampled_headers": [
+        "2023/24 | Teilzeit-Berufsschulen | männlich",
+        "2023/24 | Teilzeit-Berufsschulen | weiblich",
+        "2023/24 | Teilzeit-Berufsschulen | Insgesamt",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | männlich",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | weiblich",
+        "2023/24 | Berufsvorbereitungsjahr (BVJ) | Insgesamt",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | männlich",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | weiblich",
+        "2023/24 | Berufsgrundbildungsjahr(BGJ) in vollzeitschul.Form | Insgesamt",
+        "2023/24 | Berufsaufbauschulen | männlich",
+        "2023/24 | Berufsaufbauschulen | weiblich",
+        "2023/24 | Berufsaufbauschulen | Insgesamt",
+        "2023/24 | Berufsfachschulen | männlich",
+        "2023/24 | Berufsfachschulen | weiblich",
+        "2023/24 | Berufsfachschulen | Insgesamt",
+        "2023/24 | Fachoberschulen | männlich",
+        "2023/24 | Fachoberschulen | weiblich",
+        "2023/24 | Fachoberschulen | Insgesamt",
+        "2023/24 | Fachgymnasien | männlich",
+        "2023/24 | Fachgymnasien | weiblich",
+        "2023/24 | Fachgymnasien | Insgesamt",
+        "2023/24 | Kollegschulen | männlich",
+        "2023/24 | Kollegschulen | weiblich",
+        "2023/24 | Kollegschulen | Insgesamt",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | männlich",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | weiblich",
+        "2023/24 | Berufsoberschulen/Technische Oberschulen | Insgesamt",
+        "2023/24 | Fachschulen | männlich",
+        "2023/24 | Fachschulen | weiblich",
+        "2023/24 | Fachschulen | Insgesamt",
+        "2023/24 | Fach-/Berufsakademien | männlich",
+        "2023/24 | Fach-/Berufsakademien | weiblich",
+        "2023/24 | Fach-/Berufsakademien | Insgesamt",
+        "2023/24 | Insgesamt | männlich",
+        "2023/24 | Insgesamt | weiblich",
+        "2023/24 | Insgesamt | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023/24 | Teilzeit-Berufsschulen | männlich']['Bundesländer']['Baden-Württemberg']",
+      "data['2023/24 | Fachgymnasien | männlich']['Bundesländer']['Niedersachsen']",
+      "data['2023/24 | Insgesamt | Insgesamt']['Bundesländer']['Thüringen']"
+    ]
+  }
+}

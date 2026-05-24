@@ -1,0 +1,173 @@
+{
+  "file_name": "32181-0003.xlsx",
+  "sheet_name": "32181-0003",
+  "title": [
+    "Entsorgte Verpackungen: Deutschland, Jahre, Art des Verpackungsmaterials, Verwertungsarten",
+    "Erh. systembeteiligungspflichtiger Verpackungen",
+    "Deutschland",
+    "Entsorgte Verpackungen (1000 t)",
+    "Jahr Art des Verpackungsmaterials Verwertungsarten"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 13:04:39"
+  ],
+  "data": {
+    "2023": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 2023,
+        "Recycling in der EU außerhalb von Deutschland": 2023,
+        "Recycling außerhalb der EU": 2023,
+        "Energetische Verwertung": 2023,
+        "Sonstige Verwertung": 2023,
+        "Keine Verwertung": 2023,
+        "Insgesamt": 2023
+      }
+    },
+    "2023 | Glas": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 1886.86,
+        "Recycling in der EU außerhalb von Deutschland": 2.488,
+        "Recycling außerhalb der EU": 0.0,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 1.454,
+        "Insgesamt": 1890.802
+      }
+    },
+    "2023 | Papier, Pappe, Karton": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 1830.466,
+        "Recycling in der EU außerhalb von Deutschland": 146.21,
+        "Recycling außerhalb der EU": 5.911,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 0.286,
+        "Insgesamt": 1982.873
+      }
+    },
+    "2023 | Leichtverpackungen": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 1120.08,
+        "Recycling in der EU außerhalb von Deutschland": 202.908,
+        "Recycling außerhalb der EU": 1.646,
+        "Energetische Verwertung": 339.671,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 23.908,
+        "Insgesamt": 1688.213
+      }
+    },
+    "2023 | Eisenmetalle": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 240.702,
+        "Recycling in der EU außerhalb von Deutschland": 10.857,
+        "Recycling außerhalb der EU": 0.0,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 0.0,
+        "Insgesamt": 251.559
+      }
+    },
+    "2023 | Aluminium": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 50.199,
+        "Recycling in der EU außerhalb von Deutschland": 0.061,
+        "Recycling außerhalb der EU": 0.0,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 1.397,
+        "Insgesamt": 51.656
+      }
+    },
+    "2023 | Getränkekartonverpackungen": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 85.274,
+        "Recycling in der EU außerhalb von Deutschland": 25.071,
+        "Recycling außerhalb der EU": 1.055,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 0.004,
+        "Insgesamt": 111.404
+      }
+    },
+    "2023 | Sonstige Verbundverpackungen": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 80.897,
+        "Recycling in der EU außerhalb von Deutschland": 51.269,
+        "Recycling außerhalb der EU": 0.0,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 1.235,
+        "Insgesamt": 133.4
+      }
+    },
+    "2023 | Kunststoffe": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 663.007,
+        "Recycling in der EU außerhalb von Deutschland": 115.651,
+        "Recycling außerhalb der EU": 0.591,
+        "Energetische Verwertung": 339.671,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 21.273,
+        "Insgesamt": 1140.194
+      }
+    },
+    "2023 | Sonstige Materialien": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 0.0,
+        "Recycling in der EU außerhalb von Deutschland": 0.0,
+        "Recycling außerhalb der EU": 0.0,
+        "Energetische Verwertung": 0.0,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 0.0,
+        "Insgesamt": 0.0
+      }
+    },
+    "2023 | Insgesamt": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": 4837.406,
+        "Recycling in der EU außerhalb von Deutschland": 351.606,
+        "Recycling außerhalb der EU": 7.556,
+        "Energetische Verwertung": 339.671,
+        "Sonstige Verwertung": 0.0,
+        "Keine Verwertung": 25.648,
+        "Insgesamt": 5561.888
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Verwertungsarten": {
+        "Recycling in Deutschland": "<value>",
+        "Recycling in der EU außerhalb von Deutschland": "<value>",
+        "Recycling außerhalb der EU": "<value>",
+        "Energetische Verwertung": "<value>",
+        "Sonstige Verwertung": "<value>",
+        "Keine Verwertung": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 11,
+      "total_count": 11,
+      "sampled_headers": [
+        "2023",
+        "2023 | Glas",
+        "2023 | Papier, Pappe, Karton",
+        "2023 | Leichtverpackungen",
+        "2023 | Eisenmetalle",
+        "2023 | Aluminium",
+        "2023 | Getränkekartonverpackungen",
+        "2023 | Sonstige Verbundverpackungen",
+        "2023 | Kunststoffe",
+        "2023 | Sonstige Materialien",
+        "2023 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2023']['Verwertungsarten']['Recycling in Deutschland']",
+      "data['2023 | Aluminium']['Verwertungsarten']['Energetische Verwertung']",
+      "data['2023 | Insgesamt']['Verwertungsarten']['Insgesamt']"
+    ]
+  }
+}

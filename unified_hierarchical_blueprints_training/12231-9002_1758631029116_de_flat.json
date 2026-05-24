@@ -1,0 +1,95 @@
+{
+  "file_name": "12231-9002_1758631029116_de_flat.csv",
+  "sheet_name": "12231-9002_1758631029116_de_flat",
+  "title": [
+    "IKT-Nutzung in privaten Haushalten",
+    "Jahr: 2017"
+  ],
+  "footnotes": [],
+  "data": {
+    "Deutschland": {
+      "Jeden Tag oder fast jeden Tag": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 79.9
+        }
+      },
+      "Mindestens einmal im Monat oder seltener": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 5.6
+        }
+      },
+      "Mindestens einmal in der Woche": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 12.7
+        }
+      }
+    },
+    "Früheres Bundesgebiet": {
+      "Jeden Tag oder fast jeden Tag": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 80.3
+        }
+      },
+      "Mindestens einmal im Monat oder seltener": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 5.6
+        }
+      },
+      "Mindestens einmal in der Woche": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 12.4
+        }
+      }
+    },
+    "Neue Länder": {
+      "Jeden Tag oder fast jeden Tag": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 78.1
+        }
+      },
+      "Mindestens einmal im Monat oder seltener": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 6.0
+        }
+      },
+      "Mindestens einmal in der Woche": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": 14.0
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Jeden Tag oder fast jeden Tag": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Mindestens einmal im Monat oder seltener": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": "<value>"
+        }
+      },
+      "Mindestens einmal in der Woche": {
+        "Personen, die den Computer nutzen": {
+          "Prozent": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Deutschland",
+        "Früheres Bundesgebiet",
+        "Neue Länder"
+      ]
+    },
+    "example_access_paths": [
+      "data['Deutschland']['Jeden Tag oder fast jeden Tag']['Personen, die den Computer nutzen']['Prozent']",
+      "data['Früheres Bundesgebiet']['Mindestens einmal im Monat oder seltener']['Personen, die den Computer nutzen']['Prozent']",
+      "data['Neue Länder']['Mindestens einmal in der Woche']['Personen, die den Computer nutzen']['Prozent']"
+    ]
+  }
+}

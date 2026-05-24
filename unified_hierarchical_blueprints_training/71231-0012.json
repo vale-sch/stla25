@@ -1,0 +1,172 @@
+{
+  "file_name": "71231-0012.xlsx",
+  "sheet_name": "71231-0012",
+  "title": [
+    "Realsteuerkraft: Bundesländer, Jahre, Realsteuerart",
+    "Realsteuervergleich",
+    "Realsteuerkraft (Tsd. EUR)",
+    "Jahr Bundesländer Realsteuerart"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 16:49:40"
+  ],
+  "data": {
+    "2024": {
+      "Realsteuerart": {
+        "Grundsteuer A": 2024,
+        "Grundsteuer B": 2024,
+        "Gewerbesteuer": 2024
+      }
+    },
+    "2024 | Baden-Württemberg": {
+      "Realsteuerart": {
+        "Grundsteuer A": 24431.0,
+        "Grundsteuer B": 983229.0,
+        "Gewerbesteuer": 7205067.0
+      }
+    },
+    "2024 | Bayern": {
+      "Realsteuerart": {
+        "Grundsteuer A": 43628.0,
+        "Grundsteuer B": 1010438.0,
+        "Gewerbesteuer": 8833177.0
+      }
+    },
+    "2024 | Berlin": {
+      "Realsteuerart": {
+        "Grundsteuer A": 62.0,
+        "Grundsteuer B": 225658.0,
+        "Gewerbesteuer": 1836107.0
+      }
+    },
+    "2024 | Brandenburg": {
+      "Realsteuerart": {
+        "Grundsteuer A": 8847.0,
+        "Grundsteuer B": 144403.0,
+        "Gewerbesteuer": 1137169.0
+      }
+    },
+    "2024 | Bremen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 138.0,
+        "Grundsteuer B": 64830.0,
+        "Gewerbesteuer": 507561.0
+      }
+    },
+    "2024 | Hamburg": {
+      "Realsteuerart": {
+        "Grundsteuer A": 559.0,
+        "Grundsteuer B": 194516.0,
+        "Gewerbesteuer": 1682922.0
+      }
+    },
+    "2024 | Hessen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 10473.0,
+        "Grundsteuer B": 538075.0,
+        "Gewerbesteuer": 4515867.0
+      }
+    },
+    "2024 | Mecklenburg-Vorpommern": {
+      "Realsteuerart": {
+        "Grundsteuer A": 9606.0,
+        "Grundsteuer B": 92947.0,
+        "Gewerbesteuer": 547749.0
+      }
+    },
+    "2024 | Niedersachsen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 33097.0,
+        "Grundsteuer B": 713473.0,
+        "Gewerbesteuer": 3751240.0
+      }
+    },
+    "2024 | Nordrhein-Westfalen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 29808.0,
+        "Grundsteuer B": 1434525.0,
+        "Gewerbesteuer": 9235345.0
+      }
+    },
+    "2024 | Rheinland-Pfalz": {
+      "Realsteuerart": {
+        "Grundsteuer A": 10350.0,
+        "Grundsteuer B": 314180.0,
+        "Gewerbesteuer": 2034977.0
+      }
+    },
+    "2024 | Saarland": {
+      "Realsteuerart": {
+        "Grundsteuer A": 880.0,
+        "Grundsteuer B": 72939.0,
+        "Gewerbesteuer": 347919.0
+      }
+    },
+    "2024 | Sachsen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 8325.0,
+        "Grundsteuer B": 218843.0,
+        "Gewerbesteuer": 1540051.0
+      }
+    },
+    "2024 | Sachsen-Anhalt": {
+      "Realsteuerart": {
+        "Grundsteuer A": 12987.0,
+        "Grundsteuer B": 122209.0,
+        "Gewerbesteuer": 774406.0
+      }
+    },
+    "2024 | Schleswig-Holstein": {
+      "Realsteuerart": {
+        "Grundsteuer A": 12215.0,
+        "Grundsteuer B": 249686.0,
+        "Gewerbesteuer": 1440454.0
+      }
+    },
+    "2024 | Thüringen": {
+      "Realsteuerart": {
+        "Grundsteuer A": 7282.0,
+        "Grundsteuer B": 115941.0,
+        "Gewerbesteuer": 649448.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Realsteuerart": {
+        "Grundsteuer A": "<value>",
+        "Grundsteuer B": "<value>",
+        "Gewerbesteuer": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 17,
+      "total_count": 17,
+      "sampled_headers": [
+        "2024",
+        "2024 | Baden-Württemberg",
+        "2024 | Bayern",
+        "2024 | Berlin",
+        "2024 | Brandenburg",
+        "2024 | Bremen",
+        "2024 | Hamburg",
+        "2024 | Hessen",
+        "2024 | Mecklenburg-Vorpommern",
+        "2024 | Niedersachsen",
+        "2024 | Nordrhein-Westfalen",
+        "2024 | Rheinland-Pfalz",
+        "2024 | Saarland",
+        "2024 | Sachsen",
+        "2024 | Sachsen-Anhalt",
+        "2024 | Schleswig-Holstein",
+        "2024 | Thüringen"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Realsteuerart']['Grundsteuer A']",
+      "data['2024 | Mecklenburg-Vorpommern']['Realsteuerart']['Grundsteuer B']",
+      "data['2024 | Thüringen']['Realsteuerart']['Gewerbesteuer']"
+    ]
+  }
+}

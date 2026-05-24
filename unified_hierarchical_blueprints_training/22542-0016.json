@@ -1,0 +1,143 @@
+{
+  "file_name": "22542-0016.xlsx",
+  "sheet_name": "22542-0016",
+  "title": [
+    "Gruppen in Einrichtungen der Jugendhilfe: Deutschland, Stichtag, Art des Trägers, Rechtsgrundlage der Unterbringung",
+    "Statistik der Träger der Jugendhilfe",
+    "Deutschland",
+    "Gruppen in Einrichtungen der Jugendhilfe (Anzahl)",
+    "Art des Trägers Stichtag Rechtsgrundlage der Unterbringung"
+  ],
+  "footnotes": [
+    "______________",
+    "Rechtsgrundlage der Unterbringung:",
+    "Mehrfachangaben möglich.",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:54:31"
+  ],
+  "data": {
+    "15.12.2022 | Jugendarb.,Sozialpäd.begl.Wohnen §13 Abs.3 SGBVIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 68.0,
+        "Freie Träger": 467.0,
+        "Insgesamt": 535.0
+      }
+    },
+    "15.12.2022 | Gemeinsame Wohnform nach § 19 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 30.0,
+        "Freie Träger": 830.0,
+        "Insgesamt": 860.0
+      }
+    },
+    "15.12.2022 | Hilfe zur Erziehung § 27 Absatz 2 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 216.0,
+        "Freie Träger": 4463.0,
+        "Insgesamt": 4679.0
+      }
+    },
+    "15.12.2022 | Erziehung in einer Tagesgruppe § 32 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 79.0,
+        "Freie Träger": 1427.0,
+        "Insgesamt": 1506.0
+      }
+    },
+    "15.12.2022 | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 399.0,
+        "Freie Träger": 10404.0,
+        "Insgesamt": 10803.0
+      }
+    },
+    "15.12.2022 | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 13.0,
+        "Freie Träger": 1056.0,
+        "Insgesamt": 1069.0
+      }
+    },
+    "15.12.2022 | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 197.0,
+        "Freie Träger": 5845.0,
+        "Insgesamt": 6042.0
+      }
+    },
+    "15.12.2022 | Hilfen für junge Volljährige § 41 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 166.0,
+        "Freie Träger": 5115.0,
+        "Insgesamt": 5281.0
+      }
+    },
+    "15.12.2022 | Vorläufige Schutzmaßnahme nach § 42 SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 131.0,
+        "Freie Träger": 1689.0,
+        "Insgesamt": 1820.0
+      }
+    },
+    "15.12.2022 | Vorläufige Inobhutnahme § 42a SGB VIII": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 48.0,
+        "Freie Träger": 636.0,
+        "Insgesamt": 684.0
+      }
+    },
+    "15.12.2022 | Eingliederungshilfe SGB IX": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 60.0,
+        "Freie Träger": 1067.0,
+        "Insgesamt": 1127.0
+      }
+    },
+    "15.12.2022 | Einstweilige Unterbringung §§ 71 Absatz 2, 72 JGG": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 11.0,
+        "Freie Träger": 35.0,
+        "Insgesamt": 46.0
+      }
+    },
+    "15.12.2022 | Geschl.Unterbringung, richterl.Entsch. § 1631b BGB": {
+      "Art des Trägers": {
+        "Öffentliche Träger": 4.0,
+        "Freie Träger": 29.0,
+        "Insgesamt": 33.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Art des Trägers": {
+        "Öffentliche Träger": "<value>",
+        "Freie Träger": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 13,
+      "total_count": 13,
+      "sampled_headers": [
+        "15.12.2022 | Jugendarb.,Sozialpäd.begl.Wohnen §13 Abs.3 SGBVIII",
+        "15.12.2022 | Gemeinsame Wohnform nach § 19 SGB VIII",
+        "15.12.2022 | Hilfe zur Erziehung § 27 Absatz 2 SGB VIII",
+        "15.12.2022 | Erziehung in einer Tagesgruppe § 32 SGB VIII",
+        "15.12.2022 | Heimerziehung,sonst.betreute Wohnform §34 SGB VIII",
+        "15.12.2022 | Intensive sozialpäd.Einzelbetreuung § 35 SGB VIII",
+        "15.12.2022 | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII",
+        "15.12.2022 | Hilfen für junge Volljährige § 41 SGB VIII",
+        "15.12.2022 | Vorläufige Schutzmaßnahme nach § 42 SGB VIII",
+        "15.12.2022 | Vorläufige Inobhutnahme § 42a SGB VIII",
+        "15.12.2022 | Eingliederungshilfe SGB IX",
+        "15.12.2022 | Einstweilige Unterbringung §§ 71 Absatz 2, 72 JGG",
+        "15.12.2022 | Geschl.Unterbringung, richterl.Entsch. § 1631b BGB"
+      ]
+    },
+    "example_access_paths": [
+      "data['15.12.2022 | Jugendarb.,Sozialpäd.begl.Wohnen §13 Abs.3 SGBVIII']['Art des Trägers']['Öffentliche Träger']",
+      "data['15.12.2022 | Einglied.hilfe f.seel.behind.j.Mensch.§35a SGBVIII']['Art des Trägers']['Freie Träger']",
+      "data['15.12.2022 | Geschl.Unterbringung, richterl.Entsch. § 1631b BGB']['Art des Trägers']['Insgesamt']"
+    ]
+  }
+}

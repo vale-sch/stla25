@@ -1,0 +1,260 @@
+{
+  "file_name": "63911-0002_1758650324029_de_flat.csv",
+  "sheet_name": "63911-0002_1758650324029_de_flat",
+  "title": [
+    "Erhebung zur Zeitverwendung privater Haushalte",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2022"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "10 bis unter 14 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1321
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 3022
+        }
+      },
+      "14 bis unter 18 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1243
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 3067
+        }
+      },
+      "18 bis unter 30 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2711
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 10598
+        }
+      },
+      "30 bis unter 45 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 5589
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 16075
+        }
+      },
+      "45 bis unter 65 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 5711
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 23684
+        }
+      },
+      "65 Jahre und mehr": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2951
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 17660
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 19526
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 74106
+        }
+      }
+    },
+    "männlich": {
+      "10 bis unter 14 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 651
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1519
+        }
+      },
+      "14 bis unter 18 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 637
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1603
+        }
+      },
+      "18 bis unter 30 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1412
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 5465
+        }
+      },
+      "30 bis unter 45 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2508
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 8143
+        }
+      },
+      "45 bis unter 65 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 2620
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 11814
+        }
+      },
+      "65 Jahre und mehr": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1442
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 7882
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 9270
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 36427
+        }
+      }
+    },
+    "weiblich": {
+      "10 bis unter 14 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 670
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1503
+        }
+      },
+      "14 bis unter 18 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 606
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 1464
+        }
+      },
+      "18 bis unter 30 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1299
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 5133
+        }
+      },
+      "30 bis unter 45 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 3081
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 7932
+        }
+      },
+      "45 bis unter 65 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 3091
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 11870
+        }
+      },
+      "65 Jahre und mehr": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 1509
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 9778
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": 10256
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": 37680
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "10 bis unter 14 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "14 bis unter 18 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "18 bis unter 30 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "30 bis unter 45 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "45 bis unter 65 Jahre": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "65 Jahre und mehr": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Erfasste Personen ab 10 Jahren": {
+          "Anzahl": "<value>"
+        },
+        "Hochgerechnete Personen ab 10 Jahren": {
+          "1000": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 3,
+      "total_count": 3,
+      "sampled_headers": [
+        "Insgesamt",
+        "männlich",
+        "weiblich"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['10 bis unter 14 Jahre']['Erfasste Personen ab 10 Jahren']['Anzahl']",
+      "data['männlich']['30 bis unter 45 Jahre']['Hochgerechnete Personen ab 10 Jahren']['1000']",
+      "data['weiblich']['Insgesamt']['Hochgerechnete Personen ab 10 Jahren']['1000']"
+    ]
+  }
+}

@@ -1,0 +1,765 @@
+{
+  "file_name": "21431-0021.xlsx",
+  "sheet_name": "21431-0021",
+  "title": [
+    "Stipendiaten: Bundesländer, Jahre, Geschlecht, Hochschulart",
+    "Förderung nach dem Stipendienprogramm-Gesetz",
+    "Stipendiaten (Anzahl)",
+    "Geschlecht Jahr Bundesländer Hochschulart"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:42:48"
+  ],
+  "data": {
+    "2024": {
+      "Geschlecht": {
+        "männlich": 2024,
+        "weiblich": 2024,
+        "Insgesamt": 2024
+      }
+    },
+    "Baden-Württemberg | Universitäten": {
+      "Geschlecht": {
+        "männlich": 1311.0,
+        "weiblich": 1231.0,
+        "Insgesamt": 2542.0
+      }
+    },
+    "Baden-Württemberg | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 19.0,
+        "weiblich": 57.0,
+        "Insgesamt": 76.0
+      }
+    },
+    "Baden-Württemberg | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Baden-Württemberg | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 70.0,
+        "weiblich": 105.0,
+        "Insgesamt": 175.0
+      }
+    },
+    "Baden-Württemberg | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 760.0,
+        "weiblich": 585.0,
+        "Insgesamt": 1345.0
+      }
+    },
+    "Baden-Württemberg | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 2160.0,
+        "weiblich": 1978.0,
+        "Insgesamt": 4138.0
+      }
+    },
+    "Bayern | Universitäten": {
+      "Geschlecht": {
+        "männlich": 1631.0,
+        "weiblich": 1466.0,
+        "Insgesamt": 3097.0
+      }
+    },
+    "Bayern | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bayern | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 6.0,
+        "weiblich": 7.0,
+        "Insgesamt": 13.0
+      }
+    },
+    "Bayern | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 103.0,
+        "weiblich": 163.0,
+        "Insgesamt": 266.0
+      }
+    },
+    "Bayern | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 643.0,
+        "weiblich": 667.0,
+        "Insgesamt": 1310.0
+      }
+    },
+    "Bayern | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 2383.0,
+        "weiblich": 2303.0,
+        "Insgesamt": 4686.0
+      }
+    },
+    "Berlin | Universitäten": {
+      "Geschlecht": {
+        "männlich": 343.0,
+        "weiblich": 523.0,
+        "Insgesamt": 866.0
+      }
+    },
+    "Berlin | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Berlin | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Berlin | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 53.0,
+        "weiblich": 92.0,
+        "Insgesamt": 145.0
+      }
+    },
+    "Berlin | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 68.0,
+        "weiblich": 139.0,
+        "Insgesamt": 207.0
+      }
+    },
+    "Berlin | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 464.0,
+        "weiblich": 754.0,
+        "Insgesamt": 1218.0
+      }
+    },
+    "Brandenburg | Universitäten": {
+      "Geschlecht": {
+        "männlich": 205.0,
+        "weiblich": 325.0,
+        "Insgesamt": 530.0
+      }
+    },
+    "Brandenburg | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Brandenburg | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 59.0,
+        "weiblich": 117.0,
+        "Insgesamt": 176.0
+      }
+    },
+    "Brandenburg | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 264.0,
+        "weiblich": 442.0,
+        "Insgesamt": 706.0
+      }
+    },
+    "Bremen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 50.0,
+        "weiblich": 154.0,
+        "Insgesamt": 204.0
+      }
+    },
+    "Bremen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bremen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Bremen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 15.0,
+        "weiblich": 13.0,
+        "Insgesamt": 28.0
+      }
+    },
+    "Bremen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 80.0,
+        "weiblich": 120.0,
+        "Insgesamt": 200.0
+      }
+    },
+    "Bremen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 145.0,
+        "weiblich": 287.0,
+        "Insgesamt": 432.0
+      }
+    },
+    "Hamburg | Universitäten": {
+      "Geschlecht": {
+        "männlich": 278.0,
+        "weiblich": 345.0,
+        "Insgesamt": 623.0
+      }
+    },
+    "Hamburg | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hamburg | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hamburg | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 22.0,
+        "weiblich": 31.0,
+        "Insgesamt": 53.0
+      }
+    },
+    "Hamburg | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 60.0,
+        "weiblich": 131.0,
+        "Insgesamt": 191.0
+      }
+    },
+    "Hamburg | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 360.0,
+        "weiblich": 507.0,
+        "Insgesamt": 867.0
+      }
+    },
+    "Hessen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 1160.0,
+        "weiblich": 1179.0,
+        "Insgesamt": 2339.0
+      }
+    },
+    "Hessen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Hessen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 28.0,
+        "weiblich": 21.0,
+        "Insgesamt": 49.0
+      }
+    },
+    "Hessen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 73.0,
+        "weiblich": 120.0,
+        "Insgesamt": 193.0
+      }
+    },
+    "Hessen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 342.0,
+        "weiblich": 396.0,
+        "Insgesamt": 738.0
+      }
+    },
+    "Hessen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 1603.0,
+        "weiblich": 1716.0,
+        "Insgesamt": 3319.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Universitäten": {
+      "Geschlecht": {
+        "männlich": 117.0,
+        "weiblich": 136.0,
+        "Insgesamt": 253.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Mecklenburg-Vorpommern | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Mecklenburg-Vorpommern | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 12.0,
+        "weiblich": 10.0,
+        "Insgesamt": 22.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 71.0,
+        "weiblich": 62.0,
+        "Insgesamt": 133.0
+      }
+    },
+    "Mecklenburg-Vorpommern | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 200.0,
+        "weiblich": 208.0,
+        "Insgesamt": 408.0
+      }
+    },
+    "Niedersachsen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 645.0,
+        "weiblich": 969.0,
+        "Insgesamt": 1614.0
+      }
+    },
+    "Niedersachsen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Niedersachsen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Niedersachsen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 36.0,
+        "weiblich": 61.0,
+        "Insgesamt": 97.0
+      }
+    },
+    "Niedersachsen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 660.0,
+        "weiblich": 591.0,
+        "Insgesamt": 1251.0
+      }
+    },
+    "Niedersachsen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 1341.0,
+        "weiblich": 1621.0,
+        "Insgesamt": 2962.0
+      }
+    },
+    "Nordrhein-Westfalen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 2613.0,
+        "weiblich": 2767.0,
+        "Insgesamt": 5380.0
+      }
+    },
+    "Nordrhein-Westfalen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Nordrhein-Westfalen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 9.0,
+        "weiblich": 8.0,
+        "Insgesamt": 17.0
+      }
+    },
+    "Nordrhein-Westfalen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 186.0,
+        "weiblich": 309.0,
+        "Insgesamt": 495.0
+      }
+    },
+    "Nordrhein-Westfalen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 1407.0,
+        "weiblich": 1322.0,
+        "Insgesamt": 2729.0
+      }
+    },
+    "Nordrhein-Westfalen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 4215.0,
+        "weiblich": 4406.0,
+        "Insgesamt": 8621.0
+      }
+    },
+    "Rheinland-Pfalz | Universitäten": {
+      "Geschlecht": {
+        "männlich": 414.0,
+        "weiblich": 626.0,
+        "Insgesamt": 1040.0
+      }
+    },
+    "Rheinland-Pfalz | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Rheinland-Pfalz | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 1.0,
+        "weiblich": 9.0,
+        "Insgesamt": 10.0
+      }
+    },
+    "Rheinland-Pfalz | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Rheinland-Pfalz | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 215.0,
+        "weiblich": 292.0,
+        "Insgesamt": 507.0
+      }
+    },
+    "Rheinland-Pfalz | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 630.0,
+        "weiblich": 927.0,
+        "Insgesamt": 1557.0
+      }
+    },
+    "Saarland | Universitäten": {
+      "Geschlecht": {
+        "männlich": 95.0,
+        "weiblich": 123.0,
+        "Insgesamt": 218.0
+      }
+    },
+    "Saarland | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Saarland | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Saarland | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 42.0,
+        "weiblich": 55.0,
+        "Insgesamt": 97.0
+      }
+    },
+    "Saarland | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 120.0,
+        "weiblich": 141.0,
+        "Insgesamt": 261.0
+      }
+    },
+    "Saarland | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 257.0,
+        "weiblich": 319.0,
+        "Insgesamt": 576.0
+      }
+    },
+    "Sachsen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 579.0,
+        "weiblich": 518.0,
+        "Insgesamt": 1097.0
+      }
+    },
+    "Sachsen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 54.0,
+        "weiblich": 71.0,
+        "Insgesamt": 125.0
+      }
+    },
+    "Sachsen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 229.0,
+        "weiblich": 208.0,
+        "Insgesamt": 437.0
+      }
+    },
+    "Sachsen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 862.0,
+        "weiblich": 797.0,
+        "Insgesamt": 1659.0
+      }
+    },
+    "Sachsen-Anhalt | Universitäten": {
+      "Geschlecht": {
+        "männlich": 91.0,
+        "weiblich": 138.0,
+        "Insgesamt": 229.0
+      }
+    },
+    "Sachsen-Anhalt | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Sachsen-Anhalt | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": 10.0,
+        "weiblich": 12.0,
+        "Insgesamt": 22.0
+      }
+    },
+    "Sachsen-Anhalt | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 2.0,
+        "weiblich": 5.0,
+        "Insgesamt": 7.0
+      }
+    },
+    "Sachsen-Anhalt | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 147.0,
+        "weiblich": 135.0,
+        "Insgesamt": 282.0
+      }
+    },
+    "Sachsen-Anhalt | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 250.0,
+        "weiblich": 290.0,
+        "Insgesamt": 540.0
+      }
+    },
+    "Schleswig-Holstein | Universitäten": {
+      "Geschlecht": {
+        "männlich": 59.0,
+        "weiblich": 126.0,
+        "Insgesamt": 185.0
+      }
+    },
+    "Schleswig-Holstein | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Schleswig-Holstein | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Schleswig-Holstein | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 12.0,
+        "weiblich": 12.0,
+        "Insgesamt": 24.0
+      }
+    },
+    "Schleswig-Holstein | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 172.0,
+        "weiblich": 144.0,
+        "Insgesamt": 316.0
+      }
+    },
+    "Schleswig-Holstein | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 243.0,
+        "weiblich": 282.0,
+        "Insgesamt": 525.0
+      }
+    },
+    "Thüringen | Universitäten": {
+      "Geschlecht": {
+        "männlich": 122.0,
+        "weiblich": 130.0,
+        "Insgesamt": 252.0
+      }
+    },
+    "Thüringen | Pädagogische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Thüringen | Theologische Hochschulen": {
+      "Geschlecht": {
+        "männlich": "-",
+        "weiblich": "-",
+        "Insgesamt": "-"
+      }
+    },
+    "Thüringen | Kunsthochschulen": {
+      "Geschlecht": {
+        "männlich": 14.0,
+        "weiblich": 23.0,
+        "Insgesamt": 37.0
+      }
+    },
+    "Thüringen | Fachhochschulen (ohne Verwaltungsfachhochschulen)": {
+      "Geschlecht": {
+        "männlich": 127.0,
+        "weiblich": 403.0,
+        "Insgesamt": 530.0
+      }
+    },
+    "Thüringen | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 263.0,
+        "weiblich": 556.0,
+        "Insgesamt": 819.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 50,
+      "total_count": 97,
+      "sampled_headers": [
+        "2024",
+        "Baden-Württemberg | Universitäten",
+        "Baden-Württemberg | Theologische Hochschulen",
+        "Baden-Württemberg | Fachhochschulen (ohne Verwaltungsfachhochschulen)",
+        "Baden-Württemberg | Insgesamt",
+        "Bayern | Pädagogische Hochschulen",
+        "Bayern | Kunsthochschulen",
+        "Bayern | Insgesamt",
+        "Berlin | Pädagogische Hochschulen",
+        "Berlin | Kunsthochschulen",
+        "Berlin | Insgesamt",
+        "Brandenburg | Pädagogische Hochschulen",
+        "Brandenburg | Kunsthochschulen",
+        "Brandenburg | Insgesamt",
+        "Bremen | Pädagogische Hochschulen",
+        "Bremen | Kunsthochschulen",
+        "Bremen | Insgesamt",
+        "Hamburg | Pädagogische Hochschulen",
+        "Hamburg | Kunsthochschulen",
+        "Hamburg | Insgesamt",
+        "Hessen | Pädagogische Hochschulen",
+        "Hessen | Kunsthochschulen",
+        "Hessen | Insgesamt",
+        "Mecklenburg-Vorpommern | Pädagogische Hochschulen",
+        "Mecklenburg-Vorpommern | Kunsthochschulen",
+        "Mecklenburg-Vorpommern | Insgesamt",
+        "Niedersachsen | Pädagogische Hochschulen",
+        "Niedersachsen | Kunsthochschulen",
+        "Niedersachsen | Insgesamt",
+        "Nordrhein-Westfalen | Pädagogische Hochschulen",
+        "Nordrhein-Westfalen | Kunsthochschulen",
+        "Nordrhein-Westfalen | Insgesamt",
+        "Rheinland-Pfalz | Pädagogische Hochschulen",
+        "Rheinland-Pfalz | Kunsthochschulen",
+        "Rheinland-Pfalz | Insgesamt",
+        "Saarland | Pädagogische Hochschulen",
+        "Saarland | Kunsthochschulen",
+        "Saarland | Insgesamt",
+        "Sachsen | Pädagogische Hochschulen",
+        "Sachsen | Kunsthochschulen",
+        "Sachsen | Insgesamt",
+        "Sachsen-Anhalt | Pädagogische Hochschulen",
+        "Sachsen-Anhalt | Kunsthochschulen",
+        "Sachsen-Anhalt | Insgesamt",
+        "Schleswig-Holstein | Pädagogische Hochschulen",
+        "Schleswig-Holstein | Kunsthochschulen",
+        "Schleswig-Holstein | Insgesamt",
+        "Thüringen | Pädagogische Hochschulen",
+        "Thüringen | Kunsthochschulen",
+        "Thüringen | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['2024']['Geschlecht']['männlich']",
+      "data['Mecklenburg-Vorpommern | Insgesamt']['Geschlecht']['weiblich']",
+      "data['Thüringen | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

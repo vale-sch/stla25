@@ -1,0 +1,185 @@
+{
+  "file_name": "12612-0014.xlsx",
+  "sheet_name": "12612-0014",
+  "title": [
+    "Durchschnittliches Alter der Mutter bei der Geburt: Deutschland, Jahre, Lebendgeburtenfolge",
+    "Statistik der Geburten",
+    "Deutschland",
+    "Durchschnittl. Alter der Mutter bei der Geburt (Jahre)",
+    "Jahr Lebendgeburtenfolge"
+  ],
+  "footnotes": [
+    "______________",
+    "Alter der Mutter:",
+    "Differenz zwischen Geburtsjahr des Kindes und dem",
+    "Geburtsjahr der Mutter (\"Geburtsjahrmethode\").",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:33:40"
+  ],
+  "data": {
+    "2009": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 28.8,
+        "zweites Kind": 31.3,
+        "drittes Kind": 32.8,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2010": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 28.9,
+        "zweites Kind": 31.4,
+        "drittes Kind": 32.8,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2011": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.1,
+        "zweites Kind": 31.5,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2012": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.2,
+        "zweites Kind": 31.6,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2013": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.3,
+        "zweites Kind": 31.7,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2014": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.5,
+        "zweites Kind": 31.8,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2015": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.6,
+        "zweites Kind": 31.8,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.1
+      }
+    },
+    "2016": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.6,
+        "zweites Kind": 31.8,
+        "drittes Kind": 32.9,
+        "viertes und weiteres Kind": 33.9
+      }
+    },
+    "2017": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 29.8,
+        "zweites Kind": 31.9,
+        "drittes Kind": 33.0,
+        "viertes und weiteres Kind": 34.0
+      }
+    },
+    "2018": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.0,
+        "zweites Kind": 32.0,
+        "drittes Kind": 33.1,
+        "viertes und weiteres Kind": 34.2
+      }
+    },
+    "2019": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.1,
+        "zweites Kind": 32.2,
+        "drittes Kind": 33.2,
+        "viertes und weiteres Kind": 34.3
+      }
+    },
+    "2020": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.2,
+        "zweites Kind": 32.3,
+        "drittes Kind": 33.4,
+        "viertes und weiteres Kind": 34.4
+      }
+    },
+    "2021": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.5,
+        "zweites Kind": 32.4,
+        "drittes Kind": 33.5,
+        "viertes und weiteres Kind": 34.5
+      }
+    },
+    "2022": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.4,
+        "zweites Kind": 32.4,
+        "drittes Kind": 33.5,
+        "viertes und weiteres Kind": 34.4
+      }
+    },
+    "2023": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.3,
+        "zweites Kind": 32.5,
+        "drittes Kind": 33.5,
+        "viertes und weiteres Kind": 34.5
+      }
+    },
+    "2024": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": 30.4,
+        "zweites Kind": 32.5,
+        "drittes Kind": 33.5,
+        "viertes und weiteres Kind": 34.5
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Lebendgeburtenfolge": {
+        "erstes Kind": "<value>",
+        "zweites Kind": "<value>",
+        "drittes Kind": "<value>",
+        "viertes und weiteres Kind": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 16,
+      "total_count": 16,
+      "sampled_headers": [
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2009']['Lebendgeburtenfolge']['erstes Kind']",
+      "data['2017']['Lebendgeburtenfolge']['drittes Kind']",
+      "data['2024']['Lebendgeburtenfolge']['viertes und weiteres Kind']"
+    ]
+  }
+}

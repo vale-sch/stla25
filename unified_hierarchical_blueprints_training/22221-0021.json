@@ -1,0 +1,85 @@
+{
+  "file_name": "22221-0021.xlsx",
+  "sheet_name": "22221-0021",
+  "title": [
+    "Empfänger von besonderen Asylbewerberleistungen: Deutschland, Stichtag, Geschlecht, Altersgruppen",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger von besonderen Asylbewerberleistungen (Anzahl)",
+    "Geschlecht Stichtag Altersgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:48:17"
+  ],
+  "data": {
+    "31.12.2024 | unter 18 Jahre": {
+      "Geschlecht": {
+        "männlich": 40065.0,
+        "weiblich": 35625.0,
+        "Insgesamt": 75690.0
+      }
+    },
+    "31.12.2024 | 18 bis unter 25 Jahre": {
+      "Geschlecht": {
+        "männlich": 33375.0,
+        "weiblich": 10485.0,
+        "Insgesamt": 43860.0
+      }
+    },
+    "31.12.2024 | 25 bis unter 50 Jahre": {
+      "Geschlecht": {
+        "männlich": 73220.0,
+        "weiblich": 41065.0,
+        "Insgesamt": 114290.0
+      }
+    },
+    "31.12.2024 | 50 bis unter 65 Jahre": {
+      "Geschlecht": {
+        "männlich": 7430.0,
+        "weiblich": 6420.0,
+        "Insgesamt": 13850.0
+      }
+    },
+    "31.12.2024 | 65 Jahre und mehr": {
+      "Geschlecht": {
+        "männlich": 1870.0,
+        "weiblich": 2735.0,
+        "Insgesamt": 4610.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Geschlecht": {
+        "männlich": 155960.0,
+        "weiblich": 96335.0,
+        "Insgesamt": 252295.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Geschlecht": {
+        "männlich": "<value>",
+        "weiblich": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "31.12.2024 | unter 18 Jahre",
+        "31.12.2024 | 18 bis unter 25 Jahre",
+        "31.12.2024 | 25 bis unter 50 Jahre",
+        "31.12.2024 | 50 bis unter 65 Jahre",
+        "31.12.2024 | 65 Jahre und mehr",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | unter 18 Jahre']['Geschlecht']['männlich']",
+      "data['31.12.2024 | 50 bis unter 65 Jahre']['Geschlecht']['weiblich']",
+      "data['31.12.2024 | Insgesamt']['Geschlecht']['Insgesamt']"
+    ]
+  }
+}

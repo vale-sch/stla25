@@ -1,0 +1,159 @@
+{
+  "file_name": "41244-0005_1758638356075_de_flat.csv",
+  "sheet_name": "41244-0005_1758638356075_de_flat",
+  "title": [
+    "Ernte- und Betriebsbericht: Reben und Weinmost",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Insgesamt": {
+      "Insgesamt": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 78
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 8179200
+        }
+      },
+      "Rotmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 78
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 2552000
+        }
+      },
+      "Weißmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 78
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 5627100
+        }
+      }
+    },
+    "Prädikatswein": {
+      "Insgesamt": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 84
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 4290000
+        }
+      },
+      "Rotmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 86
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 1132000
+        }
+      },
+      "Weißmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 83
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 3158000
+        }
+      }
+    },
+    "Qualitätswein": {
+      "Insgesamt": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 74
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 3756200
+        }
+      },
+      "Rotmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 74
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 1366300
+        }
+      },
+      "Weißmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 74
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 2389900
+        }
+      }
+    },
+    "Wein/Landwein": {
+      "Insgesamt": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 65
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 132900
+        }
+      },
+      "Rotmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 66
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 53700
+        }
+      },
+      "Weißmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": 65
+        },
+        "Erntemenge an Weinmost": {
+          "hl": 79200
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Insgesamt": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": "<value>"
+        },
+        "Erntemenge an Weinmost": {
+          "hl": "<value>"
+        }
+      },
+      "Rotmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": "<value>"
+        },
+        "Erntemenge an Weinmost": {
+          "hl": "<value>"
+        }
+      },
+      "Weißmost": {
+        "Durchschnittliches Mostgewicht": {
+          "Oechsle": "<value>"
+        },
+        "Erntemenge an Weinmost": {
+          "hl": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 4,
+      "total_count": 4,
+      "sampled_headers": [
+        "Insgesamt",
+        "Prädikatswein",
+        "Qualitätswein",
+        "Wein/Landwein"
+      ]
+    },
+    "example_access_paths": [
+      "data['Insgesamt']['Insgesamt']['Durchschnittliches Mostgewicht']['Oechsle']",
+      "data['Qualitätswein']['Rotmost']['Erntemenge an Weinmost']['hl']",
+      "data['Wein/Landwein']['Weißmost']['Erntemenge an Weinmost']['hl']"
+    ]
+  }
+}

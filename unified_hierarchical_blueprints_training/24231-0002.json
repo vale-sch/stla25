@@ -1,0 +1,88 @@
+{
+  "file_name": "24231-0002.xlsx",
+  "sheet_name": "24231-0002",
+  "title": [
+    "Zivilsachen vor dem Amtsgericht: Deutschland, Jahre, Stand der Erledigung",
+    "Statistik über Zivilsachen",
+    "Deutschland",
+    "Zivilsachen vor dem Amtsgericht (Anzahl)"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 06.08.2025 / 12:36:35"
+  ],
+  "data": {
+    "Anhängige Verfahren zu Jahresbeginn": {
+      "2017": 429639.0,
+      "2018": 414221.0,
+      "2019": 414901.0,
+      "2020": 415915.0,
+      "2021": 412985.0,
+      "2022": 368175.0,
+      "2023": 367181.0
+    },
+    "Neuzugänge (ohne Abgaben innerhalb des Gerichts)": {
+      "2017": 936979.0,
+      "2018": 923933.0,
+      "2019": 927529.0,
+      "2020": 852907.0,
+      "2021": 753926.0,
+      "2022": 715384.0,
+      "2023": 773365.0
+    },
+    "Abgaben innerhalb des Gerichts": {
+      "2017": 64063.0,
+      "2018": 62885.0,
+      "2019": 62100.0,
+      "2020": 63267.0,
+      "2021": 54030.0,
+      "2022": 48786.0,
+      "2023": 49162.0
+    },
+    "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)": {
+      "2017": 952413.0,
+      "2018": 923179.0,
+      "2019": 926514.0,
+      "2020": 856035.0,
+      "2021": 798529.0,
+      "2022": 716538.0,
+      "2023": 752424.0
+    },
+    "Anhängige Verfahren am Jahresende": {
+      "2017": 414205.0,
+      "2018": 414898.0,
+      "2019": 415908.0,
+      "2020": 413471.0,
+      "2021": 368381.0,
+      "2022": 367203.0,
+      "2023": 388138.0
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "2017": "<value>",
+      "2018": "<value>",
+      "2019": "<value>",
+      "2020": "<value>",
+      "2021": "<value>",
+      "2022": "<value>",
+      "2023": "<value>"
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Anhängige Verfahren zu Jahresbeginn",
+        "Neuzugänge (ohne Abgaben innerhalb des Gerichts)",
+        "Abgaben innerhalb des Gerichts",
+        "Erledigte Verfahren (oh.Abgaben innerh.d.Gerichts)",
+        "Anhängige Verfahren am Jahresende"
+      ]
+    },
+    "example_access_paths": [
+      "data['Anhängige Verfahren zu Jahresbeginn']['2017']",
+      "data['Abgaben innerhalb des Gerichts']['2020']",
+      "data['Anhängige Verfahren am Jahresende']['2023']"
+    ]
+  }
+}

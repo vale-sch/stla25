@@ -1,0 +1,99 @@
+{
+  "file_name": "22221-0019.xlsx",
+  "sheet_name": "22221-0019",
+  "title": [
+    "Empfänger von Grundleistungen bzw. Hilfe zum Lebensunterhalt (AsylbLG): Deutschland, Stichtag, Altersgruppen, Leistungsart",
+    "Statistik der Empfänger von Asylbewerberleistungen",
+    "Deutschland",
+    "Empfänger v.Grundleistungen,Hilfe z.Lebensunterh. (Anzahl)",
+    "Leistungsart Stichtag Altersgruppen"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 11:48:11"
+  ],
+  "data": {
+    "31.12.2024 | unter 18 Jahre": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 55735.0,
+        "Grundleistungen: Wertgutschein": 920.0,
+        "Grundleistungen: Geldleistung": 85040.0,
+        "Hilfe zum Lebensunterhalt": 35755.0,
+        "Insgesamt": 135660.0
+      }
+    },
+    "31.12.2024 | 18 bis unter 25 Jahre": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 48065.0,
+        "Grundleistungen: Wertgutschein": 340.0,
+        "Grundleistungen: Geldleistung": 59720.0,
+        "Hilfe zum Lebensunterhalt": 8080.0,
+        "Insgesamt": 83920.0
+      }
+    },
+    "31.12.2024 | 25 bis unter 50 Jahre": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 109155.0,
+        "Grundleistungen: Wertgutschein": 1120.0,
+        "Grundleistungen: Geldleistung": 137715.0,
+        "Hilfe zum Lebensunterhalt": 35890.0,
+        "Insgesamt": 211280.0
+      }
+    },
+    "31.12.2024 | 50 bis unter 65 Jahre": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 10160.0,
+        "Grundleistungen: Wertgutschein": 130.0,
+        "Grundleistungen: Geldleistung": 14150.0,
+        "Hilfe zum Lebensunterhalt": 5785.0,
+        "Insgesamt": 23400.0
+      }
+    },
+    "31.12.2024 | 65 Jahre und mehr": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 2465.0,
+        "Grundleistungen: Wertgutschein": 30.0,
+        "Grundleistungen: Geldleistung": 4180.0,
+        "Hilfe zum Lebensunterhalt": 1780.0,
+        "Insgesamt": 6710.0
+      }
+    },
+    "31.12.2024 | Insgesamt": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": 225580.0,
+        "Grundleistungen: Wertgutschein": 2545.0,
+        "Grundleistungen: Geldleistung": 300805.0,
+        "Hilfe zum Lebensunterhalt": 87290.0,
+        "Insgesamt": 460970.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Leistungsart": {
+        "Grundleistungen: Sachleistung": "<value>",
+        "Grundleistungen: Wertgutschein": "<value>",
+        "Grundleistungen: Geldleistung": "<value>",
+        "Hilfe zum Lebensunterhalt": "<value>",
+        "Insgesamt": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 6,
+      "total_count": 6,
+      "sampled_headers": [
+        "31.12.2024 | unter 18 Jahre",
+        "31.12.2024 | 18 bis unter 25 Jahre",
+        "31.12.2024 | 25 bis unter 50 Jahre",
+        "31.12.2024 | 50 bis unter 65 Jahre",
+        "31.12.2024 | 65 Jahre und mehr",
+        "31.12.2024 | Insgesamt"
+      ]
+    },
+    "example_access_paths": [
+      "data['31.12.2024 | unter 18 Jahre']['Leistungsart']['Grundleistungen: Sachleistung']",
+      "data['31.12.2024 | 50 bis unter 65 Jahre']['Leistungsart']['Grundleistungen: Geldleistung']",
+      "data['31.12.2024 | Insgesamt']['Leistungsart']['Insgesamt']"
+    ]
+  }
+}

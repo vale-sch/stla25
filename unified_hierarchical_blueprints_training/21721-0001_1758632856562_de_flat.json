@@ -1,0 +1,165 @@
+{
+  "file_name": "21721-0001_1758632856562_de_flat.csv",
+  "sheet_name": "21721-0001_1758632856562_de_flat",
+  "title": [
+    "Bildungsberichterstattung f. internationale Zwecke",
+    "Deutschland insgesamt: Deutschland"
+  ],
+  "footnotes": [],
+  "data": {
+    "2000": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 52100
+      }
+    },
+    "2001": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 53200
+      }
+    },
+    "2002": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 58300
+      }
+    },
+    "2003": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 64900
+      }
+    },
+    "2004": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 66600
+      }
+    },
+    "2005": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 77200
+      }
+    },
+    "2006": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 84300
+      }
+    },
+    "2007": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 92300
+      }
+    },
+    "2008": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 105500
+      }
+    },
+    "2009": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 116300
+      }
+    },
+    "2010": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 127600
+      }
+    },
+    "2011": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 136200
+      }
+    },
+    "2012": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 139100
+      }
+    },
+    "2013": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 135400
+      }
+    },
+    "2014": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 138000
+      }
+    },
+    "2015": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 139700
+      }
+    },
+    "2016": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 142000
+      }
+    },
+    "2017": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 140700
+      }
+    },
+    "2018": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 135000
+      }
+    },
+    "2019": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 137900
+      }
+    },
+    "2020": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 132800
+      }
+    },
+    "2021": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 137500
+      }
+    },
+    "2022": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": 138800
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Deutsche Studierende im Ausland": {
+        "Anzahl": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 23,
+      "total_count": 23,
+      "sampled_headers": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ]
+    },
+    "example_access_paths": [
+      "data['2000']['Deutsche Studierende im Ausland']['Anzahl']"
+    ]
+  }
+}

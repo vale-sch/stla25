@@ -1,0 +1,220 @@
+{
+  "file_name": "41215-0001.xlsx",
+  "sheet_name": "41215-0001",
+  "title": [
+    "Betriebe mit Gemüseanbau, Anbaufläche, Erntemenge: Deutschland, Jahre",
+    "Gemüseerhebung",
+    "Deutschland",
+    "Anbaufläche Gemüse Betriebe mit Gemüseanbau Erntemenge Gemüse Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 27.07.2025 / 21:34:29"
+  ],
+  "data": {
+    "2010": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 9139.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 111895.0
+      },
+      "Erntemenge Gemüse": {
+        "t": 3290698.1
+      }
+    },
+    "2011": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 8560.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 113014.0
+      },
+      "Erntemenge Gemüse": {
+        "t": 3531616.4
+      }
+    },
+    "2012": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 115936.1
+      },
+      "Erntemenge Gemüse": {
+        "t": 3767813.6
+      }
+    },
+    "2013": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 113520.0
+      },
+      "Erntemenge Gemüse": {
+        "t": 3356211.0
+      }
+    },
+    "2014": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 116474.5
+      },
+      "Erntemenge Gemüse": {
+        "t": 3702618.5
+      }
+    },
+    "2015": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "."
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 116006.8
+      },
+      "Erntemenge Gemüse": {
+        "t": 3391727.0
+      }
+    },
+    "2016": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6583.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 122150.6
+      },
+      "Erntemenge Gemüse": {
+        "t": 3672660.0
+      }
+    },
+    "2017": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6584.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 130153.3
+      },
+      "Erntemenge Gemüse": {
+        "t": 3952429.4
+      }
+    },
+    "2018": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6302.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 127791.1
+      },
+      "Erntemenge Gemüse": {
+        "t": 3449761.9
+      }
+    },
+    "2019": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6129.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 128225.2
+      },
+      "Erntemenge Gemüse": {
+        "t": 3904489.1
+      }
+    },
+    "2020": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6100.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 126506.9
+      },
+      "Erntemenge Gemüse": {
+        "t": 3887984.1
+      }
+    },
+    "2021": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6255.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 131867.2
+      },
+      "Erntemenge Gemüse": {
+        "t": 4258577.8
+      }
+    },
+    "2022": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 6111.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 126455.6
+      },
+      "Erntemenge Gemüse": {
+        "t": 3767735.2
+      }
+    },
+    "2023": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 5973.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 122812.1
+      },
+      "Erntemenge Gemüse": {
+        "t": 3935959.8
+      }
+    },
+    "2024": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": 5829.0
+      },
+      "Anbaufläche Gemüse": {
+        "ha": 126796.3
+      },
+      "Erntemenge Gemüse": {
+        "t": 4177729.9
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Betriebe mit Gemüseanbau": {
+        "Anzahl": "<value>"
+      },
+      "Anbaufläche Gemüse": {
+        "ha": "<value>"
+      },
+      "Erntemenge Gemüse": {
+        "t": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 15,
+      "total_count": 15,
+      "sampled_headers": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['2010']['Betriebe mit Gemüseanbau']['Anzahl']",
+      "data['2017']['Anbaufläche Gemüse']['ha']",
+      "data['2024']['Erntemenge Gemüse']['t']"
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "file_name": "41322-0005_1758638703959_de_flat.csv",
+  "sheet_name": "41322-0005_1758638703959_de_flat",
+  "title": [
+    "Geflügelstatistik: Erh. in Geflügelschlachtereien",
+    "Deutschland insgesamt: Deutschland",
+    "Jahr: 2024"
+  ],
+  "footnotes": [],
+  "data": {
+    "Frisch abgegeben": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": 6890050
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": 1259979
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": 1327156422
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": 900955625
+        }
+      },
+      "Perlhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Strauße": {
+        "Schlachtmenge": {
+          "kg": 32806
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Tauben": {
+        "Schlachtmenge": {
+          "kg": 392
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Wachteln": {
+        "Schlachtmenge": {
+          "kg": 66
+        }
+      }
+    },
+    "Ganze Schlachtkörper ohne Innereien": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": 16370222
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": 1458267
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": 229325314
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": 129919814
+        }
+      },
+      "Perlhühner": {
+        "Schlachtmenge": {
+          "kg": 641
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Tauben": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Wachteln": {
+        "Schlachtmenge": {
+          "kg": 62
+        }
+      }
+    },
+    "Innereien": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": 795941
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": 10724968
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": 8779999
+        }
+      },
+      "Perlhühner": {
+        "Schlachtmenge": {
+          "kg": 35
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Tauben": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Wachteln": {
+        "Schlachtmenge": {
+          "kg": 4
+        }
+      }
+    },
+    "Schlachtkörper zerteilt": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": 2810610
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": 1329698393
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": 967960594
+        }
+      },
+      "Strauße": {
+        "Schlachtmenge": {
+          "kg": 36412
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": 343468185
+        }
+      }
+    },
+    "Sonstiges": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": 13086723
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": 824078
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": 242592253
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": 205704782
+        }
+      },
+      "Perlhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Strauße": {
+        "Schlachtmenge": {
+          "kg": 3606
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": "."
+        }
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Enten": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Gänse": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Insgesamt": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Jungmasthühner": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Perlhühner": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Strauße": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Suppenhühner": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Tauben": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Truthühner": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      },
+      "Wachteln": {
+        "Schlachtmenge": {
+          "kg": "<value>"
+        }
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 5,
+      "total_count": 5,
+      "sampled_headers": [
+        "Frisch abgegeben",
+        "Ganze Schlachtkörper ohne Innereien",
+        "Innereien",
+        "Schlachtkörper zerteilt",
+        "Sonstiges"
+      ]
+    },
+    "example_access_paths": [
+      "data['Frisch abgegeben']['Enten']['Schlachtmenge']['kg']",
+      "data['Innereien']['Strauße']['Schlachtmenge']['kg']",
+      "data['Sonstiges']['Wachteln']['Schlachtmenge']['kg']"
+    ]
+  }
+}

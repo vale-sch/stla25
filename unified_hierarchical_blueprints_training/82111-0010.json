@@ -1,0 +1,767 @@
+{
+  "file_name": "82111-0010.xlsx",
+  "sheet_name": "82111-0010",
+  "title": [
+    "VGR der Länder (Entstehungsrechnung) - Bruttoinlandsprodukt zu Marktpreisen (nominal): Bundesländer, Jahre",
+    "VGR der Länder: Entstehungsrechnung",
+    "Bruttoinlandsprodukt zu Marktpreisen i.jew.Preisen (Mill. EUR)",
+    "Bundesländer Jahr"
+  ],
+  "footnotes": [
+    "______________",
+    "Quelle:",
+    "Arbeitskreis \"Volkswirtschaftliche Gesamtrechnungen der",
+    "Länder\".",
+    "Berechnungsstand: Februar 2025",
+    "© Statistisches Bundesamt (Destatis), 2025 | Stand: 17.09.2025 / 20:51:33"
+  ],
+  "data": {
+    "1991": {
+      "Bundesländer": {
+        "Baden-Württemberg": 243387.0,
+        "Bayern": 264017.0,
+        "Berlin": 68403.0,
+        "Brandenburg": 19850.0,
+        "Bremen": 18991.0,
+        "Hamburg": 61137.0,
+        "Hessen": 150385.0,
+        "Mecklenburg-Vorpommern": 14436.0,
+        "Niedersachsen": 145213.0,
+        "Nordrhein-Westfalen": 381575.0,
+        "Rheinland-Pfalz": 76618.0,
+        "Saarland": 21569.0,
+        "Sachsen": 36941.0,
+        "Sachsen-Anhalt": 20661.0,
+        "Schleswig-Holstein": 51248.0,
+        "Thüringen": 17178.0
+      }
+    },
+    "1992": {
+      "Bundesländer": {
+        "Baden-Württemberg": 256691.0,
+        "Bayern": 284019.0,
+        "Berlin": 75606.0,
+        "Brandenburg": 24767.0,
+        "Bremen": 19563.0,
+        "Hamburg": 63737.0,
+        "Hessen": 159369.0,
+        "Mecklenburg-Vorpommern": 17800.0,
+        "Niedersachsen": 154134.0,
+        "Nordrhein-Westfalen": 402569.0,
+        "Rheinland-Pfalz": 80368.0,
+        "Saarland": 22438.0,
+        "Sachsen": 45889.0,
+        "Sachsen-Anhalt": 25821.0,
+        "Schleswig-Holstein": 54214.0,
+        "Thüringen": 22905.0
+      }
+    },
+    "1993": {
+      "Bundesländer": {
+        "Baden-Württemberg": 254219.0,
+        "Bayern": 288542.0,
+        "Berlin": 81066.0,
+        "Brandenburg": 30101.0,
+        "Bremen": 19470.0,
+        "Hamburg": 65919.0,
+        "Hessen": 161858.0,
+        "Mecklenburg-Vorpommern": 21337.0,
+        "Niedersachsen": 157046.0,
+        "Nordrhein-Westfalen": 404924.0,
+        "Rheinland-Pfalz": 80207.0,
+        "Saarland": 22083.0,
+        "Sachsen": 55563.0,
+        "Sachsen-Anhalt": 31711.0,
+        "Schleswig-Holstein": 55240.0,
+        "Thüringen": 28054.0
+      }
+    },
+    "1994": {
+      "Bundesländer": {
+        "Baden-Württemberg": 263619.0,
+        "Bayern": 298865.0,
+        "Berlin": 83845.0,
+        "Brandenburg": 34711.0,
+        "Bremen": 19955.0,
+        "Hamburg": 67741.0,
+        "Hessen": 166412.0,
+        "Mecklenburg-Vorpommern": 24713.0,
+        "Niedersachsen": 163902.0,
+        "Nordrhein-Westfalen": 417105.0,
+        "Rheinland-Pfalz": 83293.0,
+        "Saarland": 23101.0,
+        "Sachsen": 64480.0,
+        "Sachsen-Anhalt": 36483.0,
+        "Schleswig-Holstein": 57051.0,
+        "Thüringen": 32745.0
+      }
+    },
+    "1995": {
+      "Bundesländer": {
+        "Baden-Württemberg": 272298.0,
+        "Bayern": 306896.0,
+        "Berlin": 86026.0,
+        "Brandenburg": 38091.0,
+        "Bremen": 20298.0,
+        "Hamburg": 69210.0,
+        "Hessen": 170701.0,
+        "Mecklenburg-Vorpommern": 26937.0,
+        "Niedersachsen": 165557.0,
+        "Nordrhein-Westfalen": 430715.0,
+        "Rheinland-Pfalz": 86302.0,
+        "Saarland": 23994.0,
+        "Sachsen": 70712.0,
+        "Sachsen-Anhalt": 38675.0,
+        "Schleswig-Holstein": 59019.0,
+        "Thüringen": 34499.0
+      }
+    },
+    "1996": {
+      "Bundesländer": {
+        "Baden-Württemberg": 277785.0,
+        "Bayern": 312550.0,
+        "Berlin": 85339.0,
+        "Brandenburg": 39971.0,
+        "Bremen": 20352.0,
+        "Hamburg": 70759.0,
+        "Hessen": 175094.0,
+        "Mecklenburg-Vorpommern": 27907.0,
+        "Niedersachsen": 166744.0,
+        "Nordrhein-Westfalen": 432610.0,
+        "Rheinland-Pfalz": 86470.0,
+        "Saarland": 23447.0,
+        "Sachsen": 73406.0,
+        "Sachsen-Anhalt": 40306.0,
+        "Schleswig-Holstein": 60014.0,
+        "Thüringen": 35805.0
+      }
+    },
+    "1997": {
+      "Bundesländer": {
+        "Baden-Württemberg": 283800.0,
+        "Bayern": 319670.0,
+        "Berlin": 83943.0,
+        "Brandenburg": 40688.0,
+        "Bremen": 21122.0,
+        "Hamburg": 73470.0,
+        "Hessen": 178574.0,
+        "Mecklenburg-Vorpommern": 28336.0,
+        "Niedersachsen": 169683.0,
+        "Nordrhein-Westfalen": 442335.0,
+        "Rheinland-Pfalz": 88999.0,
+        "Saarland": 23878.0,
+        "Sachsen": 73268.0,
+        "Sachsen-Anhalt": 41206.0,
+        "Schleswig-Holstein": 61350.0,
+        "Thüringen": 36859.0
+      }
+    },
+    "1998": {
+      "Bundesländer": {
+        "Baden-Württemberg": 292882.0,
+        "Bayern": 333843.0,
+        "Berlin": 84476.0,
+        "Brandenburg": 41812.0,
+        "Bremen": 21396.0,
+        "Hamburg": 75528.0,
+        "Hessen": 182687.0,
+        "Mecklenburg-Vorpommern": 28493.0,
+        "Niedersachsen": 175456.0,
+        "Nordrhein-Westfalen": 454821.0,
+        "Rheinland-Pfalz": 90098.0,
+        "Saarland": 24354.0,
+        "Sachsen": 74524.0,
+        "Sachsen-Anhalt": 41833.0,
+        "Schleswig-Holstein": 62192.0,
+        "Thüringen": 37915.0
+      }
+    },
+    "1999": {
+      "Bundesländer": {
+        "Baden-Württemberg": 303578.0,
+        "Bayern": 345892.0,
+        "Berlin": 85367.0,
+        "Brandenburg": 43954.0,
+        "Bremen": 21592.0,
+        "Hamburg": 76578.0,
+        "Hessen": 190671.0,
+        "Mecklenburg-Vorpommern": 29442.0,
+        "Niedersachsen": 180028.0,
+        "Nordrhein-Westfalen": 460797.0,
+        "Rheinland-Pfalz": 92837.0,
+        "Saarland": 24896.0,
+        "Sachsen": 76581.0,
+        "Sachsen-Anhalt": 42590.0,
+        "Schleswig-Holstein": 63053.0,
+        "Thüringen": 39385.0
+      }
+    },
+    "2000": {
+      "Bundesländer": {
+        "Baden-Württemberg": 312002.0,
+        "Bayern": 359884.0,
+        "Berlin": 86219.0,
+        "Brandenburg": 45244.0,
+        "Bremen": 22538.0,
+        "Hamburg": 78473.0,
+        "Hessen": 195455.0,
+        "Mecklenburg-Vorpommern": 29683.0,
+        "Niedersachsen": 185794.0,
+        "Nordrhein-Westfalen": 469965.0,
+        "Rheinland-Pfalz": 94677.0,
+        "Saarland": 25713.0,
+        "Sachsen": 76630.0,
+        "Sachsen-Anhalt": 42969.0,
+        "Schleswig-Holstein": 64399.0,
+        "Thüringen": 40015.0
+      }
+    },
+    "2001": {
+      "Bundesländer": {
+        "Baden-Württemberg": 326842.0,
+        "Bayern": 374123.0,
+        "Berlin": 87158.0,
+        "Brandenburg": 46414.0,
+        "Bremen": 23312.0,
+        "Hamburg": 83187.0,
+        "Hessen": 202688.0,
+        "Mecklenburg-Vorpommern": 30155.0,
+        "Niedersachsen": 189301.0,
+        "Nordrhein-Westfalen": 480753.0,
+        "Rheinland-Pfalz": 95035.0,
+        "Saarland": 26305.0,
+        "Sachsen": 79186.0,
+        "Sachsen-Anhalt": 43613.0,
+        "Schleswig-Holstein": 66343.0,
+        "Thüringen": 41115.0
+      }
+    },
+    "2002": {
+      "Bundesländer": {
+        "Baden-Württemberg": 329266.0,
+        "Bayern": 383227.0,
+        "Berlin": 87119.0,
+        "Brandenburg": 46988.0,
+        "Bremen": 23910.0,
+        "Hamburg": 84403.0,
+        "Hessen": 203868.0,
+        "Mecklenburg-Vorpommern": 30339.0,
+        "Niedersachsen": 188285.0,
+        "Nordrhein-Westfalen": 488645.0,
+        "Rheinland-Pfalz": 97026.0,
+        "Saarland": 26276.0,
+        "Sachsen": 81918.0,
+        "Sachsen-Anhalt": 45000.0,
+        "Schleswig-Holstein": 65417.0,
+        "Thüringen": 41672.0
+      }
+    },
+    "2003": {
+      "Bundesländer": {
+        "Baden-Württemberg": 333233.0,
+        "Bayern": 381725.0,
+        "Berlin": 86561.0,
+        "Brandenburg": 47493.0,
+        "Bremen": 24545.0,
+        "Hamburg": 84993.0,
+        "Hessen": 209644.0,
+        "Mecklenburg-Vorpommern": 30572.0,
+        "Niedersachsen": 189900.0,
+        "Nordrhein-Westfalen": 489848.0,
+        "Rheinland-Pfalz": 97952.0,
+        "Saarland": 26573.0,
+        "Sachsen": 83741.0,
+        "Sachsen-Anhalt": 45313.0,
+        "Schleswig-Holstein": 66149.0,
+        "Thüringen": 42569.0
+      }
+    },
+    "2004": {
+      "Bundesländer": {
+        "Baden-Württemberg": 337641.0,
+        "Bayern": 394706.0,
+        "Berlin": 86655.0,
+        "Brandenburg": 48749.0,
+        "Bremen": 24779.0,
+        "Hamburg": 87232.0,
+        "Hessen": 212872.0,
+        "Mecklenburg-Vorpommern": 30956.0,
+        "Niedersachsen": 194871.0,
+        "Nordrhein-Westfalen": 502726.0,
+        "Rheinland-Pfalz": 100971.0,
+        "Saarland": 27717.0,
+        "Sachsen": 85956.0,
+        "Sachsen-Anhalt": 46162.0,
+        "Schleswig-Holstein": 67530.0,
+        "Thüringen": 43517.0
+      }
+    },
+    "2005": {
+      "Bundesländer": {
+        "Baden-Württemberg": 340857.0,
+        "Bayern": 401696.0,
+        "Berlin": 88788.0,
+        "Brandenburg": 49634.0,
+        "Bremen": 25341.0,
+        "Hamburg": 89389.0,
+        "Hessen": 214820.0,
+        "Mecklenburg-Vorpommern": 31080.0,
+        "Niedersachsen": 200378.0,
+        "Nordrhein-Westfalen": 509290.0,
+        "Rheinland-Pfalz": 101542.0,
+        "Saarland": 29125.0,
+        "Sachsen": 85902.0,
+        "Sachsen-Anhalt": 46182.0,
+        "Schleswig-Holstein": 68106.0,
+        "Thüringen": 43580.0
+      }
+    },
+    "2006": {
+      "Bundesländer": {
+        "Baden-Württemberg": 362670.0,
+        "Bayern": 419390.0,
+        "Berlin": 92450.0,
+        "Brandenburg": 52072.0,
+        "Bremen": 26577.0,
+        "Hamburg": 90513.0,
+        "Hessen": 222383.0,
+        "Mecklenburg-Vorpommern": 32112.0,
+        "Niedersachsen": 210086.0,
+        "Nordrhein-Westfalen": 527539.0,
+        "Rheinland-Pfalz": 105785.0,
+        "Saarland": 30408.0,
+        "Sachsen": 90332.0,
+        "Sachsen-Anhalt": 48331.0,
+        "Schleswig-Holstein": 70064.0,
+        "Thüringen": 45469.0
+      }
+    },
+    "2007": {
+      "Bundesländer": {
+        "Baden-Württemberg": 382539.0,
+        "Bayern": 439362.0,
+        "Berlin": 96520.0,
+        "Brandenburg": 54159.0,
+        "Bremen": 27511.0,
+        "Hamburg": 93777.0,
+        "Hessen": 231093.0,
+        "Mecklenburg-Vorpommern": 33776.0,
+        "Niedersachsen": 219654.0,
+        "Nordrhein-Westfalen": 557617.0,
+        "Rheinland-Pfalz": 110383.0,
+        "Saarland": 31793.0,
+        "Sachsen": 94348.0,
+        "Sachsen-Anhalt": 50490.0,
+        "Schleswig-Holstein": 71755.0,
+        "Thüringen": 47443.0
+      }
+    },
+    "2008": {
+      "Bundesländer": {
+        "Baden-Württemberg": 387488.0,
+        "Bayern": 442744.0,
+        "Berlin": 100962.0,
+        "Brandenburg": 55980.0,
+        "Bremen": 27897.0,
+        "Hamburg": 97069.0,
+        "Hessen": 234241.0,
+        "Mecklenburg-Vorpommern": 34567.0,
+        "Niedersachsen": 225331.0,
+        "Nordrhein-Westfalen": 570643.0,
+        "Rheinland-Pfalz": 112042.0,
+        "Saarland": 32192.0,
+        "Sachsen": 95345.0,
+        "Sachsen-Anhalt": 51218.0,
+        "Schleswig-Holstein": 73974.0,
+        "Thüringen": 47986.0
+      }
+    },
+    "2009": {
+      "Bundesländer": {
+        "Baden-Württemberg": 359969.0,
+        "Bayern": 434878.0,
+        "Berlin": 101392.0,
+        "Brandenburg": 54792.0,
+        "Bremen": 25484.0,
+        "Hamburg": 94184.0,
+        "Hessen": 224965.0,
+        "Mecklenburg-Vorpommern": 34417.0,
+        "Niedersachsen": 216589.0,
+        "Nordrhein-Westfalen": 549845.0,
+        "Rheinland-Pfalz": 109108.0,
+        "Saarland": 29214.0,
+        "Sachsen": 92788.0,
+        "Sachsen-Anhalt": 49011.0,
+        "Schleswig-Holstein": 72039.0,
+        "Thüringen": 46194.0
+      }
+    },
+    "2010": {
+      "Bundesländer": {
+        "Baden-Württemberg": 389865.0,
+        "Bayern": 459319.0,
+        "Berlin": 105228.0,
+        "Brandenburg": 57373.0,
+        "Bremen": 26970.0,
+        "Hamburg": 97155.0,
+        "Hessen": 232364.0,
+        "Mecklenburg-Vorpommern": 35385.0,
+        "Niedersachsen": 229928.0,
+        "Nordrhein-Westfalen": 565084.0,
+        "Rheinland-Pfalz": 115471.0,
+        "Saarland": 30782.0,
+        "Sachsen": 96708.0,
+        "Sachsen-Anhalt": 51907.0,
+        "Schleswig-Holstein": 73666.0,
+        "Thüringen": 48854.0
+      }
+    },
+    "2011": {
+      "Bundesländer": {
+        "Baden-Württemberg": 412687.0,
+        "Bayern": 490973.0,
+        "Berlin": 110626.0,
+        "Brandenburg": 59366.0,
+        "Bremen": 27848.0,
+        "Hamburg": 98811.0,
+        "Hessen": 243527.0,
+        "Mecklenburg-Vorpommern": 36879.0,
+        "Niedersachsen": 243311.0,
+        "Nordrhein-Westfalen": 588513.0,
+        "Rheinland-Pfalz": 120317.0,
+        "Saarland": 32509.0,
+        "Sachsen": 101151.0,
+        "Sachsen-Anhalt": 52979.0,
+        "Schleswig-Holstein": 76633.0,
+        "Thüringen": 51682.0
+      }
+    },
+    "2012": {
+      "Bundesländer": {
+        "Baden-Württemberg": 421341.0,
+        "Bayern": 504021.0,
+        "Berlin": 112398.0,
+        "Brandenburg": 61035.0,
+        "Bremen": 29088.0,
+        "Hamburg": 101407.0,
+        "Hessen": 244407.0,
+        "Mecklenburg-Vorpommern": 37260.0,
+        "Niedersachsen": 248968.0,
+        "Nordrhein-Westfalen": 594454.0,
+        "Rheinland-Pfalz": 123431.0,
+        "Saarland": 32673.0,
+        "Sachsen": 103040.0,
+        "Sachsen-Anhalt": 55185.0,
+        "Schleswig-Holstein": 79364.0,
+        "Thüringen": 52309.0
+      }
+    },
+    "2013": {
+      "Bundesländer": {
+        "Baden-Württemberg": 432317.0,
+        "Bayern": 519911.0,
+        "Berlin": 116107.0,
+        "Brandenburg": 62333.0,
+        "Bremen": 29510.0,
+        "Hamburg": 105985.0,
+        "Hessen": 250549.0,
+        "Mecklenburg-Vorpommern": 38321.0,
+        "Niedersachsen": 251809.0,
+        "Nordrhein-Westfalen": 605918.0,
+        "Rheinland-Pfalz": 126025.0,
+        "Saarland": 32325.0,
+        "Sachsen": 105814.0,
+        "Sachsen-Anhalt": 55677.0,
+        "Schleswig-Holstein": 80405.0,
+        "Thüringen": 54273.0
+      }
+    },
+    "2014": {
+      "Bundesländer": {
+        "Baden-Württemberg": 448946.0,
+        "Bayern": 541739.0,
+        "Berlin": 122279.0,
+        "Brandenburg": 65655.0,
+        "Bremen": 30482.0,
+        "Hamburg": 108259.0,
+        "Hessen": 261260.0,
+        "Mecklenburg-Vorpommern": 40100.0,
+        "Niedersachsen": 262927.0,
+        "Nordrhein-Westfalen": 630719.0,
+        "Rheinland-Pfalz": 131042.0,
+        "Saarland": 33859.0,
+        "Sachsen": 110874.0,
+        "Sachsen-Anhalt": 56856.0,
+        "Schleswig-Holstein": 83148.0,
+        "Thüringen": 57025.0
+      }
+    },
+    "2015": {
+      "Bundesländer": {
+        "Baden-Württemberg": 468613.0,
+        "Bayern": 564087.0,
+        "Berlin": 129267.0,
+        "Brandenburg": 66755.0,
+        "Bremen": 31081.0,
+        "Hamburg": 112880.0,
+        "Hessen": 268527.0,
+        "Mecklenburg-Vorpommern": 40823.0,
+        "Niedersachsen": 265503.0,
+        "Nordrhein-Westfalen": 651068.0,
+        "Rheinland-Pfalz": 135495.0,
+        "Saarland": 34668.0,
+        "Sachsen": 115507.0,
+        "Sachsen-Anhalt": 57746.0,
+        "Schleswig-Holstein": 85223.0,
+        "Thüringen": 58407.0
+      }
+    },
+    "2016": {
+      "Bundesländer": {
+        "Baden-Württemberg": 483231.0,
+        "Bayern": 586881.0,
+        "Berlin": 136366.0,
+        "Brandenburg": 68644.0,
+        "Bremen": 31910.0,
+        "Hamburg": 115167.0,
+        "Hessen": 279760.0,
+        "Mecklenburg-Vorpommern": 41786.0,
+        "Niedersachsen": 285288.0,
+        "Nordrhein-Westfalen": 666208.0,
+        "Rheinland-Pfalz": 139159.0,
+        "Saarland": 35105.0,
+        "Sachsen": 119300.0,
+        "Sachsen-Anhalt": 59283.0,
+        "Schleswig-Holstein": 87839.0,
+        "Thüringen": 60182.0
+      }
+    },
+    "2017": {
+      "Bundesländer": {
+        "Baden-Württemberg": 506847.0,
+        "Bayern": 614257.0,
+        "Berlin": 144070.0,
+        "Brandenburg": 72111.0,
+        "Bremen": 32788.0,
+        "Hamburg": 121447.0,
+        "Hessen": 288020.0,
+        "Mecklenburg-Vorpommern": 45069.0,
+        "Niedersachsen": 292612.0,
+        "Nordrhein-Westfalen": 693415.0,
+        "Rheinland-Pfalz": 143127.0,
+        "Saarland": 36344.0,
+        "Sachsen": 124057.0,
+        "Sachsen-Anhalt": 61448.0,
+        "Schleswig-Holstein": 93295.0,
+        "Thüringen": 62203.0
+      }
+    },
+    "2018": {
+      "Bundesländer": {
+        "Baden-Württemberg": 526436.0,
+        "Bayern": 629022.0,
+        "Berlin": 152030.0,
+        "Brandenburg": 73970.0,
+        "Bremen": 33389.0,
+        "Hamburg": 124313.0,
+        "Hessen": 294358.0,
+        "Mecklenburg-Vorpommern": 45313.0,
+        "Niedersachsen": 303764.0,
+        "Nordrhein-Westfalen": 716741.0,
+        "Rheinland-Pfalz": 145957.0,
+        "Saarland": 36828.0,
+        "Sachsen": 127528.0,
+        "Sachsen-Anhalt": 62415.0,
+        "Schleswig-Holstein": 95819.0,
+        "Thüringen": 63247.0
+      }
+    },
+    "2019": {
+      "Bundesländer": {
+        "Baden-Württemberg": 536086.0,
+        "Bayern": 651194.0,
+        "Berlin": 159591.0,
+        "Brandenburg": 77181.0,
+        "Bremen": 33433.0,
+        "Hamburg": 129913.0,
+        "Hessen": 302764.0,
+        "Mecklenburg-Vorpommern": 48230.0,
+        "Niedersachsen": 314460.0,
+        "Nordrhein-Westfalen": 731488.0,
+        "Rheinland-Pfalz": 150496.0,
+        "Saarland": 37007.0,
+        "Sachsen": 132564.0,
+        "Sachsen-Anhalt": 65330.0,
+        "Schleswig-Holstein": 100226.0,
+        "Thüringen": 64916.0
+      }
+    },
+    "2020": {
+      "Bundesländer": {
+        "Baden-Württemberg": 516888.0,
+        "Bayern": 634843.0,
+        "Berlin": 159011.0,
+        "Brandenburg": 76206.0,
+        "Bremen": 32442.0,
+        "Hamburg": 124166.0,
+        "Hessen": 293847.0,
+        "Mecklenburg-Vorpommern": 47292.0,
+        "Niedersachsen": 306655.0,
+        "Nordrhein-Westfalen": 717488.0,
+        "Rheinland-Pfalz": 147779.0,
+        "Saarland": 35485.0,
+        "Sachsen": 129382.0,
+        "Sachsen-Anhalt": 64302.0,
+        "Schleswig-Holstein": 99888.0,
+        "Thüringen": 63946.0
+      }
+    },
+    "2021": {
+      "Bundesländer": {
+        "Baden-Württemberg": 555660.0,
+        "Bayern": 675004.0,
+        "Berlin": 171190.0,
+        "Brandenburg": 81192.0,
+        "Bremen": 35483.0,
+        "Hamburg": 137640.0,
+        "Hessen": 313308.0,
+        "Mecklenburg-Vorpommern": 50164.0,
+        "Niedersachsen": 321135.0,
+        "Nordrhein-Westfalen": 754396.0,
+        "Rheinland-Pfalz": 167766.0,
+        "Saarland": 37027.0,
+        "Sachsen": 136317.0,
+        "Sachsen-Anhalt": 67622.0,
+        "Schleswig-Holstein": 105676.0,
+        "Thüringen": 66880.0
+      }
+    },
+    "2022": {
+      "Bundesländer": {
+        "Baden-Württemberg": 595351.0,
+        "Bayern": 723639.0,
+        "Berlin": 184512.0,
+        "Brandenburg": 89534.0,
+        "Bremen": 38820.0,
+        "Hamburg": 155671.0,
+        "Hessen": 332353.0,
+        "Mecklenburg-Vorpommern": 55661.0,
+        "Niedersachsen": 343641.0,
+        "Nordrhein-Westfalen": 806852.0,
+        "Rheinland-Pfalz": 176870.0,
+        "Saarland": 40851.0,
+        "Sachsen": 147287.0,
+        "Sachsen-Anhalt": 74191.0,
+        "Schleswig-Holstein": 117111.0,
+        "Thüringen": 71506.0
+      }
+    },
+    "2023": {
+      "Bundesländer": {
+        "Baden-Württemberg": 631540.0,
+        "Bayern": 773647.0,
+        "Berlin": 197924.0,
+        "Brandenburg": 96433.0,
+        "Bremen": 40338.0,
+        "Hamburg": 153737.0,
+        "Hessen": 354492.0,
+        "Mecklenburg-Vorpommern": 59168.0,
+        "Niedersachsen": 369147.0,
+        "Nordrhein-Westfalen": 851036.0,
+        "Rheinland-Pfalz": 180580.0,
+        "Saarland": 42073.0,
+        "Sachsen": 157889.0,
+        "Sachsen-Anhalt": 78537.0,
+        "Schleswig-Holstein": 122223.0,
+        "Thüringen": 76786.0
+      }
+    },
+    "2024": {
+      "Bundesländer": {
+        "Baden-Württemberg": 650225.0,
+        "Bayern": 791603.0,
+        "Berlin": 207058.0,
+        "Brandenburg": 97540.0,
+        "Bremen": 41357.0,
+        "Hamburg": 161856.0,
+        "Hessen": 368298.0,
+        "Mecklenburg-Vorpommern": 61245.0,
+        "Niedersachsen": 381267.0,
+        "Nordrhein-Westfalen": 871867.0,
+        "Rheinland-Pfalz": 184043.0,
+        "Saarland": 42589.0,
+        "Sachsen": 161910.0,
+        "Sachsen-Anhalt": 79421.0,
+        "Schleswig-Holstein": 126829.0,
+        "Thüringen": 78150.0
+      }
+    }
+  },
+  "json_blueprint": {
+    "top_header_structure": {
+      "Bundesländer": {
+        "Baden-Württemberg": "<value>",
+        "Bayern": "<value>",
+        "Berlin": "<value>",
+        "Brandenburg": "<value>",
+        "Bremen": "<value>",
+        "Hamburg": "<value>",
+        "Hessen": "<value>",
+        "Mecklenburg-Vorpommern": "<value>",
+        "Niedersachsen": "<value>",
+        "Nordrhein-Westfalen": "<value>",
+        "Rheinland-Pfalz": "<value>",
+        "Saarland": "<value>",
+        "Sachsen": "<value>",
+        "Sachsen-Anhalt": "<value>",
+        "Schleswig-Holstein": "<value>",
+        "Thüringen": "<value>"
+      }
+    },
+    "left_header_summary": {
+      "sample_count": 34,
+      "total_count": 34,
+      "sampled_headers": [
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "example_access_paths": [
+      "data['1991']['Bundesländer']['Baden-Württemberg']",
+      "data['2008']['Bundesländer']['Niedersachsen']",
+      "data['2024']['Bundesländer']['Thüringen']"
+    ]
+  }
+}
